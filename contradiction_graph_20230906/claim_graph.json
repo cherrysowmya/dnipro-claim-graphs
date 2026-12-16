@@ -8,6 +8,58 @@
   },
   "topics": [
     {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "finance_trade_and_sanctions",
+      "label": "Finance, trade and sanctions"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "vote_and_institutional_response",
+      "label": "Vote and institutional response"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "scope_of_proposed_assistance",
+      "label": "Scope of proposed assistance"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "reported_figures",
+      "label": "Reported figures"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +79,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "U.S. Secretary of State Anthony Blinken came to Kyiv to make sure that our nation’s defenders have everything they need to defend themselves in the long term.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
           },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "U.S. Secretary of State Anthony Blinken came to Kyiv to make sure that our nation’s defenders have everything they need to defend themselves in the long term.",
@@ -50,27 +103,30 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2023-09-06.",
+          "id": "C01"
         },
         {
-          "id": "censor-03",
           "text": "Blinken said this to journalists in Kyiv, Censor.NET reports citing Ukrinform.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Blinken",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Blinken said this to journalists in Kyiv, Censor.NET reports citing Ukrinform.",
@@ -78,9 +134,42 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2023-09-06.",
+          "id": "C02"
+        },
+        {
+          "text": "Blinken stressed that the US is also determined to work with its partners as they rebuild a strong economy and democracy - everything necessary to ensure not only Ukraine's survival, but also its future prosperity.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Blinken",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Blinken stressed that the US is also determined to work with its partners as they rebuild a strong economy and democracy - everything necessary to ensure not only Ukraine's survival, but also its future prosperity.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2023-09-06.",
+          "id": "C03"
         }
       ]
     },
@@ -98,22 +187,209 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "Blinken’s visit to Kyiv came less than a month after President Joe Biden asked for more than $24 billion to help Ukraine defeat Russia, as some polls show the American public’s support for continued funding is softening.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "US Secretary of State Antony Blinken visited Kyiv on Wednesday for his third trip to the Ukrainian capital since the start of Russia’s full-scale invasion, where he doubled down on US support for Kyiv’s counteroffensive, announcing more than a billion dollars of additional US aid and underscoring for an audience back home why the US needs to commit billions of dollars more to help defeat Vladmir Putin.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "timing_and_sequence",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "US Secretary of State Antony Blinken visited Kyiv on Wednesday for his third trip to the Ukrainian capital since the start of Russia’s full-scale invasion, where he doubled down on US support for Kyiv’s counteroffensive, announcing more",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "US Secretary of State Antony Blinken visited Kyiv on Wednesday for his third trip to the Ukrainian capital since the start of Russia’s full-scale invasion, where he doubled down on US support for Kyiv’s counteroffensive, announcing more than a billion dollars of additional US aid and underscoring for an audience back home why the US needs to commit billions of dollars more to help defeat Vladmir Putin.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN01"
+        },
+        {
+          "text": "Blinken said the US is “determined to continue to walk side-by-side” with Ukraine when he met with President Volodymyr Zelensky, as he called the country’s progress in the counteroffensive “very, very encouraging.”",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Blinken",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Blinken said the US is “determined to continue to walk side-by-side” with Ukraine when he met with President Volodymyr Zelensky, as he called the country’s progress in the counteroffensive “very, very encouraging.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN02"
+        },
+        {
+          "text": "Zelensky said it is always a “great message of support” for Ukraine when US officials visit, noting that this is a “tough period” for his country.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zelensky",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Zelensky said it is always a “great message of support” for Ukraine when US officials visit, noting that this is a “tough period” for his country.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN03"
+        },
+        {
+          "text": "The top US diplomat announced more than a billion dollars in additional funding for Kyiv’s war effort as the Biden administration braces for a political struggle to secure more money from Congress.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "The top US diplomat announced more than a billion dollars in additional funding for Kyiv’s war effort as the Biden administration braces for a political struggle to secure more money from Congress.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN04"
+        },
+        {
+          "text": "“In the ongoing counteroffensive, progress has accelerated in the past few weeks.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“In the ongoing counteroffensive, progress has accelerated in the past few weeks.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN05"
+        },
+        {
+          "text": "“Those who have enabled Putin’s war of aggression should pay for it,” Blinken said.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Blinken",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“Those who have enabled Putin’s war of aggression should pay for it,” Blinken said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN06"
+        },
+        {
+          "text": "Blinken’s visit to Kyiv came less than a month after President Joe Biden asked for more than $24 billion to help Ukraine defeat Russia, as some polls show the American public’s support for continued funding is softening.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "President"
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
           ],
           "evidence": {
             "quote": "Blinken’s visit to Kyiv came less than a month after President Joe Biden asked for more than $24 billion to help Ukraine defeat Russia, as some polls show the American public’s support for continued funding is softening.",
@@ -121,37 +397,391 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN07"
         },
         {
-          "id": "cnn-03",
-          "text": "US Secretary of State Antony Blinken visited Kyiv on Wednesday for his third trip to the Ukrainian capital since the start of Russia’s full-scale invasion, where he doubled down on US support for Kyiv’s counteroffensive…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "This visit aimed to help the administration make the case for that continued support to the American people, a senior US State Department official said. ‘What happens here has profound repercussions’ “We’re standing with, standing up for Ukraine.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "people_affected"
+          ],
           "evidence": {
-            "quote": "US Secretary of State Antony Blinken visited Kyiv on Wednesday for his third trip to the Ukrainian capital since the start of Russia’s full-scale invasion, where he doubled down on US support for Kyiv’s counteroffensive",
+            "quote": "This visit aimed to help the administration make the case for that continued support to the American people, a senior US State Department official said. ‘What happens here has profound repercussions’ “We’re standing with, standing up for Ukraine.",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN08"
+        },
+        {
+          "text": "But we’re also standing up for the very principles that are at the heart of the international system that are necessary to help us keep peace, stability and security around the world, ” Blinken said as he visited with US diplomats in the country.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Blinken",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "But we’re also standing up for the very principles that are at the heart of the international system that are necessary to help us keep peace, stability and security around the world, ” Blinken said as he visited with US diplomats in the country.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN09"
+        },
+        {
+          "text": "The trip came as Ukraine’s counteroffensive moves into its fourth month, with both political and military leaders in Kyiv talking up recent gains, especially in the south of the country, following growing concerns the concerted push on the battlefield has failed to produce results.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The trip came as Ukraine’s counteroffensive moves into its fourth month, with both political and military leaders in Kyiv talking up recent gains, especially in the south of the country, following growing concerns the concerted push on the battlefield has failed to produce results.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Speaking alongside Blinken, Zelensky expressed gratitude to Biden and to the US Congress for showing “great unity” in a bipartisan fashion on aid towards Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Speaking alongside Blinken, Zelensky expressed gratitude to Biden and to the US Congress for showing “great unity” in a bipartisan fashion on aid towards Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN11"
+        },
+        {
+          "text": "His comments came as Republican Senate Minority Leader Mitch McConnell made the case in Washington that it is “not the time to go wobbly” on support for Ukraine, while some of his colleagues in the House have voiced opposition to continued support for Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "His comments came as Republican Senate Minority Leader Mitch McConnell made the case in Washington that it is “not the time to go wobbly” on support for Ukraine, while some of his colleagues in the House have voiced opposition to continued support for Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN12"
+        },
+        {
+          "text": "“We’ve seen good progress in the counteroffensive, which is very heartening.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Blinken",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“We’ve seen good progress in the counteroffensive, which is very heartening.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN13"
+        },
+        {
+          "text": "We want to make sure that Ukraine has what it needs not only to succeed in the counteroffensive, but it has what it needs for the long term, to make sure that it has a strong deterrent… so that in the future, aggressions like this don’t happen again,” Blinken added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Blinken",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "We want to make sure that Ukraine has what it needs not only to succeed in the counteroffensive, but it has what it needs for the long term, to make sure that it has a strong deterrent…",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "We want to make sure that Ukraine has what it needs not only to succeed in the counteroffensive, but it has what it needs for the long term, to make sure that it has a strong deterrent… so that in the future, aggressions like this don’t happen again,” Blinken added.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN14"
+        },
+        {
+          "text": "He added he wanted to work with partners to “build and rebuild a strong economy (and) a strong democracy” in Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He added he wanted to work with partners to “build and rebuild a strong economy (and) a strong democracy” in Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN15"
+        },
+        {
+          "text": "The visit by Washington’s top diplomat was an opportunity for the United States and Ukraine to align ahead of the United Nations General Assembly (UNGA) later this month, the senior state department official told reporters traveling with Blinken.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "The visit by Washington’s top diplomat was an opportunity for the United States and Ukraine to align ahead of the United Nations General Assembly (UNGA) later this month, the senior state department official told reporters traveling with Blinken.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN16"
+        },
+        {
+          "text": "While some US officials have been privately critical of Ukraine’s counteroffensive strategy, the official would not delve into specifics other than to say that now is the right time to “come and assess” how the counteroffensive is going.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "While some US officials have been privately critical of Ukraine’s counteroffensive strategy, the official would not delve into specifics other than to say that now is the right time to “come and assess” how the counteroffensive is going.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN17"
+        },
+        {
+          "text": "Blinken arrived in Kyiv Wednesday morning after making an overnight journey by train from Poland, in common with almost all high-profile visitors to the war-torn city, including Biden.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Blinken arrived in Kyiv Wednesday morning after making an overnight journey by train from Poland, in common with almost all high-profile visitors to the war-torn city, including Biden.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN18"
+        },
+        {
+          "text": "In April 2022 Blinken made the trip with Secretary of Defense Lloyd Austin, just a few weeks after Russian forces had withdrawn from areas immediately to the north of the Ukrainian capital.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "In April 2022 Blinken made the trip with Secretary of Defense Lloyd Austin, just a few weeks after Russian forces had withdrawn from areas immediately to the north of the Ukrainian capital.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "CNN19"
         }
       ]
     },
@@ -169,22 +799,218 @@
       },
       "claims": [
         {
-          "id": "europeanpravda-01",
-          "text": "On Wednesday morning, 6 September, US Secretary of State Antony Blinken arrived in Kyiv on an official visit.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "US State Secretary Arrives in Kyiv for Two-Day Visit, Brings US$1 Billion US State Secretary Antony Blinken's visit to Ukraine will last two days, and he is expected to announce a new aid package for Ukraine.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "US State Secretary Arrives in Kyiv for Two-Day Visit, Brings US$1 Billion US State Secretary Antony Blinken's visit to Ukraine will last two days, and he is expected to announce a new aid package for Ukraine.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "EP01"
+        },
+        {
+          "text": "As Reuters reports, citing a State Department official, during his two-day visit, which will see Blinken stay overnight in Ukraine for the first time since Russia's invasion in February 2022, he is likely to announce a new US aid package worth over US$1 billion, a senior State Department official said during a press briefing on the trip.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "As Reuters reports, citing a State Department official, during his two-day visit, which will see Blinken stay overnight in Ukraine for the first time since Russia's invasion in February 2022, he is likely to announce a new",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "As Reuters reports, citing a State Department official, during his two-day visit, which will see Blinken stay overnight in Ukraine for the first time since Russia's invasion in February 2022, he is likely to announce a new US aid package worth over US$1 billion, a senior State Department official said during a press briefing on the trip.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "EP02"
+        },
+        {
+          "text": "Blinken, the first senior US official to visit Kyiv since the start of the Ukrainian counteroffensive, is expected to meet with Ukrainian President Volodymyr Zelenskyy and Foreign Minister Dmytro Kuleba, as well as other senior officials and civil society representatives, the official said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Blinken, the first senior US official to visit Kyiv since the start of the Ukrainian counteroffensive, is expected to meet with Ukrainian President Volodymyr Zelenskyy and Foreign Minister Dmytro Kuleba, as well as other senior officials and civil society representatives, the official said.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "EP03"
+        },
+        {
+          "text": "US officials have been careful not to publicly criticise Ukraine's military tactics, and last week said they had seen marked progress by the Ukrainian army in the previous 72 hours of the southeast offensive.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "US officials have been careful not to publicly criticise Ukraine's military tactics, and last week said they had seen marked progress by the Ukrainian army in the previous 72 hours of the southeast offensive.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "EP04"
+        },
+        {
+          "text": "Washington would like to discuss with the Ukrainians the progress of the offensive, assess needs on the battlefield, and any steps that may be needed to boost Ukraine's energy security ahead of the winter months, said the official, who spoke on condition of anonymity.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Washington would like to discuss with the Ukrainians the progress of the offensive, assess needs on the battlefield, and any steps that may be needed to boost Ukraine's energy security ahead of the winter months, said the official, who spoke on condition of anonymity.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "EP05"
+        },
+        {
+          "text": "\"I think what's most important is that we get a real assessment from the Ukrainians themselves.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"I think what's most important is that we get a real assessment from the Ukrainians themselves.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "EP06"
+        },
+        {
+          "text": "On Wednesday morning, 6 September, US Secretary of State Antony Blinken arrived in Kyiv on an official visit.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "On Wednesday morning, 6 September, US Secretary of State Antony Blinken arrived in Kyiv on an official visit.",
@@ -192,9 +1018,44 @@
               8
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "EP07"
+        },
+        {
+          "text": "The media unofficially learned about the possibility of his visit on Wednesday, but the State Department refused to comment on the rumours.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The media unofficially learned about the possibility of his visit on Wednesday, but the State Department refused to comment on the rumours.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "EP08"
         }
       ]
     },
@@ -212,22 +1073,23 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
           "text": "Госсекретарь США Энтони Блинкен прибыл в Киев с официальным визитом.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "timing_and_sequence"
           ],
           "evidence": {
             "quote": "Госсекретарь США Энтони Блинкен прибыл в Киев с официальным визитом.",
@@ -235,37 +1097,296 @@
               1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "I01"
         },
         {
-          "id": "izvestia-03",
-          "text": "Как тогда указал Блинкен, Киев получит снаряды для систем залпового огня HIMARS, ракеты для комплексов противовоздушной обороны и артиллерийские снаряды.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Подтверждений от официальных властей пока не поступало.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "Как тогда указал Блинкен, Киев получит снаряды для систем залпового огня HIMARS, ракеты для комплексов противовоздушной обороны и артиллерийские снаряды.",
+            "quote": "Подтверждений от официальных властей пока не поступало.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "I02"
+        },
+        {
+          "text": "При этом днем ранее в Госдепартаменте США заявляли, что не могут подтвердить информацию о возможном визите госсекретаря Энтони Блинкена в Киев.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Госдепартаменте США",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "При этом днем ранее в Госдепартаменте США заявляли, что не могут подтвердить информацию о возможном визите госсекретаря Энтони Блинкена в Киев.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "I03"
+        },
+        {
+          "text": "Замглавы пресс-службы Госдепартамента США Ведант Пател отмечал на брифинге, что не может сделать объявлений по поводу какой-либо официальной поездки.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Замглавы пресс-службы Госдепартамента США Ведант Пател отмечал на брифинге, что не может сделать объявлений по поводу какой-либо официальной поездки.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "I04"
+        },
+        {
+          "text": "В свою очередь украинское издание «Зеркало недели» тогда же, сославшись на дипломатические источники, сообщило, что госсекретарь США 5 сентября посетит Киев.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "В свою очередь украинское издание «Зеркало недели» тогда же, сославшись на дипломатические источники, сообщило, что госсекретарь США 5 сентября посетит Киев.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "I05"
+        },
+        {
+          "text": "До этого Блинкен посещал Украину в сентябре 2022 года.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "До этого Блинкен посещал Украину в сентябре 2022 года.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "I06"
+        },
+        {
+          "text": "29 августа пресс-секретарь Белого дома Карин Жан-Пьер объявила, что США выделят новый пакет военной помощи Украине, стоимость которого составит $250 млн. Как тогда указал Блинкен, Киев получит снаряды для систем залпового огня HIMARS, ракеты для комплексов противовоздушной обороны и артиллерийские снаряды.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Блинкен",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "29 августа пресс-секретарь Белого дома Карин Жан-Пьер объявила, что США выделят новый пакет военной помощи Украине, стоимость которого составит $250 млн. Как тогда указал Блинкен, Киев получит снаряды для систем залпового огня HIMARS, ракеты для комплексов противовоздушной обороны и артиллерийские снаряды.",
             "paragraphs": [
               6
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "I07"
+        },
+        {
+          "text": "Кроме того, Пентагон выделит Украине средства для разминирования и запасные детали.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Кроме того, Пентагон выделит Украине средства для разминирования и запасные детали.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "I08"
+        },
+        {
+          "text": "Западные страны усилили военную и финансовую поддержку Украины на фоне спецоперации России по защите Донбасса, которая проводится с 24 февраля 2022 года.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Западные страны усилили военную и финансовую поддержку Украины на фоне спецоперации России по защите Донбасса, которая проводится с 24 февраля 2022 года.",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "I09"
+        },
+        {
+          "text": "Соответствующее решение было принято в связи с обострением ситуации в регионе из-за атак со стороны украинских военных.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Соответствующее решение было принято в связи с обострением ситуации в регионе из-за атак со стороны украинских военных.",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "I10"
         }
       ]
     },
@@ -283,22 +1404,21 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
           "text": "Antony Blinken arrived in Kiev to show Washington's support to Ukraine and announce $175 million-$200 million in new US aid as well as a larger package amounting to $1 billion, according to the US press.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "US",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "timing_and_sequence"
           ],
           "evidence": {
             "quote": "Antony Blinken arrived in Kiev to show Washington's support to Ukraine and announce $175 million-$200 million in new US aid as well as a larger package amounting to $1 billion, according to the US press.",
@@ -306,27 +1426,32 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S01"
         },
         {
-          "id": "sputnik-03",
           "text": "The secretary of state's visit came as the third month of Ukraine's botched counteroffensive has wrapped up, with the Kiev regime unable to boast any military gains.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The secretary of state's visit came as the third month of Ukraine's botched counteroffensive has wrapped up, with the Kiev regime unable to boast any military gains.",
@@ -334,9 +1459,357 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S02"
+        },
+        {
+          "text": "Still, the topics mentioned by the Western media aren't the centerpiece of Blinken's visit, according to Larry Johnson, retired CIA intelligence officer and State Department official.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Larry Johnson",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Still, the topics mentioned by the Western media aren't the centerpiece of Blinken's visit, according to Larry Johnson, retired CIA intelligence officer and State Department official.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S03"
+        },
+        {
+          "text": "Per Johnson, Blinken is the message bearer in the first place.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Per Johnson, Blinken is the message bearer in the first place.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S04"
+        },
+        {
+          "text": "He is neither the driver of Washington's foreign policy nor his stature is similar to that of Russian Foreign Minister Sergey Lavrov, according to the CIA veteran: essentially Blinken is carrying the instructions that he's been given to share.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "CIA",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "He is neither the driver of Washington's foreign policy nor his stature is similar to that of Russian Foreign Minister Sergey Lavrov, according to the CIA veteran: essentially Blinken is carrying the instructions that he's been given to share.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S05"
+        },
+        {
+          "text": "Johnson does not rule out that the US secretary of state may also touch upon the issue of the anti-corruption fight in Ukraine, as details of bribery of Ukrainian officials and overbuying of weapons supplied to Ukraine are still being uncovered.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Johnson does not rule out that the US secretary of state may also touch upon the issue of the anti-corruption fight in Ukraine, as details of bribery of Ukrainian officials and overbuying of weapons supplied to Ukraine are still being uncovered.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S06"
+        },
+        {
+          "text": "Earlier this year, Pulitzer Prize-winning journalist Seymour Hersh cited CIA sources saying that the Ukrainian president and his entourage embezzled around $400 million of US money in 2022 alone.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Earlier this year, Pulitzer Prize-winning journalist Seymour Hersh cited CIA sources saying that the Ukrainian president and his entourage embezzled around $400 million of US money in 2022 alone.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S07"
+        },
+        {
+          "text": "US economic aid to Ukraine is at risk from corruption in the Kiev government and the Ukrainian private sector, the State Department Inspector General's Office warned in July.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "State Department Inspector General's Office",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "US economic aid to Ukraine is at risk from corruption in the Kiev government and the Ukrainian private sector, the State Department Inspector General's Office warned in July.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S08"
+        },
+        {
+          "text": "Alas, the corruption in Ukraine goes well beyond Zelensky, noted the CIA veteran: \"It's endemic to the Ukrainian government, to the military.\"Most recently, Zelensky sacked Ukraine's Defense Minister Oleksii Reznikov whose name is associated with several large-scale scandals, from inflated prices on army food and fuel supplies to a winter jacket procurement row, corruption-driven draft evasion and payoff schemes, and weapons pilfering and smuggling-related criminal allegations.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Alas",
+              "role": "the corruption in Ukraine goes well beyond Zelensky",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Alas, the corruption in Ukraine goes well beyond Zelensky, noted the CIA veteran: \"It's endemic to the Ukrainian government, to the military.\"Most recently, Zelensky sacked Ukraine's Defense Minister Oleksii Reznikov whose name is associated with several large-scale",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Alas, the corruption in Ukraine goes well beyond Zelensky, noted the CIA veteran: \"It's endemic to the Ukrainian government, to the military.\"Most recently, Zelensky sacked Ukraine's Defense Minister Oleksii Reznikov whose name is associated with several large-scale scandals, from inflated prices on army food and fuel supplies to a winter jacket procurement row, corruption-driven draft evasion and payoff schemes, and weapons pilfering and smuggling-related criminal allegations.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S09"
+        },
+        {
+          "text": "On September 5, Ukraine's authorities arrested Igor Kolomoisky – one of the country's most powerful tycoons – who was rumored to be Zelensky's former patron.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reported_figures"
+          ],
+          "evidence": {
+            "quote": "On September 5, Ukraine's authorities arrested Igor Kolomoisky – one of the country's most powerful tycoons – who was rumored to be Zelensky's former patron.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S10"
+        },
+        {
+          "text": "Kiev is accusing Kolomoisky of fraud and money laundering.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Kiev is accusing Kolomoisky of fraud and money laundering.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S11"
+        },
+        {
+          "text": "The botched counteroffensive appears to have seriously undermined Washington's Ukraine plan.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The botched counteroffensive appears to have seriously undermined Washington's Ukraine plan.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S12"
+        },
+        {
+          "text": "What's worse for Team Biden – US financial or military assistance cannot currently fix the situation on the ground, according to Johnson.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Johnson.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "What's worse for Team Biden – US financial or military assistance cannot currently fix the situation on the ground, according to Johnson.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "S13"
         }
       ]
     },
@@ -354,78 +1827,23 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "\"I am here, first and foremost, to demonstrate our ongoing and determined support for Ukraine,\" Blinken told reporters during a joint press conference with Ukrainian Foreign Minister Dmitry Kuleba.",
-          "topics": [
-            "event_coverage"
-          ],
-          "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
-          },
-          "claimants": [
-            {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
-            }
-          ],
-          "evidence": {
-            "quote": "\"I am here, first and foremost, to demonstrate our ongoing and determined support for Ukraine,\" Blinken told reporters during a joint press conference with Ukrainian Foreign Minister Dmitry Kuleba.",
-            "paragraphs": [
-              2
-            ],
-            "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
-          },
-          "context_only": false
-        },
-        {
-          "id": "tass-02",
-          "text": "CNN reported citing a US official that, during this visit, Blinken may announce provision of $1 billion to Kiev.",
-          "topics": [
-            "event_coverage"
-          ],
-          "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
-          },
-          "claimants": [
-            {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
-            }
-          ],
-          "evidence": {
-            "quote": "CNN reported citing a US official that, during this visit, Blinken may announce provision of $1 billion to Kiev.",
-            "paragraphs": [
-              6
-            ],
-            "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
-          },
-          "context_only": false
-        },
-        {
-          "id": "tass-03",
           "text": "US Secretary of State Antony Blinken promised to continue the US military aid to Ukraine, in order to provide everything necessary for the counteroffensive and strengthening of its armed forces.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "US Secretary of State Antony Blinken promised to continue the US military aid to Ukraine, in order to provide everything necessary for the counteroffensive and strengthening of its armed forces.",
@@ -433,58 +1851,275 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "T01"
+        },
+        {
+          "text": "\"I am here, first and foremost, to demonstrate our ongoing and determined support for Ukraine,\" Blinken told reporters during a joint press conference with Ukrainian Foreign Minister Dmitry Kuleba.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Blinken",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "\"I am here, first and foremost, to demonstrate our ongoing and determined support for Ukraine,\" Blinken told reporters during a joint press conference with Ukrainian Foreign Minister Dmitry Kuleba.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "T02"
+        },
+        {
+          "text": "\"We want to make sure that Ukraine has what it needs, not only to succeed in the counteroffensive, but has what it needs for the long term, to make sure that it has a strong deterrent,\" Blinken said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Blinken",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We want to make sure that Ukraine has what it needs, not only to succeed in the counteroffensive, but has what it needs for the long term, to make sure that it has a strong deterrent,\" Blinken said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "T03"
+        },
+        {
+          "text": "He promised that the US will work together with its partners \"as [Ukrainian authorities] build and rebuild a strong economy, strong democracy.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He promised that the US will work together with its partners \"as [Ukrainian authorities] build and rebuild a strong economy, strong democracy.\"",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "T04"
+        },
+        {
+          "text": "According to The Washington Post , the Secretary of State will stay in Ukraine for two days and will discuss combating corruption, among other things.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to The Washington Post , the Secretary of State will stay in Ukraine for two days and will discuss combating corruption, among other things.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "T05"
+        },
+        {
+          "text": "On Wednesday evening, Blinken will meet with US Secretary of State Vladimir Zelensky, Strana.ua reports citing a source in the presidential office.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "On Wednesday evening, Blinken will meet with US Secretary of State Vladimir Zelensky, Strana.ua reports citing a source in the presidential office.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "T06"
+        },
+        {
+          "text": "CNN reported citing a US official that, during this visit, Blinken may announce provision of $1 billion to Kiev.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "CNN reported citing a US official that, during this visit, Blinken may announce provision of $1 billion to Kiev.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "T07"
+        },
+        {
+          "text": "Meanwhile, the Associated Press reported that Blinken will announce that aid package of between $175 million and $200 million will be announced during the visit.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Associated Press",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "Meanwhile, the Associated Press reported that Blinken will announce that aid package of between $175 million and $200 million will be announced during the visit.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-06.",
+          "id": "T08"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "tass",
-      "source_claim": "censor-03",
-      "target_claim": "tass-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C02",
+      "target_claim": "T07",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “blinken”, “citing”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "cnn",
       "target": "europeanpravda",
-      "source_claim": "cnn-03",
-      "target_claim": "europeanpravda-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN01",
+      "target_claim": "EP07",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “secretary”, “blinken”, “antony”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C03",
+      "relation": "neutral",
       "source": "cnn",
       "target": "sputnik",
-      "source_claim": "cnn-03",
-      "target_claim": "sputnik-03",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN01",
+      "target_claim": "S02",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “counteroffensive”, “secretary”, “third”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E03",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -514,150 +2149,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2023-09-06",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "diplomatic_visits",
-        "framing_dimension_label": "Diplomatic visits and leader-level meetings"
-      },
-      {
-        "framing_dimension_id": "military",
+        "framing_dimension_id": "military_operations",
         "framing_dimension_label": "Military operations"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "label": "The announced supplies give substance to continued assistance",
+        "shared_focus": "The announced supplies give substance to continued assistance",
+        "source_lens": "29 августа пресс-секретарь Белого дома Карин Жан-Пьер объявила, что США выделят новый пакет военной помощи Украине, стоимость которого составит $250 млн. Как тогда указал Блинкен, Киев получит снаряды для систем залпового огня HIMARS, ракеты для комплексов противовоздушной обороны и артиллерийские снаряды",
+        "target_lens": "US Secretary of State Antony Blinken promised to continue the US military aid to Ukraine, in order to provide everything necessary for the counteroffensive and strengthening of its armed forces",
+        "reason": "Izvestia names air-defence missiles and artillery ammunition that Blinken said Kyiv would receive. That gives concrete examples of support he promised in the TASS account.",
+        "caveat": "This concerns announced supply categories. The passages do not verify delivery or the effects of the assistance.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "I07",
+        "target_claim": "T01",
+        "source": "izvestia",
+        "target": "tass",
+        "support_scope": "This concerns announced supply categories. The passages do not verify delivery or the effects of the assistance.",
+        "framing_dimension_id": "military_operations",
         "id": "F01",
-        "source": "cnn",
-        "target": "europeanpravda",
-        "source_claim": "cnn-01",
-        "target_claim": "europeanpravda-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “visit to Kyiv” and “arrived in Kyiv”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "cnn",
-        "target": "izvestia",
-        "source_claim": "cnn-01",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “visit to Kyiv” and “официальным визитом”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "cnn",
-        "target": "sputnik",
-        "source_claim": "cnn-03",
-        "target_claim": "sputnik-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “counteroffensive” and “counteroffensive”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "cnn",
-        "target": "tass",
-        "source_claim": "cnn-03",
-        "target_claim": "tass-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “counteroffensive” and “counteroffensive”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "europeanpravda",
-        "target": "izvestia",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “arrived in Kyiv” and “официальным визитом”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "izvestia",
-        "target": "sputnik",
-        "source_claim": "izvestia-03",
-        "target_claim": "sputnik-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “ракеты” and “counteroffensive”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F07",
-        "source": "izvestia",
-        "target": "tass",
-        "source_claim": "izvestia-03",
-        "target_claim": "tass-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “ракеты” and “counteroffensive”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

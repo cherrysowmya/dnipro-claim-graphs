@@ -1,0 +1,835 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-03-24",
+    "date": "2022-03-24",
+    "label": "Failed UN Security Council vote on a Russia-backed humanitarian resolution",
+    "description": "The vote illustrates the competing accounts of responsibility within a debate over civilian protection. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "vote",
+      "label": "Outcome of the Security Council vote",
+      "scope_note": "Distinguish failure to secure the required votes, abstentions and an actual veto."
+    },
+    {
+      "id": "draft",
+      "label": "What Russia’s draft was said to contain",
+      "scope_note": "Compare whether humanitarian pauses and protections were proposed, and what line the officials took on a ceasefire."
+    },
+    {
+      "id": "purpose",
+      "label": "Why actors supported or opposed the draft",
+      "scope_note": "Separate reasons attributed to the diplomats from assumptions about other delegations’ motives."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "China Daily",
+      "country": "China",
+      "article": {
+        "id": "4c64dcfa-8bf6-4b6d-ab65-d37696a75bfc",
+        "title": "Ukraine sets up 7 humanitarian corridors",
+        "url": "https://www.chinadaily.com.cn/a/202203/24/WS623c7bb9a310fd2b29e53239.html",
+        "publication_date": "2022-03-24",
+        "text_sha256": "8a0e771e37fa75f8083b2490409d929638e9059277c2fac9d71e4b58115aabc6"
+      },
+      "attention": "The related report concerns the operations officials were trying to carry out on the ground, including corridors and buses.",
+      "claims": [
+        {
+          "id": "CD01",
+          "text": "Vereshchuk says Ukraine set up seven humanitarian corridors on Thursday.",
+          "topics": [
+            "draft"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Iryna Vereshchuk",
+              "role": "Ukrainian deputy prime minister cited via Ukrinform",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The report gives a particular day’s announced arrangements.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 24, the day after the Council vote.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Ukraine set up seven humanitarian corridors on Thursday to evacuate civilians, the government-run Ukrinform news agency reported, citing Ukrainian Deputy Prime Minister Iryna Vereshchuk.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CD02",
+          "text": "Vereshchuk says 45 buses are planned to evacuate civilians from besieged Mariupol.",
+          "topics": [
+            "draft"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Iryna Vereshchuk",
+              "role": "Ukrainian deputy prime minister cited via Ukrinform",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The number makes the proposed civilian transport specific.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "At a media briefing, Vereshchuk said 45 buses are set to evacuate civilians from the besieged city of Mariupol in Donetsk, adding that the evacuation will continue in towns and villages in the southern Zaporizhzhia region and the central Kiev region.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "Global Times",
+      "country": "China",
+      "article": {
+        "id": "90b66e52-0ede-47cd-ba3d-c4b5bf03c0c0",
+        "title": "Resolution on humanitarian issues in Ukraine vetoed at the UN, with China, Russia in favor and 13 abstentions",
+        "url": "https://www.globaltimes.cn/page/202203/1256697.shtml",
+        "publication_date": "2022-03-24",
+        "text_sha256": "29dd67835dd1cc3c3a10a4423573955fe54ba05dcfa18e35af85349d5f10fa63"
+      },
+      "attention": "The article gives the numerical outcome, China’s stated reasons for voting yes and the Russian ambassador’s judgment about abstentions.",
+      "claims": [
+        {
+          "id": "GT01",
+          "text": "Russia and China voted yes, and thirteen Council members abstained, Global Times reports.",
+          "topics": [
+            "vote"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The tally shows why the proposal failed to advance.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "March 23 Security Council vote.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The vote was two in favor from Russia and China and 13 abstentions, which made the resolution fail to pass.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "GT02",
+          "text": "Zhang calls for an immediate ceasefire while urging the Council to address humanitarian needs pragmatically.",
+          "topics": [
+            "draft"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zhang Jun",
+              "role": "China’s ambassador to the United Nations",
+              "country": "China",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The statement sets two related goals.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Explaining China's vote, Zhang Jun, China's permanent representative to the United Nations, said the Chinese side had a \"strong expectation\" that there should be an immediate ceasefire, but that while pushing for a halt",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "GT03",
+          "text": "Nebenzia attributes the abstentions to political motives.",
+          "topics": [
+            "purpose"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vassily Nebenzia",
+              "role": "Russian ambassador to the United Nations",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The claim is his interpretation of other delegations’ vote.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "for political reasons",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "supporting_sentence": "The Russia-drafted resolution calling for aid access and civilian protection in Ukraine has been defeated, and Russia's UN Ambassador Vassily Nebenzia accused those who abstained on Wednesday of doing so \"for political reasons,\" Reuters reported."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "94b25b30-13b4-46b6-b68c-61922524c1a0",
+        "title": "Китай призвал к скорейшему урегулированию ситуации вокруг Украины",
+        "url": "https://iz.ru/1309802/2022-03-24/kitai-prizval-k-skoreishemu-uregulirovaniiu-situatcii-vokrug-ukrainy",
+        "publication_date": "2022-03-24",
+        "text_sha256": "ed17e3d5c441167acff309b8a53f18cd296ff1b23d8363d77f932d62031f447f"
+      },
+      "attention": "The account foregrounds Zhang’s call for negotiated settlement and reproduces the voting numbers and his rationale.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "Zhang explains China’s vote in favor as a response to humanitarian needs in Ukraine and Donbas.",
+          "topics": [
+            "purpose"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zhang Jun",
+              "role": "China’s ambassador to the United Nations",
+              "country": "China",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The explanation is China’s stated reason.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Постпред КНР также добавил, что проголосовал за проект российской резолюции, так как считает важной проблему гуманитарной ситуации на Украине и в Донбассе.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Zhang explains China’s vote in favor as a response to humanitarian needs in Ukraine and Donbas."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "Zhang urges the relevant parties to show political will and find a negotiated solution quickly.",
+          "topics": [
+            "purpose"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zhang Jun",
+              "role": "China’s ambassador to the United Nations",
+              "country": "China",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The Izvestia report foregrounds diplomacy as China’s objective.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "«Ключевым [моментом] сейчас для всех сторон является проявление политической воли и нахождение как можно скорее действенного решения путем переговоров», — подчеркнул он.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Zhang urges the relevant parties to show political will and find a negotiated solution quickly."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I03",
+          "text": "Izvestia reports no Council member cast a vote against the Russian draft.",
+          "topics": [
+            "vote"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The report distinguishes an abstention from a no vote.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Против не выступил ни один из членов Совета Безопасности.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Izvestia reports no Council member cast a vote against the Russian draft."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "37e003dd-ba36-461c-bb05-150658bbedd2",
+        "title": "Russian Envoy Warns Ukraine Against Using Civilians as Human Shields After UNSC Drops Resolution",
+        "url": "https://sputniknews.com/20220324/russian-envoy-warns-ukraine-against-using-civilians-as-human-shields-after-unsc-drops-resolution-1094133338.html",
+        "publication_date": "2022-03-24",
+        "text_sha256": "739393c564c41725b6a92f63ec3aa4035c4ffc96aec357819f8fb272433c88ae"
+      },
+      "attention": "The report leads on the Russian envoy’s explanation of the draft, its proposed protections and how the vote actually split.",
+      "claims": [
+        {
+          "id": "S01",
+          "text": "Nebenzia says the draft calls for a ceasefire and local humanitarian pauses to evacuate civilians without discrimination.",
+          "topics": [
+            "draft"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vassily Nebenzia",
+              "role": "Russian ambassador to the United Nations",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The quoted description lists substantive protections for passage.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "humanitarian pauses for the purposes of the conduct of safe and unhindered evacuation for the civilian population",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S02",
+          "text": "Sputnik reports two votes in favor, thirteen abstentions and no votes against.",
+          "topics": [
+            "vote"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The passage makes the vote breakdown explicit.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Only Russia and China voted in favor of the resolution, while 13 members of the UN Security Council, including the US, the UK and France - abstained from voting on Russia's draft resolution, and no countries voted against.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S03",
+          "text": "Sputnik says the draft would demand protection of humanitarian and medical personnel on both sides.",
+          "topics": [
+            "draft"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The report identifies whom the proposed provisions would cover.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "It also demanded respect and protection for the medical and humanitarian personnel on both sides of the ongoing conflict who are exclusively engaged in medical and related duties in Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "a2384551-68ba-46d5-953c-3ad78d0fefc3",
+        "title": "West seeks to politicize Ukraine’s humanitarian issues within UN — Lavrov",
+        "url": "https://tass.com/politics/1426789",
+        "publication_date": "2022-03-24",
+        "text_sha256": "77eddc10ab958514660589d15531dec757cfdb12a618c080d52d5b465774ff75"
+      },
+      "attention": "Lavrov’s account of what the vote implied leads, with the co-sponsors and the abstentions given separately.",
+      "claims": [
+        {
+          "id": "T01",
+          "text": "Lavrov says Western countries are using the UN to politicize humanitarian problems and turn them against Russia.",
+          "topics": [
+            "purpose"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Sergei Lavrov",
+              "role": "Russian foreign minister",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He assigns motive to other UN participants.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"We can see that our Western colleagues are making every effort within the United Nations in order to politicize humanitarian issues and turn them against Russia.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "Lavrov argues adoption would have helped aid providers work on the ground, including the Red Cross.",
+          "topics": [
+            "draft"
+          ],
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "An attributed expectation or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Sergei Lavrov",
+              "role": "Russian foreign minister",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "His description concerns the possible value of provisions in an unadopted text.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "could have helped solve many problems on the ground",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "supporting_sentence": "Another proof of that emerged yesterday during a vote on a resolution submitted by Russia, which - if passed - could have helped solve many problems on the ground, including those that the ICRC team is facing in Ukraine,\" Lavrov pointed out."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T03",
+          "text": "TASS names Belarus, North Korea and Syria as co-sponsors of the Russian draft that failed in the Council.",
+          "topics": [
+            "vote"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The report distinguishes sponsorship from voting.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The UN Security Council on Wednesday failed to pass a Russian draft resolution on the humanitarian situation in Ukraine, co-sponsored by Belarus, North Korea and Syria.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "sputnik",
+      "target": "global_times",
+      "source_claim": "S02",
+      "target_claim": "GT01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "vote",
+      "label": "Matching reports of the vote",
+      "reason": "Both accounts give the same two votes in favor and thirteen abstentions.",
+      "caveat": "There is one vote. The body of the Global Times article gives the tally even though its headline says vetoed."
+    },
+    {
+      "id": "E02",
+      "source": "izvestia",
+      "target": "global_times",
+      "source_claim": "I03",
+      "target_claim": "GT01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "vote",
+      "label": "No votes against clarify how the draft failed",
+      "reason": "The absence of no votes helps explain that the draft lacked affirmative votes rather than being defeated by a negative vote.",
+      "caveat": "The passages describe the same March 23 Security Council vote.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E03",
+      "source": "sputnik",
+      "target": "tass",
+      "source_claim": "S01",
+      "target_claim": "T02",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "draft",
+      "label": "The proposed pauses give a reason the draft might help evacuations",
+      "reason": "Nebenzia identifies protections intended to facilitate movement, providing a basis for Lavrov’s claim about possible benefit.",
+      "caveat": "This supports a plausible mechanism. The draft was not implemented.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E04",
+      "source": "china_daily",
+      "target": "sputnik",
+      "source_claim": "CD02",
+      "target_claim": "S01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "draft",
+      "label": "A practical evacuation plan and an unadopted international draft",
+      "reason": "Vereshchuk describes planned buses in Mariupol. Nebenzia describes a proposed UN text about passage.",
+      "caveat": "The bus plan was independent of the failed draft."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "outlet": "Censor.NET",
+      "country": "Ukraine",
+      "article_id": "f6b63958-0362-49dd-beda-0668369f0123",
+      "article_title": "Russia planning to move further to Europe – Zelensky in Swedish parliament. VIDEO",
+      "article_url": "https://censor.net/en/video_news/3328207/russia_planning_to_move_further_to_europe_zelensky_in_swedish_parliament_video",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "cnn",
+      "outlet": "CNN",
+      "country": "United States",
+      "article_id": "7c84e76d-3877-4e38-ade3-828cfefdf23f",
+      "article_title": "The refugee crisis is much bigger than Ukraine",
+      "article_url": "https://www.cnn.com/2022/03/24/politics/ukraine-refugee-us-what-matters/index.html",
+      "reason": "The closest available article overlaps on “United Nations”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda",
+      "country": "Ukraine",
+      "article_id": "dafe94e5-ef92-4101-8b8e-93115fe71cb7",
+      "article_title": "Ukraine Seeks an Alternative to NATO. Details and Consequences of the New, Yet not Approved Policy",
+      "article_url": "https://www.eurointegration.com.ua/eng/articles/2022/03/24/7136576/",
+      "reason": "The closest available article overlaps on “Security Council”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "ft",
+      "outlet": "Financial Times",
+      "country": "United Kingdom",
+      "article_id": "e6ae2182-3478-4629-b6d4-ffecfa8b4e79",
+      "article_title": "This is no time for neutrality in Africa on Ukraine",
+      "article_url": "https://www.ft.com/content/e0f292dc-207f-445b-b300-7524364fd32a",
+      "reason": "The closest available article overlaps on “abstained”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "The Security Council failed to adopt Russia’s humanitarian draft in its March 23 vote. Two members voted for it and thirteen abstained. This is separate from a General Assembly vote on a different draft. The word vetoed in one headline does not describe the tally.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-03-24",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "humanitarian_purpose_claimed_for_a_yes_vote",
+        "framing_dimension_label": "Humanitarian purpose claimed for a yes vote"
+      },
+      {
+        "framing_dimension_id": "political_meaning_assigned_to_abstention",
+        "framing_dimension_label": "Political meaning assigned to abstention"
+      },
+      {
+        "framing_dimension_id": "two_levels_of_humanitarian_response",
+        "framing_dimension_label": "Immediate relief while pursuing a ceasefire"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "sputnik",
+        "target": "izvestia",
+        "source_claim": "S01",
+        "target_claim": "I01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "humanitarian_purpose_claimed_for_a_yes_vote",
+        "shared_focus": "What the affirmative vote was presented as trying to protect",
+        "source_lens": "Proposed pauses and safe passage for civilians",
+        "target_lens": "Support centered on unmet humanitarian needs",
+        "label": "Proposed pauses and safe passage for civilians reinforces Support centered on unmet humanitarian needs",
+        "reason": "The text Nebenzia describes gives specific proposed measures consistent with Zhang’s stated voting reason.",
+        "caveat": "The connection does not establish every motive for support, or the position of abstaining states.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "Civilian protection and passage as aims of voting for the draft."
+      },
+      {
+        "id": "F02",
+        "source": "global_times",
+        "target": "tass",
+        "source_claim": "GT03",
+        "target_claim": "T01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "political_meaning_assigned_to_abstention",
+        "shared_focus": "Whether failure of this draft is read as a humanitarian or a political decision",
+        "source_lens": "Abstention interpreted as politically driven",
+        "target_lens": "UN debate portrayed as pressure against Russia",
+        "label": "Abstention interpreted as politically driven reinforces UN debate portrayed as pressure against Russia",
+        "reason": "Nebenzia’s allegation gives the specific vote that Lavrov points to as an example of his larger criticism.",
+        "caveat": "The allegation does not prove the abstaining governments’ motives.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The shared Russian official interpretation of the abstentions."
+      },
+      {
+        "id": "F03",
+        "source": "china_daily",
+        "target": "global_times",
+        "source_claim": "CD01",
+        "target_claim": "GT02",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "two_levels_of_humanitarian_response",
+        "shared_focus": "What a practical response to civilian needs could involve during continued fighting",
+        "source_lens": "Relief organized through routes for civilian evacuation",
+        "target_lens": "Practical humanitarian work alongside ceasefire diplomacy",
+        "label": "Relief organized through routes for civilian evacuation reinforces Practical humanitarian work alongside ceasefire diplomacy",
+        "reason": "Vereshchuk’s account of arranging seven evacuation corridors gives a concrete example of the practical humanitarian action Zhang called for alongside efforts to secure a ceasefire.",
+        "caveat": "Ukraine announced the corridors after the Security Council vote. The report does not establish that the routes were used successfully or that the draft resolution would have helped.",
+        "support_scope": "Zhang’s case for practical civilian relief alongside diplomatic efforts.",
+        "direction_reason": "The first passage supplies a concrete example supporting the part of the target’s framing named below."
+      }
+    ]
+  }
+}

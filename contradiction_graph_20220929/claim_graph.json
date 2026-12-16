@@ -8,6 +8,42 @@
   },
   "topics": [
     {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "scope_of_proposed_assistance",
+      "label": "Scope of proposed assistance"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +63,22 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "The press secretary of the Russian dictator Vladimir Putin, Dmytro Peskov, announced the signing ceremony of \"agreements on the accession\" of the occupied Ukrainian territories to the Russian Federation.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Vladimir Putin",
+              "role": "Dmytro Peskov"
             }
+          ],
+          "topics": [
+            "timing_and_sequence",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The press secretary of the Russian dictator Vladimir Putin, Dmytro Peskov, announced the signing ceremony of \"agreements on the accession\" of the occupied Ukrainian territories to the Russian Federation.",
@@ -50,9 +86,204 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "C01"
+        },
+        {
+          "text": "This is reported by Censor.NET with reference to the Russian mass media.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This is reported by Censor.NET with reference to the Russian mass media.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "C02"
+        },
+        {
+          "text": "According to Peskov, the \"ceremony\" will take place on September 30 in the Georgiev Hall of the Kremlin Palace.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to Peskov, the \"ceremony\" will take place on September 30 in the Georgiev Hall of the Kremlin Palace.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "C03"
+        },
+        {
+          "text": "It is scheduled to start at 03:00 p.m..",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "It is scheduled to start at 03:00 p.m..",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "C04"
+        },
+        {
+          "text": "It is expected that the \"accession\" of the occupied parts of the Donetsk, Luhansk, Kherson, and Zaporizhia regions will be announced.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "It is expected that the \"accession\" of the occupied parts of the Donetsk, Luhansk, Kherson, and Zaporizhia regions will be announced.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "C05"
+        },
+        {
+          "text": "Peskov added that during the \"ceremony\" there will be a \"comprehensive speech\" by Russian President Vladimir Putin in the Kremlin.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Peskov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Peskov added that during the \"ceremony\" there will be a \"comprehensive speech\" by Russian President Vladimir Putin in the Kremlin.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "C06"
+        },
+        {
+          "text": "Earlier it became known that deputies of the State Duma of the Russian Federation received an invitation to an event in the Kremlin with the participation of Putin, which should take place on Friday, September 30, at 3:00 p.m. Also, a stage was set up on Red Square in Moscow for a rally in honor of the \"joining\".",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Earlier it became known that deputies of the State Duma of the Russian Federation received an invitation to an event in the Kremlin with the participation of Putin, which should take place on Friday, September 30, at",
+            "paragraphs": [
+              6,
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Earlier it became known that deputies of the State Duma of the Russian Federation received an invitation to an event in the Kremlin with the participation of Putin, which should take place on Friday, September 30, at 3:00 p.m. Also, a stage was set up on Red Square in Moscow for a rally in honor of the \"joining\".",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "C07"
         }
       ]
     },
@@ -70,22 +301,215 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "Vladimir Saldo, the head of the Russian-backed administration in Kherson, urged Putin to annex the region on Wednesday, following the so-called referendum there.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Russia will on Friday begin formally annexing up to 18% of Ukrainian territory, with President Vladimir Putin expected to host a ceremony in the Kremlin to declare four occupied Ukrainian territories part of Russia.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Russia will on Friday begin formally annexing up to 18% of Ukrainian territory, with President Vladimir Putin expected to host a ceremony in the Kremlin to declare four occupied Ukrainian territories part of Russia.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN01"
+        },
+        {
+          "text": "Putin will deliver a speech and meet with Russian-backed leaders of the four occupied regions on the sidelines of the ceremony, he added.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Putin will deliver a speech and meet with Russian-backed leaders of the four occupied regions on the sidelines of the ceremony, he added.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN02"
+        },
+        {
+          "text": "The announcements come after people in four occupied areas of Ukraine supposedly voted in huge numbers in favor of joining Russia, in five-day polls that were illegal under international law and dismissed by Kyiv and the West as a sham.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "The announcements come after people in four occupied areas of Ukraine supposedly voted in huge numbers in favor of joining Russia, in five-day polls that were illegal under international law and dismissed by Kyiv and the West as a sham.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN03"
+        },
+        {
+          "text": "The so-called referendums were organized by Russian-backed separatists in the self-declared Donetsk People’s Republic (DPR) and Luhansk People’s Republic (LPR) in the eastern Donbas region, where fighting has raged since the rebels seized control of parts of Donetsk and Luhansk in 2014.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "The so-called referendums were organized by Russian-backed separatists in the self-declared Donetsk People’s Republic (DPR) and Luhansk People’s Republic (LPR) in the eastern Donbas region, where fighting has raged since the rebels seized control of parts of Donetsk and Luhansk in 2014.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Russia has occupied the two regions since shortly after it invaded the country in late February.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Russia has occupied the two regions since shortly after it invaded the country in late February.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN05"
+        },
+        {
+          "text": "On Thursday, Putin signed decrees recognizing the two regions as independent.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "On Thursday, Putin signed decrees recognizing the two regions as independent.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN06"
+        },
+        {
+          "text": "Vladimir Saldo, the head of the Russian-backed administration in Kherson, urged Putin to annex the region on Wednesday, following the so-called referendum there.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Saldo",
+              "role": "the head of the Russian-backed administration in Kherson",
+              "country": "Russia",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Vladimir Saldo, the head of the Russian-backed administration in Kherson, urged Putin to annex the region on Wednesday, following the so-called referendum there.",
@@ -93,27 +517,94 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN07"
         },
         {
-          "id": "cnn-02",
-          "text": "“Any decision to proceed with the annexation of Donetsk, Luhansk, Kherson and Zaporizhzhia regions of Ukraine would have no legal value and deserves to be condemned,” Guterres said.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The Moscow-aligned leadership in all four places claimed the processes yielded massive majorities for those “voting” in favor of acceding to Russian sovereignty: 87.05% in Kherson, 93.11% in Zaporizhzhia, 98.42% in the LPR and 99.23% in the DPR.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "The Moscow-aligned leadership in all four places claimed the processes yielded massive majorities for those “voting” in favor of acceding to Russian sovereignty: 87.05% in Kherson, 93.11% in Zaporizhzhia, 98.42% in the LPR and 99.23% in the DPR.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN08"
+        },
+        {
+          "text": "The process was widely panned as illegitimate, as experts said it was impossible to hold a free and fair election in a war zone or occupied territory, which United Nations Secretary-General Antonio Guterres echoed in remarks Thursday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The process was widely panned as illegitimate, as experts said it was impossible to hold a free and fair election in a war zone or occupied territory, which United Nations Secretary-General Antonio Guterres echoed in remarks Thursday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN09"
+        },
+        {
+          "text": "“Any decision to proceed with the annexation of Donetsk, Luhansk, Kherson and Zaporizhzhia regions of Ukraine would have no legal value and deserves to be condemned,” Guterres said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Guterres",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "“Any decision to proceed with the annexation of Donetsk, Luhansk, Kherson and Zaporizhzhia regions of Ukraine would have no legal value and deserves to be condemned,” Guterres said.",
@@ -121,9 +612,206 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Meanwhile, the European Union on Wednesday proposed additional sanctions in retaliation for Moscow’s annexation plan, targeting “those involved in Russia occupation and illegal annexation of areas of Ukraine,” including “the proxy Russian authorities in Donetsk, Luhansk and Kherson and Zaporizhzhia and other Russian individuals who organized and facilitated the sham referenda in these four occupied territories of Ukraine.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "Meanwhile, the European Union on Wednesday proposed additional sanctions in retaliation for Moscow’s annexation plan, targeting “those involved in Russia occupation and illegal annexation of areas of Ukraine,” including “the proxy Russian authorities in Donetsk, Luhansk and",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Meanwhile, the European Union on Wednesday proposed additional sanctions in retaliation for Moscow’s annexation plan, targeting “those involved in Russia occupation and illegal annexation of areas of Ukraine,” including “the proxy Russian authorities in Donetsk, Luhansk and Kherson and Zaporizhzhia and other Russian individuals who organized and facilitated the sham referenda in these four occupied territories of Ukraine.”",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN11"
+        },
+        {
+          "text": "Reports from the ground suggest that voting in the occupied regions was done essentially – and in some cases, literally – at gunpoint.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Reports from the ground suggest that voting in the occupied regions was done essentially – and in some cases, literally – at gunpoint.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN12"
+        },
+        {
+          "text": "Serhii Hayday, the Ukrainian head of the Luhansk region military administration, said that authorities were going door to door, trailed by armed guards, to collect votes, and that local populations were being intimidated into voting to join Russia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Serhii Hayday",
+              "role": "the Ukrainian head of the Luhansk region military administration",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Serhii Hayday, the Ukrainian head of the Luhansk region military administration, said that authorities were going door to door, trailed by armed guards, to collect votes, and that local populations were being intimidated into voting to join Russia.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN13"
+        },
+        {
+          "text": "The so-called referendums came after a sudden and successful Ukrainian offensive through most of the occupied Kharkiv region swung momentum in the conflict back towards Kyiv this month, galvanizing Ukraine’s Western backers and causing anger in Russia, which has time and again been stymied on the battlefield.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The so-called referendums came after a sudden and successful Ukrainian offensive through most of the occupied Kharkiv region swung momentum in the conflict back towards Kyiv this month, galvanizing Ukraine’s Western backers and causing anger in Russia,",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The so-called referendums came after a sudden and successful Ukrainian offensive through most of the occupied Kharkiv region swung momentum in the conflict back towards Kyiv this month, galvanizing Ukraine’s Western backers and causing anger in Russia, which has time and again been stymied on the battlefield.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN14"
+        },
+        {
+          "text": "Protests against the partial mobilization have broken out in some of Russia’s ethnic minority regions.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Protests against the partial mobilization have broken out in some of Russia’s ethnic minority regions.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN15"
+        },
+        {
+          "text": "Ukrainian officials, including Zelensky, have alleged that Russia is forcibly drafting domestic protesters; entire segments of male populations in remote villages; and fighting-age men from minority communities as well as occupied territories in Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Ukrainian officials, including Zelensky, have alleged that Russia is forcibly drafting domestic protesters; entire segments of male populations in remote villages; and fighting-age men from minority communities as well as occupied territories in Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "CNN16"
         }
       ]
     },
@@ -141,33 +829,146 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Ukraine’s Donetsk, Luhansk, Kherson and Zaporizhzhia regions under its control, claiming locals had overwhelmingly voted to join Russia by margins of up to 99",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Moscow claims locals of the region, along with Donetsk, Kherson and Zaporizhzhia, voted to join Russia by margins of up to 99% © APVladimir Putin will on Friday annex four regions in south-eastern Ukraine, none of which Russia fully controls, in a substantial escalation of the conflict with Kyiv.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "Ukraine’s Donetsk, Luhansk, Kherson and Zaporizhzhia regions under its control, claiming locals had overwhelmingly voted to join Russia by margins of up to 99",
+            "quote": "Moscow claims locals of the region, along with Donetsk, Kherson and Zaporizhzhia, voted to join Russia by margins of up to 99% © APVladimir Putin will on Friday annex four regions in south-eastern Ukraine, none of which",
             "paragraphs": [
-              12,
-              13
+              2,
+              3,
+              4,
+              5,
+              6
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Moscow claims locals of the region, along with Donetsk, Kherson and Zaporizhzhia, voted to join Russia by margins of up to 99% © APVladimir Putin will on Friday annex four regions in south-eastern Ukraine, none of which Russia fully controls, in a substantial escalation of the conflict with Kyiv.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "FT01"
+        },
+        {
+          "text": "Russia’s forces held highly stage-managed votes last weekend in parts of Ukraine’s Donetsk, Luhansk, Kherson and Zaporizhzhia regions under its control, claiming locals had overwhelmingly voted to join Russia by margins of up to 99 per cent.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "Russia’s forces held highly stage-managed votes last weekend in parts of Ukraine’s Donetsk, Luhansk, Kherson and Zaporizhzhia regions under its control, claiming locals had overwhelmingly voted to join Russia by margins of up to 99 per cent.",
+            "paragraphs": [
+              11,
+              12,
+              13,
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "FT02"
+        },
+        {
+          "text": "Ukraine and its western allies have refused to accept the “sham referendums”, which were in some cases run by armed “brigades” that brought ballot boxes to locals’ homes.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ukraine and its western allies have refused to accept the “sham referendums”, which were in some cases run by armed “brigades” that brought ballot boxes to locals’ homes.",
+            "paragraphs": [
+              15,
+              16,
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "FT03"
+        },
+        {
+          "text": "While no blame has been attributed to Tuesday’s attack, which blew four holes in the gas pipelines under the Baltic Sea, it has sparked a war of words between Moscow and western capitals and a significant escalation in fears over Europe’s energy supplies.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "While no blame has been attributed to Tuesday’s attack, which blew four holes in the gas pipelines under the Baltic Sea, it has sparked a war of words between Moscow and western capitals and a significant escalation in fears over Europe’s energy supplies.",
+            "paragraphs": [
+              93,
+              94,
+              95,
+              96
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-29.",
+          "id": "FT04"
         }
       ]
     },
@@ -185,22 +986,181 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Тогда власти ДНР и ЛНР сообщили об участившихся обстрелах со стороны украинских войск, объявили об эвакуации мирного населения в РФ и попросили о признании независимости.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Об этом написал президент Финляндии Саули Ниинистё в Twitter 29 сентября.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Об этом написал президент Финляндии Саули Ниинистё в Twitter 29 сентября.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "I01"
+        },
+        {
+          "text": "«Я повторяю это снова: так называемые референдумы не влияют на границы Украины, не меняют карту», — написал он.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "«Я повторяю это снова: так называемые референдумы не влияют на границы Украины, не меняют карту», — написал он.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "I02"
+        },
+        {
+          "text": "Глава финского кабинета министров Санна Марин также заявила в своем аккаунте в соцсети, что Финляндия осуждает и не признает референдумы.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Глава финского кабинета министров Санна Марин также заявила в своем аккаунте в соцсети, что Финляндия осуждает и не признает референдумы.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "I03"
+        },
+        {
+          "text": "По итогам обработки 100% бюллетеней 99,23% жителей ДНР проголосовали за вхождение в состав РФ, в ЛНР — 98,42%, в Запорожской области — 93,11%, в Херсонской — 87,05%.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "По итогам обработки 100% бюллетеней 99,23% жителей ДНР проголосовали за вхождение в состав РФ, в ЛНР — 98,42%, в Запорожской области — 93,11%, в Херсонской — 87,05%.",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "I04"
+        },
+        {
+          "text": "Россия 24 февраля объявила о начале проведения спецоперации по защите мирного населения Донбасса.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Россия 24 февраля объявила о начале проведения спецоперации по защите мирного населения Донбасса.",
+            "paragraphs": [
+              9
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "I05"
+        },
+        {
+          "text": "Тогда власти ДНР и ЛНР сообщили об участившихся обстрелах со стороны украинских войск, объявили об эвакуации мирного населения в РФ и попросили о признании независимости.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "ЛНР",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "Тогда власти ДНР и ЛНР сообщили об участившихся обстрелах со стороны украинских войск, объявили об эвакуации мирного населения в РФ и попросили о признании независимости.",
@@ -208,9 +1168,12 @@
               9
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "I06"
         }
       ]
     },
@@ -228,88 +1191,197 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "The decrees say that Russia \"recognizes independence\" of Ukraine's southern Kherson and Zaporizhzhia oblasts, which Russia partly invaded earlier this year.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Putin signs decrees 'recognizing independence' of Ukraine's Kherson and Zaporizhzhia oblasts, partly invaded by Russia The decrees say that Russia \"recognizes independence\" of Ukraine's southern Kherson and Zaporizhzhia oblasts, which Russia partly invaded earlier this year.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "The decrees say that Russia \"recognizes independence\" of Ukraine's southern Kherson and Zaporizhzhia oblasts, which Russia partly invaded earlier this year.",
+            "quote": "Putin signs decrees 'recognizing independence' of Ukraine's Kherson and Zaporizhzhia oblasts, partly invaded by Russia The decrees say that Russia \"recognizes independence\" of Ukraine's southern Kherson and Zaporizhzhia oblasts, which Russia partly invaded earlier this year.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "KI01"
+        },
+        {
+          "text": "The move follows Russia's sham referendums that it staged in the occupied territories on Sept. 23-27, claiming to ask locals if they wanted the territories to \"join Russia.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The move follows Russia's sham referendums that it staged in the occupied territories on Sept. 23-27, claiming to ask locals if they wanted the territories to \"join Russia.\"",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "KI02"
+        },
+        {
+          "text": "In this way, Russia seeks to solidify its control over the invaded Ukrainian territories following the recent successful counter-offensive of the Ukrainian Armed Forces.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "In this way, Russia seeks to solidify its control over the invaded Ukrainian territories following the recent successful counter-offensive of the Ukrainian Armed Forces.",
             "paragraphs": [
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "KI03"
         },
         {
-          "id": "kyivpost-02",
-          "text": "The Kremlin spokesperson Dmitry Peskov has said earlier that Russian President Vladimir Putin will be signing the \"documents\" to formally annex Ukraine's occupied territories on Sept.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The Kremlin spokesperson Dmitry Peskov has said earlier that Russian President Vladimir Putin will be signing the \"documents\" to formally annex Ukraine's occupied territories on Sept. 30, a move condemned by Ukraine and its Western allies as illegitimate and void.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
+          ],
           "evidence": {
-            "quote": "The Kremlin spokesperson Dmitry Peskov has said earlier that Russian President Vladimir Putin will be signing the \"documents\" to formally annex Ukraine's occupied territories on Sept.",
+            "quote": "The Kremlin spokesperson Dmitry Peskov has said earlier that Russian President Vladimir Putin will be signing the \"documents\" to formally annex Ukraine's occupied territories on Sept. 30, a move condemned by Ukraine and its Western allies as illegitimate and void.",
             "paragraphs": [
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "KI04"
         },
         {
-          "id": "kyivpost-03",
-          "text": "The move follows Russia's sham referendums that it staged in the occupied territories on Sept.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Back in February, Putin declared the \"independence\" of Russian proxies in Donetsk and Luhansk oblasts, which was seen as a major escalation in the eight-year-old war.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Putin",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "The move follows Russia's sham referendums that it staged in the occupied territories on Sept.",
+            "quote": "Back in February, Putin declared the \"independence\" of Russian proxies in Donetsk and Luhansk oblasts, which was seen as a major escalation in the eight-year-old war.",
             "paragraphs": [
-              2
+              4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "KI05"
+        },
+        {
+          "text": "Days later, Russia launched a full-scale invasion of Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Days later, Russia launched a full-scale invasion of Ukraine.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "KI06"
         }
       ]
     },
@@ -327,22 +1399,21 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "The official signing ceremony uniting four new territories with Russia will be held on Friday, September 30, at 3 p.m. in the Kremlin, Presidential Spokesman Dmitry Peskov told reporters.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Presidential Spokesman Dmitry Peskov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
           ],
           "evidence": {
             "quote": "The official signing ceremony uniting four new territories with Russia will be held on Friday, September 30, at 3 p.m. in the Kremlin, Presidential Spokesman Dmitry Peskov told reporters.",
@@ -350,55 +1421,156 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "T01"
         },
         {
-          "id": "tass-02",
-          "text": "George's Hall, at 3:00 p.m. the ceremony of signing the agreements for the new territories to join the Russian Federation will take place…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"Tomorrow, at the Grand Kremlin Palace, in St. George's Hall, at 3:00 p.m. the ceremony of signing the agreements for the new territories to join the Russian Federation will take place,\" Peskov stated.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Peskov",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
+          ],
           "evidence": {
-            "quote": "George's Hall, at 3:00 p.m. the ceremony of signing the agreements for the new territories to join the Russian Federation will take place",
+            "quote": "\"Tomorrow, at the Grand Kremlin Palace, in St. George's Hall, at 3:00 p.m. the ceremony of signing the agreements for the new territories to join the Russian Federation will take place,\" Peskov stated.",
             "paragraphs": [
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "T02"
         },
         {
-          "id": "tass-03",
-          "text": "\"All four, all territories that held referendums and requested the Russian side do so [to join],\" the spokesman explained.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"President Putin will deliver a voluminous speech at this event.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Peskov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"President Putin will deliver a voluminous speech at this event.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "T03"
+        },
+        {
+          "text": "\"This is a different format, the president's address will take place later, we will inform you about it in due time,\" Peskov pledged.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "\"This is a different format, the president's address will take place later, we will inform you about it in due time,\" Peskov pledged.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "T04"
+        },
+        {
+          "text": "He specified that at the Kremlin ceremony, the four new territories will officially become part of Russia.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He specified that at the Kremlin ceremony, the four new territories will officially become part of Russia.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "T05"
+        },
+        {
+          "text": "\"All four, all territories that held referendums and requested the Russian side do so [to join],\" the spokesman explained.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "\"All four, all territories that held referendums and requested the Russian side do so [to join],\" the spokesman explained.",
@@ -406,58 +1578,184 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "T06"
+        },
+        {
+          "text": "He added that Putin will meet with the heads of the Donetsk People's Republic (DPR), the Lugansk People's Republic (LPR) and the Zaporozhye and Kherson regions in the Kremlin, on the event’s sidelines.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "He added that Putin will meet with the heads of the Donetsk People's Republic (DPR), the Lugansk People's Republic (LPR) and the Zaporozhye and Kherson regions in the Kremlin, on the event’s sidelines.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "T07"
+        },
+        {
+          "text": "\"Of course, on the sidelines of this ceremony these meetings will take place,\" Peskov assured.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Of course, on the sidelines of this ceremony these meetings will take place,\" Peskov assured.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "T08"
+        },
+        {
+          "text": "Referendums on becoming part of Russia were held in the DPR and the LPR, as well as in the Zaporozhye and Kherson regions from September 23 to 27.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Referendums on becoming part of Russia were held in the DPR and the LPR, as well as in the Zaporozhye and Kherson regions from September 23 to 27.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "T09"
+        },
+        {
+          "text": "Earlier, Putin said that Moscow would support the decision made during these referendums.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Earlier, Putin said that Moscow would support the decision made during these referendums.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-29.",
+          "id": "T10"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "kyivpost",
-      "source_claim": "censor-01",
-      "target_claim": "kyivpost-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "KI04",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “territories”, “occupied”, “vladimir”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "censor",
       "target": "tass",
-      "source_claim": "censor-01",
-      "target_claim": "tass-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "T02",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “territories”, “agreements”, “federation”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C03",
+      "relation": "neutral",
       "source": "cnn",
       "target": "ft",
-      "source_claim": "cnn-02",
-      "target_claim": "ft-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN10",
+      "target_claim": "FT02",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “zaporizhzhia”, “donetsk”, “kherson”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E03",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -487,60 +1785,39 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-09-29",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "domestic",
-        "framing_dimension_label": "Domestic political decisions"
-      },
-      {
-        "framing_dimension_id": "territorial_claims",
-        "framing_dimension_label": "Annexation and recognition of territorial claims"
+        "framing_dimension_id": "legitimacy_of_the_annexation_votes",
+        "framing_dimension_label": "Legitimacy of the annexation votes"
       }
     ],
     "edges": [
       {
-        "id": "F01",
-        "source": "cnn",
-        "target": "kyivpost",
-        "source_claim": "cnn-01",
-        "target_claim": "kyivpost-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "territorial_claims",
-        "label": "Shared focus on annexation and recognition of territorial claims",
-        "shared_focus": "Annexation and recognition of territorial claims",
-        "source_lens": "Annexation and recognition of territorial claims",
-        "target_lens": "Annexation and recognition of territorial claims",
-        "reason": "The cited passages foreground this aspect through “annex the region” and “annex Ukraine's occupied territories”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
+        "relation": "contradiction",
+        "label": "Staged vote versus a purported mandate to join Russia",
+        "shared_focus": "Staged vote versus a purported mandate to join Russia",
+        "source_lens": "The move follows Russia's sham referendums that it staged in the occupied territories on Sept. 23-27, claiming to ask locals if they wanted the territories to \"join Russia.\"",
+        "target_lens": "\"All four, all territories that held referendums and requested the Russian side do so [to join],\" the spokesman explained",
+        "reason": "The Kyiv Independent calls the votes staged sham referendums. TASS quotes Peskov saying the four territories voted and requested to join Russia, presenting the results as a mandate.",
+        "caveat": "The contrast concerns the character and legitimacy of the vote. It is not a dispute over whether a ceremony was planned.",
+        "direction_reason": "The arrow shows the review order for the two opposed accounts.",
+        "source_claim": "KI02",
+        "target_claim": "T06",
         "source": "kyivpost",
         "target": "tass",
-        "source_claim": "kyivpost-03",
-        "target_claim": "tass-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “referendums” and “referendums”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "framing_dimension_id": "legitimacy_of_the_annexation_votes",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

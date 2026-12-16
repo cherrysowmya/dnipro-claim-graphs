@@ -8,6 +8,46 @@
   },
   "topics": [
     {
+      "id": "scope_of_proposed_assistance",
+      "label": "Scope of proposed assistance"
+    },
+    {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "finance_trade_and_sanctions",
+      "label": "Finance, trade and sanctions"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "export_routes_and_available_supply",
+      "label": "Export routes and available supply"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +67,24 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "British Foreign Secretary David Cameron has announced new financial assistance to Ukrainians directly affected by the Russian invasion.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "British Foreign Secretary David Cameron has announced new financial assistance to Ukrainians directly affected by the Russian invasion.",
@@ -50,9 +92,202 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "C01"
+        },
+        {
+          "text": "This assistance includes the provision of necessary winter supplies and support for people who have evacuated from the frontline areas.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "This assistance includes the provision of necessary winter supplies and support for people who have evacuated from the frontline areas.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "C02"
+        },
+        {
+          "text": "This is stated in the press release of the British government, Censor.NET reports.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "This is stated in the press release of the British government, Censor.NET reports.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "C03"
+        },
+        {
+          "text": "While on a visit to Odesa, British Foreign Secretary Cameron announced new financial assistance to a number of organizations and Ukrainians.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "British Foreign Secretary Cameron",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "While on a visit to Odesa, British Foreign Secretary Cameron announced new financial assistance to a number of organizations and Ukrainians.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "C04"
+        },
+        {
+          "text": "Great Britain allocates 10 million pounds to the Red Cross Society of Ukraine to provide medical supplies to communities directly affected by Russian aggression and to support the Red Cross.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "Great Britain allocates 10 million pounds to the Red Cross Society of Ukraine to provide medical supplies to communities directly affected by Russian aggression and to support the Red Cross.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "C05"
+        },
+        {
+          "text": "Britain will also provide more than £7 million to a consortium led by the international non-profit organization Nonviolent Peaceforce, which supports volunteer organizations that deliver humanitarian aid to dangerous places on the front line.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "Britain will also provide more than £7 million to a consortium led by the international non-profit organization Nonviolent Peaceforce, which supports volunteer organizations that deliver humanitarian aid to dangerous places on the front line.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "C06"
+        },
+        {
+          "text": "In addition, Great Britain allocated an additional 1.4 million pounds to the current and rescue work of the Mercy Corps in Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "In addition, Great Britain allocated an additional 1.4 million pounds to the current and rescue work of the Mercy Corps in Ukraine.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "C07"
         }
       ]
     },
@@ -70,32 +305,349 @@
       },
       "claims": [
         {
-          "id": "europeanpravda-01",
-          "text": "Newly appointed UK Foreign Secretary David Cameron has emphasised during his visit to Kyiv that support for Ukraine in the war unleashed by Russia will continue.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "On Visit to Kyiv, UK Foreign Secretary Says Russia's Hopes of Waiting the War Out Are Vain Newly appointed UK Foreign Secretary David Cameron has emphasised during his visit to Kyiv that support for Ukraine in the war unleashed by Russia will continue.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "Newly appointed UK Foreign Secretary David Cameron has emphasised during his visit to Kyiv that support for Ukraine in the war unleashed by Russia will continue.",
+            "quote": "On Visit to Kyiv, UK Foreign Secretary Says Russia's Hopes of Waiting the War Out Are Vain Newly appointed UK Foreign Secretary David Cameron has emphasised during his visit to Kyiv that support for Ukraine in the war unleashed by Russia will continue.",
             "paragraphs": [
+              1,
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "EP01"
+        },
+        {
+          "text": "As reported by UK Foreign, Commonwealth and Development Office, Cameron said the Russian authorities will not be able to \"wait this war out\" until the West loses interest in Ukraine.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "As",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "As reported by UK Foreign, Commonwealth and Development Office, Cameron said the Russian authorities will not be able to \"wait this war out\" until the West loses interest in Ukraine.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "EP02"
+        },
+        {
+          "text": "\"Russia thinks it can wait this war out, and that the West will eventually turn its attention elsewhere.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "As",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Russia thinks it can wait this war out, and that the West will eventually turn its attention elsewhere.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "EP03"
+        },
+        {
+          "text": "This could not be further from the truth.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This could not be further from the truth.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "EP04"
+        },
+        {
+          "text": "In my first discussions with President Zelenskyy in my new role, I made clear that the UK and our partners will support Ukraine and its people for as long as it takes for them to achieve victory,\" Cameron said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Cameron",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "In my first discussions with President Zelenskyy in my new role, I made clear that the UK and our partners will support Ukraine and its people for as long as it takes for them to achieve victory,\" Cameron said.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "EP05"
+        },
+        {
+          "text": "Cameron noted that in the past three months, Ukraine has managed to push Russia back in the Black Sea and open vital maritime trade routes for the Ukrainian economy and world food supplies.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Cameron",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "Cameron noted that in the past three months, Ukraine has managed to push Russia back in the Black Sea and open vital maritime trade routes for the Ukrainian economy and world food supplies.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "EP06"
+        },
+        {
+          "text": "During the visit, Cameron also discussed Ukraine's NATO aspirations with Deputy Prime Minister Olha Stefanishyna and spoke with Prime Minister Denys Shmyhal about plans for Ukraine’s recovery and reconstruction.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "During the visit, Cameron also discussed Ukraine's NATO aspirations with Deputy Prime Minister Olha Stefanishyna and spoke with Prime Minister Denys Shmyhal about plans for Ukraine’s recovery and reconstruction.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "EP07"
+        },
+        {
+          "text": "The UK Foreign Secretary also visited Unit City, an innovation and technology hub, where he met with young entrepreneurs.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The UK Foreign Secretary also visited Unit City, an innovation and technology hub, where he met with young entrepreneurs.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "EP08"
+        },
+        {
+          "text": "Cameron travelled to Ukraine for his first working visit abroad in his post and met with President Volodymyr Zelenskyy.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Cameron travelled to Ukraine for his first working visit abroad in his post and met with President Volodymyr Zelenskyy.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "EP09"
+        },
+        {
+          "text": "At the meeting, Cameron assured Zelenskyy that the UK will work to maintain focus on Ukraine.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "At the meeting, Cameron assured Zelenskyy that the UK will work to maintain focus on Ukraine.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "EP10"
+        },
+        {
+          "text": "During the visit, Cameron also met with Dmytro Kuleba, Ukraine’s Foreign Minister.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "During the visit, Cameron also met with Dmytro Kuleba, Ukraine’s Foreign Minister.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "EP11"
         }
       ]
     },
@@ -113,22 +665,23 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
           "text": "Новый глава МИД Великобритании Дэвид Кэмерон приехал с рабочим визитом в Киев, где встретился с президентом Украины Владимиром Зеленским.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Новый глава МИД Великобритании Дэвид Кэмерон приехал с рабочим визитом в Киев, где встретился с президентом Украины Владимиром Зеленским.",
@@ -136,9 +689,106 @@
               1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "I01"
+        },
+        {
+          "text": "Кэмерон подтвердил приверженность Лондона поддержке Киева во время конфликта, а также пообещал продолжить оказывать Украине «моральную, дипломатическую, экономическую, но прежде всего военную поддержку».",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Кэмерон",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Кэмерон подтвердил приверженность Лондона поддержке Киева во время конфликта, а также пообещал продолжить оказывать Украине «моральную, дипломатическую, экономическую, но прежде всего военную поддержку».",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "I02"
+        },
+        {
+          "text": "Украинский лидер поздравил Кэмерона с новым назначением, а также поблагодарил за первый рабочий визит в Киев на новой должности.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Украинский лидер поздравил Кэмерона с новым назначением, а также поблагодарил за первый рабочий визит в Киев на новой должности.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "I03"
+        },
+        {
+          "text": "Кэмерон в ответ заявил, что у него были разногласия с бывшим премьер-министром Великобритании Борисом Джонсоном, однако поддержка Украины была лучшим решением его правительства.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Кэмерон в ответ заявил, что у него были разногласия с бывшим премьер-министром Великобритании Борисом Джонсоном, однако поддержка Украины была лучшим решением его правительства.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "I04"
         }
       ]
     },
@@ -156,22 +806,22 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
           "text": "President Volodymyr Zelensky met with newly-appointed U.K. Foreign Secretary David Cameron in Kyiv, Zelensky announced on Nov. 16.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Zelensky",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "timing_and_sequence",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "President Volodymyr Zelensky met with newly-appointed U.K. Foreign Secretary David Cameron in Kyiv, Zelensky announced on Nov. 16.",
@@ -179,9 +829,262 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "KI01"
+        },
+        {
+          "text": "Zelensky congratulated Cameron, who was appointed on Nov. 13, and thanked him for making Kyiv the destination of his first working trip.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Zelensky congratulated Cameron, who was appointed on Nov. 13, and thanked him for making Kyiv the destination of his first working trip.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "KI02"
+        },
+        {
+          "text": "\"We are grateful for the United Kingdom's unwavering support for Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We are grateful for the United Kingdom's unwavering support for Ukraine.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "KI03"
+        },
+        {
+          "text": "We are grateful for the warm welcome of Ukrainian citizens in the UK.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "We are grateful for the warm welcome of Ukrainian citizens in the UK.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "KI04"
+        },
+        {
+          "text": "Cameron told Zelensky that although he \"had some disagreements\" with Boris Johnson, who was U.K. Prime Minister between 2019 and 2022, \"his support for you was the finest thing.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Cameron",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Cameron told Zelensky that although he \"had some disagreements\" with Boris Johnson, who was U.K. Prime Minister between 2019 and 2022, \"his support for you was the finest thing.\"",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "KI05"
+        },
+        {
+          "text": "\"We will continue to give you the moral support, the diplomatic support, the economic support, but above all the military support that you need, not just for this year and next year, but for however long it takes,\" Cameron said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Cameron",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"We will continue to give you the moral support, the diplomatic support, the economic support, but above all the military support that you need, not just for this year and next year, but for however long it takes,\" Cameron said.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "KI06"
+        },
+        {
+          "text": "The two discussed defense cooperation, strengthening Ukraine's air defense, the security situation in the Black Sea, and Ukraine's progress toward NATO membership, Zelensky said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zelensky",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The two discussed defense cooperation, strengthening Ukraine's air defense, the security situation in the Black Sea, and Ukraine's progress toward NATO membership, Zelensky said.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "KI07"
+        },
+        {
+          "text": "Cameron was U.K. Prime Minister between 2010 and 2016, and is no longer a member of parliament.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Cameron was U.K. Prime Minister between 2010 and 2016, and is no longer a member of parliament.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "KI08"
+        },
+        {
+          "text": "Upon his appointment as Foreign Secretary, Prime Minister Rishi Sunak made Cameron a life peer, meaning he will have a permanent seat in the House of Lords, the upper chamber of the U.K. parliament.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Upon his appointment as Foreign Secretary, Prime Minister Rishi Sunak made Cameron a life peer, meaning he will have a permanent seat in the House of Lords, the upper chamber of the U.K. parliament.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "KI09"
         }
       ]
     },
@@ -199,22 +1102,24 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "New UK Foreign Secretary David Cameron made his first visit to Kiev in this position, Ukrainian President Vladimir Zelensky said.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Vladimir Zelensky",
+              "role": "Ukrainian President",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "New UK Foreign Secretary David Cameron made his first visit to Kiev in this position, Ukrainian President Vladimir Zelensky said.",
@@ -222,43 +1127,234 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "T01"
+        },
+        {
+          "text": "\"What I want to say by being here is that we will continue to give you moral support, the diplomatic support, the economic support, but above all - the military support that you need.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zelensky",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"What I want to say by being here is that we will continue to give you moral support, the diplomatic support, the economic support, but above all - the military support that you need.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "T02"
+        },
+        {
+          "text": "Not just this year and next year, but as long as it takes,\" Cameron said at the meeting, video footage from which Zelensky posted on his Telegram channel In turn, according to the press service of the Ukrainian president, Zelensky and Cameron discussed the possibilities of strengthening Ukraine's air defense system, the situation in the Black Sea, and the operation of the so-called alternative corridor promoted by Kiev after the termination of the grain deal.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Cameron",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Not just this year and next year, but as long as it takes,\" Cameron said at the meeting, video footage from which Zelensky posted on his Telegram channel In turn, according to the press service of the",
+            "paragraphs": [
+              3,
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Not just this year and next year, but as long as it takes,\" Cameron said at the meeting, video footage from which Zelensky posted on his Telegram channel In turn, according to the press service of the Ukrainian president, Zelensky and Cameron discussed the possibilities of strengthening Ukraine's air defense system, the situation in the Black Sea, and the operation of the so-called alternative corridor promoted by Kiev after the termination of the grain deal.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "T03"
+        },
+        {
+          "text": "In particular, the Ukrainian president praised the UK government for its joint efforts to introduce insurance systems for ships passing through the corridor.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "In particular, the Ukrainian president praised the UK government for its joint efforts to introduce insurance systems for ships passing through the corridor.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "T04"
+        },
+        {
+          "text": "Earlier, Western media said that Kiev's allies were growing tired of Ukraine and that support for its leader was dwindling.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Earlier, Western media said that Kiev's allies were growing tired of Ukraine and that support for its leader was dwindling.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "T05"
+        },
+        {
+          "text": "On November 13, former British Prime Minister David Cameron was appointed head of the UK Foreign Office.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "On November 13, former British Prime Minister David Cameron was appointed head of the UK Foreign Office.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "T06"
+        },
+        {
+          "text": "In a conversation with Zelensky, he said he intended to make his first trip to Ukraine after his appointment.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In a conversation with Zelensky, he said he intended to make his first trip to Ukraine after his appointment.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-11-16.",
+          "id": "T07"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "kyivpost",
-      "source_claim": "censor-01",
-      "target_claim": "kyivpost-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "KI01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “announced”, “secretary”, “cameron”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "kyivpost",
       "target": "tass",
-      "source_claim": "kyivpost-01",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "KI01",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “secretary”, “zelensky”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -294,16 +1390,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2023-11-16",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
-    "framing_topics": [],
-    "edges": []
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "british_support_after_the_change_of_foreign_secretary",
+        "framing_dimension_label": "British support after the change of foreign secretary"
+      }
+    ],
+    "edges": [
+      {
+        "relation": "supportive",
+        "source": "censor",
+        "target": "europeanpravda",
+        "source_claim": "C05",
+        "target_claim": "EP05",
+        "shared_focus": "Material commitments behind Cameron’s assurance to Ukraine",
+        "source_lens": "A £10 million commitment to the Ukrainian Red Cross",
+        "target_lens": "Britain says it will stay with Ukraine and its people",
+        "label": "A £10 million commitment to the Ukrainian Red Cross reinforces Britain says it will stay with Ukraine and its people",
+        "reason": "The Red Cross allocation identifies a concrete form of backing for affected communities during Cameron’s visit.",
+        "caveat": "One allocation cannot establish the duration of all British support or the terms of military aid.",
+        "support_scope": "Humanitarian support in the context of the wider UK assurance.",
+        "framing_dimension_id": "british_support_after_the_change_of_foreign_secretary",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
+      }
+    ]
   }
 }

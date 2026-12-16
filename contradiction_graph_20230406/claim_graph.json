@@ -8,6 +8,46 @@
   },
   "topics": [
     {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "safety_and_plant_operations",
+      "label": "Safety and plant operations"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "finance_trade_and_sanctions",
+      "label": "Finance, trade and sanctions"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +67,24 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "French President Emmanuel Macron, before the start of negotiations with the President of the People’s Republic of China, Xi Jinping, called on the Chinese leader to influence the Russian Federation and help end the war in Ukraine.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "French President Emmanuel Macron, before the start of negotiations with the President of the People’s Republic of China, Xi Jinping, called on the Chinese leader to influence the Russian Federation and help end the war in Ukraine.",
@@ -50,9 +92,138 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "C01"
+        },
+        {
+          "text": "This is reported by Censor.NET with reference to Ukrinform.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This is reported by Censor.NET with reference to Ukrinform.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "C02"
+        },
+        {
+          "text": "\"Russian aggression against Ukraine has dealt a blow to international stability.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Russian aggression against Ukraine has dealt a blow to international stability.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "C03"
+        },
+        {
+          "text": "I know that I can count on you to bring Russia back to common sense and everyone to the negotiating table,\" Macron said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Macron",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "I know that I can count on you to bring Russia back to common sense and everyone to the negotiating table,\" Macron said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "C04"
+        },
+        {
+          "text": "The French leader also asked Xi to pressure Russia to abide by international rules on the non-proliferation of nuclear weapons and recalled Putin's statement that he intended to deploy tactical nuclear weapons in Ukraine's neighboring Belarus.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "The French leader also asked Xi to pressure Russia to abide by international rules on the non-proliferation of nuclear weapons and recalled Putin's statement that he intended to deploy tactical nuclear weapons in Ukraine's neighboring Belarus.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "C05"
         }
       ]
     },
@@ -70,50 +241,508 @@
       },
       "claims": [
         {
-          "id": "china_daily-01",
-          "text": "In recent days, French President Emmanuel Macron's state visit to China from April 5 to 7, accompanied by the President of European Commission Ursula von der Leyen, has become a hot topic.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "[Photo/Xinhua] In recent days, French President Emmanuel Macron's state visit to China from April 5 to 7, accompanied by the President of European Commission Ursula von der Leyen, has become a hot topic.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "China Daily",
-              "role": "Reporting outlet",
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
+          ],
           "evidence": {
-            "quote": "In recent days, French President Emmanuel Macron's state visit to China from April 5 to 7, accompanied by the President of European Commission Ursula von der Leyen, has become a hot topic.",
+            "quote": "[Photo/Xinhua] In recent days, French President Emmanuel Macron's state visit to China from April 5 to 7, accompanied by the President of European Commission Ursula von der Leyen, has become a hot topic.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD01"
+        },
+        {
+          "text": "Last November, German Chancellor Olaf Scholz led a delegation of prominent enterprises to China, a month later the President of the European Council Charles Michel also visited China.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Last November, German Chancellor Olaf Scholz led a delegation of prominent enterprises to China, a month later the President of the European Council Charles Michel also visited China.",
             "paragraphs": [
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD02"
         },
         {
-          "id": "china_daily-03",
-          "text": "Therefore, strengthening economic cooperation will also be an important topic between the two sides during the visit of Macron and von der Leyen to China.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The frequent visits of European leaders to China have attracted widespread attention from the international community to China-EU relations.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "China Daily",
-              "role": "Reporting outlet",
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The frequent visits of European leaders to China have attracted widespread attention from the international community to China-EU relations.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD03"
+        },
+        {
+          "text": "In the past three years, influenced by a series of factors, such as the U.S.'s all-around suppression of China, the COVID-19 pandemic that blocked personnel exchanges, and the Russia-Ukraine conflict that intensified geopolitical tensions, there have been more voices within the EU to \"reduce dependence on China\" and shrink cooperation with China due to divergent values and ideologies.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "In the past three years, influenced by a series of factors, such as the U.S.'s all-around suppression of China, the COVID-19 pandemic that blocked personnel exchanges, and the Russia-Ukraine conflict that intensified geopolitical tensions, there have been",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "In the past three years, influenced by a series of factors, such as the U.S.'s all-around suppression of China, the COVID-19 pandemic that blocked personnel exchanges, and the Russia-Ukraine conflict that intensified geopolitical tensions, there have been more voices within the EU to \"reduce dependence on China\" and shrink cooperation with China due to divergent values and ideologies.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD04"
+        },
+        {
+          "text": "However, there is no fundamental conflict of political interests between China and the EU, and there is still high economic compatibility, which is fully reflected in the continuous growth of bilateral trade and investment.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "However, there is no fundamental conflict of political interests between China and the EU, and there is still high economic compatibility, which is fully reflected in the continuous growth of bilateral trade and investment.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD05"
+        },
+        {
+          "text": "In this context, it is crucial for both China and the EU to continue high-level dialogue, strengthen communication on important issues, reduce misunderstanding and misjudgment and deepen practical cooperation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "In this context, it is crucial for both China and the EU to continue high-level dialogue, strengthen communication on important issues, reduce misunderstanding and misjudgment and deepen practical cooperation.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD06"
+        },
+        {
+          "text": "The current frequent visits of European leaders to China mean that China-EU relations are turning warmer after experiencing a trough and indicate that the EU is adopting a different policy towards China from the U.S. Firstly, the EU attaches great importance to China's sincerity in peacefully solving the Russia-Ukraine conflict.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The current frequent visits of European leaders to China mean that China-EU relations are turning warmer after experiencing a trough and indicate that the EU is adopting a different policy towards China from the U.S. Firstly, the",
+            "paragraphs": [
+              4,
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The current frequent visits of European leaders to China mean that China-EU relations are turning warmer after experiencing a trough and indicate that the EU is adopting a different policy towards China from the U.S. Firstly, the EU attaches great importance to China's sincerity in peacefully solving the Russia-Ukraine conflict.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD07"
+        },
+        {
+          "text": "At present, the EU is deeply involved in serious consequences brought about by the Russia-Ukraine conflict, including energy crisis, high inflation, intensified de-industrialization, and large-scale social protests.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "At present, the EU is deeply involved in serious consequences brought about by the Russia-Ukraine conflict, including energy crisis, high inflation, intensified de-industrialization, and large-scale social protests.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD08"
+        },
+        {
+          "text": "It is expected that during their visit to China, Macron and Ursula von der Leyen will have in-depth discussions with Chinese leaders on politically resolving the Russia-Ukraine conflict and restoring peace to Europe as soon as possible.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It is expected that during their visit to China, Macron and Ursula von der Leyen will have in-depth discussions with Chinese leaders on politically resolving the Russia-Ukraine conflict and restoring peace to Europe as soon as possible.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD09"
+        },
+        {
+          "text": "Economic cooperation has been the ballast of China-EU relations, while providing impetus and vitality for the economic development of both sides.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Economic cooperation has been the ballast of China-EU relations, while providing impetus and vitality for the economic development of both sides.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD10"
+        },
+        {
+          "text": "In 2022, the total bilateral trade in goods between China and the EU reached $847.3 billion, with an increase of 2.4 percent year-on-year.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "In 2022, the total bilateral trade in goods between China and the EU reached $847.3 billion, with an increase of 2.4 percent year-on-year.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD11"
+        },
+        {
+          "text": "China and the EU are each other's second largest trading partners.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "China and the EU are each other's second largest trading partners.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD12"
+        },
+        {
+          "text": "In 2022, Chinese enterprises invested $7 billion in the EU, and their investment stock in the EU reached $102.9 billion till the year end.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In 2022, Chinese enterprises invested $7 billion in the EU, and their investment stock in the EU reached $102.9 billion till the year end.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD13"
+        },
+        {
+          "text": "Last December, the President of the European Council Michel stated during his visit to China that the EU is willing to work with China to continue to push forward the Comprehensive Agreement on Investment, boost stability and mutual trust on supply chain issues and deepen cooperation in areas where mutual benefits exist.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Council Michel",
+              "role": "President of the European"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Last December, the President of the European Council Michel stated during his visit to China that the EU is willing to work with China to continue to push forward the Comprehensive Agreement on Investment, boost stability and",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Last December, the President of the European Council Michel stated during his visit to China that the EU is willing to work with China to continue to push forward the Comprehensive Agreement on Investment, boost stability and mutual trust on supply chain issues and deepen cooperation in areas where mutual benefits exist.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD14"
+        },
+        {
+          "text": "Chinese President Xi Jinping, during his talks with Italian Prime Minister Meloni and Spanish Prime Minister Sanchez, also said China will increase imports of high-quality products from Italy and Spain.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Chinese President Xi Jinping, during his talks with Italian Prime Minister Meloni and Spanish Prime Minister Sanchez, also said China will increase imports of high-quality products from Italy and Spain.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD15"
+        },
+        {
+          "text": "Therefore, strengthening economic cooperation will also be an important topic between the two sides during the visit of Macron and von der Leyen to China.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Therefore, strengthening economic cooperation will also be an important topic between the two sides during the visit of Macron and von der Leyen to China.",
@@ -121,9 +750,74 @@
               9
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD16"
+        },
+        {
+          "text": "Von der Leyen stated during her speech on European strategy towards China on March 30, that \"we do not want to cut economic, societal, political or scientific ties (with China),\" which largely shows the autonomy of the EU.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Leyen",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Von der Leyen stated during her speech on European strategy towards China on March 30, that \"we do not want to cut economic, societal, political or scientific ties (with China),\" which largely shows the autonomy of the EU.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD17"
+        },
+        {
+          "text": "In the future, the EU's China Policy could be an important indicator for observing whether it adheres to promoting its strategic autonomy.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In the future, the EU's China Policy could be an important indicator for observing whether it adheres to promoting its strategic autonomy.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CD18"
         }
       ]
     },
@@ -141,22 +835,24 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
           "text": "French President Emmanuel Macron told Chinese counterpart Xi Jinping he was counting on him to “reason” with Russia and help end the war in Ukraine.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Emmanuel Macron",
+              "role": "French President",
+              "country": "France",
+              "country_basis": "Country associated with the stated role or institution."
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "French President Emmanuel Macron told Chinese counterpart Xi Jinping he was counting on him to “reason” with Russia and help end the war in Ukraine.",
@@ -164,27 +860,408 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN01"
         },
         {
-          "id": "cnn-02",
-          "text": "Macron continues his state visit Friday with a trip to China’s southern commercial hub of Guangzhou, where he is expected to dine with Xi, according to an Elysee source.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "In his opening remarks at talks in Beijing on Thursday, Macron said Russia had “put an end to decades of peace in Europe” and that finding a “lasting peace” that respected internationally recognized borders was “an important issue for China, as much as it is for France and for Europe.”",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Macron",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "In his opening remarks at talks in Beijing on Thursday, Macron said Russia had “put an end to decades of peace in Europe” and that finding a “lasting peace” that respected internationally recognized borders was “an important",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "In his opening remarks at talks in Beijing on Thursday, Macron said Russia had “put an end to decades of peace in Europe” and that finding a “lasting peace” that respected internationally recognized borders was “an important issue for China, as much as it is for France and for Europe.”",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN02"
+        },
+        {
+          "text": "China has claimed neutrality in the conflict and attempted to frame itself as an agent of peace.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "China has claimed neutrality in the conflict and attempted to frame itself as an agent of peace.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN03"
+        },
+        {
+          "text": "Speaking to reporters alongside Macron, Xi said China was ready to “issue a joint call” with France for the international community to “exercise restraint” and “avoid taking actions that might cause the crisis to further deteriorate.”",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Speaking to reporters alongside Macron, Xi said China was ready to “issue a joint call” with France for the international community to “exercise restraint” and “avoid taking actions that might cause the crisis to further deteriorate.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Macron arrived in Beijing on Wednesday with high expectations for a possible breakthrough on working with China to find solutions to end Russia’s war on Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Macron arrived in Beijing on Wednesday with high expectations for a possible breakthrough on working with China to find solutions to end Russia’s war on Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Ukraine tops the agenda, but Macron’s trip also has a strong economic component, with the French president traveling in China with a delegation of roughly 50 business leaders, with some expected to finalize or even sign new deals during the trip.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ukraine tops the agenda, but Macron’s trip also has a strong economic component, with the French president traveling in China with a delegation of roughly 50 business leaders, with some expected to finalize or even sign new deals during the trip.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN06"
+        },
+        {
+          "text": "Xi said during the talks that Macron’s visit would “inject new impetus” to China-Europe relations, according to Chinese state media CCTV.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Xi said during the talks that Macron’s visit would “inject new impetus” to China-Europe relations, according to Chinese state media CCTV.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN07"
+        },
+        {
+          "text": "Xi also said during meetings with Macron that he is ready to call Ukrainian President Volodymyr Zelensky at the right moment, French diplomatic sources told CNN.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "CNN.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Xi also said during meetings with Macron that he is ready to call Ukrainian President Volodymyr Zelensky at the right moment, French diplomatic sources told CNN.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN08"
+        },
+        {
+          "text": "In her opening remarks, Von der Leyen told Xi while she doesn’t see decoupling from China as a viable or desirable strategy for EU, “equally I could see a number of risks that Europe should address.”",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Leyen",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In her opening remarks, Von der Leyen told Xi while she doesn’t see decoupling from China as a viable or desirable strategy for EU, “equally I could see a number of risks that Europe should address.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN09"
+        },
+        {
+          "text": "A vaguely worded proposal for a “political solution” to the war released by Beijing earlier this year was met with skepticism from European leaders, including von der Leyen, amid criticism that some proposals – like a ceasefire without a call for the withdrawal of Russian troops – favored Moscow.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "A vaguely worded proposal for a “political solution” to the war released by Beijing earlier this year was met with skepticism from European leaders, including von der Leyen, amid criticism that some proposals – like a ceasefire",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "A vaguely worded proposal for a “political solution” to the war released by Beijing earlier this year was met with skepticism from European leaders, including von der Leyen, amid criticism that some proposals – like a ceasefire without a call for the withdrawal of Russian troops – favored Moscow.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Ahead of the meetings, Macron appeared optimistic about working with China to move toward peace.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ahead of the meetings, Macron appeared optimistic about working with China to move toward peace.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN11"
+        },
+        {
+          "text": "An Elysee source last week told reporters Macron was not in China “to question the Chinese red lines – notably the refusal to condemn Russia,” but rather to find a way to create initiatives that could benefit the Ukrainian people and “then create a way to identify a solution to this war.”",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "An Elysee source last week told reporters Macron was not in China “to question the Chinese red lines – notably the refusal to condemn Russia,” but rather to find a way to create initiatives that could benefit",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "An Elysee source last week told reporters Macron was not in China “to question the Chinese red lines – notably the refusal to condemn Russia,” but rather to find a way to create initiatives that could benefit the Ukrainian people and “then create a way to identify a solution to this war.”",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN12"
+        },
+        {
+          "text": "A recent example of China as mediator was on show in Beijing on Thursday, as Saudi Arabia’s and Iran’s Foreign Ministers signed a joint statement related to the resumption of their bilateral relations after seven years, following a landmark agreement mediated by China last month.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "A recent example of China as mediator was on show in Beijing on Thursday, as Saudi Arabia’s and Iran’s Foreign Ministers signed a joint statement related to the resumption of their bilateral relations after seven years, following a landmark agreement mediated by China last month.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN13"
+        },
+        {
+          "text": "Macron continues his state visit Friday with a trip to China’s southern commercial hub of Guangzhou, where he is expected to dine with Xi, according to an Elysee source.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Macron continues his state visit Friday with a trip to China’s southern commercial hub of Guangzhou, where he is expected to dine with Xi, according to an Elysee source.",
@@ -192,9 +1269,12 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "CNN14"
         }
       ]
     },
@@ -212,22 +1292,632 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
-          "text": "President Macron's last visit to China was in 2019 when he attended the China International Import Expo in Shanghai and personally promoted French products.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Macron is accompanied by a delegation of over 60 CEOs including from Airbus, Alstom and Electricite de France.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Macron is accompanied by a delegation of over 60 CEOs including from Airbus, Alstom and Electricite de France.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT01"
+        },
+        {
+          "text": "European Commission President Ursula von der Leyen also arrived in Beijing later in the day.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "European Commission President Ursula von der Leyen also arrived in Beijing later in the day.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT02"
+        },
+        {
+          "text": "Macron's visit is expected to produce concrete results in furthering economic and trade cooperation between China and France, as well as to increase political mutual trust.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "Macron's visit is expected to produce concrete results in furthering economic and trade cooperation between China and France, as well as to increase political mutual trust.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT03"
+        },
+        {
+          "text": "In the context of rising internal and external interference and a growingly complex and tense international environment, it is more necessary for China and France, two major countries in the Eurasian continent, to strengthen strategic communication and coordination, form consensus on major international issues, and play a leading role in international relations.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In the context of rising internal and external interference and a growingly complex and tense international environment, it is more necessary for China and France, two major countries in the Eurasian continent, to strengthen strategic communication and",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "In the context of rising internal and external interference and a growingly complex and tense international environment, it is more necessary for China and France, two major countries in the Eurasian continent, to strengthen strategic communication and coordination, form consensus on major international issues, and play a leading role in international relations.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT04"
+        },
+        {
+          "text": "It is worth noting that various forces in Europe and the US are paying close attention to Macron's visit and exerting influence in different directions.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "It is worth noting that various forces in Europe and the US are paying close attention to Macron's visit and exerting influence in different directions.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT05"
+        },
+        {
+          "text": "Among Western powers, France has relatively more common ground with China.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Among Western powers, France has relatively more common ground with China.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT06"
+        },
+        {
+          "text": "China's and France's views on supporting multilateralism, free trade, and global governance are consistent, which has helped maintain a stable development momentum in bilateral relations since the establishment of diplomatic relations.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "China's and France's views on supporting multilateralism, free trade, and global governance are consistent, which has helped maintain a stable development momentum in bilateral relations since the establishment of diplomatic relations.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT07"
+        },
+        {
+          "text": "This not only brings sustained benefits to the peoples of both countries, but also provides a positive example and valuable experience for other Western countries on how to get along with China.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This not only brings sustained benefits to the peoples of both countries, but also provides a positive example and valuable experience for other Western countries on how to get along with China.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT08"
+        },
+        {
+          "text": "Today, when global division and even confrontation are looming, the value of China-France friendship is even greater.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Today, when global division and even confrontation are looming, the value of China-France friendship is even greater.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT09"
+        },
+        {
+          "text": "In a sense, this is also a responsibility to the world.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In a sense, this is also a responsibility to the world.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT10"
+        },
+        {
+          "text": "The Chinese people have always appreciated the strategic autonomy and independent diplomatic spirit demonstrated by France in the changing international landscape.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "The Chinese people have always appreciated the strategic autonomy and independent diplomatic spirit demonstrated by France in the changing international landscape.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT11"
+        },
+        {
+          "text": "Back then, former French President Charles de Gaulle adhered to pursuing an independent foreign policy to safeguard France's national sovereignty and independence.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Back then, former French President Charles de Gaulle adhered to pursuing an independent foreign policy to safeguard France's national sovereignty and independence.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT12"
+        },
+        {
+          "text": "However, objectively speaking, it has become more difficult for European countries to implement \"independence\" and \"autonomy.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "However, objectively speaking, it has become more difficult for European countries to implement \"independence\" and \"autonomy.\"",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT13"
+        },
+        {
+          "text": "This time, Macron is encountering more pressure, criticism, and question in the European and American public opinion field than during previous visits.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This time, Macron is encountering more pressure, criticism, and question in the European and American public opinion field than during previous visits.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT14"
+        },
+        {
+          "text": "His efforts to rebuild France and Europe as a \"third way\" between the US and China have been criticized by some as \"compromising\" with China.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "His efforts to rebuild France and Europe as a \"third way\" between the US and China have been criticized by some as \"compromising\" with China.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT15"
+        },
+        {
+          "text": "Some media intentionally praised Von der Leyen while criticizing Macron, claiming that the former, who delivered a \"tough\" speech on China before her trip, is \"braver\" than Macron, who \"almost seems to be naïve.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Some media intentionally praised Von der Leyen while criticizing Macron, claiming that the former, who delivered a \"tough\" speech on China before her trip, is \"braver\" than Macron, who \"almost seems to be naïve.\"",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT16"
+        },
+        {
+          "text": "The claim of Europe being naive about China has thus taken on a new version.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The claim of Europe being naive about China has thus taken on a new version.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT17"
+        },
+        {
+          "text": "A more complex and negative public opinion environment toward China is testing the strategic determination and political wisdom of European leaders.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "A more complex and negative public opinion environment toward China is testing the strategic determination and political wisdom of European leaders.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT18"
+        },
+        {
+          "text": "Behind the public opinion lies a confusing and outdated perception of China that is severely out of touch with the times.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Behind the public opinion lies a confusing and outdated perception of China that is severely out of touch with the times.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT19"
+        },
+        {
+          "text": "President Macron's last visit to China was in 2019 when he attended the China International Import Expo in Shanghai and personally promoted French products.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "President Macron's last visit to China was in 2019 when he attended the China International Import Expo in Shanghai and personally promoted French products.",
@@ -235,27 +1925,32 @@
               7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT20"
         },
         {
-          "id": "global_times-03",
           "text": "During both visits, Macron focused mainly on promoting practical cooperation between China and France.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "During both visits, Macron focused mainly on promoting practical cooperation between China and France.",
@@ -263,9 +1958,76 @@
               7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT21"
+        },
+        {
+          "text": "We believe that the three-day trip this time, his third visit to China, will be just as enjoyable, productive, fruitful and meaningful as the previous two.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "We believe that the three-day trip this time, his third visit to China, will be just as enjoyable, productive, fruitful and meaningful as the previous two.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT22"
+        },
+        {
+          "text": "The effectiveness of French diplomacy will depend on its ability to find a new path of equality, friendly and mutually beneficial coexistence with the non-Western world, including China.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The effectiveness of French diplomacy will depend on its ability to find a new path of equality, friendly and mutually beneficial coexistence with the non-Western world, including China.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "GT23"
         }
       ]
     },
@@ -283,22 +2045,23 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
           "text": "На это указал председатель КНР Си Цзиньпин в четверг, 6 апреля, во время переговоров с президентом Франции Эммануэлем Макроном в Пекине.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
           ],
           "evidence": {
             "quote": "На это указал председатель КНР Си Цзиньпин в четверг, 6 апреля, во время переговоров с президентом Франции Эммануэлем Макроном в Пекине.",
@@ -306,9 +2069,44 @@
               1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "I01"
+        },
+        {
+          "text": "«Панацеи для выхода из кризиса не существует, всем сторонам нужно начинать с себя и путем накапливания взаимного доверия создавать условия для прекращения боевых действий и начала мирных переговоров», — отметил китайский лидер, чьи слова приводятся на сайте МИД КНР.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "«Панацеи для выхода из кризиса не существует, всем сторонам нужно начинать с себя и путем накапливания взаимного доверия создавать условия для прекращения боевых действий и начала мирных переговоров», — отметил китайский лидер, чьи слова приводятся на сайте МИД КНР.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "I02"
         }
       ]
     },
@@ -326,22 +2124,24 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
           "text": "French President Emmanuel Macron and EU chief Ursula von der Leyen are due to meet Chinese President Xi Jinping in Beijing on Thursday as part of the two’s visit to the Asian country.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "French President Emmanuel Macron and EU chief Ursula von der Leyen are due to meet Chinese President Xi Jinping in Beijing on Thursday as part of the two’s visit to the Asian country.",
@@ -349,9 +2149,267 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "S01"
+        },
+        {
+          "text": "Later in the day, Macron and Von der Leyen will each meet separately with Xi before they hold trilateral talks in the evening.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Later in the day, Macron and Von der Leyen will each meet separately with Xi before they hold trilateral talks in the evening.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "S02"
+        },
+        {
+          "text": "As part of his trip to China, Macron has already met Li Qiang, the premier of the Chinese State Council, and Zhao Leji, the chairman of the Standing Committee of the National People's Congress.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "As part of his trip to China, Macron has already met Li Qiang, the premier of the Chinese State Council, and Zhao Leji, the chairman of the Standing Committee of the National People's Congress.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "S03"
+        },
+        {
+          "text": "Apart from Beijing, Macron would also visit the city of Guangzhou in China's southern province of Guangdong.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Apart from Beijing, Macron would also visit the city of Guangzhou in China's southern province of Guangdong.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "S04"
+        },
+        {
+          "text": "Shortly after the French president arrived in Beijing on Wednesday, Chinese Foreign Ministry spokesperson Hua Chunying tweeted that Xi and Macron will conduct talks “to jointly chart the course for China-France relations and exchange views on major international and regional issues.”Macron, for his part, underscored the importance of Brussels bolstering its economic relations with China, despite unbalanced bilateral trade ties.\"We have to somehow de-risk our industries [...] but we must not disassociate and separate ourselves,\" he said.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Hua Chunying",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Shortly after the French president arrived in Beijing on Wednesday, Chinese Foreign Ministry spokesperson Hua Chunying tweeted that Xi and Macron will conduct talks “to jointly chart the course for China-France relations and exchange views on major",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Shortly after the French president arrived in Beijing on Wednesday, Chinese Foreign Ministry spokesperson Hua Chunying tweeted that Xi and Macron will conduct talks “to jointly chart the course for China-France relations and exchange views on major international and regional issues.”Macron, for his part, underscored the importance of Brussels bolstering its economic relations with China, despite unbalanced bilateral trade ties.\"We have to somehow de-risk our industries [...] but we must not disassociate and separate ourselves,\" he said.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "S05"
+        },
+        {
+          "text": "Macron underlined that he looks to push back against the idea that there was an “inescapable spiral of mounting tensions” between China and the West.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Macron underlined that he looks to push back against the idea that there was an “inescapable spiral of mounting tensions” between China and the West.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "S06"
+        },
+        {
+          "text": "The French president also highlighted that China could play a major role in finding a \"path to peace\" in Ukraine, where Russia continues its special military operation.\"China, with its close relationship with Russia, which has been reaffirmed in recent days, can play a major role”, Macron pointed out, adding that France would engage \"in this shared responsibility for peace and stability.\"In this vein, an unnamed Elysee source was cited by a US news network as saying in an apparent reference to the Russian special operation that Macron visits China “not to question the Chinese red lines – notably the refusal to condemn Russia – but to find a space to be able to carry initiatives that have a useful effect for the benefit of the Ukrainian population, and then create a way to identify a solution to this war in the medium term.”Macron’s trip to China comes less than a month after Xi made a three-day state visit to Moscow, where he and Russian President Vladimir Putin affirmed their countries’ alignment on a host of pressing international issues.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The French president also highlighted that China could play a major role in finding a \"path to peace\" in Ukraine, where Russia continues its special military operation.\"China, with its close relationship with Russia, which has been reaffirmed",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "S07"
+        },
+        {
+          "text": "Russia insists that it is open for negotiations with Kiev, even after Ukrainian President Volodymyr Zelensky signed a decree prohibiting talks with Moscow.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Russia insists that it is open for negotiations with Kiev, even after Ukrainian President Volodymyr Zelensky signed a decree prohibiting talks with Moscow.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "S08"
+        },
+        {
+          "text": "China, for its part, proposed a 12-point roadmap last month in a bid to bring the two sides to the negotiating table.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "China, for its part, proposed a 12-point roadmap last month in a bid to bring the two sides to the negotiating table.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "S09"
         }
       ]
     },
@@ -369,22 +2427,22 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "China counts on developing cooperation with the EU and assumes that these relations should not depend on anyone else, Xi Jinping said on Thursday during a meeting with his French counterpart Emmanuel Macron in Beijing.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
           },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Xi Jinping",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "China counts on developing cooperation with the EU and assumes that these relations should not depend on anyone else, Xi Jinping said on Thursday during a meeting with his French counterpart Emmanuel Macron in Beijing.",
@@ -392,27 +2450,97 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "T01"
         },
         {
-          "id": "tass-02",
-          "text": "The French president is on a state visit to China from April 5 to 7.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"China has always seen Europe as an independent pole in a multipolar world and has supported it in exercising strategic autonomy,\" China Central Television quoted Xi Jinping as saying, \"We insist that relations between China and the EU are not aimed at a third party, are not dependent on anyone and are not controlled by anyone.\"",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"China has always seen Europe as an independent pole in a multipolar world and has supported it in exercising strategic autonomy,\" China Central Television quoted Xi Jinping as saying, \"We insist that relations between China and the",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"China has always seen Europe as an independent pole in a multipolar world and has supported it in exercising strategic autonomy,\" China Central Television quoted Xi Jinping as saying, \"We insist that relations between China and the EU are not aimed at a third party, are not dependent on anyone and are not controlled by anyone.\"",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "T02"
+        },
+        {
+          "text": "The Chinese leader expressed hope that the EU would develop its relations with China on its own.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The Chinese leader expressed hope that the EU would develop its relations with China on its own.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "T03"
+        },
+        {
+          "text": "The French president is on a state visit to China from April 5 to 7.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The French president is on a state visit to China from April 5 to 7.",
@@ -420,133 +2548,128 @@
               4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-06.",
+          "id": "T04"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "cnn",
-      "source_claim": "censor-01",
-      "target_claim": "cnn-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "CNN01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “emmanuel”, “chinese”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "censor",
       "target": "sputnik",
-      "source_claim": "censor-01",
-      "target_claim": "sputnik-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "S01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “emmanuel”, “chinese”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C03",
+      "relation": "neutral",
       "source": "china_daily",
       "target": "global_times",
-      "source_claim": "china_daily-03",
-      "target_claim": "global_times-03",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CD16",
+      "target_claim": "GT21",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “cooperation”, “between”, “during”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E03",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C04",
+      "relation": "neutral",
       "source": "china_daily",
       "target": "sputnik",
-      "source_claim": "china_daily-01",
-      "target_claim": "sputnik-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CD01",
+      "target_claim": "S01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “emmanuel”, “french”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E04",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C05",
+      "relation": "neutral",
       "source": "china_daily",
       "target": "tass",
-      "source_claim": "china_daily-01",
-      "target_claim": "tass-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CD01",
+      "target_claim": "T04",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “french”, “april”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E05",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C06",
+      "relation": "neutral",
       "source": "cnn",
       "target": "sputnik",
-      "source_claim": "cnn-01",
-      "target_claim": "sputnik-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN01",
+      "target_claim": "S01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “emmanuel”, “chinese”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E06",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C07",
+      "relation": "neutral",
       "source": "cnn",
       "target": "tass",
-      "source_claim": "cnn-01",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN01",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “counterpart”, “emmanuel”, “jinping”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E07",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C08",
+      "relation": "neutral",
       "source": "sputnik",
       "target": "tass",
-      "source_claim": "sputnik-01",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "S01",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “emmanuel”, “beijing”, “jinping”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E08",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -570,204 +2693,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2023-04-06",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "diplomacy",
-        "framing_dimension_label": "Diplomacy and negotiations"
-      },
-      {
-        "framing_dimension_id": "diplomatic_visits",
-        "framing_dimension_label": "Diplomatic visits and leader-level meetings"
+        "framing_dimension_id": "the_purpose_of_the_beijing_talks_on_ukraine",
+        "framing_dimension_label": "The purpose of the Beijing talks on Ukraine"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "source": "cnn",
+        "target": "china_daily",
+        "source_claim": "CNN04",
+        "target_claim": "CD09",
+        "shared_focus": "Whether the visit produced discussion of a diplomatic response to the war",
+        "source_lens": "Xi offers a joint appeal for restraint with France",
+        "target_lens": "A visit expected to address political settlement as well as bilateral ties",
+        "label": "Xi offers a joint appeal for restraint with France reinforces A visit expected to address political settlement as well as bilateral ties",
+        "reason": "Xi’s public offer gives a specific instance of the expected discussion over what France and China could do about the conflict.",
+        "caveat": "The appeal did not amount to a negotiated settlement.",
+        "support_scope": "Diplomatic engagement on the Ukraine war.",
+        "framing_dimension_id": "the_purpose_of_the_beijing_talks_on_ukraine",
         "id": "F01",
-        "source": "censor",
-        "target": "izvestia",
-        "source_claim": "censor-01",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomacy",
-        "label": "Shared focus on diplomacy and negotiations",
-        "shared_focus": "Diplomacy and negotiations",
-        "source_lens": "Diplomacy and negotiations",
-        "target_lens": "Diplomacy and negotiations",
-        "reason": "The cited passages foreground this aspect through “negotiations” and “переговоров”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "china_daily",
-        "target": "cnn",
-        "source_claim": "china_daily-01",
-        "target_claim": "cnn-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “state visit” and “state visit”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "china_daily",
-        "target": "global_times",
-        "source_claim": "china_daily-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “state visit” and “visit to China”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "china_daily",
-        "target": "izvestia",
-        "source_claim": "china_daily-01",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “state visit” and “переговоров с президентом”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "china_daily",
-        "target": "tass",
-        "source_claim": "china_daily-01",
-        "target_claim": "tass-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “state visit” and “state visit”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "cnn",
-        "target": "global_times",
-        "source_claim": "cnn-02",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “state visit” and “visit to China”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F07",
-        "source": "cnn",
-        "target": "izvestia",
-        "source_claim": "cnn-02",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “state visit” and “переговоров с президентом”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F08",
-        "source": "cnn",
-        "target": "tass",
-        "source_claim": "cnn-02",
-        "target_claim": "tass-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “state visit” and “state visit”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F09",
-        "source": "global_times",
-        "target": "izvestia",
-        "source_claim": "global_times-01",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “visit to China” and “переговоров с президентом”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F10",
-        "source": "global_times",
-        "target": "tass",
-        "source_claim": "global_times-01",
-        "target_claim": "tass-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “visit to China” and “state visit”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

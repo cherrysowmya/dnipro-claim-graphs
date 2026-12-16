@@ -8,8 +8,52 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "finance_trade_and_sanctions",
+      "label": "Finance, trade and sanctions"
+    },
+    {
+      "id": "scope_of_proposed_assistance",
+      "label": "Scope of proposed assistance"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "expected_funding_deadline",
+      "label": "Expected funding deadline"
+    },
+    {
+      "id": "consequences_of_a_funding_lapse",
+      "label": "Consequences of a funding lapse"
+    },
+    {
+      "id": "scale_of_the_proposed_funding",
+      "label": "Scale of the proposed funding"
+    },
+    {
+      "id": "congressional_bargaining",
+      "label": "Congressional bargaining"
     }
   ],
   "nodes": [
@@ -27,22 +71,182 @@
       },
       "claims": [
         {
-          "id": "censor-01",
-          "text": "On 20 October, the White House requested nearly $106 billion from Congress for Ukraine, Israel, and other priority areas.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Shalanda Young, Director of the US Office of Management and Budget (a division of the Executive Office of the President of the United States), sent an urgent letter to Congress to approve aid to Ukraine.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Shalanda Young, Director of the US Office of Management and Budget (a division of the Executive Office of the President of the United States), sent an urgent letter to Congress to approve aid to Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "C01"
+        },
+        {
+          "text": "This is reported by NV.UA, Censor.NET informs.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This is reported by NV.UA, Censor.NET informs.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "C02"
+        },
+        {
+          "text": "In a letter to House and Senate leaders that was also made public, Office of Management and Budget Director Shalanda Young warned that the US would run out of funds to send weapons and aid to Ukraine by the end of the year, saying it would \"bring Ukraine to its knees\" on the battlefield.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Management and Budget Director Shalanda Young",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In a letter to House and Senate leaders that was also made public, Office of Management and Budget Director Shalanda Young warned that the US would run out of funds to send weapons and aid to Ukraine",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "In a letter to House and Senate leaders that was also made public, Office of Management and Budget Director Shalanda Young warned that the US would run out of funds to send weapons and aid to Ukraine by the end of the year, saying it would \"bring Ukraine to its knees\" on the battlefield.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "C03"
+        },
+        {
+          "text": "She added that the US has already run out of money, which it used to support the Ukrainian economy, and \"if the Ukrainian economy collapses, they won't be able to continue fighting, it's a complete stop\".",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "She added that the US has already run out of money, which it used to support the Ukrainian economy, and \"if the Ukrainian economy collapses, they won't be able to continue fighting, it's a complete stop\".",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "C04"
+        },
+        {
+          "text": "\"We have run out of money and almost out of time,\" the letter reads.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We have run out of money and almost out of time,\" the letter reads.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "C05"
+        },
+        {
+          "text": "On 20 October, the White House requested nearly $106 billion from Congress for Ukraine, Israel, and other priority areas.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "On 20 October, the White House requested nearly $106 billion from Congress for Ukraine, Israel, and other priority areas.",
@@ -50,9 +254,12 @@
               6
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "C06"
         }
       ]
     },
@@ -70,22 +277,23 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
           "text": "The White House is issuing a stark warning Congress that the US will “kneecap Ukraine on the battlefield” if funding is not approved.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "timing_and_sequence"
           ],
           "evidence": {
             "quote": "The White House is issuing a stark warning Congress that the US will “kneecap Ukraine on the battlefield” if funding is not approved.",
@@ -93,9 +301,294 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "CNN01"
+        },
+        {
+          "text": "While Congress remains at an impasse over Ukraine funding, Office of Management and Budget Director Shalanda Young wrote that the US is “nearly out of time” to meet the needs of the moment and a failure to secure an agreement will present critical national security risks.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Management and Budget Director Shalanda Young",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "While Congress remains at an impasse over Ukraine funding, Office of Management and Budget Director Shalanda Young wrote that the US is “nearly out of time” to meet the needs of the moment and a failure to secure an agreement will present critical national security risks.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "CNN02"
+        },
+        {
+          "text": "Senate Majority Leader Chuck Schumer said in a November letter to his Democratic colleagues that he will bring a national security package to the floor that ties together Israel and Ukraine funding as soon as this week.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Senate Majority Leader Chuck Schumer",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "Senate Majority Leader Chuck Schumer said in a November letter to his Democratic colleagues that he will bring a national security package to the floor that ties together Israel and Ukraine funding as soon as this week.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "CNN03"
+        },
+        {
+          "text": "But House Speaker Mike Johnson and Senate Minority Leader Mitch McConnell have insisted that GOP support for more Ukraine funding is contingent on tightening immigration laws amid growing concerns about security at the US-Mexico border.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "But House Speaker Mike Johnson and Senate Minority Leader Mitch McConnell have insisted that GOP support for more Ukraine funding is contingent on tightening immigration laws amid growing concerns about security at the US-Mexico border.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Schumer noted that negotiations over the border piece of the package continued over the Thanksgiving holiday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Schumer",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Schumer noted that negotiations over the border piece of the package continued over the Thanksgiving holiday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Johnson responded to the White House’s request for urgent aid to Ukraine by saying that the administration has not addressed GOP concerns about how Ukraine aid is being used.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Johnson responded to the White House’s request for urgent aid to Ukraine by saying that the administration has not addressed GOP concerns about how Ukraine aid is being used.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "CNN06"
+        },
+        {
+          "text": "He emphasized that any funding for Ukraine will need to be coupled with robust border security changes.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "He emphasized that any funding for Ukraine will need to be coupled with robust border security changes.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "CNN07"
+        },
+        {
+          "text": "House Republicans have resolved that any national security supplemental package must begin with our own border.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "House Republicans have resolved that any national security supplemental package must begin with our own border.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "CNN08"
+        },
+        {
+          "text": "We believe both issues can be agreed upon if Senate Democrats and the White House will negotiate reasonably.”",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "We believe both issues can be agreed upon if Senate Democrats and the White House will negotiate reasonably.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "CNN09"
+        },
+        {
+          "text": "Senate negotiations over the border talks hit a major snag over the weekend as Democrats claim Republicans were pushing for policies that too closely resembled the House’s immigration bill, HR2.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Senate negotiations over the border talks hit a major snag over the weekend as Democrats claim Republicans were pushing for policies that too closely resembled the House’s immigration bill, HR2.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "CNN10"
         }
       ]
     },
@@ -113,22 +606,407 @@
       },
       "claims": [
         {
-          "id": "europeanpravda-01",
-          "text": "In September, the White House asked Congress to approve a $106 billion additional funding package that included more than $61 billion in funding for Ukraine, as well as spending on aid to Israel, Taiwan and border protection.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "White House to Congress: Funds Allocated for Ukraine to Run Out This Month The US President Joe Biden's administration has warned the leaders of the US Congress that the funds allocated to help Ukraine will run out by the end of this year.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "White House to Congress: Funds Allocated for Ukraine to Run Out This Month The US President Joe Biden's administration has warned the leaders of the US Congress that the funds allocated to help Ukraine will run out by the end of this year.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP01"
+        },
+        {
+          "text": "As reported by the Financial Times, Shalanda Young, Director of the US Office of Management and Budget, wrote to the leaders of the Republican and Democratic parties: \"Without congressional action, by the end of the year we will run out of resources to procure more weapons and equipment for Ukraine and to provide equipment from US military stocks.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Shalanda Young",
+              "role": "Director of the US Office of Management and Budget",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "As reported by the Financial Times, Shalanda Young, Director of the US Office of Management and Budget, wrote to the leaders of the Republican and Democratic parties: \"Without congressional action, by the end of the year we",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "As reported by the Financial Times, Shalanda Young, Director of the US Office of Management and Budget, wrote to the leaders of the Republican and Democratic parties: \"Without congressional action, by the end of the year we will run out of resources to procure more weapons and equipment for Ukraine and to provide equipment from US military stocks.\"",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP02"
+        },
+        {
+          "text": "She stressed that Congress's failure to approve new support would \"kneecap Ukraine on the battlefield\" and \"increase the likelihood of Russian military victories\".",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "She stressed that Congress's failure to approve new support would \"kneecap Ukraine on the battlefield\" and \"increase the likelihood of Russian military victories\".",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP03"
+        },
+        {
+          "text": "\"There is no magical pot of funding available to meet this moment.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "\"There is no magical pot of funding available to meet this moment.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP04"
+        },
+        {
+          "text": "We are out of money – and nearly out of time,\" she said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "We are out of money – and nearly out of time,\" she said.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP05"
+        },
+        {
+          "text": "Shalanda Young reminded that the US military aid packages to Ukraine have already become smaller.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Shalanda Young reminded that the US military aid packages to Ukraine have already become smaller.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP06"
+        },
+        {
+          "text": "She added that US support is crucial and cannot be replaced by others.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "She added that US support is crucial and cannot be replaced by others.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP07"
+        },
+        {
+          "text": "\"If Ukraine’s economy collapses, they will not be able to keep fighting, full stop.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"If Ukraine’s economy collapses, they will not be able to keep fighting, full stop.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP08"
+        },
+        {
+          "text": "Putin understands this well, which is why Russia has made destroying Ukraine’s economy central to its strategy – which you can see in its attacks against Ukraine’s grain exports and energy infrastructure.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Putin understands this well, which is why Russia has made destroying Ukraine’s economy central to its strategy – which you can see in its attacks against Ukraine’s grain exports and energy infrastructure.\"",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP09"
+        },
+        {
+          "text": "Young also said that money for Ukraine would benefit the US economy.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Young also said that money for Ukraine would benefit the US economy.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP10"
+        },
+        {
+          "text": "House Speaker Mike Johnson has expressed confidence that the US Congress will be able to pass additional funds to help Israel and Ukraine before the holidays, but there is a condition.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "House Speaker Mike Johnson has expressed confidence that the US Congress will be able to pass additional funds to help Israel and Ukraine before the holidays, but there is a condition.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP11"
+        },
+        {
+          "text": "The State Department is also optimistic about the prospects of passing an additional funding package for Ukraine and other defence needs in Congress, where it has been stuck for almost two months.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "The State Department is also optimistic about the prospects of passing an additional funding package for Ukraine and other defence needs in Congress, where it has been stuck for almost two months.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP12"
+        },
+        {
+          "text": "In September, the White House asked Congress to approve a $106 billion additional funding package that included more than $61 billion in funding for Ukraine, as well as spending on aid to Israel, Taiwan and border protection.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "White House",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
           ],
           "evidence": {
             "quote": "In September, the White House asked Congress to approve a $106 billion additional funding package that included more than $61 billion in funding for Ukraine, as well as spending on aid to Israel, Taiwan and border protection.",
@@ -136,9 +1014,44 @@
               12
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP13"
+        },
+        {
+          "text": "But the initiative was stalled by opposition from far-right Republicans in the House of Representatives, whose new speaker, Mike Johnson, proposed splitting aid to Ukraine and Israel.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "But the initiative was stalled by opposition from far-right Republicans in the House of Representatives, whose new speaker, Mike Johnson, proposed splitting aid to Ukraine and Israel.",
+            "paragraphs": [
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "EP14"
         }
       ]
     },
@@ -148,83 +1061,140 @@
       "short_label": "Izvestia",
       "country": "Russia",
       "article": {
-        "id": "c3676b9b-79ac-45b8-a3cc-2f904b9a88eb",
-        "title": "Премьер Словакии Фицо в разговоре со Шмыгалем исключил поставки оружия Украине",
-        "url": "https://iz.ru/1615341/2023-12-04/premer-slovakii-fitco-v-razgovore-so-shmygalem-iskliuchil-postavki-oruzhiia-ukraine",
+        "id": "499cafed-db3b-4b23-be58-6aec42795b85",
+        "title": "Белый дом предупредил конгресс о заканчивающихся средствах на помощь Украине",
+        "url": "https://iz.ru/1615132/2023-12-04/belyi-dom-predupredil-kongress-o-zakanchivaiushchikhsia-sredstvakh-na-pomoshch-ukraine",
         "publication_date": "2023-12-04",
-        "text_sha256": "c955eb2dfa2c3be9d373995fb78354cf590b76f43d4055df30e26aa862009f5b"
+        "text_sha256": "7439c821233e67966cf7df462be0c81a8c365ae233e7e9a53ab10c04d14a1dd2"
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Еще в конце октября премьер-министр Словакии на встрече с депутатами заявил, что страна не будет оказывать военную помощь Украине.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Young warns that the United States will run out of money to assist Ukraine by the end of the year.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Shalanda Young",
+              "role": "White House budget director",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
             }
           ],
+          "topics": [
+            "expected_funding_deadline"
+          ],
           "evidence": {
-            "quote": "Еще в конце октября премьер-министр Словакии на встрече с депутатами заявил, что страна не будет оказывать военную помощь Украине.",
+            "quote": "У США к концу текущего года закончатся средства для помощи Украине, об этом в письме к конгрессу сообщила директор по бюджету в Белом доме Шаланда Янг, сообщает 4 декабря агентство Bloomberg.",
             "paragraphs": [
-              12
+              1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "paraphrase": "Young warns that the United States will run out of money to assist Ukraine by the end of the year."
           },
-          "context_only": true
-        }
-      ]
-    },
-    {
-      "id": "kyivpost",
-      "label": "Kyiv Independent",
-      "short_label": "KI",
-      "country": "Ukraine",
-      "article": {
-        "id": "be4f2323-f2c6-4e1d-a883-f82fa51b52da",
-        "title": "US Defense Secretary: Ukraine has “much of the capability” for military success",
-        "url": "https://kyivindependent.com/us-defense-secretary-ukraine-has-much-of-the-capability-to-continue-success/",
-        "publication_date": "2023-12-04",
-        "text_sha256": "f05243d37063274e739c1ce6a07f05b4a1ad2906a95b729081633be2a8b7657d"
-      },
-      "claims": [
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "I01"
+        },
         {
-          "id": "kyivpost-01",
-          "text": "The story about the leak of the classified Pentagon intelligence documents broke on April 7 as some of the secret American and NATO plans for supplying aid to Ukraine started surfacing on social media.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Young says congressional inaction threatens Ukraine’s gains and could make Russian military victories more likely.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Shalanda Young",
+              "role": "White House budget director",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
             }
           ],
+          "topics": [
+            "consequences_of_a_funding_lapse"
+          ],
           "evidence": {
-            "quote": "The story about the leak of the classified Pentagon intelligence documents broke on April 7 as some of the secret American and NATO plans for supplying aid to Ukraine started surfacing on social media.",
+            "quote": "По словам Янг, бездействие американских парламентариев «угрожает Украине, при этом не только поставив под угрозу достигнутые Украиной успехи, но и повысив вероятность военных побед России».",
             "paragraphs": [
-              7
+              3
             ],
-            "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "paraphrase": "Young says congressional inaction threatens Ukraine’s gains and could make Russian military victories more likely."
           },
-          "context_only": true
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "I02"
+        },
+        {
+          "text": "The report puts the administration’s Ukraine request at more than $61 billion within a broader proposal of around $105 billion.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scale_of_the_proposed_funding"
+          ],
+          "evidence": {
+            "quote": "Сейчас администрация США требует выделения более $61 млрд для помощи Киеву в рамках общего пакета средств примерно в $105 млрд. Он также будет включать финансирование войны Израиля против ХАМАС, союзников США в Тихом океане и деньги для размещения нелегалов вдоль границы с Мексикой.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "paraphrase": "The report puts the administration’s Ukraine request at more than $61 billion within a broader proposal of around $105 billion."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "I03"
+        },
+        {
+          "text": "The report says Republicans see the Ukraine funding vote as leverage in negotiations over asylum policy.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "congressional_bargaining"
+          ],
+          "evidence": {
+            "quote": "Республиканцы надеются, что борьба за финансирование Украины, которое продвигают демократы, может стать рычагом давления, поскольку они хотят ужесточить доступ к убежищу для тех, кто въезжает в США.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "paraphrase": "The report says Republicans see the Ukraine funding vote as leverage in negotiations over asylum policy."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "I04"
         }
       ]
     },
@@ -242,22 +1212,21 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
           "text": "In October, the White House announced that the funds approved by Congress for further military assistance to Ukraine were almost exhausted, which is why the volume of aid packages had been consistently reduced.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "White House",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
           ],
           "evidence": {
             "quote": "In October, the White House announced that the funds approved by Congress for further military assistance to Ukraine were almost exhausted, which is why the volume of aid packages had been consistently reduced.",
@@ -265,9 +1234,76 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "S01"
+        },
+        {
+          "text": "US President Joe Biden submitted a $106 billion supplemental request to Congress that includes $61 billion for Ukraine along with aid for Israel.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "US President Joe Biden submitted a $106 billion supplemental request to Congress that includes $61 billion for Ukraine along with aid for Israel.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "S02"
+        },
+        {
+          "text": "In November, the US House of Representatives passed an Israel aid bill, separating the assistance from the broader request from the Biden administration, which also included aid for Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In November, the US House of Representatives passed an Israel aid bill, separating the assistance from the broader request from the Biden administration, which also included aid for Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "S03"
         }
       ]
     },
@@ -285,22 +1321,149 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "According to the US news agency, the White House is seeking more than $61 bln in aid for Ukraine.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The head of the US Office of Management and Budget warned that the United States would run completely out of funds to support Ukraine by the end of the calendar year, unless Congressmen approve a package that the White House has been seeking, Bloomberg reported.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "US Office of Management and Budget",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The head of the US Office of Management and Budget warned that the United States would run completely out of funds to support Ukraine by the end of the calendar year, unless Congressmen approve a package that the White House has been seeking, Bloomberg reported.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "T01"
+        },
+        {
+          "text": "\"There is no magical pot of funding available to meet this moment,\" Bloomberg quoted Shalanda Young as saying in a letter to congressional leaders.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "\"There is no magical pot of funding available to meet this moment,\" Bloomberg quoted Shalanda Young as saying in a letter to congressional leaders.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "T02"
+        },
+        {
+          "text": "\"We are out of money — and nearly out of time,\" she added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We are out of money — and nearly out of time,\" she added.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "T03"
+        },
+        {
+          "text": "According to Young, any failure to act would \"kneecap Ukraine on the battlefield, not only putting at risk the gains Ukraine has made, but increasing the likelihood of Russian military victories.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "According to Young, any failure to act would \"kneecap Ukraine on the battlefield, not only putting at risk the gains Ukraine has made, but increasing the likelihood of Russian military victories.\"",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "T04"
+        },
+        {
+          "text": "According to the US news agency, the White House is seeking more than $61 bln in aid for Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "According to the US news agency, the White House is seeking more than $61 bln in aid for Ukraine.",
@@ -308,9 +1471,44 @@
               4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "T05"
+        },
+        {
+          "text": "Debates on this issue have so far failed to yield any result, with the Senate departing for the Christmas holiday in mid-December.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Debates on this issue have so far failed to yield any result, with the Senate departing for the Christmas holiday in mid-December.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-04.",
+          "id": "T06"
         }
       ]
     }
@@ -334,42 +1532,50 @@
       "article_id": "b1a89bfc-bcda-4769-9206-c09c988fa0a8",
       "outlet": "Global Times",
       "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent",
+      "article_id": "be4f2323-f2c6-4e1d-a883-f82fa51b52da",
+      "reason": "The saved article explicitly covers April 11 remarks after the Pentagon leaks. It is outside the December scope."
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2023-12-04",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "aid_decisions",
+        "framing_dimension_id": "funding_and_authorization_of_assistance",
         "framing_dimension_label": "Funding and authorization of assistance"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "label": "The dwindling funds explain the request for more aid",
+        "shared_focus": "The dwindling funds explain the request for more aid",
+        "source_lens": "In October, the White House announced that the funds approved by Congress for further military assistance to Ukraine were almost exhausted, which is why the volume of aid packages had been consistently reduced",
+        "target_lens": "In September, the White House asked Congress to approve a $106 billion additional funding package that included more than $61 billion in funding for Ukraine, as well as spending on aid to Israel, Taiwan and border protection",
+        "reason": "Sputnik reports the White House warning that existing Ukraine assistance funds were almost exhausted, with earlier packages shrinking. That gives a basis for the Ukraine funding request described by European Pravda.",
+        "caveat": "This supports the rationale for seeking new Ukraine funds. It does not independently verify the date, amount, or other spending in the package.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "S01",
+        "target_claim": "EP13",
+        "source": "sputnik",
+        "target": "europeanpravda",
+        "support_scope": "This supports the rationale for seeking new Ukraine funds. It does not independently verify the date, amount, or other spending in the package.",
+        "framing_dimension_id": "funding_and_authorization_of_assistance",
         "id": "F01",
-        "source": "europeanpravda",
-        "target": "sputnik",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "aid_decisions",
-        "label": "Shared focus on funding and authorization of assistance",
-        "shared_focus": "Funding and authorization of assistance",
-        "source_lens": "Funding and authorization of assistance",
-        "target_lens": "Funding and authorization of assistance",
-        "reason": "The cited passages foreground this aspect through “funding for Ukraine” and “aid packages”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

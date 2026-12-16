@@ -8,8 +8,24 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
+      "id": "finance_trade_and_sanctions",
+      "label": "Finance, trade and sanctions"
+    },
+    {
+      "id": "export_routes_and_available_supply",
+      "label": "Export routes and available supply"
     }
   ],
   "nodes": [
@@ -27,22 +43,145 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
-          "text": "The Nord Stream pipeline was already running at 20 percent of capacity, Reuters reported, stoking fears that Russia could halt gas supplies completely during the winter heating season and lead to an intensified energy crisis in Europe.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "In response to a squeeze of Russian gas supplies, Germany has reactivated mothballed coal power plants to take the burden off gas.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "In response to a squeeze of Russian gas supplies, Germany has reactivated mothballed coal power plants to take the burden off gas.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT01"
+        },
+        {
+          "text": "European natural gas and electricity prices soared on Monday after Russia on Friday announced plans to shut off natural gas supplies to Europe for three days, adding to concerns over a plunge in gas availability.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "European natural gas and electricity prices soared on Monday after Russia on Friday announced plans to shut off natural gas supplies to Europe for three days, adding to concerns over a plunge in gas availability.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT02"
+        },
+        {
+          "text": "Benchmark gas prices settled at a record high, while German power bills surged above 700 euros ($696) per megawatt-hour for the first time, Bloomberg reported.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Bloomberg",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Benchmark gas prices settled at a record high, while German power bills surged above 700 euros ($696) per megawatt-hour for the first time, Bloomberg reported.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT03"
+        },
+        {
+          "text": "These developments come after Russia said it will stop its key Nord Stream gas pipeline for three days of equipment repairs on August 31, sparking concerns that it won't return to service after the work.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russia",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "These developments come after Russia said it will stop its key Nord Stream gas pipeline for three days of equipment repairs on August 31, sparking concerns that it won't return to service after the work.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT04"
+        },
+        {
+          "text": "The Nord Stream pipeline was already running at 20 percent of capacity, Reuters reported, stoking fears that Russia could halt gas supplies completely during the winter heating season and lead to an intensified energy crisis in Europe.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Reuters",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
           ],
           "evidence": {
             "quote": "The Nord Stream pipeline was already running at 20 percent of capacity, Reuters reported, stoking fears that Russia could halt gas supplies completely during the winter heating season and lead to an intensified energy crisis in Europe.",
@@ -50,9 +189,384 @@
               5
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT05"
+        },
+        {
+          "text": "\"There is a good chance that Russia might cut off supplies to Europe as a result of the Russia-Ukraine conflict, which could further exacerbate Europe's energy crisis,\" Lin Boqiang, director of the China Center for Energy Economics Research at Xiamen University, told the Global Times on Tuesday.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Lin Boqiang",
+              "role": "director of the China Center for Energy Economics Research at Xiamen University",
+              "country": "China",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "\"There is a good chance that Russia might cut off supplies to Europe as a result of the Russia-Ukraine conflict, which could further exacerbate Europe's energy crisis,\" Lin Boqiang, director of the China Center for Energy Economics",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"There is a good chance that Russia might cut off supplies to Europe as a result of the Russia-Ukraine conflict, which could further exacerbate Europe's energy crisis,\" Lin Boqiang, director of the China Center for Energy Economics Research at Xiamen University, told the Global Times on Tuesday.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT06"
+        },
+        {
+          "text": "Although some European countries are rushing to fill storage sites and diversify their sources of energy, such as by importing liquefied natural gas (LNG) from the US, such moves won't ease the crisis in the near future, Lin said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Lin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Although some European countries are rushing to fill storage sites and diversify their sources of energy, such as by importing liquefied natural gas (LNG) from the US, such moves won't ease the crisis in the near future, Lin said.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT07"
+        },
+        {
+          "text": "\"If the EU wants to import lots of LNG from the US, it needs the corresponding infrastructure, which cannot be achieved shortly,\" Lin said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Lin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"If the EU wants to import lots of LNG from the US, it needs the corresponding infrastructure, which cannot be achieved shortly,\" Lin said.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT08"
+        },
+        {
+          "text": "A major cause of the European energy crisis is the sweeping economic sanctions launched by the US and its allies against Russia, experts said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "A major cause of the European energy crisis is the sweeping economic sanctions launched by the US and its allies against Russia, experts said.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT09"
+        },
+        {
+          "text": "While the US is self-sufficient in energy, it has dragged Europe into a new cold war.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "While the US is self-sufficient in energy, it has dragged Europe into a new cold war.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT10"
+        },
+        {
+          "text": "Europe is being forced to cut itself off from its main energy supplier and it is now suffering from soaring energy prices, Chen Jia, an independent research fellow on international strategy, told the Global Times on Tuesday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Chen Jia",
+              "role": "an independent research fellow on international strategy"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Europe is being forced to cut itself off from its main energy supplier and it is now suffering from soaring energy prices, Chen Jia, an independent research fellow on international strategy, told the Global Times on Tuesday.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT11"
+        },
+        {
+          "text": "Europe has lost about half of its zinc and aluminum smelting capacity within the past year, and a further surge in power prices could knock more plants offline during the coming winter, Bloomberg reported in July.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Bloomberg",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Europe has lost about half of its zinc and aluminum smelting capacity within the past year, and a further surge in power prices could knock more plants offline during the coming winter, Bloomberg reported in July.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT12"
+        },
+        {
+          "text": "It is feared that the situation will put European energy-intensive industries under pressure, affect the commitment of Europe to energy conservation and greenhouse gas emission reduction, and further aggravate divisions in European society, Zhou Rong, a senior researcher at the Chongyang Institute for Financial Studies of Renmin University of China, told the Global Times on Tuesday.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zhou Rong",
+              "role": "a senior researcher at the Chongyang Institute for Financial Studies of Renmin University of China",
+              "country": "China",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "It is feared that the situation will put European energy-intensive industries under pressure, affect the commitment of Europe to energy conservation and greenhouse gas emission reduction, and further aggravate divisions in European society, Zhou Rong, a senior",
+            "paragraphs": [
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "It is feared that the situation will put European energy-intensive industries under pressure, affect the commitment of Europe to energy conservation and greenhouse gas emission reduction, and further aggravate divisions in European society, Zhou Rong, a senior researcher at the Chongyang Institute for Financial Studies of Renmin University of China, told the Global Times on Tuesday.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT13"
+        },
+        {
+          "text": "Europe's aluminum smelters have cut output significantly and imports have surged since producers began cutting their output, raising European consumers' carbon footprint by as much as 12 million tons per year, according to Bloomberg.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Bloomberg.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Europe's aluminum smelters have cut output significantly and imports have surged since producers began cutting their output, raising European consumers' carbon footprint by as much as 12 million tons per year, according to Bloomberg.",
+            "paragraphs": [
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT14"
+        },
+        {
+          "text": "As it is difficult to reverse the energy crisis in the EU, which is expected to deepen in the coming winter, some EU enterprises are considering a shift in some production capacity, and China is an ideal destination, Chen said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Chen",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "As it is difficult to reverse the energy crisis in the EU, which is expected to deepen in the coming winter, some EU enterprises are considering a shift in some production capacity, and China is an ideal destination, Chen said.",
+            "paragraphs": [
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT15"
+        },
+        {
+          "text": "\"China has the advantage of owning a complete global industry chain.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"China has the advantage of owning a complete global industry chain.",
+            "paragraphs": [
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT16"
+        },
+        {
+          "text": "If the top segment of the EU's industry chain decides to relocate to China, it will have China's full advantages of technology, manufacturing capacity and market as needed,\" Chen said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Chen",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "If the top segment of the EU's industry chain decides to relocate to China, it will have China's full advantages of technology, manufacturing capacity and market as needed,\" Chen said.",
+            "paragraphs": [
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-23.",
+          "id": "GT17"
         }
       ]
     },
@@ -70,22 +584,118 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "Electricity prices in Finland have been rising since 2021, reflecting Europe's energy crisis worsened by sanctions against Russian oil and gas supplies.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The price of a glass of beer in Finland is likely to rocket, the Federation of the Brewing and Soft Drinks Industry has warned, referring to the soaring costs of ingredients and production.“It will inevitably be passed on to prices at some point,” federation spokeswoman Tuula Loikkanen told national broadcaster Yle.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Tuula Loikkanen",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "The price of a glass of beer in Finland is likely to rocket, the Federation of the Brewing and Soft Drinks Industry has warned, referring to the soaring costs of ingredients and production.“It will inevitably be passed",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The price of a glass of beer in Finland is likely to rocket, the Federation of the Brewing and Soft Drinks Industry has warned, referring to the soaring costs of ingredients and production.“It will inevitably be passed on to prices at some point,” federation spokeswoman Tuula Loikkanen told national broadcaster Yle.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-08-23.",
+          "id": "S01"
+        },
+        {
+          "text": "The increase is driven by a spike in electricity and malt prices, both essential to the brewing process.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The increase is driven by a spike in electricity and malt prices, both essential to the brewing process.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-08-23.",
+          "id": "S02"
+        },
+        {
+          "text": "The agency said that as well as the Ukrainian conflict and rocketing production costs, the harvest has been impeded severely by a dry spell which affected many other countries across Europe.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The agency said that as well as the Ukrainian conflict and rocketing production costs, the harvest has been impeded severely by a dry spell which affected many other countries across Europe.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-08-23.",
+          "id": "S03"
+        },
+        {
+          "text": "Electricity prices in Finland have been rising since 2021, reflecting Europe's energy crisis worsened by sanctions against Russian oil and gas supplies.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
           ],
           "evidence": {
             "quote": "Electricity prices in Finland have been rising since 2021, reflecting Europe's energy crisis worsened by sanctions against Russian oil and gas supplies.",
@@ -93,9 +703,12 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-08-23.",
+          "id": "S04"
         }
       ]
     }
@@ -152,39 +765,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-08-23",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "energy",
-        "framing_dimension_label": "Energy and infrastructure"
+        "framing_dimension_id": "spillover_from_european_energy_prices",
+        "framing_dimension_label": "Spillover from European energy prices"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "source": "sputnik",
+        "target": "global_times",
+        "source_claim": "S02",
+        "target_claim": "GT03",
+        "shared_focus": "What higher power prices meant for costs beyond the energy sector",
+        "source_lens": "Rising electricity bills raise brewing costs",
+        "target_lens": "Energy price records as a sign of economic strain",
+        "label": "Rising electricity bills raise brewing costs reinforces Energy price records as a sign of economic strain",
+        "reason": "The brewers’ reported input costs offer a concrete example of how rising energy prices affected businesses.",
+        "caveat": "The price exposure in Finnish brewing does not establish German contract prices or the effect of a particular sanction.",
+        "support_scope": "The broad cost pressure from electricity prices.",
+        "framing_dimension_id": "spillover_from_european_energy_prices",
         "id": "F01",
-        "source": "global_times",
-        "target": "sputnik",
-        "source_claim": "global_times-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “pipeline” and “Electricity”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

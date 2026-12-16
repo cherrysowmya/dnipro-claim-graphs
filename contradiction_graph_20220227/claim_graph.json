@@ -1,0 +1,864 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-02-27",
+    "date": "2022-02-27",
+    "label": "Putin orders Russian deterrence forces onto heightened alert",
+    "description": "The announcement brought explicit nuclear signaling into the first week of the full-scale war. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "order",
+      "label": "What Putin ordered",
+      "scope_note": "Orders, force definitions and observed implementation are different propositions."
+    },
+    {
+      "id": "rationale",
+      "label": "Why the alert was ordered",
+      "scope_note": "Compare Putin’s stated rationale with attributed objections."
+    },
+    {
+      "id": "risk",
+      "label": "Risk and intended audience",
+      "scope_note": "Assessments concern pressure, escalation and the risk of miscalculation."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "China Daily",
+      "country": "China",
+      "article": {
+        "id": "ff9ec940-774c-4300-8563-1458f0abd6ac",
+        "title": "Putin puts Russian deterrence forces on combat duty",
+        "url": "https://www.chinadaily.com.cn/a/202202/27/WS621b7e74a310cdd39bc8923a.html",
+        "publication_date": "2022-02-27",
+        "text_sha256": "018d676aeecc426e7c5a658cef61b5d78f8b5698f8cea38101d10d3071bad902"
+      },
+      "attention": "The dispatch leads with the order and attributes both the political and economic grievances to Putin.",
+      "claims": [
+        {
+          "id": "CD01",
+          "text": "Putin orders Russia’s deterrence forces onto what he calls a special mode of combat duty.",
+          "topics": [
+            "order"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The order leads the dispatch.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Moscow, February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "MOSCOW - Russian President Vladimir Putin ordered the country's deterrence forces to be placed on \"a special mode of combat duty\" in a Sunday meeting with top defense officials.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CD02",
+          "text": "Putin calls the West’s economic sanctions illegitimate.",
+          "topics": [
+            "rationale"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "Economic grievance is part of his explanation.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Meeting with defence officials, February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Putin said Western countries are imposing \"illegitimate sanctions\" against Russia's economy.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "315f6959-8051-459a-84be-9cf7d1e5b8b8",
+        "title": "US will not use American troops to create no-fly zone in Ukraine, says UN ambassador",
+        "url": "https://www.cnn.com/2022/02/27/politics/russia-ukraine-no-fly-zone-linda-thomas-greenfield-cnntv/index.html",
+        "publication_date": "2022-02-27",
+        "text_sha256": "5c50018a9311318139dedde4ce1b27f092954a9ccaae38bf61f496b53b2fa4f6"
+      },
+      "attention": "A section on the alert follows the report on the US position about a no-fly zone. It foregrounds the US officials’ rejection of Putin’s rationale.",
+      "claims": [
+        {
+          "id": "CNN01",
+          "text": "Thomas-Greenfield calls the alert a continuation of Russia’s escalation of the war.",
+          "topics": [
+            "risk"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Linda Thomas-Greenfield",
+              "role": "US ambassador to the United Nations",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "Her focus is the unacceptable escalation attributed to Russia.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Thomas-Greenfield also condemned Russian President Vladimir Putin's decision to put his country's nuclear forces on high alert, saying on Sunday that he \"is continuing to escalate this war in a manner that is totally unacceptable.\"",
+            "paragraphs": [
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN02",
+          "text": "The US official rejects the claim of a threat from NATO or Ukraine and says Putin uses invented threats to justify Russian actions.",
+          "topics": [
+            "rationale"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Senior Biden administration official",
+              "role": "Official quoted by CNN without a name",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The official challenges the security rationale.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"At every step of this conflict, Putin has manufactured threats to justify more aggressive actions -- he was never under threat from Ukraine or from NATO, which is a defensive alliance that will not fight in Ukraine,\" the official said.",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "Financial Times",
+      "country": "United Kingdom",
+      "article": {
+        "id": "a9b8516f-b24d-4820-a9b9-3a7d349aeb86",
+        "title": "Putin puts Russian nuclear forces on high alert as west steps up sanctions",
+        "url": "https://www.ft.com/content/4bf149f7-6f70-4d8b-bc69-13a6c1f56e33",
+        "publication_date": "2022-02-27",
+        "text_sha256": "c428b825e92572b78b625f54ab544c70d7480cec40f8418c516bd8264d209953"
+      },
+      "attention": "The order leads a wider account of sanctions, Ukrainian reactions and NATO’s assessment of escalation.",
+      "claims": [
+        {
+          "id": "FT01",
+          "text": "Stoltenberg says the alert adds to Russia’s aggressive rhetoric and threatens Ukraine and NATO members.",
+          "topics": [
+            "risk"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Jens Stoltenberg",
+              "role": "NATO secretary general",
+              "country": "NATO",
+              "country_basis": "Institutional affiliation stated in the article."
+            }
+          ],
+          "attention": "He identifies the countries affected by the military signaling.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Jens Stoltenberg, Nato secretary-general, told CNN that Putin’s statement “added to the very aggressive rhetoric we have seen from Russia for many months and specially over the last couple weeks where they are not only threatening Ukraine, but also threatening Nato ally countries”.",
+            "paragraphs": [
+              38,
+              39,
+              40,
+              41
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT02",
+          "text": "Kuleba calls the order pressure on Ukraine and says Kyiv will not give in.",
+          "topics": [
+            "risk"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmytro Kuleba",
+              "role": "Ukrainian foreign minister",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He reads it as an attempt to raise the stakes for Ukraine.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Dmytro Kuleba, Ukrainian foreign minister, described Putin’s nuclear order “as an attempt to raise the stakes and put additional pressure on the Ukrainian delegation” to the talks. “But we will not give in to this pressure,” he said.",
+            "paragraphs": [
+              28,
+              29,
+              30
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "Global Times",
+      "country": "China",
+      "article": {
+        "id": "a9e4c2c1-702d-4cd3-861e-d93a6c27395c",
+        "title": "Putin puts Russian deterrence forces on combat duty",
+        "url": "https://www.globaltimes.cn/page/202202/1253349.shtml",
+        "publication_date": "2022-02-27",
+        "text_sha256": "fdd9a79032ace3320177f6396dcd4d6e6d866658c53893ce2e1e18cf0a3022bf"
+      },
+      "attention": "The dispatch reproduces the same order and rationale passages as China Daily, then adds battlefield context.",
+      "claims": [
+        {
+          "id": "GT01",
+          "text": "Putin directs his defence leadership to place Russian deterrence forces on special combat duty.",
+          "topics": [
+            "order"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The selected wording repeats the order passage published by China Daily.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Moscow, February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Russian President Vladimir Putin ordered the country's deterrence forces to be placed on \"a special mode of combat duty\" in a Sunday meeting with top defense officials.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "GT02",
+          "text": "Putin describes remarks by senior officials of leading NATO countries as aggressive.",
+          "topics": [
+            "rationale"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The statement puts emphasis on external provocation.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Meeting with defence officials, February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Senior officials of leading NATO members issued \"aggressive statements\" against Russia, Putin said at a meeting with Defense Minister Sergei Shoigu and Chief of the General Staff of the Russian Armed Forces Valery Gerasimov.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "320f0bb4-420c-4930-8518-5a2a960ba477",
+        "title": "Путин приказал МО перевести силы сдерживания в особый режим боевого дежурства",
+        "url": "https://iz.ru/1297745/2022-02-27/putin-prikazal-mo-perevesti-sily-sderzhivaniia-v-osobyi-rezhim-boevogo-dezhurstva",
+        "publication_date": "2022-02-27",
+        "text_sha256": "d21bb736e1d6fdcec7bba98760864e48ab1e37bdf22248689da7706e90810fd8"
+      },
+      "attention": "The Kremlin order leads. The short report gives Putin’s own link between NATO statements and the change in duty.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "Putin addresses the special-duty order to his defence minister and the chief of the general staff.",
+          "topics": [
+            "order"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The report records the recipients of the order.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Moscow, February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Президент России Владимир Путин в ходе встречи с министром обороны Сергеем Шойгу и главой Генштаба ВС РФ Валерием Герасимовым приказал перевести силы сдерживания в особый режим боевого дежурства.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Putin addresses the special-duty order to his defence minister and the chief of the general staff."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "Putin cites what he calls aggressive NATO statements to explain the order.",
+          "topics": [
+            "rationale"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The official explanation casts Russia as acting in response.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Moscow, February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Высшие должностные лица ведущих стран НАТО допускают и агрессивные высказывания в адрес нашей страны",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "supporting_sentence": "«Высшие должностные лица ведущих стран НАТО допускают и агрессивные высказывания в адрес нашей страны, поэтому приказываю министру обороны и начальнику Генерального штаба перевести силы сдерживания российской армии в особый режим несения боевого дежурства», — сказал российский лидер.",
+            "paraphrase": "Putin cites what he calls aggressive NATO statements to explain the order."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "3cab49d1-4661-4f48-839a-ad6a579b2b9e",
+        "title": "Putin Puts Russian Nuclear Deterrence Forces on High Alert Over Aggressive Statements by NATO",
+        "url": "https://sputniknews.com/20220227/putin-slams-western-permissiveness-of-aggressive-speeches-in-russias-direction-by-nato-officials-1093422175.html",
+        "publication_date": "2022-02-27",
+        "text_sha256": "d3ffa8e2bc94afdad383e867ec2fd55cf006350b2f3ad00d3a2011323e14c636"
+      },
+      "attention": "Putin’s explanation appears beside Truss’s warning and Psaki’s counterclaim about Russia’s use of threats.",
+      "claims": [
+        {
+          "id": "S01",
+          "text": "Truss warns that Russia’s war may lead to conflict with NATO if the operation continues.",
+          "topics": [
+            "rationale"
+          ],
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "An attributed expectation or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Liz Truss",
+              "role": "UK foreign secretary",
+              "country": "United Kingdom",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The warning is explicitly conditional.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Putin's order follows remarks by UK Foreign Secretary Liz Truss earlier in the day warning that if Russia's military operation in Ukraine was not \"stopped,\" it could lead to a conflict with NATO.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S02",
+          "text": "Psaki calls the decision part of Putin’s pattern of manufacturing threats to justify further aggression.",
+          "topics": [
+            "rationale"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Jen Psaki",
+              "role": "White House press secretary",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "Her response treats the justification itself as an instrument.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "White House spokeswoman Jen Psaki condemned the Russian president's decision later Sunday, suggesting it was part of a \"pattern\" of \"manufacturing threats that don't exist to justify further aggression.\" Psaki did not comment on Truss's remarks.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "e2bcaf7e-86c2-4898-a555-c6dc2d2272c7",
+        "title": "Putin orders \"special duty regime\" in Russia’s deterrence forces",
+        "url": "https://tass.com/politics/1412697",
+        "publication_date": "2022-02-27",
+        "text_sha256": "9b59d889555db26c0a6c2186f5757f4a806d2b677f515343091b9d6a3aafd4e9"
+      },
+      "attention": "The report quotes the order and gives background on what the term strategic deterrence forces encompasses.",
+      "claims": [
+        {
+          "id": "T01",
+          "text": "Putin orders the defence minister and chief of the general staff to introduce the new duty regime.",
+          "topics": [
+            "order"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "TASS prints the operative language of the order.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Kremlin meeting, February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "For this reason, I give orders to the defense minister and chief of the General Staff to introduce a special combat duty regime in the Russian army’s deference forces,\" Putin said at a meeting",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "TASS explains that the strategic deterrence forces include nuclear capabilities.",
+          "topics": [
+            "order"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "This background explains the breadth of the term in the order.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Russian strategic forces, described February 27.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The strategic deterrence forces’ task is to deter aggression against Russia and its allies, and also to defeat an aggressor in a war by using various types of weapons, including nuclear ones.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "tass",
+      "target": "china_daily",
+      "source_claim": "T01",
+      "target_claim": "CD01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "order",
+      "label": "The directive specifies the duties and recipients",
+      "reason": "Putin’s quoted instruction documents the order described in the China Daily report.",
+      "caveat": "This is evidence of the public directive. Both passages originate with Putin’s meeting.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E02",
+      "source": "global_times",
+      "target": "china_daily",
+      "source_claim": "GT01",
+      "target_claim": "CD01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "order",
+      "label": "The same order and near-identical wording",
+      "reason": "The two saved articles describe the same decision in matching language.",
+      "caveat": "Repeated coverage gives no separate basis for inferring implementation."
+    },
+    {
+      "id": "E03",
+      "source": "sputnik",
+      "target": "izvestia",
+      "source_claim": "S01",
+      "target_claim": "I02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "rationale",
+      "label": "A conditional warning cited next to the Russian rationale",
+      "reason": "Sputnik gives a particular warning, while Putin’s statement refers collectively to remarks by officials of leading NATO countries.",
+      "caveat": "One warning does not establish that a particular remark prompted the alert."
+    },
+    {
+      "id": "E04",
+      "source": "cnn",
+      "target": "global_times",
+      "source_claim": "CNN02",
+      "target_claim": "GT02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "rationale",
+      "label": "A threat assessment and a characterization of NATO rhetoric",
+      "reason": "The US official explicitly rejects threats from NATO as a security rationale. Putin presents leading NATO officials’ remarks as aggressive.",
+      "caveat": "The disagreement concerns threat characterization. It does not dispute that remarks were made."
+    },
+    {
+      "id": "E05",
+      "source": "ft",
+      "target": "cnn",
+      "source_claim": "FT01",
+      "target_claim": "CNN01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "risk",
+      "label": "Two official assessments of escalation",
+      "reason": "Stoltenberg emphasizes threatening rhetoric. Thomas-Greenfield describes escalation of the war.",
+      "caveat": "The passages provide judgments about consequences, with different emphases."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "outlet": "Censor.NET",
+      "country": "Ukraine",
+      "article_id": "d5b6349a-95cd-4975-861e-ff009a4319b3",
+      "article_title": "Kuleba called on foreigners who want to defend Ukraine to contact Ukrainian embassies: \"Together we defeated Hitler, and we will defeat Putin, too\"",
+      "article_url": "https://censor.net/en/news/3319674/kuleba_called_on_foreigners_who_want_to_defend_ukraine_to_contact_ukrainian_embassies_together_we_defeated",
+      "reason": "The closest available article overlaps on “Putin”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda",
+      "country": "Ukraine",
+      "article_id": "15d4b9d7-612b-454b-9e52-6165032da473",
+      "article_title": "Isolation and Suffering: What to Expect from Putin and Russia under the Sanctions",
+      "article_url": "https://www.eurointegration.com.ua/eng/articles/2022/02/27/7134795/",
+      "reason": "The closest available article overlaps on “Putin”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "The articles cover the order and public assessments of its meaning. They give little direct evidence of implementation, force posture or the probability of use.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-02-27",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "responsibility_for_nuclear_escalation",
+        "framing_dimension_label": "Responsibility for nuclear escalation"
+      },
+      {
+        "framing_dimension_id": "significance_of_readiness_language",
+        "framing_dimension_label": "Significance of readiness language"
+      },
+      {
+        "framing_dimension_id": "escalatory_meaning_of_the_alert",
+        "framing_dimension_label": "Escalatory meaning of the alert"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "sputnik",
+        "target": "izvestia",
+        "source_claim": "S02",
+        "target_claim": "I02",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "responsibility_for_nuclear_escalation",
+        "shared_focus": "Whether the alert responds to an external threat or uses a claimed threat to justify Russian escalation",
+        "source_lens": "Manufactured threats as a cover for further aggression",
+        "target_lens": "An alert justified as a response to aggressive NATO statements",
+        "label": "Manufactured threats as a cover for further aggression vs. An alert justified as a response to aggressive NATO statements",
+        "reason": "Psaki directly rejects the logic of the kind of threat Putin used to explain the order.",
+        "caveat": "The comparison codes the two officials’ competing rationales. It provides no independent account of internal Russian deliberations.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      },
+      {
+        "id": "F02",
+        "source": "tass",
+        "target": "global_times",
+        "source_claim": "T02",
+        "target_claim": "GT01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "significance_of_readiness_language",
+        "shared_focus": "Why a change of duty for the deterrence forces attracted attention",
+        "source_lens": "A broad force category that includes nuclear capabilities",
+        "target_lens": "A formal change in combat duty",
+        "label": "A broad force category that includes nuclear capabilities reinforces A formal change in combat duty",
+        "reason": "TASS identifies nuclear forces within the command category to which the order was addressed, explaining the implications of the term.",
+        "caveat": "The background says nothing about implementation.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The part about which force category the order covers."
+      },
+      {
+        "id": "F03",
+        "source": "ft",
+        "target": "cnn",
+        "source_claim": "FT01",
+        "target_claim": "CNN01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "escalatory_meaning_of_the_alert",
+        "shared_focus": "What makes the alert an escalation in US and NATO readings",
+        "source_lens": "Russia’s increasingly threatening signaling",
+        "target_lens": "An unacceptable extension of wartime escalation",
+        "label": "Russia’s increasingly threatening signaling reinforces An unacceptable extension of wartime escalation",
+        "reason": "Stoltenberg names the allies and Ukraine as affected audiences. That gives a specific way in which the order could expand tension in the US assessment.",
+        "caveat": "These are attributed official judgments about the same order.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The heightened threat and signaling aspect of the escalation."
+      }
+    ]
+  }
+}

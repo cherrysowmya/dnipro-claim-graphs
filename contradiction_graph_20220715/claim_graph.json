@@ -8,8 +8,24 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "safety_and_plant_operations",
+      "label": "Safety and plant operations"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
     }
   ],
   "nodes": [
@@ -27,22 +43,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "On July 15, at about 10 p.m., the occupiers launched missile strikes against the city of Dnipro, some of the missiles were destroyed by the Ukrainian air defense.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "On July 15, at about 10 p.m., the occupiers launched missile strikes against the city of Dnipro, some of the missiles were destroyed by the Ukrainian air defense.",
@@ -50,9 +67,205 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "C01"
+        },
+        {
+          "text": "According to Censor.NЕТ, this is stated on Facebook by Air Command \"East\".",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to Censor.NЕТ, this is stated on Facebook by Air Command \"East\".",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "C02"
+        },
+        {
+          "text": "The report noted: \"The X-101 missiles were launched from Tu-95 TC strategic aircraft from the northern part of the Caspian Sea.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The report noted: \"The X-101 missiles were launched from Tu-95 TC strategic aircraft from the northern part of the Caspian Sea.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "C03"
+        },
+        {
+          "text": "Four missiles were shot down by the air defense forces and means of the \"East\" Air Command The X-101 is one of the most technologically advanced missiles in the arsenal of a terrorist country.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Four missiles were shot down by the air defense forces and means of the \"East\" Air Command The X-101 is one of the most technologically advanced missiles in the arsenal of a terrorist country.",
+            "paragraphs": [
+              4,
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "C04"
+        },
+        {
+          "text": "Its warhead weighs more than 400 kilograms of explosives and has a range of 5,500 kilometers.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Its warhead weighs more than 400 kilograms of explosives and has a range of 5,500 kilometers.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "C05"
+        },
+        {
+          "text": "The speed of the missile is 720 kilometers per hour.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The speed of the missile is 720 kilometers per hour.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "C06"
+        },
+        {
+          "text": "Several rockets hit an industrial plant, according to the local military administration there are dead and wounded, the damage is being specified.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Several rockets hit an industrial plant, according to the local military administration there are dead and wounded, the damage is being specified.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "C07"
         }
       ]
     },
@@ -70,22 +283,86 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Кроме того, ВКС РФ высокоточным оружием уничтожили пять пунктов управления и узлов связи украинских военных в районах Прасковиевка в ДНР и Просяная Днепропетровской области.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Воздушно-космические силы (ВКС) РФ уничтожили около 300 националистов «Правого сектора» (организация признана террористической, запрещена в России) в Артемовске Донецкой Народной Республики (ДНР).",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Воздушно-космические силы (ВКС) РФ уничтожили около 300 националистов «Правого сектора» (организация признана террористической, запрещена в России) в Артемовске Донецкой Народной Республики (ДНР).",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "I01"
+        },
+        {
+          "text": "Об этом в пятницу, 15 июля, сообщили в Минобороны РФ «Точечными ударами ВКС России по местам дислокации националистического формирования «Правый сектор» в городе Артемовск Донецкой Народной Республики уничтожено около 300 националистов и до 30 единиц бронированной и специальной автомобильной техники», — сказали в ведомстве.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "РФ",
+              "role": "в Минобороны"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Об этом в пятницу, 15 июля, сообщили в Минобороны РФ «Точечными ударами ВКС России по местам дислокации националистического формирования «Правый сектор» в городе Артемовск Донецкой Народной Республики уничтожено около 300 националистов и до 30 единиц бронированной и специальной автомобильной техники», — сказали в ведомстве.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "I02"
+        },
+        {
+          "text": "Кроме того, ВКС РФ высокоточным оружием уничтожили пять пунктов управления и узлов связи украинских военных в районах Прасковиевка в ДНР и Просяная Днепропетровской области.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "Кроме того, ВКС РФ высокоточным оружием уничтожили пять пунктов управления и узлов связи украинских военных в районах Прасковиевка в ДНР и Просяная Днепропетровской области.",
@@ -93,9 +370,12 @@
               3
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "I03"
         }
       ]
     },
@@ -113,32 +393,68 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "When asked what concerned them most, 50% of Ukrainians cited corruption, while 40% cited Russia’s mass missile and drone attacks.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "According to Dnipro Oblast Governor Valentyn Reznichenko, Russian missiles hit an industrial enterprise in Dnipro, as well as a crowded street near it.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "When asked what concerned them most, 50% of Ukrainians cited corruption, while 40% cited Russia’s mass missile and drone attacks.",
+            "quote": "According to Dnipro Oblast Governor Valentyn Reznichenko, Russian missiles hit an industrial enterprise in Dnipro, as well as a crowded street near it.",
             "paragraphs": [
-              20
+              1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "KI01"
+        },
+        {
+          "text": "At least 3 people were killed, and 15 were injured.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "At least 3 people were killed, and 15 were injured.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-15.",
+          "id": "KI02"
         }
       ]
     }
@@ -189,39 +505,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-07-15",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "military",
-        "framing_dimension_label": "Military operations"
+        "framing_dimension_id": "what_happened_to_missiles_fired_toward_dnipro",
+        "framing_dimension_label": "What happened to missiles fired toward Dnipro"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "source": "kyivpost",
+        "target": "censor",
+        "source_claim": "KI01",
+        "target_claim": "C01",
+        "shared_focus": "Interceptions alongside impacts in the city",
+        "source_lens": "The governor reports missiles hit an industrial site and a nearby street",
+        "target_lens": "Air defence stopped some missiles during the strike wave",
+        "label": "The governor reports missiles hit an industrial site and a nearby street reinforces Air defence stopped some missiles during the strike wave",
+        "reason": "The governor’s account of impacts is consistent with the partial interceptions reported by Censor.NET and gives concrete detail about what the defences did not prevent.",
+        "caveat": "The reports do not establish which missiles reached which sites, or the share intercepted.",
+        "support_scope": "The partial nature of the reported interception response.",
+        "framing_dimension_id": "what_happened_to_missiles_fired_toward_dnipro",
         "id": "F01",
-        "source": "censor",
-        "target": "kyivpost",
-        "source_claim": "censor-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

@@ -8,6 +8,30 @@
   },
   "topics": [
     {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "status_and_treatment_of_captives",
+      "label": "Status and treatment of captives"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,50 +51,55 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "(CNN)The US and Russia have indicated they are ready to hold talks over a prisoner swap…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "(CNN)The US and Russia have indicated they are ready to hold talks over a prisoner swap, a day after basketball star Brittney Griner was convicted of drug smuggling and sentenced to nine years in prison for carrying less than a gram of cannabis oil through a Moscow airport.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
           "evidence": {
-            "quote": "(CNN)The US and Russia have indicated they are ready to hold talks over a prisoner swap",
+            "quote": "(CNN)The US and Russia have indicated they are ready to hold talks over a prisoner swap, a day after basketball star Brittney Griner was convicted of drug smuggling and sentenced to nine years in prison for carrying",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "(CNN)The US and Russia have indicated they are ready to hold talks over a prisoner swap, a day after basketball star Brittney Griner was convicted of drug smuggling and sentenced to nine years in prison for carrying less than a gram of cannabis oil through a Moscow airport.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "CNN01"
         },
         {
-          "id": "cnn-02",
           "text": "Russia's foreign minister Sergey Lavrov told reporters in Cambodia that the Kremlin is \"ready to discuss this topic, but within the framework of the channel that has been agreed by the presidents,\" state news agency RIA Novosti reported.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Sergey Lavrov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Russia's foreign minister Sergey Lavrov told reporters in Cambodia that the Kremlin is \"ready to discuss this topic, but within the framework of the channel that has been agreed by the presidents,\" state news agency RIA Novosti reported.",
@@ -78,9 +107,231 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "CNN02"
+        },
+        {
+          "text": "\"There is a specified channel that has been agreed upon by [Russian President Vladimir Putin and US President Joe Biden], and no matter what anyone says publicly, this channel will remain in effect,\" Lavrov reportedly said Friday at the Association of Southeast Asian Nations summit.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Sergey Lavrov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "\"There is a specified channel that has been agreed upon by [Russian President Vladimir Putin and US President Joe Biden], and no matter what anyone says publicly, this channel will remain in effect,\" Lavrov reportedly said Friday at the Association of Southeast Asian Nations summit.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "CNN03"
+        },
+        {
+          "text": "Russian government officials requested last month that a former colonel from the country's domestic spy agency, who was convicted of murder in Germany last year, be included in the US' proposed swap of notorious arms dealer Viktor Bout for Griner and Paul Whelan, multiple sources familiar with the discussions told CNN.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "CNN.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Russian government officials requested last month that a former colonel from the country's domestic spy agency, who was convicted of murder in Germany last year, be included in the US' proposed swap of notorious arms dealer Viktor",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Russian government officials requested last month that a former colonel from the country's domestic spy agency, who was convicted of murder in Germany last year, be included in the US' proposed swap of notorious arms dealer Viktor Bout for Griner and Paul Whelan, multiple sources familiar with the discussions told CNN.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Griner's conviction has raised similar concerns that she is being used as a political pawn in Russia's war against Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Griner's conviction has raised similar concerns that she is being used as a political pawn in Russia's war against Ukraine.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Griner's lawyers had hoped that her guilty plea and statements of remorse would result in a more lenient sentence.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Griner's lawyers had hoped that her guilty plea and statements of remorse would result in a more lenient sentence.",
+            "paragraphs": [
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "CNN06"
+        },
+        {
+          "text": "Her conviction, Blinken told reporters, \"puts a spotlight on [Washington's] very significant concern with Russia's legal system and the Russian government's use of wrongful detentions to advance its own agenda using individuals as political pawn.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Blinken",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Her conviction, Blinken told reporters, \"puts a spotlight on [Washington's] very significant concern with Russia's legal system and the Russian government's use of wrongful detentions to advance its own agenda using individuals as political pawn.\"",
+            "paragraphs": [
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "CNN07"
+        },
+        {
+          "text": "Before the start of Thursday's WNBA game between Griner's Phoenix Mercury and the Connecticut Sun, members of both teams linked arms around center court, and a 42-second moment of silence was held for Brittney Griner.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Before the start of Thursday's WNBA game between Griner's Phoenix Mercury and the Connecticut Sun, members of both teams linked arms around center court, and a 42-second moment of silence was held for Brittney Griner.",
+            "paragraphs": [
+              20
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "CNN08"
+        },
+        {
+          "text": "Near the end of those 42 seconds, members of the crowd started chanting, \"Bring her home!",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Near the end of those 42 seconds, members of the crowd started chanting, \"Bring her home!",
+            "paragraphs": [
+              21
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "CNN09"
         }
       ]
     },
@@ -98,22 +349,81 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "Kirby noted that he is unaware of any additional conversations or discussions between US and Russian officials regarding the prisoner swap deal since this morning.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"Lavrov said publicly that they're interested in exploring a path forward here and that's welcome news.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Lavrov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Lavrov said publicly that they're interested in exploring a path forward here and that's welcome news.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "S01"
+        },
+        {
+          "text": "We hope that they're [Russia] actually serious about it this time, and that we can move forward to finding way to get Paul [Whelan] and Brittney [Griner] home,\" Kirby said during a press briefing.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kirby",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "We hope that they're [Russia] actually serious about it this time, and that we can move forward to finding way to get Paul [Whelan] and Brittney [Griner] home,\" Kirby said during a press briefing.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "S02"
+        },
+        {
+          "text": "Kirby noted that he is unaware of any additional conversations or discussions between US and Russian officials regarding the prisoner swap deal since this morning.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kirby",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
           ],
           "evidence": {
             "quote": "Kirby noted that he is unaware of any additional conversations or discussions between US and Russian officials regarding the prisoner swap deal since this morning.",
@@ -121,9 +431,168 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "S03"
+        },
+        {
+          "text": "Earlier in the day, minister Lavrov said that there is a special channel, which is agreed upon by the Russian and US presidents, Vladimir Putin and Joe Biden, respectively, and this channel remains relevant with respect to the exchange of prisoners’ discussion.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Lavrov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Earlier in the day, minister Lavrov said that there is a special channel, which is agreed upon by the Russian and US presidents, Vladimir Putin and Joe Biden, respectively, and this channel remains relevant with respect to the exchange of prisoners’ discussion.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "S04"
+        },
+        {
+          "text": "The channel in question is the one that was negotiated during the meeting of the leaders of Russia and the United States last July in Geneva, according to Kremlin spokesman Dmitry Peskov.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kremlin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The channel in question is the one that was negotiated during the meeting of the leaders of Russia and the United States last July in Geneva, according to Kremlin spokesman Dmitry Peskov.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "S05"
+        },
+        {
+          "text": "In late July, US media reported that Washington offered to exchange imprisoned Russian citizen Viktor Bout for US basketball player Brittney Griner and former US marine Paul Whelan, detained in Russia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "In late July, US media reported that Washington offered to exchange imprisoned Russian citizen Viktor Bout for US basketball player Brittney Griner and former US marine Paul Whelan, detained in Russia.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "S06"
+        },
+        {
+          "text": "Russia is reportedly looking for a fairer deal that would involve adding another Russian national, Vadim Krasikov, in order to have a two-for-two prisoner exchange.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "Russia is reportedly looking for a fairer deal that would involve adding another Russian national, Vadim Krasikov, in order to have a two-for-two prisoner exchange.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "S07"
+        },
+        {
+          "text": "On Thursday, a Russian court sentenced Griner to nine years in jail on charges of smuggling and possessing cannabis oil in Russia and a fine of 1 million rubles ($16,576).",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "On Thursday, a Russian court sentenced Griner to nine years in jail on charges of smuggling and possessing cannabis oil in Russia and a fine of 1 million rubles ($16,576).",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "S08"
         }
       ]
     },
@@ -141,22 +610,84 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "Earlier, Russian Foreign Minister Sergey Lavrov stated that Moscow was ready to discuss the prisoner swap with Washington but only within the framework of a channel the two presidents agreed on earlier.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The channel that Russia and the US can use to discuss, among other things, the issue of exchanging prisoners, was agreed on by Russian President Vladimir Putin and his US counterpart Joe Biden during the Geneva talks, Kremlin Spokesman Dmitry Peskov told TASS.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Kremlin Spokesman Dmitry Peskov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The channel that Russia and the US can use to discuss, among other things, the issue of exchanging prisoners, was agreed on by Russian President Vladimir Putin and his US counterpart Joe Biden during the Geneva talks, Kremlin Spokesman Dmitry Peskov told TASS.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "T01"
+        },
+        {
+          "text": "\"What was coordinated in Geneva,\" he said replying to a question as to which channel was mentioned.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"What was coordinated in Geneva,\" he said replying to a question as to which channel was mentioned.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "T02"
+        },
+        {
+          "text": "Earlier, Russian Foreign Minister Sergey Lavrov stated that Moscow was ready to discuss the prisoner swap with Washington but only within the framework of a channel the two presidents agreed on earlier.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Foreign Minister Sergey Lavrov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Earlier, Russian Foreign Minister Sergey Lavrov stated that Moscow was ready to discuss the prisoner swap with Washington but only within the framework of a channel the two presidents agreed on earlier.",
@@ -164,28 +695,220 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "T03"
+        },
+        {
+          "text": "The talks between Putin and Biden were held in Geneva on June 16, 2021.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The talks between Putin and Biden were held in Geneva on June 16, 2021.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "T04"
+        },
+        {
+          "text": "In a joint statement the two leaders stressed that the sides intended to launch a comprehensive bilateral dialogue on strategic stability which would be focused and energetic.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "In a joint statement the two leaders stressed that the sides intended to launch a comprehensive bilateral dialogue on strategic stability which would be focused and energetic.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "T05"
+        },
+        {
+          "text": "Additionally, Moscow and Washington intended to launch consultations on cybersecurity, prisoner exchange and arms control.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "Additionally, Moscow and Washington intended to launch consultations on cybersecurity, prisoner exchange and arms control.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "T06"
+        },
+        {
+          "text": "At a press conference following the talks, Putin noted that Moscow and Washington could agree on the \"rules of conduct\" in the spheres of strategic stability, cybersecurity and regional conflicts.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "At a press conference following the talks, Putin noted that Moscow and Washington could agree on the \"rules of conduct\" in the spheres of strategic stability, cybersecurity and regional conflicts.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "T07"
+        },
+        {
+          "text": "The Russian president confirmed that the two leaders discussed the issue of swapping prisoners and noted that \"certain compromises may be reached there.\"",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "The Russian president confirmed that the two leaders discussed the issue of swapping prisoners and noted that \"certain compromises may be reached there.\"",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "T08"
+        },
+        {
+          "text": "It was suggested that \"the Russian Foreign Ministry and the US Department of State will work in that direction.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It was suggested that \"the Russian Foreign Ministry and the US Department of State will work in that direction.\"",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-05.",
+          "id": "T09"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "cnn",
       "target": "tass",
-      "source_claim": "cnn-02",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN02",
+      "target_claim": "T03",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “presidents”, “framework”, “minister”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -233,74 +956,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-08-05",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "prisoner_exchange",
+        "framing_dimension_id": "exchange_and_release_of_prisoners",
         "framing_dimension_label": "Exchange and release of prisoners"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "label": "Lavrov identifies a channel for discussing the exchange",
+        "shared_focus": "Lavrov identifies a channel for discussing the exchange",
+        "source_lens": "Earlier, Russian Foreign Minister Sergey Lavrov stated that Moscow was ready to discuss the prisoner swap with Washington but only within the framework of a channel the two presidents agreed on earlier",
+        "target_lens": "(CNN)The US and Russia have indicated they are ready to hold talks over a prisoner swap, a day after basketball star Brittney Griner was convicted of drug smuggling and sentenced to nine years in prison for carrying less than a gram of cannabis oil through a Moscow airport",
+        "reason": "TASS carries Lavrov’s statement that Moscow would discuss a swap through the channel agreed by the presidents. This supports the part of CNN’s account concerning Russian willingness to negotiate.",
+        "caveat": "It addresses willingness through that channel, without evidence that a swap was agreed or that talks continued after the reported contacts.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "T03",
+        "target_claim": "CNN01",
+        "source": "tass",
+        "target": "cnn",
+        "support_scope": "It addresses willingness through that channel, without evidence that a swap was agreed or that talks continued after the reported contacts.",
+        "framing_dimension_id": "exchange_and_release_of_prisoners",
         "id": "F01",
-        "source": "cnn",
-        "target": "sputnik",
-        "source_claim": "cnn-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "prisoner_exchange",
-        "label": "Shared focus on exchange and release of prisoners",
-        "shared_focus": "Exchange and release of prisoners",
-        "source_lens": "Exchange and release of prisoners",
-        "target_lens": "Exchange and release of prisoners",
-        "reason": "The cited passages foreground this aspect through “prisoner swap” and “prisoner swap”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "cnn",
-        "target": "tass",
-        "source_claim": "cnn-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "prisoner_exchange",
-        "label": "Shared focus on exchange and release of prisoners",
-        "shared_focus": "Exchange and release of prisoners",
-        "source_lens": "Exchange and release of prisoners",
-        "target_lens": "Exchange and release of prisoners",
-        "reason": "The cited passages foreground this aspect through “prisoner swap” and “prisoner swap”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "sputnik",
-        "target": "tass",
-        "source_claim": "sputnik-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "prisoner_exchange",
-        "label": "Shared focus on exchange and release of prisoners",
-        "shared_focus": "Exchange and release of prisoners",
-        "source_lens": "Exchange and release of prisoners",
-        "target_lens": "Exchange and release of prisoners",
-        "reason": "The cited passages foreground this aspect through “prisoner swap” and “prisoner swap”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

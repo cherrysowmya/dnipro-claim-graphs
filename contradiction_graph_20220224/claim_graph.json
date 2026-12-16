@@ -1,0 +1,1139 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-02-24",
+    "date": "2022-02-24",
+    "label": "Russia launches its full-scale invasion of Ukraine",
+    "description": "Reports describe the opening of the full-scale war, Ukraine’s response and competing accounts of Russia’s stated aims. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "martial",
+      "label": "Ukrainian emergency authority",
+      "scope_note": "Distinguish Zelensky’s declaration and the separate parliamentary vote."
+    },
+    {
+      "id": "advance",
+      "label": "Beginning and extent of the attack",
+      "scope_note": "Match specific reports of strikes, airfields and troop movements by location."
+    },
+    {
+      "id": "civil",
+      "label": "Disruption of civilian life",
+      "scope_note": "These reports cover evacuations, travel bottlenecks and people sheltering on the first morning."
+    },
+    {
+      "id": "purpose",
+      "label": "Motives, responsibility and response",
+      "scope_note": "Compare attributed justifications and warnings about the consequences of the fighting."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "d535ab07-3549-44a4-900c-fd4a917f92dc",
+        "title": "Verkhovna Rada declares martial law in Ukraine",
+        "url": "https://censor.net/en/news/3318550/verkhovna_rada_declares_martial_law_in_ukraine",
+        "publication_date": "2022-02-24",
+        "text_sha256": "46722b1ed18f0b50f119e6bc5a0b261d4b20b819c61eba3596bc3af373493e11"
+      },
+      "attention": "The brief is about parliamentary endorsement and the lawmaker’s count of votes.",
+      "claims": [
+        {
+          "id": "C01",
+          "text": "Censor.NET reports that parliament endorsed the presidential order declaring martial law.",
+          "topics": [
+            "martial"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The claim identifies a separate legislative action.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Ukraine’s Verkhovna Rada, February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The Verkhovna Rada endorsed a presidential order declaring martial law in Ukraine on Thursday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "C02",
+          "text": "Kravchuk reports 300 votes for martial law.",
+          "topics": [
+            "martial"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Yevheniya Kravchuk",
+              "role": "Ukrainian MP from Servant of the People",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The vote count gives a concrete measure of parliamentary backing.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Ukraine’s Verkhovna Rada, February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"[MPs] have cast 300 votes for martial law,\" Yevheniya Kravchuk, a member of the Servant of the People faction, said on Facebook.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "China Daily",
+      "country": "China",
+      "article": {
+        "id": "0631af82-6f61-4f7a-8328-be5dc2d051a4",
+        "title": "Ukraine declares martial law following Russia's military operation",
+        "url": "https://www.chinadaily.com.cn/a/202202/24/WS6217285ea310cdd39bc88b3c.html",
+        "publication_date": "2022-02-24",
+        "text_sha256": "19df511f5ef77ea6ddcfb921369bef87d7e3c97dfd17f4c08b33d6c383891483"
+      },
+      "attention": "The presidential declaration leads. The report then gives the immediate military and civilian aviation context.",
+      "claims": [
+        {
+          "id": "CD01",
+          "text": "China Daily reports that Zelensky declared martial law after the start of Russian military action.",
+          "topics": [
+            "martial"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The national emergency is tied to the outbreak of military action.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Ukraine, morning of February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "KYIV - Ukrainian President Volodymyr Zelensky on Thursday declared martial law in the country after Russia started a military operation against Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CD02",
+          "text": "Ukraine’s Interior Ministry reports missile hits on military depots and airfields in the capital.",
+          "topics": [
+            "advance"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukrainian Ministry of Internal Affairs",
+              "role": "Ministry account cited by China Daily",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The cited targets are military infrastructure.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Capital area, morning of February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "According to the Interior Ministry, military depots and airfields in the capital were hit by missiles.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CD03",
+          "text": "The article reports that Ukraine closed its airspace to civilian aircraft.",
+          "topics": [
+            "civil"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The report records a restriction on civilian travel.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Ukraine, February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The country's airspace was closed for civilian aircraft.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "bad8c98d-e5a1-4bc4-a46a-3f00f91fda38",
+        "title": "The grim reality of war hits stunned Ukrainians",
+        "url": "https://www.cnn.com/2022/02/24/europe/ukraine-view-russia-invasion-cmd-intl/index.html",
+        "publication_date": "2022-02-24",
+        "text_sha256": "2cc9f00251b451240bf395c4cb786707d0789f040bbff3cda0c1acff940e5491"
+      },
+      "attention": "The account foregrounds what people heard and did in Kyiv, Kharkiv and Lviv as the invasion began.",
+      "claims": [
+        {
+          "id": "CNN01",
+          "text": "CNN reports Russian troops crossing Ukraine’s borders to the north and south.",
+          "topics": [
+            "advance"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The account places the ground attack across more than one front.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Ukraine, first morning of the invasion.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "In disbelief, they turned on their TVs and radios to hear news that an invasion had begun, with Russian troops breaching borders to the north and south.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN02",
+          "text": "CNN reports long road delays for people leaving Kyiv after explosions near the airport.",
+          "topics": [
+            "civil"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The passage foregrounds the civilian departure on roads.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Kyiv, morning of February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Exit ramps out of Kyiv were snarled with traffic for hours after explosions rang out near the city's main airport.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN03",
+          "text": "CNN describes families sheltering in a Kharkiv subway station amid reports of Russian forces advancing.",
+          "topics": [
+            "civil"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The report describes how residents reacted to news of nearby military movement.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Kharkiv, February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Families with their children and pets in tow descended on one subway station after reports that Russian forces had rolled across the border and were heading toward the city in Ukraine's northeast.",
+            "paragraphs": [
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "Financial Times",
+      "country": "United Kingdom",
+      "article": {
+        "id": "acba0a61-d20a-42d3-b4c9-498f5b6eb7f1",
+        "title": "Kyiv awakes to sound of explosions as Russian invasion begins",
+        "url": "https://www.ft.com/content/c617a1c4-6668-4367-bbe4-5d465b28f9dd",
+        "publication_date": "2022-02-24",
+        "text_sha256": "84496360a8920ac9ba8b575a6b972688cfd2d0b16e81d57fd55af8d99b5ad731"
+      },
+      "attention": "FT combines first reports of strikes with first-person accounts and observations of people sheltering in Kyiv.",
+      "claims": [
+        {
+          "id": "FT01",
+          "text": "FT reports that the attack began with missile strikes on military targets and airports across Ukraine.",
+          "topics": [
+            "advance"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The opening describes the geographic spread of strikes.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Ukraine, dawn on February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "the Ukrainian capital woke to the start of a large-scale invasion by Russia that began with missile strikes against military targets and airports across the country.",
+            "paragraphs": [
+              4,
+              5,
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT02",
+          "text": "FT describes crowds on Kyiv metro trains and people sheltering underground with children.",
+          "topics": [
+            "civil"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The report foregrounds the use of the metro for civilian safety.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Kyiv, February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "hour. People with suitcases crowded into metro trains, tried to buy medical supplies at pharmacies and lined up at ATMs to withdraw cash. People, some with children, camped out in the metro’s underground areas,",
+            "paragraphs": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "Global Times",
+      "country": "China",
+      "article": {
+        "id": "5a2fdbc9-a8a4-4725-8964-eef7dfa28ce1",
+        "title": "UN chief asks Putin to bring troops back to Russia",
+        "url": "https://www.globaltimes.cn/page/202202/1253067.shtml",
+        "publication_date": "2022-02-24",
+        "text_sha256": "b634c13e6c757c9e37db68c96f2fd6a7753cb2f9903538a0487629fa99714f68"
+      },
+      "attention": "The dispatch centers on the UN chief’s demand for withdrawal and the humanitarian and economic stakes of delay.",
+      "claims": [
+        {
+          "id": "GT01",
+          "text": "Guterres calls on Putin to bring Russian troops back to Russia.",
+          "topics": [
+            "purpose"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "António Guterres",
+              "role": "United Nations secretary-general",
+              "country": "United Nations",
+              "country_basis": "Institutional affiliation stated in the article."
+            }
+          ],
+          "attention": "The UN chief makes an explicit appeal for withdrawal.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "UN headquarters, Wednesday night local time.",
+          "stance": {
+            "label": "Criticizes",
+            "target": "Russian military action"
+          },
+          "evidence": {
+            "quote": "\"I must say, President Putin: In the name of humanity bring your troops back to Russia.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "GT02",
+          "text": "Guterres warns of rising oil prices and lost Ukrainian wheat exports complicating recovery in developing countries.",
+          "topics": [
+            "purpose"
+          ],
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "An attributed expectation or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "António Guterres",
+              "role": "United Nations secretary-general",
+              "country": "United Nations",
+              "country_basis": "Institutional affiliation stated in the article."
+            }
+          ],
+          "attention": "The consequences of the attack are framed beyond the immediate battlefield.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "UN headquarters, Wednesday night local time.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "At a moment when the world is emerging from COVID-19 and so many developing countries absolutely need to have space for the recovery, it would be \"very, very difficult, with the high prices of",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "c47b8622-097c-4980-b677-130c93d79ab6",
+        "title": "Верховная рада ввела военное положение на Украине",
+        "url": "https://iz.ru/1295988/2022-02-24/verkhovnaia-rada-vvela-voennoe-polozhenie-na-ukraine",
+        "publication_date": "2022-02-24",
+        "text_sha256": "a71a942f9607694e40392b7264477374ee554ba1f1bc60f30096d18289fc277c"
+      },
+      "attention": "The brief pairs Zelensky’s announcement with the Rada vote and the Russian defence ministry’s denial of strikes on cities.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "Kravchuk says parliament voted 300 in favor of introducing martial law throughout Ukraine.",
+          "topics": [
+            "martial"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Yevheniya Kravchuk",
+              "role": "Ukrainian MP from Servant of the People",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The quoted vote is paired with the national reach of the measure.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Ukrainian parliament, February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "«Верховная рада только что 300 голосами проголосовала за введение военного положения на всей территории Украины», — сказала депутат парламента от партии «Слуга народа» Евгения Кравчук в эфире канала «Рада».",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Kravchuk says parliament voted 300 in favor of introducing martial law throughout Ukraine."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "Zelensky announces national martial law and accuses Russia of striking military infrastructure.",
+          "topics": [
+            "martial",
+            "advance"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelensky",
+              "role": "Ukrainian president",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The passage links executive action to alleged attacks on military sites.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Ukraine, February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Ранее в этот день президент Украины Владимир Зеленский обвинил Россию в ударе по военной инфраструктуре и объявил о введении военного положения на всей территории страны.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Zelensky announces national martial law and accuses Russia of striking military infrastructure."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I03",
+          "text": "Russia’s defence ministry denies conducting air, missile or artillery strikes on Ukrainian cities.",
+          "topics": [
+            "advance"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Defence",
+              "role": "Military ministry statement",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The ministry defines the denial in terms of cities.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Ukraine, reported February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "В Минобороны России заверили, что российская армия не наносила авиационных ракетных или артиллерийских ударов по городам Украины.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Russia’s defence ministry denies conducting air, missile or artillery strikes on Ukrainian cities."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "6d172f67-8974-42f5-947c-dd439ba87785",
+        "title": "Kremlin: Russia Launched Operation With Aim of Clearing Ukraine of Nazis",
+        "url": "https://sputniknews.com/20220224/kremlin-russia-launched-operation-with-aim-of-clearing-ukraine-of-nazis-1093331876.html",
+        "publication_date": "2022-02-24",
+        "text_sha256": "0c954076396bf25132ae8ea4c291892dc4fd45b62da1aa40f3c79775ccf5dfd6"
+      },
+      "attention": "Sputnik leads with Peskov’s account of the operation’s purpose and then covers the questions he leaves to the military.",
+      "claims": [
+        {
+          "id": "S01",
+          "text": "Peskov claims the purpose of Russia’s military operation is to rid Ukraine of what he calls Nazis.",
+          "topics": [
+            "purpose"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmitry Peskov",
+              "role": "Kremlin spokesperson",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The article foregrounds the Kremlin’s characterization of the operation.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Russia, February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Kremlin spokesman Dmitry Peskov said on Thursday that Russia has started a military operation in Ukraine in order to clear the country of Nazis.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S02",
+          "text": "Peskov refers questions about whether the operation is limited to Donetsk and Luhansk to the Russian military.",
+          "topics": [
+            "advance"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmitry Peskov",
+              "role": "Kremlin spokesperson",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He declines to supply a territorial limit.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Russia, February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "When asked about whether the operation would be limited to the borders of the Donetsk (DPR) and Lugansk (LPR) People's Republics, Peskov said that the question should be addressed to the Russian military.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "0486b019-6fd2-446f-915c-178b22e2949c",
+        "title": "Putin declares beginning of military operation in Ukraine",
+        "url": "https://tass.com/politics/1409329",
+        "publication_date": "2022-02-24",
+        "text_sha256": "69556958a1b5c541716e268d1d2e8c5c64f031b2922c1f2373881b889bbab61e"
+      },
+      "attention": "Putin’s televised account dominates. The dispatch also reports explosions and carries Biden’s immediate attribution of responsibility.",
+      "claims": [
+        {
+          "id": "T01",
+          "text": "Putin says Russia began the military operation to answer separatist authorities’ requests for help against alleged Ukrainian aggression.",
+          "topics": [
+            "purpose"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The Kremlin presents its military action as requested assistance.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Televised address, February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Russia has begun a military operation in Ukraine following a request from the authorities of the Donetsk and Lugansk republics for assistance in repelling Kiev’s military aggression, Russian President Vladimir Putin said in urgent address on Thursday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "Biden calls the attack a premeditated Russian war that will bring major loss of life.",
+          "topics": [
+            "purpose"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "US president",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The US statement assigns agency to Moscow and foregrounds humanitarian harm.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "US written statement, following Putin’s announcement.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Immediately after that US President Joseph Biden made a written statement, in which he blamed Russia for what he described as \"a premeditated war that will bring a catastrophic loss of life and human",
+            "paragraphs": [
+              18
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T03",
+          "text": "TASS says explosions were reported in Ukrainian cities including Kyiv and Kharkiv after the Russian announcement.",
+          "topics": [
+            "advance"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The dispatch records effects outside the two separatist-held regions.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Kyiv and Kharkiv, February 24.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "After that there followed reports of sounds of explosions in a number of Ukrainian cities, including Kiev and Kharkov.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "censor",
+      "target": "china_daily",
+      "source_claim": "C01",
+      "target_claim": "CD01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "martial",
+      "label": "Parliamentary endorsement supports the emergency declaration",
+      "reason": "Censor.NET identifies the legislature’s endorsement of the presidential order, giving evidence of a further formal step in the declaration reported by China Daily.",
+      "caveat": "The support covers the introduction of martial law. These are different institutional acts.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E02",
+      "source": "censor",
+      "target": "izvestia",
+      "source_claim": "C02",
+      "target_claim": "I01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "martial",
+      "label": "Two accounts of a legislator’s vote tally",
+      "reason": "Both report Kravchuk’s count of 300 votes. Izvestia includes the stated national reach.",
+      "caveat": "The matching count comes from one lawmaker."
+    },
+    {
+      "id": "E03",
+      "source": "china_daily",
+      "target": "ft",
+      "source_claim": "CD02",
+      "target_claim": "FT01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "advance",
+      "label": "Reported hits on Kyiv military infrastructure",
+      "reason": "The Interior Ministry’s account gives a capital-area instance of the military depots and airfields struck on the opening morning.",
+      "caveat": "It supports the target types in the account, with wider geographic scope coming from FT.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E04",
+      "source": "izvestia",
+      "target": "china_daily",
+      "source_claim": "I03",
+      "target_claim": "CD02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "advance",
+      "label": "A denial of strikes on cities and a report of military-site hits",
+      "reason": "The denial describes strikes on cities in general. The countervailing report names military targets in the capital area.",
+      "caveat": "The passages alone do not settle what the ministry included in its use of cities."
+    },
+    {
+      "id": "E05",
+      "source": "cnn",
+      "target": "ft",
+      "source_claim": "CNN03",
+      "target_claim": "FT02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "civil",
+      "label": "Residents used metro shelters in two cities",
+      "reason": "Both outlets describe families seeking underground shelter on the first day.",
+      "caveat": "The cases concern two cities and remain separate observations."
+    },
+    {
+      "id": "E06",
+      "source": "cnn",
+      "target": "tass",
+      "source_claim": "CNN01",
+      "target_claim": "T03",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "advance",
+      "label": "Evidence of fighting beyond a single local theatre",
+      "reason": "CNN reports troops crossing on multiple fronts, giving context for TASS’s account of explosions in multiple cities.",
+      "caveat": "Reports of ground movement and explosions establish different parts of the broader opening.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+      "support_scope": "The geographic breadth of the military action in the opening."
+    }
+  ],
+  "excluded": [],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "These are accounts of the opening of the full-scale invasion. Keep the declaration of martial law, parliamentary approval, the geographic scope of the attack and statements about motives distinct. The UN appeal was made overnight in New York.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda"
+    },
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-02-24",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "authority_for_emergency_rule",
+        "framing_dimension_label": "Authority for emergency rule"
+      },
+      {
+        "framing_dimension_id": "legitimacy_of_the_russian_troop_presence",
+        "framing_dimension_label": "Legitimacy of the Russian troop presence"
+      },
+      {
+        "framing_dimension_id": "civilian_priorities_under_attack",
+        "framing_dimension_label": "Civilian priorities under attack"
+      },
+      {
+        "framing_dimension_id": "human_costs_beyond_the_first_morning",
+        "framing_dimension_label": "Human costs beyond the first morning"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "censor",
+        "target": "china_daily",
+        "source_claim": "C01",
+        "target_claim": "CD01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "authority_for_emergency_rule",
+        "shared_focus": "How Ukraine’s introduction of martial law was backed by its national institutions",
+        "source_lens": "Legislative endorsement of an emergency order",
+        "target_lens": "Presidential emergency response to the attack",
+        "label": "Legislative endorsement of an emergency order reinforces Presidential emergency response to the attack",
+        "reason": "The Rada’s reported endorsement adds parliamentary backing to the executive action foregrounded in the declaration story.",
+        "caveat": "The vote and presidential declaration are separate acts.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The claim that martial law was introduced through Ukrainian state institutions."
+      },
+      {
+        "id": "F02",
+        "source": "tass",
+        "target": "global_times",
+        "source_claim": "T01",
+        "target_claim": "GT01",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "legitimacy_of_the_russian_troop_presence",
+        "shared_focus": "Whether entry should be treated as assistance to continue or a deployment to end",
+        "source_lens": "Intervention justified as assistance on request",
+        "target_lens": "Humanitarian imperative for immediate withdrawal",
+        "label": "Intervention justified as assistance on request vs. Humanitarian imperative for immediate withdrawal",
+        "reason": "Putin legitimates the presence by citing a request for help. Guterres calls for bringing the troops home as a way to prevent a much larger war.",
+        "caveat": "A policy and framing conflict does not establish what the requesting authorities could legally authorize.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      },
+      {
+        "id": "F04",
+        "source": "cnn",
+        "target": "ft",
+        "source_claim": "CNN03",
+        "target_claim": "FT02",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "civilian_priorities_under_attack",
+        "shared_focus": "Why metro stations became part of civilians’ first-day response",
+        "source_lens": "Families using a subway station as shelter",
+        "target_lens": "The capital’s underground as emergency refuge",
+        "label": "Families using a subway station as shelter reinforces The capital’s underground as emergency refuge",
+        "reason": "The Kharkiv scene gives a second concrete instance of civilian use of metro facilities as the Kyiv account describes.",
+        "caveat": "The evidence comes from different cities.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "Underground transit spaces serving as refuges on the first day."
+      },
+      {
+        "id": "F05",
+        "source": "global_times",
+        "target": "tass",
+        "source_claim": "GT02",
+        "target_claim": "T02",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "human_costs_beyond_the_first_morning",
+        "shared_focus": "How the war could harm people outside immediate strike areas",
+        "source_lens": "Pressure on global food and energy recovery",
+        "target_lens": "A Russian war expected to cause broad human suffering",
+        "label": "Pressure on global food and energy recovery reinforces A Russian war expected to cause broad human suffering",
+        "reason": "Guterres identifies specific costs through Ukrainian wheat and energy prices, giving a pathway for suffering beyond direct casualties.",
+        "caveat": "These are forecasts; the passages do not measure realized costs.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The part of the forecast about broader human suffering."
+      }
+    ]
+  }
+}

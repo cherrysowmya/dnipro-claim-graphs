@@ -8,6 +8,54 @@
   },
   "topics": [
     {
+      "id": "responsibility_and_denials",
+      "label": "Responsibility and denials"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "vote_and_institutional_response",
+      "label": "Vote and institutional response"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
+      "id": "investigation_after_the_blast",
+      "label": "Investigation after the blast"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "reported_figures",
+      "label": "Reported figures"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "safety_and_plant_operations",
+      "label": "Safety and plant operations"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,32 +75,568 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "\"The murder of journalist Darya Dugina has been solved, it was prepared by the Ukrainian special services, by a citizen of Ukraine,\" TASS reported, citing Russia's Federal Security Service (FSB)…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "(CNN)Russia has blamed Ukrainian special services for the murder of Darya Dugina, a Russian political commentator and the daughter of prominent ultranationalist ideologue Alexander Dugin, according to Russian state news agency TASS.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
           },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Russian",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "responsibility_and_denials"
+          ],
           "evidence": {
-            "quote": "\"The murder of journalist Darya Dugina has been solved, it was prepared by the Ukrainian special services, by a citizen of Ukraine,\" TASS reported, citing Russia's Federal Security Service (FSB)",
+            "quote": "(CNN)Russia has blamed Ukrainian special services for the murder of Darya Dugina, a Russian political commentator and the daughter of prominent ultranationalist ideologue Alexander Dugin, according to Russian state news agency TASS.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN01"
+        },
+        {
+          "text": "\"The murder of journalist Darya Dugina has been solved, it was prepared by the Ukrainian special services, by a citizen of Ukraine,\" TASS reported, citing Russia's Federal Security Service (FSB), which named a woman as the perpetrator and said she had fled to Estonia after the attack.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "\"The murder of journalist Darya Dugina has been solved, it was prepared by the Ukrainian special services, by a citizen of Ukraine,\" TASS reported, citing Russia's Federal Security Service (FSB), which named a woman as the perpetrator",
             "paragraphs": [
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"The murder of journalist Darya Dugina has been solved, it was prepared by the Ukrainian special services, by a citizen of Ukraine,\" TASS reported, citing Russia's Federal Security Service (FSB), which named a woman as the perpetrator and said she had fled to Estonia after the attack.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN02"
+        },
+        {
+          "text": "Ukraine has denied any involvement in Dugina's killing, calling the FSB claims fiction.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "responsibility_and_denials"
+          ],
+          "evidence": {
+            "quote": "Ukraine has denied any involvement in Dugina's killing, calling the FSB claims fiction.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN03"
+        },
+        {
+          "text": "\"We have nothing to do with the murder of this lady -- this is the work of the Russian special services,\" said Oleksii Danylov, secretary of Ukraine's National Security Council, in an interview on Ukrainian television Monday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Oleksii Danylov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "\"We have nothing to do with the murder of this lady -- this is the work of the Russian special services,\" said Oleksii Danylov, secretary of Ukraine's National Security Council, in an interview on Ukrainian television Monday.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN04"
+        },
+        {
+          "text": "\"I emphasize once again that our special services have nothing to do with this,\" he said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Oleksii Danylov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"I emphasize once again that our special services have nothing to do with this,\" he said.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Dugina, the editor of a Russian disinformation website, died after a bomb planted in a car she was driving went off in the outskirts of Moscow on Saturday evening.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Dugina, the editor of a Russian disinformation website, died after a bomb planted in a car she was driving went off in the outskirts of Moscow on Saturday evening.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN06"
+        },
+        {
+          "text": "The FSB said that the assailant was a Ukrainian woman who arrived in Russia on July 23 with her young daughter, TASS reported.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "FSB",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "The FSB said that the assailant was a Ukrainian woman who arrived in Russia on July 23 with her young daughter, TASS reported.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN07"
+        },
+        {
+          "text": "The pair attended a festival on Saturday near Moscow where Dugina was a guest of honor.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The pair attended a festival on Saturday near Moscow where Dugina was a guest of honor.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN08"
+        },
+        {
+          "text": "\"The criminals used a Mini Cooper car to monitor the journalist,\" TASS reported, citing the FSB, adding that the woman had rented an apartment in Moscow in the same building where Dugina lived.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"The criminals used a Mini Cooper car to monitor the journalist,\" TASS reported, citing the FSB, adding that the woman had rented an apartment in Moscow in the same building where Dugina lived.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN09"
+        },
+        {
+          "text": "After remotely detonating explosives planted in Dugina's Toyota Land Cruiser Prado, the FSB said the woman and her daughter drove through the Pskov region to Estonia, roughly a 12-hour journey.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "FSB",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "After remotely detonating explosives planted in Dugina's Toyota Land Cruiser Prado, the FSB said the woman and her daughter drove through the Pskov region to Estonia, roughly a 12-hour journey.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Mykhailo Podolyak, a key adviser to Ukrainian President Volodymyr Zelensky, said on Monday that the FSB accusation was reflective of the \"fictional world\" in which Russian propaganda thrives.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mykhailo Podolyak",
+              "role": "a key adviser to Ukrainian President Volodymyr Zelensky",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Mykhailo Podolyak, a key adviser to Ukrainian President Volodymyr Zelensky, said on Monday that the FSB accusation was reflective of the \"fictional world\" in which Russian propaganda thrives.",
+            "paragraphs": [
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN11"
+        },
+        {
+          "text": "\"Ru-propaganda lives in a fictional world: [Ukrainian] woman and her 12-year-old child were 'assigned' responsible for blowing up the car of propagandist Dugina.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mykhailo Podolyak",
+              "role": "a key adviser to Ukrainian President Volodymyr Zelensky",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "responsibility_and_denials"
+          ],
+          "evidence": {
+            "quote": "\"Ru-propaganda lives in a fictional world: [Ukrainian] woman and her 12-year-old child were 'assigned' responsible for blowing up the car of propagandist Dugina.",
+            "paragraphs": [
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN12"
+        },
+        {
+          "text": "Surprisingly, they did not find the 'Estonian visa' on the spot,\" he said on Twitter.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Surprisingly, they did not find the 'Estonian visa' on the spot,\" he said on Twitter.",
+            "paragraphs": [
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN13"
+        },
+        {
+          "text": "Dugina's father, Alexander Dugin, is a prominent Russian nationalist credited with being the architect or \"spiritual guide\" of President Vladimir Putin's invasion of Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Dugina's father, Alexander Dugin, is a prominent Russian nationalist credited with being the architect or \"spiritual guide\" of President Vladimir Putin's invasion of Ukraine.",
+            "paragraphs": [
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN14"
+        },
+        {
+          "text": "The US Treasury sanctioned Dugina in March as the chief editor for the disinformation website United World International, which it claimed was owned by Putin ally Yevgeny Prigozhin and pushed messages suggesting Ukraine would \"perish\" if it was admitted to NATO.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "The US Treasury sanctioned Dugina in March as the chief editor for the disinformation website United World International, which it claimed was owned by Putin ally Yevgeny Prigozhin and pushed messages suggesting Ukraine would \"perish\" if it was admitted to NATO.",
+            "paragraphs": [
+              21
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN15"
+        },
+        {
+          "text": "Prigozhin, known as \"Putin's chef,\" is believed to be behind the Internet Research Agency (IRA), the notorious Kremlin-linked troll factory accused of meddling in the 2016 US election.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Prigozhin, known as \"Putin's chef,\" is believed to be behind the Internet Research Agency (IRA), the notorious Kremlin-linked troll factory accused of meddling in the 2016 US election.",
+            "paragraphs": [
+              22
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN16"
+        },
+        {
+          "text": "The UK, in a July filing by the Office of Financial Sanctions Implementation, called Dugina a \"frequent and high-profile contributor of disinformation in relation to Ukraine and the Russian invasion of Ukraine on various online platforms.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "The UK, in a July filing by the Office of Financial Sanctions Implementation, called Dugina a \"frequent and high-profile contributor of disinformation in relation to Ukraine and the Russian invasion of Ukraine on various online platforms.\"",
+            "paragraphs": [
+              23
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN17"
+        },
+        {
+          "text": "Putin on Monday sent his condolences to Dugina's family, calling her death \"a vile, cruel crime.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Putin on Monday sent his condolences to Dugina's family, calling her death \"a vile, cruel crime.\"",
+            "paragraphs": [
+              24
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "CNN18"
         }
       ]
     },
@@ -70,33 +654,374 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Nationalist commentator Daria Dugina, 29, was killed on Saturday when a bomb exploded under the driver’s seat of a vehicle that belonged to her father,",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "She was killed on Saturday when a bomb exploded under the driver’s seat of a vehicle that belonged to him © EYEPRESS/ReutersRussia’s FSB security service has blamed Kyiv for the car bombing that killed the daughter of a prominent supporter of Vladimir Putin’s, accusing a Ukrainian woman of planting the car bomb before fleeing to Estonia.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
           },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "Nationalist commentator Daria Dugina, 29, was killed on Saturday when a bomb exploded under the driver’s seat of a vehicle that belonged to her father,",
+            "quote": "She was killed on Saturday when a bomb exploded under the driver’s seat of a vehicle that belonged to him © EYEPRESS/ReutersRussia’s FSB security service has blamed Kyiv for the car bombing that killed the daughter of",
             "paragraphs": [
-              8,
-              9
+              3,
+              4,
+              5,
+              6,
+              7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "She was killed on Saturday when a bomb exploded under the driver’s seat of a vehicle that belonged to him © EYEPRESS/ReutersRussia’s FSB security service has blamed Kyiv for the car bombing that killed the daughter of a prominent supporter of Vladimir Putin’s, accusing a Ukrainian woman of planting the car bomb before fleeing to Estonia.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "FT01"
+        },
+        {
+          "text": "Nationalist commentator Daria Dugina, 29, was killed on Saturday when a bomb exploded under the driver’s seat of a vehicle that belonged to her father, Alexander Dugin, a far-right ideologue.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Nationalist commentator Daria Dugina, 29, was killed on Saturday when a bomb exploded under the driver’s seat of a vehicle that belonged to her father, Alexander Dugin, a far-right ideologue.",
+            "paragraphs": [
+              8,
+              9,
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "FT02"
+        },
+        {
+          "text": "Dugin, who has long campaigned for Moscow to rebuild its empire, joined other prominent nationalists in demanding reprisals against Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Dugin, who has long campaigned for Moscow to rebuild its empire, joined other prominent nationalists in demanding reprisals against Ukraine.",
+            "paragraphs": [
+              11,
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "FT03"
+        },
+        {
+          "text": "The FSB said a 43-year-old Ukrainian named Natalya Vovk was responsible for the killing.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "FSB",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "responsibility_and_denials"
+          ],
+          "evidence": {
+            "quote": "The FSB said a 43-year-old Ukrainian named Natalya Vovk was responsible for the killing.",
+            "paragraphs": [
+              22,
+              23
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "FT04"
+        },
+        {
+          "text": "It said she entered Russia on July 23 with her 12-year-old daughter, claiming she rented an apartment in Dugina’s building in Moscow and followed her in a Mini Cooper, regularly changing its number plates.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It said she entered Russia on July 23 with her 12-year-old daughter, claiming she rented an apartment in Dugina’s building in Moscow and followed her in a Mini Cooper, regularly changing its number plates.",
+            "paragraphs": [
+              23,
+              24,
+              25
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "FT05"
+        },
+        {
+          "text": "Vladimir Dzhabarov, a senior member of Russia’s upper house of parliament, demanded that Estonia hand over the alleged suspect.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Dzhabarov",
+              "role": "a senior member of Russia’s upper house of parliament",
+              "country": "Russia",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Vladimir Dzhabarov, a senior member of Russia’s upper house of parliament, demanded that Estonia hand over the alleged suspect.",
+            "paragraphs": [
+              26,
+              27
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "FT06"
+        },
+        {
+          "text": "Margarita Simonyan, editor of the Kremlin-funded RT news channel, where Dugina was a frequent guest, suggested Russia should find “professionals who want to take in the spires in the suburbs of Tallinn”.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russia",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Margarita Simonyan, editor of the Kremlin-funded RT news channel, where Dugina was a frequent guest, suggested Russia should find “professionals who want to take in the spires in the suburbs of Tallinn”.",
+            "paragraphs": [
+              31,
+              32,
+              33
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "FT07"
+        },
+        {
+          "text": "Investigators examine the road at the scene of the car bomb © Investigative Committee of Russia/AFP/Getty ImagesPutin condemned the killing as a “despicable, cruel crime” and said the young woman “honestly served the people, the Fatherland, and proved by her actions what it means to be a patriot of Russia”.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Investigators examine the road at the scene of the car bomb © Investigative Committee of Russia/AFP/Getty ImagesPutin condemned the killing as a “despicable, cruel crime” and said the young woman “honestly served the people, the Fatherland, and",
+            "paragraphs": [
+              39,
+              40,
+              41,
+              42,
+              43
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Investigators examine the road at the scene of the car bomb © Investigative Committee of Russia/AFP/Getty ImagesPutin condemned the killing as a “despicable, cruel crime” and said the young woman “honestly served the people, the Fatherland, and proved by her actions what it means to be a patriot of Russia”.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "FT08"
+        },
+        {
+          "text": "The FSB alleged that Vovk and her daughter followed Dugina to a festival of “traditional values” where Dugin gave a lecture, then fled over a land border to Estonia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "FSB",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "The FSB alleged that Vovk and her daughter followed Dugina to a festival of “traditional values” where Dugin gave a lecture, then fled over a land border to Estonia.",
+            "paragraphs": [
+              44,
+              45,
+              46
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "FT09"
+        },
+        {
+          "text": "It posted video footage of what it said was Vovk driving into Russia with her daughter in the Mini, driving it around Moscow, entering Dugina’s apartment building and leaving Russia for Estonia on Sunday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It posted video footage of what it said was Vovk driving into Russia with her daughter in the Mini, driving it around Moscow, entering Dugina’s apartment building and leaving Russia for Estonia on Sunday.",
+            "paragraphs": [
+              47,
+              48,
+              49
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "FT10"
+        },
+        {
+          "text": "The FSB did not publish any evidence linking Vovk to the car bombing or showing her anywhere near the festival.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The FSB did not publish any evidence linking Vovk to the car bombing or showing her anywhere near the festival.",
+            "paragraphs": [
+              50,
+              51
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "FT11"
         }
       ]
     },
@@ -114,32 +1039,66 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
-          "text": "In this handout video grab released by the Russian Investigative Committee on August 21, 2022, investigators work at the site of a car blast which killed journalist Daria Dugina, the daughter of Russian political philosopher and analyst Alexander Dugin…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "In this handout video grab released by the Russian Investigative Committee on August 21, 2022, investigators work at the site of a car blast which killed journalist Daria Dugina, the daughter of Russian political philosopher and analyst Alexander Dugin, in the Odintsovsky district of Moscow region, Russia.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "In this handout video grab released by the Russian Investigative Committee on August 21, 2022, investigators work at the site of a car blast which killed journalist Daria Dugina, the daughter of Russian political philosopher and analyst Alexander Dugin",
+            "quote": "In this handout video grab released by the Russian Investigative Committee on August 21, 2022, investigators work at the site of a car blast which killed journalist Daria Dugina, the daughter of Russian political philosopher and analyst",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "In this handout video grab released by the Russian Investigative Committee on August 21, 2022, investigators work at the site of a car blast which killed journalist Daria Dugina, the daughter of Russian political philosopher and analyst Alexander Dugin, in the Odintsovsky district of Moscow region, Russia.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-08-22.",
+          "id": "GT01"
+        },
+        {
+          "text": "Russian authorities opened a murder investigation into the explosion.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian investigators",
+              "role": "Investigating authorities in the news dispatch"
+            }
+          ],
+          "topics": [
+            "investigation_after_the_blast"
+          ],
+          "evidence": {
+            "quote": "The investigating authorities opened a criminal case on the fact of murder.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-08-22.",
+          "id": "GT02"
         }
       ]
     },
@@ -157,22 +1116,119 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "В ФСБ уточнили, что для организации убийства Дугиной и получения информации об ее образе жизни Вовк с дочерью арендовали квартиру в Москве в доме, где проживала погибшая.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Об этом 22 августа сообщили в ФСБ.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Об этом 22 августа сообщили в ФСБ.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "I01"
+        },
+        {
+          "text": "«В день убийства Вовк и Шабан находились на литературно-музыкальном фестивале «Традиция», где Дугина присутствовала в качестве почетного гостя.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "«В день убийства Вовк и Шабан находились на литературно-музыкальном фестивале «Традиция», где Дугина присутствовала в качестве почетного гостя.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "I02"
+        },
+        {
+          "text": "После совершения управляемого подрыва автомашины Toyota Land Cruiser Prado, за рулем которой находилась Дугина, 21 августа Вовк вместе с дочерью выехала через Псковскую область в Эстонию», — рассказали в ведомстве.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "После совершения управляемого подрыва автомашины Toyota Land Cruiser Prado, за рулем которой находилась Дугина, 21 августа Вовк вместе с дочерью выехала через Псковскую область в Эстонию», — рассказали в ведомстве.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "I03"
+        },
+        {
+          "text": "В ФСБ уточнили, что для организации убийства Дугиной и получения информации об ее образе жизни Вовк с дочерью арендовали квартиру в Москве в доме, где проживала погибшая.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
           ],
           "evidence": {
             "quote": "В ФСБ уточнили, что для организации убийства Дугиной и получения информации об ее образе жизни Вовк с дочерью арендовали квартиру в Москве в доме, где проживала погибшая.",
@@ -180,9 +1236,138 @@
               4
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "I04"
+        },
+        {
+          "text": "Журналист и политолог Дарья Дугина погибла вечером 20 августа.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Журналист и политолог Дарья Дугина погибла вечером 20 августа.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "I05"
+        },
+        {
+          "text": "По его словам, Дугин должен был возвращаться с фестиваля на этом автомобиле вместе с дочерью, но в последний момент по чистой случайности сел в другую машину.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "По его словам, Дугин должен был возвращаться с фестиваля на этом автомобиле вместе с дочерью, но в последний момент по чистой случайности сел в другую машину.",
+            "paragraphs": [
+              10
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "I06"
+        },
+        {
+          "text": "Источник рассказал «Известиям», что в убийстве Дугиной российские правоохранители подозревают украинские спецслужбы.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Источник",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Источник рассказал «Известиям», что в убийстве Дугиной российские правоохранители подозревают украинские спецслужбы.",
+            "paragraphs": [
+              11
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "I07"
+        },
+        {
+          "text": "Мотивом убийства могла стать общественная деятельность погибшей.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Мотивом убийства могла стать общественная деятельность погибшей.",
+            "paragraphs": [
+              11
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "I08"
         }
       ]
     },
@@ -200,50 +1385,54 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "The Azov Regiment denied its involvement in the Moscow assassination of Daira Dugina after Russian propaganda accused the regiment of being behind the attack.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Russian propaganda accuses Azov of killing daughter of Russian ultra-nationalist, Ukraine denies involvement The Azov Regiment denied its involvement in the Moscow assassination of Daira Dugina after Russian propaganda accused the regiment of being behind the attack.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
           },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Azov Regiment",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "The Azov Regiment denied its involvement in the Moscow assassination of Daira Dugina after Russian propaganda accused the regiment of being behind the attack.",
+            "quote": "Russian propaganda accuses Azov of killing daughter of Russian ultra-nationalist, Ukraine denies involvement The Azov Regiment denied its involvement in the Moscow assassination of Daira Dugina after Russian propaganda accused the regiment of being behind the attack.",
             "paragraphs": [
+              1,
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI01"
         },
         {
-          "id": "kyivpost-02",
           "text": "Daria Dugina, the daughter of Russian imperialist Alexander Dugin, was killed after the car she was driving near Moscow exploded on Aug. 20.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reported_figures"
           ],
           "evidence": {
             "quote": "Daria Dugina, the daughter of Russian imperialist Alexander Dugin, was killed after the car she was driving near Moscow exploded on Aug. 20.",
@@ -251,9 +1440,396 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI02"
+        },
+        {
+          "text": "Dugin has been credited with coining the term \"Russian world\" and has been one of the most prominent ideologues of Russian neo-imperialism, calling on the government to invade neighboring countries and kill those who oppose the Kremlin.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Dugin has been credited with coining the term \"Russian world\" and has been one of the most prominent ideologues of Russian neo-imperialism, calling on the government to invade neighboring countries and kill those who oppose the Kremlin.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI03"
+        },
+        {
+          "text": "In an unprecedently swift statement, Russian authorities said they solved the case within 48 hours.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In an unprecedently swift statement, Russian authorities said they solved the case within 48 hours.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI04"
+        },
+        {
+          "text": "Russia's Interfax news agency quoted the FSB, writing that a woman they call \"Natalia Vovk\" is behind the attack.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Russia's Interfax news agency quoted the FSB, writing that a woman they call \"Natalia Vovk\" is behind the attack.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI05"
+        },
+        {
+          "text": "According to the FSB, the woman is a Ukrainian citizen, who came to Russia with her underaged daughter and left the country after the alleged assassination.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "According to the FSB, the woman is a Ukrainian citizen, who came to Russia with her underaged daughter and left the country after the alleged assassination.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI06"
+        },
+        {
+          "text": "After the FSB published its statement, Russian propaganda began linking \"Natalia Vovk\" to Natalia Shaban, who they allege is linked to Ukraine's Azov Regiment.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "After the FSB published its statement, Russian propaganda began linking \"Natalia Vovk\" to Natalia Shaban, who they allege is linked to Ukraine's Azov Regiment.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI07"
+        },
+        {
+          "text": "The Azov Regiment and the National Guard issued a statement saying that a woman with neither of the two names is linked to Ukraine's soldiers.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The Azov Regiment and the National Guard issued a statement saying that a woman with neither of the two names is linked to Ukraine's soldiers.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI08"
+        },
+        {
+          "text": "The Ukrainian government also denied involvement in the attack.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The Ukrainian government also denied involvement in the attack.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI09"
+        },
+        {
+          "text": "According to the regiment, the accusations spread by Russia are preparations for a staged “tribunal over (captured members of) the Azov,” by which Russia is planning on proving to its citizens the necessity \"of such a trial.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to the regiment, the accusations spread by Russia are preparations for a staged “tribunal over (captured members of) the Azov,” by which Russia is planning on proving to its citizens the necessity \"of such a trial.\"",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI10"
+        },
+        {
+          "text": "In May, over 2,000 Ukrainian combatants surrendered after defending the Azovstal plant following a months-long battle for Mariupol.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "In May, over 2,000 Ukrainian combatants surrendered after defending the Azovstal plant following a months-long battle for Mariupol.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI11"
+        },
+        {
+          "text": "Many of them belong to the Azov Regiment, which played an important role in the Battle of Mariupol.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Many of them belong to the Azov Regiment, which played an important role in the Battle of Mariupol.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI12"
+        },
+        {
+          "text": "Russia has officially designated Azov as a terrorist group and Russian officials have publicly vowed to execute the Azov combatants.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Russia has officially designated Azov as a terrorist group and Russian officials have publicly vowed to execute the Azov combatants.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI13"
+        },
+        {
+          "text": "On July 28, more than 50 Ukrainian prisoners of war were killed in what is believed to be a Russian attack on a prisoner camp in Russian-occupied Donbas.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "On July 28, more than 50 Ukrainian prisoners of war were killed in what is believed to be a Russian attack on a prisoner camp in Russian-occupied Donbas.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "KI14"
         }
       ]
     },
@@ -271,22 +1847,24 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
           "text": "Ukraine's special services are behind the murder of Daria Dugina, and the perpetrator of the crime is Natalya Vovk, a Ukrainian national, the Federal Security Service (Russian acronym FSB) has concluded.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "timing_and_sequence",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Ukraine's special services are behind the murder of Daria Dugina, and the perpetrator of the crime is Natalya Vovk, a Ukrainian national, the Federal Security Service (Russian acronym FSB) has concluded.",
@@ -294,27 +1872,32 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "S01"
         },
         {
-          "id": "sputnik-03",
           "text": "Vovk was said to have rented an apartment in the same building where Dugina lived to obtain information about her lifestyle.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Vovk was said to have rented an apartment in the same building where Dugina lived to obtain information about her lifestyle.",
@@ -322,9 +1905,172 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "S02"
+        },
+        {
+          "text": "The FSB later released footage of Vovk during her time in Russia, including footage from border guard body cameras of the suspected assassin crossing into and out of Russia, and footage from door cams entering the residence where Dugina resided.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The FSB later released footage of Vovk during her time in Russia, including footage from border guard body cameras of the suspected assassin crossing into and out of Russia, and footage from door cams entering the residence where Dugina resided.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "S03"
+        },
+        {
+          "text": "Dugina was Dugin's only daughter.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Dugina was Dugin's only daughter.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "S04"
+        },
+        {
+          "text": "Donetsk People's Republic head Denis Pushilin accused Kiev of involvement in the assassination almost immediately after the bombing took place.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Donetsk People's Republic head Denis Pushilin accused Kiev of involvement in the assassination almost immediately after the bombing took place.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "S05"
+        },
+        {
+          "text": "Western media have nearly unanimously reported on Dugina's murder in the context of her father's supposed connections to Vladimir Putin, calling the philosopher the Russian president's \"closest aide,\" \"ally\" or even his \"brain.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Western media have nearly unanimously reported on Dugina's murder in the context of her father's supposed connections to Vladimir Putin, calling the philosopher the Russian president's \"closest aide,\" \"ally\" or even his \"brain.\"",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "S06"
+        },
+        {
+          "text": "So win, please!\"The Kremlin's Telegram channel expressed the Russian president's condolences to Dugina's family, calling her killing a \"vile and cruel crime,\" and characterizing her as a true patriot.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "So win, please!\"The Kremlin's Telegram channel expressed the Russian president's condolences to Dugina's family, calling her killing a \"vile and cruel crime,\" and characterizing her as a true patriot.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "S07"
         }
       ]
     },
@@ -342,22 +2088,24 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "The murder of Russian journalist Darya Dugina has been solved, Russia’s federal security service FSB has said.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The murder of Russian journalist Darya Dugina has been solved, Russia’s federal security service FSB has said.",
@@ -365,27 +2113,284 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T01"
         },
         {
-          "id": "tass-03",
-          "text": "To plot the murder and gather information about Dugina’s lifestyle, Vovk and her daughter rented an apartment in Moscow in the same building where the victim lived.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "It was prepared by Ukrainian secret services.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It was prepared by Ukrainian secret services.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T02"
+        },
+        {
+          "text": "The perpetrator - a citizen of Ukraine identified as Natalia Vovk - escaped to Estonia, the FSB’s public relations center stated.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The perpetrator - a citizen of Ukraine identified as Natalia Vovk - escaped to Estonia, the FSB’s public relations center stated.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T03"
+        },
+        {
+          "text": "\"As a result of urgent detective measures, the federal security service has solved the murder of Russian journalist Darya Dugina, born in 1992,\" the FSB stressed.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "FSB",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"As a result of urgent detective measures, the federal security service has solved the murder of Russian journalist Darya Dugina, born in 1992,\" the FSB stressed.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T04"
+        },
+        {
+          "text": "The special service found that \"the crime was prepared and committed by Ukrainian secret services.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The special service found that \"the crime was prepared and committed by Ukrainian secret services.\"",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T05"
+        },
+        {
+          "text": "Its perpetrator was identified as a citizen of Ukraine, Natalia Vovk, born in 1979.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Its perpetrator was identified as a citizen of Ukraine, Natalia Vovk, born in 1979.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T06"
+        },
+        {
+          "text": "She had arrived in Russia on July 23, 2022, together with her daughter Sofya Shaban, born in 2010.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "She had arrived in Russia on July 23, 2022, together with her daughter Sofya Shaban, born in 2010.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T07"
+        },
+        {
+          "text": "\"On the day of the murder, Vovk and Shaban attended the literary and music festival Tradition, where Dugina was present as an honorary guest.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"On the day of the murder, Vovk and Shaban attended the literary and music festival Tradition, where Dugina was present as an honorary guest.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T08"
+        },
+        {
+          "text": "On August 21, after a remote-controlled explosion of the Toyota Land Cruiser Prado car Dugina was driving, Vovk and her daughter left through the Pskov Region to Estonia,\" the FSB said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "FSB",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "On August 21, after a remote-controlled explosion of the Toyota Land Cruiser Prado car Dugina was driving, Vovk and her daughter left through the Pskov Region to Estonia,\" the FSB said.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T09"
+        },
+        {
+          "text": "To plot the murder and gather information about Dugina’s lifestyle, Vovk and her daughter rented an apartment in Moscow in the same building where the victim lived.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "To plot the murder and gather information about Dugina’s lifestyle, Vovk and her daughter rented an apartment in Moscow in the same building where the victim lived.",
@@ -393,58 +2398,120 @@
               5
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T10"
+        },
+        {
+          "text": "When entering Russia, the vehicle carried a license plate of the Donetsk People's Republic - E982XH DPR, in Moscow - a license plate of Kazakhstan 172AJD02, and when leaving - a Ukrainian license plate AH7771IP.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "When entering Russia, the vehicle carried a license plate of the Donetsk People's Republic - E982XH DPR, in Moscow - a license plate of Kazakhstan 172AJD02, and when leaving - a Ukrainian license plate AH7771IP.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T11"
+        },
+        {
+          "text": "\"The materials of the investigation have been handed over to the Investigative Committee,\" the FSB said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "FSB",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"The materials of the investigation have been handed over to the Investigative Committee,\" the FSB said.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-22.",
+          "id": "T12"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "cnn",
       "target": "sputnik",
-      "source_claim": "cnn-01",
-      "target_claim": "sputnik-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN02",
+      "target_claim": "S01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “security”, “services”, “federal”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "cnn",
       "target": "tass",
-      "source_claim": "cnn-01",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN02",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “journalist”, “security”, “federal”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C03",
+      "relation": "neutral",
       "source": "sputnik",
       "target": "tass",
-      "source_claim": "sputnik-03",
-      "target_claim": "tass-03",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "S02",
+      "target_claim": "T10",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “information”, “apartment”, “lifestyle”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E03",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -468,74 +2535,39 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-08-22",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "casualties",
-        "framing_dimension_label": "Deaths and injuries"
+        "framing_dimension_id": "responsibility_for_dugina_s_killing",
+        "framing_dimension_label": "Responsibility for Dugina’s killing"
       }
     ],
     "edges": [
       {
+        "relation": "contradiction",
+        "source": "cnn",
+        "target": "sputnik",
+        "source_claim": "CNN03",
+        "target_claim": "S01",
+        "shared_focus": "Whether Ukrainian authorities were involved in the same bombing",
+        "source_lens": "Kyiv rejects the accusation outright",
+        "target_lens": "The FSB attributes it to Ukrainian intelligence and names a suspect",
+        "label": "Kyiv rejects the accusation outright vs. The FSB attributes it to Ukrainian intelligence and names a suspect",
+        "reason": "The Ukrainian denial directly conflicts with the Russian service’s claim of responsibility.",
+        "caveat": "The passages record an accusation and denial. Neither establishes the perpetrator on its own.",
+        "framing_dimension_id": "responsibility_for_dugina_s_killing",
         "id": "F01",
-        "source": "ft",
-        "target": "global_times",
-        "source_claim": "ft-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "casualties",
-        "label": "Shared focus on deaths and injuries",
-        "shared_focus": "Deaths and injuries",
-        "source_lens": "Deaths and injuries",
-        "target_lens": "Deaths and injuries",
-        "reason": "The cited passages foreground this aspect through “killed” and “killed”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "ft",
-        "target": "kyivpost",
-        "source_claim": "ft-01",
-        "target_claim": "kyivpost-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "casualties",
-        "label": "Shared focus on deaths and injuries",
-        "shared_focus": "Deaths and injuries",
-        "source_lens": "Deaths and injuries",
-        "target_lens": "Deaths and injuries",
-        "reason": "The cited passages foreground this aspect through “killed” and “killed”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "global_times",
-        "target": "kyivpost",
-        "source_claim": "global_times-01",
-        "target_claim": "kyivpost-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "casualties",
-        "label": "Shared focus on deaths and injuries",
-        "shared_focus": "Deaths and injuries",
-        "source_lens": "Deaths and injuries",
-        "target_lens": "Deaths and injuries",
-        "reason": "The cited passages foreground this aspect through “killed” and “killed”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "Direction follows the analyst’s comparison order for the opposed positions."
       }
     ]
   }

@@ -8,6 +8,30 @@
   },
   "topics": [
     {
+      "id": "safety_and_plant_operations",
+      "label": "Safety and plant operations"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +51,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "The Verkhovna Rada Commissioner for Human Rights Dmytro Lubinets called on the Secretary General of the UN and the IAEA to send a security mission to the Zaporizhzhia nuclear power plant captured by the Russians.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
           ],
           "evidence": {
             "quote": "The Verkhovna Rada Commissioner for Human Rights Dmytro Lubinets called on the Secretary General of the UN and the IAEA to send a security mission to the Zaporizhzhia nuclear power plant captured by the Russians.",
@@ -50,27 +75,249 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "C01"
         },
         {
-          "id": "censor-02",
-          "text": "As reported, in recent days Russian invaders have been actively shelling the site of the Zaporizhzhia nuclear power plant and the city of Enerhodar.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "This is stated in a statement published on Telegram channel of the ombudsman, Censor.NET reports.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This is stated in a statement published on Telegram channel of the ombudsman, Censor.NET reports.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "C02"
+        },
+        {
+          "text": "Today, relevant letters have been prepared and sent.\" - noted Lubinets.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Lubinets.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Today, relevant letters have been prepared and sent.\" - noted Lubinets.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "C03"
+        },
+        {
+          "text": "According to him, only decisive joint actions of the world community will be able to save millions of human lives.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to him, only decisive joint actions of the world community will be able to save millions of human lives.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "C04"
+        },
+        {
+          "text": "The ombudsman emphasized that the Russian Federation continues acts of nuclear terrorism against the facilities of the ZNPP and its personnel.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "The ombudsman emphasized that the Russian Federation continues acts of nuclear terrorism against the facilities of the ZNPP and its personnel.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "C05"
+        },
+        {
+          "text": "Lubinets reminded that, according to the information of the Main Directorate of Intelligence, the territory of the ZNPP is currently mined, and individual employees of the plant are subjected to torture and forced disappearance, and they receive threats.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Lubinets reminded that, according to the information of the Main Directorate of Intelligence, the territory of the ZNPP is currently mined, and individual employees of the plant are subjected to torture and forced disappearance, and they receive threats.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "C06"
+        },
+        {
+          "text": "The ombudsman stated that the presence of the Russian military at the nuclear power plant poses a glaring threat not only to tens of millions of Ukrainians, but also to the whole world.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "The ombudsman stated that the presence of the Russian military at the nuclear power plant poses a glaring threat not only to tens of millions of Ukrainians, but also to the whole world.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "C07"
+        },
+        {
+          "text": "\"The devastating consequences of nuclear terrorism and the spread of radioactivity do not \"respect\" state borders, and radioactive emissions spread uncontrollably, the consequences of radioactive pollution remain for decades,\" Lubinets emphasized.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Lubinets",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "\"The devastating consequences of nuclear terrorism and the spread of radioactivity do not \"respect\" state borders, and radioactive emissions spread uncontrollably, the consequences of radioactive pollution remain for decades,\" Lubinets emphasized.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "C08"
+        },
+        {
+          "text": "As reported, in recent days Russian invaders have been actively shelling the site of the Zaporizhzhia nuclear power plant and the city of Enerhodar.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "As",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "As reported, in recent days Russian invaders have been actively shelling the site of the Zaporizhzhia nuclear power plant and the city of Enerhodar.",
@@ -78,9 +325,12 @@
               9
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "C09"
         }
       ]
     },
@@ -98,22 +348,23 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
           "text": "(CNN)United Nations Secretary-General Antonio Guterres described recent artillery and rocket fire around the Zaporizhzhia nuclear plant in central Ukraine as \"suicidal,\" further adding to fears of an accident at the plant, which is the largest of its kind in Europe.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "(CNN)United Nations Secretary-General Antonio Guterres described recent artillery and rocket fire around the Zaporizhzhia nuclear plant in central Ukraine as \"suicidal,\" further adding to fears of an accident at the plant, which is the largest of its kind in Europe.",
@@ -121,27 +372,123 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN01"
         },
         {
-          "id": "cnn-02",
-          "text": "Kotin also said that during the shelling, communication lines between the nuclear plant, the hydroelectric power plant and the Ukrainian energy system had been ruptured.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"Any attack on nuclear power plants is a suicidal thing,\" Guterres told reporters Monday in Tokyo.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Guterres",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "\"Any attack on nuclear power plants is a suicidal thing,\" Guterres told reporters Monday in Tokyo.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN02"
+        },
+        {
+          "text": "\"I hope that these attacks will end,\" he said, and called on the International Atomic Energy Agency (IAEA) to be given access to the plant.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Guterres",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "\"I hope that these attacks will end,\" he said, and called on the International Atomic Energy Agency (IAEA) to be given access to the plant.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN03"
+        },
+        {
+          "text": "It has continued operating at reduced capacity since Russian forces captured it early in March, with Ukrainian technicians remaining at work.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "It has continued operating at reduced capacity since Russian forces captured it early in March, with Ukrainian technicians remaining at work.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Kotin also said that during the shelling, communication lines between the nuclear plant, the hydroelectric power plant and the Ukrainian energy system had been ruptured.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "Kotin also said that during the shelling, communication lines between the nuclear plant, the hydroelectric power plant and the Ukrainian energy system had been ruptured.",
@@ -149,27 +496,126 @@
               10
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN05"
         },
         {
-          "id": "cnn-03",
-          "text": "On Monday, Russia's Foreign Ministry spokeswoman Maria Zakharova accused Ukraine of \"taking Europe hostage\" by shelling the nuclear plant, according to Russian state news agency TASS.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"As of now Zaporizhzhia NPP (nuclear power plant) is only connected to the Ukrainian energy system with just one communication line.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "\"As of now Zaporizhzhia NPP (nuclear power plant) is only connected to the Ukrainian energy system with just one communication line.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN06"
+        },
+        {
+          "text": "If all the lines are damaged, the plant will transfer to the so-called 'black-out' mode, meaning become completely de-energized.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "If all the lines are damaged, the plant will transfer to the so-called 'black-out' mode, meaning become completely de-energized.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN07"
+        },
+        {
+          "text": "The city was seized by Russian forces at the same time as the power plant.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "The city was seized by Russian forces at the same time as the power plant.",
+            "paragraphs": [
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN08"
+        },
+        {
+          "text": "On Monday, Russia's Foreign Ministry spokeswoman Maria Zakharova accused Ukraine of \"taking Europe hostage\" by shelling the nuclear plant, according to Russian state news agency TASS.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "On Monday, Russia's Foreign Ministry spokeswoman Maria Zakharova accused Ukraine of \"taking Europe hostage\" by shelling the nuclear plant, according to Russian state news agency TASS.",
@@ -177,9 +623,422 @@
               14
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN09"
+        },
+        {
+          "text": "The Russians have been shelling the Ukrainian-held town of Nikopol from positions around the plant.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The Russians have been shelling the Ukrainian-held town of Nikopol from positions around the plant.",
+            "paragraphs": [
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Fears about the security of Zaporizhzhia nuclear plant have been growing since Russian forces seized the site, but reached an inflection point on Friday when shelling damaged a high-voltage power line and forced one of the plant's reactors to stop operating -- despite no radioactive leak being detected.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Fears about the security of Zaporizhzhia nuclear plant have been growing since Russian forces seized the site, but reached an inflection point on Friday when shelling damaged a high-voltage power line and forced one of the plant's",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Fears about the security of Zaporizhzhia nuclear plant have been growing since Russian forces seized the site, but reached an inflection point on Friday when shelling damaged a high-voltage power line and forced one of the plant's reactors to stop operating -- despite no radioactive leak being detected.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN11"
+        },
+        {
+          "text": "After the attack, Energoatom said that Russian shellfire had damaged a nitrogen-oxygen station and the combined auxiliary building, and that there were \"still risks of hydrogen leakage and sputtering of radioactive substances, and the fire hazard is also high.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Energoatom",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "After the attack, Energoatom said that Russian shellfire had damaged a nitrogen-oxygen station and the combined auxiliary building, and that there were \"still risks of hydrogen leakage and sputtering of radioactive substances, and the fire hazard is also high.\"",
+            "paragraphs": [
+              18
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN12"
+        },
+        {
+          "text": "On Saturday, the director general of the IAEA, Rafael Mariano Grossi, said he was extremely concerned by the shelling \"which underlines the very real risk of a nuclear disaster that could threaten public health and the environment in Ukraine and beyond.\"",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "IAEA",
+              "role": "Rafael Mariano Grossi"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "On Saturday, the director general of the IAEA, Rafael Mariano Grossi, said he was extremely concerned by the shelling \"which underlines the very real risk of a nuclear disaster that could threaten public health and the environment in Ukraine and beyond.\"",
+            "paragraphs": [
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN13"
+        },
+        {
+          "text": "Ukrainian President Volodymyr Zelensky, who has accused Russia of using Zaporizhzhia nuclear power plant to wreak terror in Europe, said Sunday that he spoke with European Council President Charles Michel about the situation at the complex.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelensky",
+              "role": "Ukrainian President",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Ukrainian President Volodymyr Zelensky, who has accused Russia of using Zaporizhzhia nuclear power plant to wreak terror in Europe, said Sunday that he spoke with European Council President Charles Michel about the situation at the complex.",
+            "paragraphs": [
+              20
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN14"
+        },
+        {
+          "text": "\"Russian nuclear terror requires a stronger response from the international community - sanctions on the Russian nuclear industry and nuclear fuel,\" Zelensky tweeted.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zelensky",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "\"Russian nuclear terror requires a stronger response from the international community - sanctions on the Russian nuclear industry and nuclear fuel,\" Zelensky tweeted.",
+            "paragraphs": [
+              21
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN15"
+        },
+        {
+          "text": "'Irresponsible breach of nuclear safety rules' As Russia and Ukraine blame each other for recent rocket and missile attacks close to the Zaporizhzhia nuclear power plant, Energoatom's chairman Kotin said that Russian forces must be expelled from the plant and a demilitarized zone should be created on the territory of the plant.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kotin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "'Irresponsible breach of nuclear safety rules' As Russia and Ukraine blame each other for recent rocket and missile attacks close to the Zaporizhzhia nuclear power plant, Energoatom's chairman Kotin said that Russian forces must be expelled from",
+            "paragraphs": [
+              26,
+              27
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "'Irresponsible breach of nuclear safety rules' As Russia and Ukraine blame each other for recent rocket and missile attacks close to the Zaporizhzhia nuclear power plant, Energoatom's chairman Kotin said that Russian forces must be expelled from the plant and a demilitarized zone should be created on the territory of the plant.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN16"
+        },
+        {
+          "text": "He also repeated Ukrainian claims that Russia had moved weapons into the plant's power units.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "He also repeated Ukrainian claims that Russia had moved weapons into the plant's power units.",
+            "paragraphs": [
+              28
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN17"
+        },
+        {
+          "text": "He also claimed that Russian troops had occupied all the shelters at the power plant, and workers had nowhere to go when shelling occurred.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "He also claimed that Russian troops had occupied all the shelters at the power plant, and workers had nowhere to go when shelling occurred.",
+            "paragraphs": [
+              30
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN18"
+        },
+        {
+          "text": "Several Western and Ukrainian officials believe that Russia is now using the giant nuclear facility as a stronghold to shield their troops and mount attacks, because they assume Kyiv will not return fire and risk a crisis.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Several Western and Ukrainian officials believe that Russia is now using the giant nuclear facility as a stronghold to shield their troops and mount attacks, because they assume Kyiv will not return fire and risk a crisis.",
+            "paragraphs": [
+              31
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN19"
+        },
+        {
+          "text": "US Secretary of State Antony Blinken has accused Moscow of using the plant to shield its forces, while Britain's ministry of defense said in a recent security assessment that Russia's actions at the complex sabotage the safety of its operations.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "US Secretary of State Antony Blinken has accused Moscow of using the plant to shield its forces, while Britain's ministry of defense said in a recent security assessment that Russia's actions at the complex sabotage the safety of its operations.",
+            "paragraphs": [
+              32
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN20"
+        },
+        {
+          "text": "The Ukrainian mayor of Enerhodar, Dmytro Orlov, said in late July that Russian forces had been observed using heavy weaponry near the plant because \"they know very well that the Ukrainian Armed Forces will not respond to these attacks, as they can damage the nuclear power plant.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Enerhodar",
+              "role": "Dmytro Orlov"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The Ukrainian mayor of Enerhodar, Dmytro Orlov, said in late July that Russian forces had been observed using heavy weaponry near the plant because \"they know very well that the Ukrainian Armed Forces will not respond to",
+            "paragraphs": [
+              33
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The Ukrainian mayor of Enerhodar, Dmytro Orlov, said in late July that Russian forces had been observed using heavy weaponry near the plant because \"they know very well that the Ukrainian Armed Forces will not respond to these attacks, as they can damage the nuclear power plant.\"",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN21"
+        },
+        {
+          "text": "Ukraine's foreign ministry warned on Friday that further attacks on the plant could be disastrous.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Ukraine's foreign ministry warned on Friday that further attacks on the plant could be disastrous.",
+            "paragraphs": [
+              34
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "CNN22"
         }
       ]
     },
@@ -197,22 +1056,115 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Днем ранее сообщалось, что обстрелы со стороны Украины привели к повреждениям городской инфраструктуры Энергодара и частичному обесточиванию Запорожской АЭС.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Также я надеюсь, что МАГАТЭ сможет получить доступ на станцию», — сказал Гутерриш на пресс-конференции в Токио.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Гутерриш",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Также я надеюсь, что МАГАТЭ сможет получить доступ на станцию», — сказал Гутерриш на пресс-конференции в Токио.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "I01"
+        },
+        {
+          "text": "Накануне сообщалось, что Вооруженные силы Украины (ВСУ) ночью обстреляли из реактивной системы залпового огня (РСЗО) «Ураган» расположенную в Энергодаре ЗАЭС.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Накануне",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Накануне сообщалось, что Вооруженные силы Украины (ВСУ) ночью обстреляли из реактивной системы залпового огня (РСЗО) «Ураган» расположенную в Энергодаре ЗАЭС.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "I02"
+        },
+        {
+          "text": "Ранее, 6 августа, сенатор Совета Федерации Ольга Ковитиди в беседе с «Известиями» заявила, что Совет безопасности ООН, МАГАТЭ, международное сообщество обязаны срочно собраться и потребовать от Украины прекратить удары по Запорожской атомной станции.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Ранее, 6 августа, сенатор Совета Федерации Ольга Ковитиди в беседе с «Известиями» заявила, что Совет безопасности ООН, МАГАТЭ, международное сообщество обязаны срочно собраться и потребовать от Украины прекратить удары по Запорожской атомной станции.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "I03"
+        },
+        {
+          "text": "Днем ранее сообщалось, что обстрелы со стороны Украины привели к повреждениям городской инфраструктуры Энергодара и частичному обесточиванию Запорожской АЭС.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "Днем ранее сообщалось, что обстрелы со стороны Украины привели к повреждениям городской инфраструктуры Энергодара и частичному обесточиванию Запорожской АЭС.",
@@ -220,9 +1172,76 @@
               7
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "I04"
+        },
+        {
+          "text": "5 августа ВСУ дважды обстреляли территорию Запорожской атомной электростанции, расположенной в городе Энергодар.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "5 августа ВСУ дважды обстреляли территорию Запорожской атомной электростанции, расположенной в городе Энергодар.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "I05"
+        },
+        {
+          "text": "Спустя несколько часов ВСУ вновь нанесли удар по Запорожской АЭС.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Спустя несколько часов ВСУ вновь нанесли удар по Запорожской АЭС.",
+            "paragraphs": [
+              9
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "I06"
         }
       ]
     },
@@ -240,22 +1259,115 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "On Sunday, the Enerhodar city authorities said Ukrainian troops launched an attack at Zaporozhye nuclear power plant by using an Uragan multiple rocket launcher.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"Thankfully, we have seen no indications of increase or abnormal radiation levels,\" Jean-Pierre said during a press briefing.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Jean-Pierre",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "\"Thankfully, we have seen no indications of increase or abnormal radiation levels,\" Jean-Pierre said during a press briefing.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "S01"
+        },
+        {
+          "text": "The White House spokesperson also said that relevant US government agencies continue to closely monitor the situation at the nuclear power plant.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "The White House spokesperson also said that relevant US government agencies continue to closely monitor the situation at the nuclear power plant.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "S02"
+        },
+        {
+          "text": "In addition, Jean-Pierre reiterated the US government’s call on Russia to halt military activities at this and other nuclear facilities in Ukraine.\"We continue to call on Russia to cease all military operations at or near Ukrainian nuclear facilities,\" she said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Jean-Pierre",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "In addition, Jean-Pierre reiterated the US government’s call on Russia to halt military activities at this and other nuclear facilities in Ukraine.\"We continue to call on Russia to cease all military operations at or near Ukrainian nuclear facilities,\" she said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "S03"
+        },
+        {
+          "text": "On Sunday, the Enerhodar city authorities said Ukrainian troops launched an attack at Zaporozhye nuclear power plant by using an Uragan multiple rocket launcher.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "On Sunday, the Enerhodar city authorities said Ukrainian troops launched an attack at Zaporozhye nuclear power plant by using an Uragan multiple rocket launcher.",
@@ -263,27 +1375,31 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "S04"
         },
         {
-          "id": "sputnik-02",
           "text": "Shrapnel and missile parts landed at 400 meters (1,312 feet) from the nuclear plant's operating power unit, the authorities added.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "Shrapnel and missile parts landed at 400 meters (1,312 feet) from the nuclear plant's operating power unit, the authorities added.",
@@ -291,9 +1407,12 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "S05"
         }
       ]
     },
@@ -311,22 +1430,24 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "Russian Foreign Ministry Spokeswoman Maria Zakharova on Monday said the Kiev regime ‘effectively takes all of Europe hostage’ by shelling the Zaporozhye nuclear power plant.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Russian Foreign Ministry Spokeswoman Maria Zakharova on Monday said the Kiev regime ‘effectively takes all of Europe hostage’ by shelling the Zaporozhye nuclear power plant.",
@@ -334,28 +1455,315 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "T01"
+        },
+        {
+          "text": "They are effectively taking all of Europe hostage and, apparently, are not averse to ‘setting it on fire’ in favor of their Nazi idols,\" the diplomat said in a statement commenting on the shelling of the Zaporozhye NPP by Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "They are effectively taking all of Europe hostage and, apparently, are not averse to ‘setting it on fire’ in favor of their Nazi idols,\" the diplomat said in a statement commenting on the shelling of the Zaporozhye NPP by Ukraine.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "T02"
+        },
+        {
+          "text": "She said Ukrainian armed forces are making the situation around the power plant \"more and more dangerous\" by the day.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "She said Ukrainian armed forces are making the situation around the power plant \"more and more dangerous\" by the day.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "T03"
+        },
+        {
+          "text": "Zakharova said that the plant again came under fire from Ukrainian troops on August 5 and 6, and a major incident was avoided \"only thanks to the skillful and prompt actions of the NPP employees, as well as Russian forces that provide comprehensive protection of this facility.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zakharova",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Zakharova said that the plant again came under fire from Ukrainian troops on August 5 and 6, and a major incident was avoided \"only thanks to the skillful and prompt actions of the NPP employees, as well",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Zakharova said that the plant again came under fire from Ukrainian troops on August 5 and 6, and a major incident was avoided \"only thanks to the skillful and prompt actions of the NPP employees, as well as Russian forces that provide comprehensive protection of this facility.\"",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "T04"
+        },
+        {
+          "text": "Moscow is encouraged, she said, by the statements of UN Secretary General Antonio Guterres in support of the IAEA's efforts to stabilize the situation at the plant and gain access to the station.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Moscow is encouraged, she said, by the statements of UN Secretary General Antonio Guterres in support of the IAEA's efforts to stabilize the situation at the plant and gain access to the station.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "T05"
+        },
+        {
+          "text": "\"We hope that the UN will now really not cause any obstacles in organizing the agency's international mission to the ZNPP, which, unfortunately, took place in the past,\" she said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We hope that the UN will now really not cause any obstacles in organizing the agency's international mission to the ZNPP, which, unfortunately, took place in the past,\" she said.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "T06"
+        },
+        {
+          "text": "\"Seeing his indecision or even weakness, the heirs of Bandera and Shukhevich who have settled in Kiev only raise their heads and hit the ZNPP more and more recklessly, regardless of victims and the consequences,\" she said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Seeing his indecision or even weakness, the heirs of Bandera and Shukhevich who have settled in Kiev only raise their heads and hit the ZNPP more and more recklessly, regardless of victims and the consequences,\" she said.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "T07"
+        },
+        {
+          "text": "Russia is taking note that IAEA Director General Rafael Grossi is intent on following through with the plan to travel to the Zaporozhye nuclear power plant, Russian Foreign Ministry Spokeswoman Maria Zakharova said in a statement on Monday.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Foreign Ministry Spokeswoman Maria Zakharova",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Russia is taking note that IAEA Director General Rafael Grossi is intent on following through with the plan to travel to the Zaporozhye nuclear power plant, Russian Foreign Ministry Spokeswoman Maria Zakharova said in a statement on Monday.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "T08"
+        },
+        {
+          "text": "\"We consider it necessary to state again that Russia did everything that was required for a successful visit a few weeks ago.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We consider it necessary to state again that Russia did everything that was required for a successful visit a few weeks ago.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "T09"
+        },
+        {
+          "text": "She said it’s the Ukrainian government that stands to gain from keeping IAEA specialists as far as possible from the Zaporozhye NPP.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "She said it’s the Ukrainian government that stands to gain from keeping IAEA specialists as far as possible from the Zaporozhye NPP.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-08.",
+          "id": "T10"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "cnn",
       "target": "tass",
-      "source_claim": "cnn-03",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN09",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “spokeswoman”, “zakharova”, “ministry”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -391,150 +1799,81 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-08-08",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "energy",
-        "framing_dimension_label": "Energy and infrastructure"
+        "framing_dimension_id": "responsibility_for_shelling_around_the_nuclear_plant",
+        "framing_dimension_label": "Responsibility for shelling around the nuclear plant"
       },
       {
-        "framing_dimension_id": "military",
-        "framing_dimension_label": "Military operations"
+        "framing_dimension_id": "energy_and_infrastructure",
+        "framing_dimension_label": "Energy and infrastructure"
       }
     ],
     "edges": [
       {
+        "relation": "contradiction",
+        "label": "Opposing attributions for shelling near the nuclear plant",
+        "shared_focus": "Opposing attributions for shelling near the nuclear plant",
+        "source_lens": "As reported, in recent days Russian invaders have been actively shelling the site of the Zaporizhzhia nuclear power plant and the city of Enerhodar",
+        "target_lens": "Russian Foreign Ministry Spokeswoman Maria Zakharova on Monday said the Kiev regime ‘effectively takes all of Europe hostage’ by shelling the Zaporozhye nuclear power plant",
+        "reason": "Censor.NET blames Russian forces for recent fire around the plant and Enerhodar. TASS quotes Zakharova blaming Ukraine for shelling the plant in the same period.",
+        "caveat": "These attributions compete as accounts of responsibility. The excerpts do not identify every individual strike, and claims about a specific strike need a matched time and location.",
+        "direction_reason": "The arrow shows the review order for the two opposed accounts.",
+        "source_claim": "C09",
+        "target_claim": "T01",
+        "source": "censor",
+        "target": "tass",
+        "framing_dimension_id": "responsibility_for_shelling_around_the_nuclear_plant",
         "id": "F01",
-        "source": "censor",
+        "directed": true,
+        "direction": "source_to_target"
+      },
+      {
+        "relation": "supportive",
+        "label": "Reported power disruption supports the nuclear-safety concern",
+        "shared_focus": "Reported power disruption supports the nuclear-safety concern",
+        "source_lens": "Днем ранее сообщалось, что обстрелы со стороны Украины привели к повреждениям городской инфраструктуры Энергодара и частичному обесточиванию Запорожской АЭС",
+        "target_lens": "(CNN)United Nations Secretary-General Antonio Guterres described recent artillery and rocket fire around the Zaporizhzhia nuclear plant in central Ukraine as \"suicidal,\" further adding to fears of an accident at the plant, which is the largest of its kind in Europe",
+        "reason": "Izvestia describes local infrastructure damage and a partial loss of power at the plant. Those reported effects give a reason for the safety concern voiced by Guterres in CNN’s account.",
+        "caveat": "The reported loss of power is the relevant point. The link does not adopt Izvestia’s attribution of the shelling.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "I04",
+        "target_claim": "CNN01",
+        "source": "izvestia",
         "target": "cnn",
-        "source_claim": "censor-02",
-        "target_claim": "cnn-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “shelling” and “artillery”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
+        "support_scope": "The reported loss of power is the relevant point. The link does not adopt Izvestia’s attribution of the shelling.",
+        "framing_dimension_id": "energy_and_infrastructure",
         "id": "F02",
-        "source": "censor",
-        "target": "sputnik",
-        "source_claim": "censor-02",
-        "target_claim": "sputnik-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “shelling” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       },
       {
-        "id": "F03",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-02",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “shelling” and “shelling”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "cnn",
-        "target": "izvestia",
-        "source_claim": "cnn-01",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “nuclear plant” and “Энергодара”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "cnn",
-        "target": "sputnik",
-        "source_claim": "cnn-01",
-        "target_claim": "sputnik-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “nuclear plant” and “nuclear plant”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "cnn",
-        "target": "tass",
-        "source_claim": "cnn-02",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “shelling” and “shelling”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F07",
+        "relation": "supportive",
+        "label": "Debris near an operating unit illustrates the plant’s exposure",
+        "shared_focus": "Debris near an operating unit illustrates the plant’s exposure",
+        "source_lens": "Shrapnel and missile parts landed at 400 meters (1,312 feet) from the nuclear plant's operating power unit, the authorities added",
+        "target_lens": "(CNN)United Nations Secretary-General Antonio Guterres described recent artillery and rocket fire around the Zaporizhzhia nuclear plant in central Ukraine as \"suicidal,\" further adding to fears of an accident at the plant, which is the largest of its kind in Europe",
+        "reason": "Sputnik quotes authorities saying debris fell roughly 400 metres from an operating unit. The reported proximity supports Guterres’s concern about danger to the plant from nearby fire.",
+        "caveat": "The reported location neither proves that a reactor was hit nor identifies who fired.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "S05",
+        "target_claim": "CNN01",
         "source": "sputnik",
-        "target": "tass",
-        "source_claim": "sputnik-02",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “shelling”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "target": "cnn",
+        "support_scope": "The reported location neither proves that a reactor was hit nor identifies who fired.",
+        "framing_dimension_id": "energy_and_infrastructure",
+        "id": "F03",
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

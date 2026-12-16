@@ -8,8 +8,48 @@
   },
   "topics": [
     {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "responsibility_and_denials",
+      "label": "Responsibility and denials"
+    },
+    {
+      "id": "legal_and_institutional_grounds",
+      "label": "Legal and institutional grounds"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
+    },
+    {
+      "id": "allegation_of_a_ukrainian_provocation_in_transnistria",
+      "label": "Allegation of a Ukrainian provocation in Transnistria"
     }
   ],
   "nodes": [
@@ -27,22 +67,56 @@
       },
       "claims": [
         {
-          "id": "censor-01",
-          "text": "The aggressor country claims that this action of the Armed Forces of Ukraine will be carried out in response to the alleged offensive of Russian troops from the territory of Transnistria.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "It is informed by Censor.NЕТ with reference to Russian Defense Ministry Press Service.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It is informed by Censor.NЕТ with reference to Russian Defense Ministry Press Service.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "C01"
+        },
+        {
+          "text": "The aggressor country claims that this action of the Armed Forces of Ukraine will be carried out in response to the alleged offensive of Russian troops from the territory of Transnistria.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The aggressor country claims that this action of the Armed Forces of Ukraine will be carried out in response to the alleged offensive of Russian troops from the territory of Transnistria.",
@@ -50,9 +124,75 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "C02"
+        },
+        {
+          "text": "\"The Ministry of Defense of the Russian Federation is currently recording a significant accumulation of personnel and military equipment of Ukrainian units near the Ukrainian-Transnistrian border, the deployment of artillery at firing positions, as well as an unprecedented increase in flights of unmanned aircraft of the Armed Forces of Ukraine over the territory of the Transnistrian region,\" the Russian Defense Ministry said in a statement.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Defense Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "\"The Ministry of Defense of the Russian Federation is currently recording a significant accumulation of personnel and military equipment of Ukrainian units near the Ukrainian-Transnistrian border, the deployment of artillery at firing positions, as well as an",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"The Ministry of Defense of the Russian Federation is currently recording a significant accumulation of personnel and military equipment of Ukrainian units near the Ukrainian-Transnistrian border, the deployment of artillery at firing positions, as well as an unprecedented increase in flights of unmanned aircraft of the Armed Forces of Ukraine over the territory of the Transnistrian region,\" the Russian Defense Ministry said in a statement.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "C03"
+        },
+        {
+          "text": "The statement also emphasizes the alleged threat to the \"Russian peacekeeping contingent\" stationed in Transnistria.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "The statement also emphasizes the alleged threat to the \"Russian peacekeeping contingent\" stationed in Transnistria.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "C04"
         }
       ]
     },
@@ -70,22 +210,118 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Как заметил политолог, России известно, что Вооруженные силы Украины (ВСУ) уже подтягиваются к границе с Приднестровской Молдавской Республикой.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Об этом в четверг, 23 февраля, заявил в беседе с «Известиями» политолог Владимир Киреев, комментируя данные Минобороны о возможной провокации Киева против республики.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Об этом в четверг, 23 февраля, заявил в беседе с «Известиями» политолог Владимир Киреев, комментируя данные Минобороны о возможной провокации Киева против республики.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "I01"
+        },
+        {
+          "text": "Ранее в этот день Минобороны РФ сообщило, что власти Украины готовят провокацию против Приднестровья.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Минобороны РФ",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments",
+            "allegation_of_a_ukrainian_provocation_in_transnistria"
+          ],
+          "evidence": {
+            "quote": "Ранее в этот день Минобороны РФ сообщило, что власти Украины готовят провокацию против Приднестровья.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "I02"
+        },
+        {
+          "text": "В качестве предлога для вторжения в республику планируется инсценировка якобы наступления российских Вооруженных сил с приднестровских территорий.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "В качестве предлога для вторжения в республику планируется инсценировка якобы наступления российских Вооруженных сил с приднестровских территорий.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "I03"
+        },
+        {
+          "text": "Как заметил политолог, России известно, что Вооруженные силы Украины (ВСУ) уже подтягиваются к границе с Приднестровской Молдавской Республикой.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "Как заметил политолог, России известно, что Вооруженные силы Украины (ВСУ) уже подтягиваются к границе с Приднестровской Молдавской Республикой.",
@@ -93,9 +329,202 @@
               3
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "I04"
+        },
+        {
+          "text": "Это может быть как ракетный или артиллерийский обстрел украинской, так и удар по какой-то части Молдавии, в чем обвинят Приднестровье.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Приднестровье",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Это может быть как ракетный или артиллерийский обстрел украинской, так и удар по какой-то части Молдавии, в чем обвинят Приднестровье.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "I05"
+        },
+        {
+          "text": "Новый премьер-министр Молдавии Дорин Речан 16 февраля заявил, что собирается добиваться «демилитаризации Приднестровья» и вывода российских миротворцев с территории республики.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Новый премьер-министр Молдавии Дорин Речан 16 февраля заявил, что собирается добиваться «демилитаризации Приднестровья» и вывода российских миротворцев с территории республики.",
+            "paragraphs": [
+              9
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "I06"
+        },
+        {
+          "text": "Он подчеркнул, что Кишинев «настроен на мирное разрешение» приднестровского вопроса.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Он подчеркнул, что Кишинев «настроен на мирное разрешение» приднестровского вопроса.",
+            "paragraphs": [
+              9
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "I07"
+        },
+        {
+          "text": "Глава МИД Приднестровья Виталий Игнатьев назвал контрпродуктивной идею нового премьер-министра Молдавии о выводе российских миротворцев.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Глава МИД Приднестровья Виталий Игнатьев назвал контрпродуктивной идею нового премьер-министра Молдавии о выводе российских миротворцев.",
+            "paragraphs": [
+              10
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "I08"
+        },
+        {
+          "text": "Он заявил, что Приднестровье готово к диалогу с Молдавией на любом уровне.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Он заявил, что Приднестровье готово к диалогу с Молдавией на любом уровне.",
+            "paragraphs": [
+              10
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "I09"
+        },
+        {
+          "text": "Российские миротворцы были введены в зону боевых действий 29 июля 1992 года в соответствии с Соглашением о принципах мирного урегулирования вооруженного конфликта в Приднестровье.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Российские миротворцы были введены в зону боевых действий 29 июля 1992 года в соответствии с Соглашением о принципах мирного урегулирования вооруженного конфликта в Приднестровье.",
+            "paragraphs": [
+              11
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "I10"
         }
       ]
     },
@@ -113,32 +542,224 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "Moldovan authorities denied the claim made by the Russian Defense Ministry on Feb. 23 that Ukraine is planning a provocation against Transnistria, a breakaway region internationally recognized as part of Moldova that has been under heavy Russian influence since 1990.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Moldova denies Russian claim of planned provocation against Transnistria, urges calm Moldovan authorities denied the claim made by the Russian Defense Ministry on Feb. 23 that Ukraine is planning a provocation against Transnistria, a breakaway region internationally recognized as part of Moldova that has been under heavy Russian influence since 1990.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "responsibility_and_denials",
+            "allegation_of_a_ukrainian_provocation_in_transnistria"
+          ],
           "evidence": {
-            "quote": "Moldovan authorities denied the claim made by the Russian Defense Ministry on Feb. 23 that Ukraine is planning a provocation against Transnistria, a breakaway region internationally recognized as part of Moldova that has been under heavy Russian influence since 1990.",
+            "quote": "Moldova denies Russian claim of planned provocation against Transnistria, urges calm Moldovan authorities denied the claim made by the Russian Defense Ministry on Feb. 23 that Ukraine is planning a provocation against Transnistria, a breakaway region internationally",
             "paragraphs": [
+              1,
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Moldova denies Russian claim of planned provocation against Transnistria, urges calm Moldovan authorities denied the claim made by the Russian Defense Ministry on Feb. 23 that Ukraine is planning a provocation against Transnistria, a breakaway region internationally recognized as part of Moldova that has been under heavy Russian influence since 1990.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "KI01"
+        },
+        {
+          "text": "Russian-controlled Transnistria region hosts 1,500 Russian troops and a large Soviet-era arms depot.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Russian-controlled Transnistria region hosts 1,500 Russian troops and a large Soviet-era arms depot.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "KI02"
+        },
+        {
+          "text": "\"We are urging people to stay calm and obtain information from official and verified sources within the Republic of Moldova,\" the statement added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "\"We are urging people to stay calm and obtain information from official and verified sources within the Republic of Moldova,\" the statement added.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "KI03"
+        },
+        {
+          "text": "The Russian Defense Ministry alleged that the provocation would involve units of the Ukrainian Armed Forces disguised as Russian soldiers, specifically the Azov battalion.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Defense Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "The Russian Defense Ministry alleged that the provocation would involve units of the Ukrainian Armed Forces disguised as Russian soldiers, specifically the Azov battalion.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "KI04"
+        },
+        {
+          "text": "On Feb. 21, Moldovan Prime Minister Dorin Rechan confirmed in an interview to Moldova's TV8 that authorities were aware \"several\" Russian destabilization scenarios, including Russia's plan to take control of the Chisinau airport in the Moldovan capital.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Moldovan Prime Minister Dorin Rechan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "On Feb. 21, Moldovan Prime Minister Dorin Rechan confirmed in an interview to Moldova's TV8 that authorities were aware \"several\" Russian destabilization scenarios, including Russia's plan to take control of the Chisinau airport in the Moldovan capital.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "KI05"
+        },
+        {
+          "text": "This came after President Zelensky said that Ukrainian intelligence had intercepted a Russian plan to destabilize the political situation and seize power in Moldova.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "President Zelensky",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This came after President Zelensky said that Ukrainian intelligence had intercepted a Russian plan to destabilize the political situation and seize power in Moldova.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "KI06"
+        },
+        {
+          "text": "\"We have strengthened our capabilities and are prepared for various scenarios aimed at the security of the Republic of Moldova,\" Rechan said, adding that \"Moldova opts for a peaceful settlement of the Transnistrian conflict and we must align our goals in terms of security, peace and stability in the region.\"",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Rechan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We have strengthened our capabilities and are prepared for various scenarios aimed at the security of the Republic of Moldova,\" Rechan said, adding that \"Moldova opts for a peaceful settlement of the Transnistrian conflict and we must",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"We have strengthened our capabilities and are prepared for various scenarios aimed at the security of the Republic of Moldova,\" Rechan said, adding that \"Moldova opts for a peaceful settlement of the Transnistrian conflict and we must align our goals in terms of security, peace and stability in the region.\"",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "KI07"
         }
       ]
     },
@@ -156,22 +777,88 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "Russia currently sees a significant buildup of Ukrainian troops at the border with Transnistria, according to the ministry.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"The Kiev regime has intensified preparations for the invasion of the Pridnestrovian Moldavian Republic (PMR).",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"The Kiev regime has intensified preparations for the invasion of the Pridnestrovian Moldavian Republic (PMR).",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "S01"
+        },
+        {
+          "text": "As previously reported, this provocation of the Ukrainian armed forces will be carried out in response to the alleged offensive of Russian troops from the territory of Transnistria,\" the statement said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "As previously reported, this provocation of the Ukrainian armed forces will be carried out in response to the alleged offensive of Russian troops from the territory of Transnistria,\" the statement said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "S02"
+        },
+        {
+          "text": "Russia currently sees a significant buildup of Ukrainian troops at the border with Transnistria, according to the ministry.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "Russia currently sees a significant buildup of Ukrainian troops at the border with Transnistria, according to the ministry.",
@@ -179,37 +866,172 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "S03"
         },
         {
-          "id": "sputnik-02",
-          "text": "As previously reported, this provocation of the Ukrainian armed forces will be carried out in response to the alleged offensive of Russian troops from the territory of Transnistria…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukraine's actions pose a direct threat to Russia's peacekeeping contingent in the republic, so the Russian military will provide an adequate reaction to this provocation.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "security_and_military_implications"
+          ],
           "evidence": {
-            "quote": "As previously reported, this provocation of the Ukrainian armed forces will be carried out in response to the alleged offensive of Russian troops from the territory of Transnistria",
+            "quote": "Ukraine's actions pose a direct threat to Russia's peacekeeping contingent in the republic, so the Russian military will provide an adequate reaction to this provocation.",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "S04"
+        },
+        {
+          "text": "\"The implementation of the planned provocation by the Ukrainian authorities poses a direct threat to the Russian peacekeeping contingent legally deployed in Transnistria.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "legal_and_institutional_grounds"
+          ],
+          "evidence": {
+            "quote": "\"The implementation of the planned provocation by the Ukrainian authorities poses a direct threat to the Russian peacekeeping contingent legally deployed in Transnistria.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "S05"
+        },
+        {
+          "text": "The Russian armed forces will adequately respond to the upcoming provocation by the Ukrainian side,\" the ministry stressed.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The Russian armed forces will adequately respond to the upcoming provocation by the Ukrainian side,\" the ministry stressed.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "S06"
+        },
+        {
+          "text": "Earlier, the defense ministry detailed that Ukrainian forces intended to clad themselves in Russian uniforms as a pretext for the PMR invasion, underscoring that authorities were closely monitoring the situation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Earlier, the defense ministry detailed that Ukrainian forces intended to clad themselves in Russian uniforms as a pretext for the PMR invasion, underscoring that authorities were closely monitoring the situation.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "S07"
+        },
+        {
+          "text": "Officials previously noted that the Azov nationalistic battalion (recognized as a terrorist organization and banned in Russia) would be taking part in the provocation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Officials previously noted that the Azov nationalistic battalion (recognized as a terrorist organization and banned in Russia) would be taking part in the provocation.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "S08"
         }
       ]
     },
@@ -227,22 +1049,23 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "The Russian Defense Ministry is ready to respond to any changes on the border between Ukraine and Transnistria, the military agency told journalists on Thursday.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "The Russian Defense Ministry is ready to respond to any changes on the border between Ukraine and Transnistria, the military agency told journalists on Thursday.",
@@ -250,28 +1073,77 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "T01"
+        },
+        {
+          "text": "\"The Russian Defense Ministry is closely monitoring the situation on the border between Ukraine and the Pridnestrovian Moldavian Republic and is ready to respond to any changes,\" the agency said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"The Russian Defense Ministry is closely monitoring the situation on the border between Ukraine and the Pridnestrovian Moldavian Republic and is ready to respond to any changes,\" the agency said.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-23.",
+          "id": "T02"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "sputnik",
-      "source_claim": "censor-01",
-      "target_claim": "sputnik-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C02",
+      "target_claim": "S02",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “transnistria”, “offensive”, “territory”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
+    },
+    {
+      "relation": "contradiction",
+      "source": "kyivpost",
+      "target": "izvestia",
+      "source_claim": "KI01",
+      "target_claim": "I02",
+      "label": "Allegation of a Ukrainian provocation in Transnistria",
+      "reason": "Moldova’s authorities deny the same allegation of Ukrainian planning that Izvestia attributes to Russia’s Defence Ministry.",
+      "caveat": "The competing positions do not establish what military activity took place.",
+      "topic": "allegation_of_a_ukrainian_provocation_in_transnistria",
+      "id": "E02",
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "Direction follows the analyst’s comparison order for the opposed positions."
     }
   ],
   "excluded": [
@@ -307,16 +1179,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2023-02-23",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
-    "framing_topics": [],
-    "edges": []
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "alleged_operation_in_transnistria",
+        "framing_dimension_label": "Alleged operation in Transnistria"
+      }
+    ],
+    "edges": [
+      {
+        "relation": "contradiction",
+        "source": "kyivpost",
+        "target": "izvestia",
+        "source_claim": "KI01",
+        "target_claim": "I02",
+        "shared_focus": "Whether Ukraine was preparing the provocation alleged by Russia on February 23",
+        "source_lens": "Moldovan authorities reject the allegation",
+        "target_lens": "The Russian military presents preparations as underway",
+        "label": "Moldovan authorities reject the allegation vs. The Russian military presents preparations as underway",
+        "reason": "The Moldovan authorities’ denial addresses the same Russian Defense Ministry claim that Izvestia reports. The dispute is over whether the alleged Ukrainian preparations existed.",
+        "caveat": "These are attributed official positions. The comparison does not establish activities on the border.",
+        "framing_dimension_id": "alleged_operation_in_transnistria",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "Direction follows the analyst’s comparison order for the opposed positions."
+      }
+    ]
   }
 }

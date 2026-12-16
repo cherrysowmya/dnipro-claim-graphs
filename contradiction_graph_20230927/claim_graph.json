@@ -8,8 +8,40 @@
   },
   "topics": [
     {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "legal_and_institutional_grounds",
+      "label": "Legal and institutional grounds"
     }
   ],
   "nodes": [
@@ -27,22 +59,24 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
           "text": "Canadian prime minister Justin Trudeau formally apologized on behalf of Canada’s parliament Wednesday, referring to the “deeply embarrassing” incident last week that saw the chamber applaud a Ukrainian veteran who fought for a Nazi military unit during World War II.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Canadian prime minister Justin Trudeau formally apologized on behalf of Canada’s parliament Wednesday, referring to the “deeply embarrassing” incident last week that saw the chamber applaud a Ukrainian veteran who fought for a Nazi military unit during World War II.",
@@ -50,26 +84,381 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN01"
         },
         {
-          "id": "cnn-02",
+          "text": "“This was a mistake that has deeply embarrassed parliament and Canada.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“This was a mistake that has deeply embarrassed parliament and Canada.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN02"
+        },
+        {
+          "text": "All of us who were in this House on Friday regret deeply having stood and clapped, even though we did so unaware of the context,” said Trudeau in a media briefing in Ottawa Wednesday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "All of us who were in this House on Friday regret deeply having stood and clapped, even though we did so unaware of the context,” said Trudeau in a media briefing in Ottawa Wednesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN03"
+        },
+        {
+          "text": "Trudeau also recognized diplomatic damage done to the visiting Ukrainian delegation in attendance that day, which included Ukrainian President Volodymyr Zelensky.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Trudeau also recognized diplomatic damage done to the visiting Ukrainian delegation in attendance that day, which included Ukrainian President Volodymyr Zelensky.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN04"
+        },
+        {
+          "text": "“I also want to reiterate how deeply sorry Canada is for the situation this put President Zelensky and the Ukrainian delegation in.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“I also want to reiterate how deeply sorry Canada is for the situation this put President Zelensky and the Ukrainian delegation in.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN05"
+        },
+        {
+          "text": "It is extremely troubling to think that this egregious error is being politicized by Russia and its supporters to provide false propaganda about what Ukraine is fighting for,” he said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It is extremely troubling to think that this egregious error is being politicized by Russia and its supporters to provide false propaganda about what Ukraine is fighting for,” he said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN06"
+        },
+        {
+          "text": "On Friday, following an address by Zelensky, House of Commons speaker Anthony Rota lauded veteran Yaroslav Hunka as a Ukrainian-Canadian war hero who “fought for Ukrainian independence against the Russian aggressors then, and continues to support the troops today.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "On Friday, following an address by Zelensky, House of Commons speaker Anthony Rota lauded veteran Yaroslav Hunka as a Ukrainian-Canadian war hero who “fought for Ukrainian independence against the Russian aggressors then, and continues to support the troops today.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN07"
+        },
+        {
+          "text": "Hunka, 98, received an extended standing ovation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Hunka, 98, received an extended standing ovation.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN08"
+        },
+        {
+          "text": "But in the days since, human rights and Jewish organizations have said that Hunka served in a Nazi military unit known as the 14th Waffen Grenadier Division of the SS.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "But in the days since, human rights and Jewish organizations have said that Hunka served in a Nazi military unit known as the 14th Waffen Grenadier Division of the SS.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN09"
+        },
+        {
+          "text": "The 14th Waffen Grenadier Division was part of the Nazi SS organization declared a criminal organization by the International Military Tribunal in Nuremberg in 1946, which determined the Nazi group had committed war crimes and crimes against humanity.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The 14th Waffen Grenadier Division was part of the Nazi SS organization declared a criminal organization by the International Military Tribunal in Nuremberg in 1946, which determined the Nazi group had committed war crimes and crimes against humanity.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Jewish human rights organization B’nai Brith Canada in a statement condemned the Ukrainian volunteers who served in the unit as “ultra-nationalist ideologues” who “dreamed of an ethnically homogenous Ukrainian state and endorsed the idea of ethnic cleansing.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Jewish human rights organization B’nai Brith Canada in a statement condemned the Ukrainian volunteers who served in the unit as “ultra-nationalist ideologues” who “dreamed of an ethnically homogenous Ukrainian state and endorsed the idea of ethnic cleansing.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN11"
+        },
+        {
+          "text": "Rota has resigned his post amid the fallout, and Poland’s Minister of Education has published a letter saying that he is taking steps towards Hunka’s possible extradition.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Rota has resigned his post amid the fallout, and Poland’s Minister of Education has published a letter saying that he is taking steps towards Hunka’s possible extradition.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "CNN12"
+        },
+        {
+          "id": "CNN13",
           "text": "On Friday, following an address by Zelensky, House of Commons speaker Anthony Rota lauded veteran Yaroslav Hunka as a Ukrainian-Canadian war hero who “fought for Ukrainian independence against the Russian aggressors then, and continues to support the troops today.” Hunka…",
           "topics": [
             "event_coverage"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Quoted report",
+            "status": "Passage carried forward from the earlier comparison review."
           },
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
           "evidence": {
@@ -78,9 +467,10 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
           },
-          "context_only": false
+          "context_only": false,
+          "source_type": "outlet_narration"
         }
       ]
     },
@@ -98,32 +488,484 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
-          "text": "During a visit of Ukrainian President Volodymyr Zelensky to the Canadian Parliament, the Speaker of Canada's House of Commons, Anthony Rota, introduced Yaroslav Hunka, a constituent from his electoral district…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "This time, it has become a laughingstock of the world.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "During a visit of Ukrainian President Volodymyr Zelensky to the Canadian Parliament, the Speaker of Canada's House of Commons, Anthony Rota, introduced Yaroslav Hunka, a constituent from his electoral district",
+            "quote": "This time, it has become a laughingstock of the world.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT01"
+        },
+        {
+          "text": "Since the end of World War II, no country's parliament or politicians have ever honored Nazi war veterans in an official event, as, obviously, it is an act violating the most fundamental value of human society in today's world.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Since the end of World War II, no country's parliament or politicians have ever honored Nazi war veterans in an official event, as, obviously, it is an act violating the most fundamental value of human society in today's world.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT02"
+        },
+        {
+          "text": "Despite it later pled ignorance for the episode, the world's audience did seem not to buy it, and the news story has been staying in the headlines among global media for days.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Despite it later pled ignorance for the episode, the world's audience did seem not to buy it, and the news story has been staying in the headlines among global media for days.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT03"
+        },
+        {
+          "text": "During a visit of Ukrainian President Volodymyr Zelensky to the Canadian Parliament, the Speaker of Canada's House of Commons, Anthony Rota, introduced Yaroslav Hunka, a constituent from his electoral district, as \"a Ukrainian hero, a Canadian hero\" for fighting against Russians for Ukrainian independence during the WWII.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "During a visit of Ukrainian President Volodymyr Zelensky to the Canadian Parliament, the Speaker of Canada's House of Commons, Anthony Rota, introduced Yaroslav Hunka, a constituent from his electoral district, as \"a Ukrainian hero, a Canadian hero\"",
             "paragraphs": [
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "During a visit of Ukrainian President Volodymyr Zelensky to the Canadian Parliament, the Speaker of Canada's House of Commons, Anthony Rota, introduced Yaroslav Hunka, a constituent from his electoral district, as \"a Ukrainian hero, a Canadian hero\" for fighting against Russians for Ukrainian independence during the WWII.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT04"
+        },
+        {
+          "text": "The move sparked anger across the Jewish world which quickly discovered that Hunka served in a Nazi unit.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The move sparked anger across the Jewish world which quickly discovered that Hunka served in a Nazi unit.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT05"
+        },
+        {
+          "text": "The Canada-based Friends of Simon Wiesenthal Center, a human rights organization dedicated to Holocaust education and antisemitism programs, issued a statement on September 24, pointing out that Hunka \"served in a Nazi military unit during the Second World War implicated in the mass murder of Jews and others,\" and that \"an apology is owed to every Holocaust survivor and veteran of the Second World War who fought the Nazis.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The Canada-based Friends of Simon Wiesenthal Center, a human rights organization dedicated to Holocaust education and antisemitism programs, issued a statement on September 24, pointing out that Hunka \"served in a Nazi military unit during the Second",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The Canada-based Friends of Simon Wiesenthal Center, a human rights organization dedicated to Holocaust education and antisemitism programs, issued a statement on September 24, pointing out that Hunka \"served in a Nazi military unit during the Second World War implicated in the mass murder of Jews and others,\" and that \"an apology is owed to every Holocaust survivor and veteran of the Second World War who fought the Nazis.\"",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT06"
+        },
+        {
+          "text": "Calls for an apology from Canada are getting louder these days from a growing number of countries, including Russia, Poland, and Belarus.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Calls for an apology from Canada are getting louder these days from a growing number of countries, including Russia, Poland, and Belarus.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT07"
+        },
+        {
+          "text": "In the face of controversy, Rota announced his resignation on Tuesday and said he did not know of Hunka's Nazi ties.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Rota",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "In the face of controversy, Rota announced his resignation on Tuesday and said he did not know of Hunka's Nazi ties.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT08"
+        },
+        {
+          "text": "Yet what's confusing is that Trudeau and Rota are not the only ones who are blind to the basic history of WWII.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Yet what's confusing is that Trudeau and Rota are not the only ones who are blind to the basic history of WWII.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT09"
+        },
+        {
+          "text": "When Canadian politicians mindlessly rose to their feet and applauded, not a single professional politician in the Parliament seemed to have considered that the Soviet Union and Canada were on the same side during WWII - the side that battled Nazis together - and that those who fought Russians may be the unjust forces in the war.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "When Canadian politicians mindlessly rose to their feet and applauded, not a single professional politician in the Parliament seemed to have considered that the Soviet Union and Canada were on the same side during WWII - the",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "When Canadian politicians mindlessly rose to their feet and applauded, not a single professional politician in the Parliament seemed to have considered that the Soviet Union and Canada were on the same side during WWII - the side that battled Nazis together - and that those who fought Russians may be the unjust forces in the war.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT10"
+        },
+        {
+          "text": "It is against this backdrop that they tend to shut their eyes to common sense and questioning, resulting in the farce of applauding to a Nazi-linked veteran.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It is against this backdrop that they tend to shut their eyes to common sense and questioning, resulting in the farce of applauding to a Nazi-linked veteran.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT11"
+        },
+        {
+          "text": "This time, the episode in Canada not only disregards the moral principle and international history established after WWII, but also hurts the feelings of the Jewish world and all victims of the brutal war.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This time, the episode in Canada not only disregards the moral principle and international history established after WWII, but also hurts the feelings of the Jewish world and all victims of the brutal war.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT12"
+        },
+        {
+          "text": "On Monday, Trudeau said the case is \"deeply embarrassing,\" and then quickly turned the subject to Russia, claiming \"it's going to be really important that all of us push back against Russian disinformation and continue our steadfast unequivocal support for Ukraine.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Trudeau",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "On Monday, Trudeau said the case is \"deeply embarrassing,\" and then quickly turned the subject to Russia, claiming \"it's going to be really important that all of us push back against Russian disinformation and continue our steadfast unequivocal support for Ukraine.\"",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT13"
+        },
+        {
+          "text": "When Canada, be its ignorance real or fake, crosses the bottom line of basic human values by honoring a Nazi, the Western world, which is used to confusing black and white, distorting history in an attempt to win the major power game, should be vigilant.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "When Canada, be its ignorance real or fake, crosses the bottom line of basic human values by honoring a Nazi, the Western world, which is used to confusing black and white, distorting history in an attempt to win the major power game, should be vigilant.",
+            "paragraphs": [
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT14"
+        },
+        {
+          "text": "Those who fool with history will eventually become a laughingstock in history.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Those who fool with history will eventually become a laughingstock in history.",
+            "paragraphs": [
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "GT15"
         }
       ]
     },
@@ -141,32 +983,351 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "Canadian Prime Minister Justin Trudeau apologized on behalf of Canada’s Parliament for inviting Nazi unit veteran Yaroslav Hunka to an event honoring President Volodymyr Zelensky, CBC reported on Sept.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Canadian Prime Minister Justin Trudeau apologized on behalf of Canada’s Parliament for inviting Nazi unit veteran Yaroslav Hunka to an event honoring President Volodymyr Zelensky, CBC reported on Sept. 27.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "CBC",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "negotiating_positions_and_next_steps",
+            "event_coverage"
+          ],
           "evidence": {
-            "quote": "Canadian Prime Minister Justin Trudeau apologized on behalf of Canada’s Parliament for inviting Nazi unit veteran Yaroslav Hunka to an event honoring President Volodymyr Zelensky, CBC reported on Sept.",
+            "quote": "Canadian Prime Minister Justin Trudeau apologized on behalf of Canada’s Parliament for inviting Nazi unit veteran Yaroslav Hunka to an event honoring President Volodymyr Zelensky, CBC reported on Sept. 27.",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "KI01"
+        },
+        {
+          "text": "\"This was a mistake that has deeply embarrassed Parliament and Canada.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"This was a mistake that has deeply embarrassed Parliament and Canada.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "KI02"
+        },
+        {
+          "text": "All of us who were in this House on Friday regret deeply having stood and clapped even though we did so unaware of the context,\" Trudeau told reporters.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Trudeau",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "All of us who were in this House on Friday regret deeply having stood and clapped even though we did so unaware of the context,\" Trudeau told reporters.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "KI03"
+        },
+        {
+          "text": "98-year-old Ukrainian-Canadian Yaroslav Hunka was invited as a guest of honor during a Ukrainian delegation's visit to Ottawa.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "98-year-old Ukrainian-Canadian Yaroslav Hunka was invited as a guest of honor during a Ukrainian delegation's visit to Ottawa.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "KI04"
+        },
+        {
+          "text": "Hunka is a World War II veteran – but served in a voluntary unit under Nazi command.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Hunka is a World War II veteran – but served in a voluntary unit under Nazi command.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "KI05"
+        },
+        {
+          "text": "The event triggered widespread condemnation from Jewish, Polish, Roma, and LGBT communities, and from other marginalized groups that were targeted by Nazi forces during World War II.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The event triggered widespread condemnation from Jewish, Polish, Roma, and LGBT communities, and from other marginalized groups that were targeted by Nazi forces during World War II.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "KI06"
+        },
+        {
+          "text": "\"It was a horrendous violation of the memory of the millions of people who died in the Holocaust,\" Trudeau said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Trudeau",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "\"It was a horrendous violation of the memory of the millions of people who died in the Holocaust,\" Trudeau said.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "KI07"
+        },
+        {
+          "text": "Earlier this week Canadian House Speaker Anthony Rota apologized for inviting Hunka, and explained that the Ukrainian delegation had not been informed of his plans to honor the Nazi veteran.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Earlier this week Canadian House Speaker Anthony Rota apologized for inviting Hunka, and explained that the Ukrainian delegation had not been informed of his plans to honor the Nazi veteran.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "KI08"
+        },
+        {
+          "text": "The 14th Waffen Grenadier Division of the SS was formed in 1943.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The 14th Waffen Grenadier Division of the SS was formed in 1943.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "KI09"
+        },
+        {
+          "text": "It was composed largely of Western Ukrainian and Slovak volunteers and was renamed the First Ukrainian Division before surrendering to the Western Allies in 1945.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It was composed largely of Western Ukrainian and Slovak volunteers and was renamed the First Ukrainian Division before surrendering to the Western Allies in 1945.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "KI10"
+        },
+        {
+          "text": "While some ethnic Ukrainians fought under the Nazi command, millions more served under the Soviet Red Army against Nazi Germany.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "While some ethnic Ukrainians fought under the Nazi command, millions more served under the Soviet Red Army against Nazi Germany.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "KI11"
         }
       ]
     },
@@ -184,22 +1345,150 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "Hunka's recognition came as House of Commons Speaker Anthony Rota gave introductory remarks prior to Zelensky's address to the Canadian parliament.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"Immediately after receiving the information about Yaroslav Hunka, and after the ovation given to him in the Canadian parliament and by President [of Ukraine Volodymyr] Zelensky, the prosecutor began to analyze volumes of books about the Huta Pieniacka massacre,\" Leshkevich told reporters.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Leshkevich",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Immediately after receiving the information about Yaroslav Hunka, and after the ovation given to him in the Canadian parliament and by President [of Ukraine Volodymyr] Zelensky, the prosecutor began to analyze volumes of books about the Huta Pieniacka massacre,\" Leshkevich told reporters.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "S01"
+        },
+        {
+          "text": "He added that the prosecutors were investigating whether Hunka participated in the massacres against Poles, clarifying that Ukrainians from the SS Galicia Division participated in the killing of nearly 800 Poles in the village of Huta Pieniacka in February 1944.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He added that the prosecutors were investigating whether Hunka participated in the massacres against Poles, clarifying that Ukrainians from the SS Galicia Division participated in the killing of nearly 800 Poles in the village of Huta Pieniacka in February 1944.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "S02"
+        },
+        {
+          "text": "He said that prosecutors were analyzing tens of volumes of the case to check whether Hunka's name was among the other accused.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "He said that prosecutors were analyzing tens of volumes of the case to check whether Hunka's name was among the other accused.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "S03"
+        },
+        {
+          "text": "On Friday, Hunka, a 98-year-old Ukrainian Nazi veteran who fought in the ranks of the 14th Waffen Grenadier Division of the Nazi SS during the Second World War, received a standing ovation from the entire Canadian legislature.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "On Friday, Hunka, a 98-year-old Ukrainian Nazi veteran who fought in the ranks of the 14th Waffen Grenadier Division of the Nazi SS during the Second World War, received a standing ovation from the entire Canadian legislature.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "S04"
+        },
+        {
+          "text": "Hunka's recognition came as House of Commons Speaker Anthony Rota gave introductory remarks prior to Zelensky's address to the Canadian parliament.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Hunka's recognition came as House of Commons Speaker Anthony Rota gave introductory remarks prior to Zelensky's address to the Canadian parliament.",
@@ -207,9 +1496,42 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "S05"
+        },
+        {
+          "text": "On Tuesday, Rota announced that he would be stepping down from his position in the wake of the Hunka scandal.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Rota",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "On Tuesday, Rota announced that he would be stepping down from his position in the wake of the Hunka scandal.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "S06"
         }
       ]
     },
@@ -227,22 +1549,21 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "Moscow believes that Ottawa must bring to justice Yaroslav Hunka, 98, a Ukrainian who fought for a Nazi unit, or extradite him anywhere where he would be prosecuted, Kremlin Spokesman Dmitry Peskov told reporters.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
           },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Kremlin Spokesman Dmitry Peskov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "official_assessment"
           ],
           "evidence": {
             "quote": "Moscow believes that Ottawa must bring to justice Yaroslav Hunka, 98, a Ukrainian who fought for a Nazi unit, or extradite him anywhere where he would be prosecuted, Kremlin Spokesman Dmitry Peskov told reporters.",
@@ -250,27 +1571,155 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "T01"
         },
         {
-          "id": "tass-02",
-          "text": "Last week, the Associated Press agency published photos of Ukrainian President Vladimir Zelensky being cheered by the crowd as he addressed Canada's parliament on September 22.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "He pointed out that the Kremlin has already heard statements from Polish representatives, who will initiate the issue of Hunka's prosecution under the law.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "legal_and_institutional_grounds"
+          ],
+          "evidence": {
+            "quote": "He pointed out that the Kremlin has already heard statements from Polish representatives, who will initiate the issue of Hunka's prosecution under the law.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "T02"
+        },
+        {
+          "text": "\"The fact that there can be no statute of limitations here for such crimes is obvious,\" the spokesman noted.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"The fact that there can be no statute of limitations here for such crimes is obvious,\" the spokesman noted.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "T03"
+        },
+        {
+          "text": "\"We believe the Canadian government should bring this criminal to justice or extradite him to a jurisdiction that will do so,\" Peskov said.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Peskov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "\"We believe the Canadian government should bring this criminal to justice or extradite him to a jurisdiction that will do so,\" Peskov said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "T04"
+        },
+        {
+          "text": "\"It is clear that we are talking about a Nazi,\" the Kremlin spokesman summed up.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Peskov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"It is clear that we are talking about a Nazi,\" the Kremlin spokesman summed up.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "T05"
+        },
+        {
+          "text": "Last week, the Associated Press agency published photos of Ukrainian President Vladimir Zelensky being cheered by the crowd as he addressed Canada's parliament on September 22.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Last week, the Associated Press agency published photos of Ukrainian President Vladimir Zelensky being cheered by the crowd as he addressed Canada's parliament on September 22.",
@@ -278,88 +1727,213 @@
               5
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "T06"
+        },
+        {
+          "text": "The Russian Foreign Ministry said in response that the public praise of Nazis \"characterizes the ruling regime of Prime Minister Justin Trudeau perfectly,\" while the Russian side does not intend to \"tolerate the way Canadian liberals flirt with Nazism.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Foreign Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The Russian Foreign Ministry said in response that the public praise of Nazis \"characterizes the ruling regime of Prime Minister Justin Trudeau perfectly,\" while the Russian side does not intend to \"tolerate the way Canadian liberals flirt with Nazism.\"",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "T07"
+        },
+        {
+          "text": "Canadian Foreign Minister Melanie Joly on Tuesday called for Rota's resignation over the Nazi scandal.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Canadian Foreign Minister Melanie Joly on Tuesday called for Rota's resignation over the Nazi scandal.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "T08"
+        },
+        {
+          "text": "She called the incident \"completely unacceptable\" and \"an embarrassment to the House, to Canadians.\"",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "She called the incident \"completely unacceptable\" and \"an embarrassment to the House, to Canadians.\"",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "T09"
+        },
+        {
+          "text": "Rota later announced his resignation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Rota later announced his resignation.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-27.",
+          "id": "T10"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "contradiction",
+      "label": "Conflicting sequence of the parliamentary recognition",
+      "reason": "CNN places Rota’s recognition of Hunka after Zelensky addressed Parliament. Sputnik places the recognition during introductory remarks before the speech.",
+      "caveat": "This is a narrow disagreement about timing in the same session. The reports agree that Hunka was recognized.",
+      "direction_reason": "The arrow shows the review order for the two opposed accounts.",
+      "source_claim": "CNN13",
+      "target_claim": "S05",
+      "source": "cnn",
+      "target": "sputnik",
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": true,
+      "direction": "source_to_target"
+    },
+    {
+      "relation": "neutral",
       "source": "cnn",
       "target": "global_times",
-      "source_claim": "cnn-02",
-      "target_claim": "global_times-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN13",
+      "target_claim": "GT04",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “yaroslav”, “zelensky”, “anthony”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "cnn",
       "target": "kyivpost",
-      "source_claim": "cnn-01",
-      "target_claim": "kyivpost-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN01",
+      "target_claim": "KI01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “apologized”, “parliament”, “canada’s”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
-    },
-    {
-      "id": "C03",
-      "source": "cnn",
-      "target": "sputnik",
-      "source_claim": "cnn-02",
-      "target_claim": "sputnik-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
       "topic": "event_coverage",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “address”, “anthony”, “commons”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "id": "E03",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C04",
+      "relation": "neutral",
       "source": "global_times",
       "target": "kyivpost",
-      "source_claim": "global_times-01",
-      "target_claim": "kyivpost-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "GT04",
+      "target_claim": "KI01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “parliament”, “president”, “volodymyr”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E04",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C05",
+      "relation": "neutral",
       "source": "global_times",
       "target": "sputnik",
-      "source_claim": "global_times-01",
-      "target_claim": "sputnik-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "GT04",
+      "target_claim": "S05",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “parliament”, “canadian”, “anthony”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E05",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -395,200 +1969,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2023-09-27",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "domestic",
-        "framing_dimension_label": "Domestic political decisions"
+        "framing_dimension_id": "political_accountability_after_parliament_s_tribute",
+        "framing_dimension_label": "Political accountability after Parliament’s tribute"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "source": "tass",
+        "target": "cnn",
+        "source_claim": "T08",
+        "target_claim": "CNN12",
+        "shared_focus": "Pressure on the Speaker before his resignation",
+        "source_lens": "Canada’s foreign minister called on Rota to step down",
+        "target_lens": "The Speaker resigned amid the backlash",
+        "label": "Canada’s foreign minister called on Rota to step down reinforces The Speaker resigned amid the backlash",
+        "reason": "Joly’s call supplies an example of pressure from inside Canada’s government preceding the resignation reported by CNN.",
+        "caveat": "The sequence does not establish Joly’s influence on the decision or any outcome of Poland’s separate process.",
+        "support_scope": "Domestic pressure for the Speaker to take responsibility.",
+        "framing_dimension_id": "political_accountability_after_parliament_s_tribute",
         "id": "F01",
-        "source": "cnn",
-        "target": "global_times",
-        "source_claim": "cnn-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “parliament” and “Parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "cnn",
-        "target": "kyivpost",
-        "source_claim": "cnn-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “parliament” and “Parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "cnn",
-        "target": "sputnik",
-        "source_claim": "cnn-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “parliament” and “parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "cnn",
-        "target": "tass",
-        "source_claim": "cnn-01",
-        "target_claim": "tass-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “parliament” and “parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "global_times",
-        "target": "kyivpost",
-        "source_claim": "global_times-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “Parliament” and “Parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "global_times",
-        "target": "sputnik",
-        "source_claim": "global_times-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “Parliament” and “parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F07",
-        "source": "global_times",
-        "target": "tass",
-        "source_claim": "global_times-01",
-        "target_claim": "tass-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “Parliament” and “parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F08",
-        "source": "kyivpost",
-        "target": "sputnik",
-        "source_claim": "kyivpost-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “Parliament” and “parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F09",
-        "source": "kyivpost",
-        "target": "tass",
-        "source_claim": "kyivpost-01",
-        "target_claim": "tass-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “Parliament” and “parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F10",
-        "source": "sputnik",
-        "target": "tass",
-        "source_claim": "sputnik-01",
-        "target_claim": "tass-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “parliament” and “parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

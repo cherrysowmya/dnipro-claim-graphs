@@ -8,6 +8,70 @@
   },
   "topics": [
     {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "safety_and_plant_operations",
+      "label": "Safety and plant operations"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "expected_international_constraint",
+      "label": "Expected international constraint"
+    },
+    {
+      "id": "uncertainty_about_use",
+      "label": "Uncertainty about use"
+    },
+    {
+      "id": "response_to_nuclear_threats",
+      "label": "Response to nuclear threats"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "vote_and_institutional_response",
+      "label": "Vote and institutional response"
+    },
+    {
+      "id": "legal_and_institutional_grounds",
+      "label": "Legal and institutional grounds"
+    },
+    {
+      "id": "scope_of_proposed_assistance",
+      "label": "Scope of proposed assistance"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +91,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "Given the \"partial mobilization\" announced in Russia, the Kherson OVA urges men to leave the settlements occupied by the Russians and promises to help with evacuation.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
           ],
           "evidence": {
             "quote": "Given the \"partial mobilization\" announced in Russia, the Kherson OVA urges men to leave the settlements occupied by the Russians and promises to help with evacuation.",
@@ -50,9 +115,170 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "C01"
+        },
+        {
+          "text": "\"In connection with the latest events and statements of the Russian leadership regarding a pseudo-referendum and announcement of \"partial mobilization\", I would like to once again appeal to Kherson residents remaining in the occupation - evacuate.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "\"In connection with the latest events and statements of the Russian leadership regarding a pseudo-referendum and announcement of \"partial mobilization\", I would like to once again appeal to Kherson residents remaining in the occupation - evacuate.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "C03"
+        },
+        {
+          "text": "There is a great risk that the so-called \"partial mobilization\" will also take place in the occupied territories,\" the Head of the OVA noted.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Head of the OVA",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "There is a great risk that the so-called \"partial mobilization\" will also take place in the occupied territories,\" the Head of the OVA noted.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "C04"
+        },
+        {
+          "text": "He stressed that men who, for various reasons, were forced to take Russian passports or provide their personal data to the occupant are in a special risk group.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He stressed that men who, for various reasons, were forced to take Russian passports or provide their personal data to the occupant are in a special risk group.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "C05"
+        },
+        {
+          "text": "Yanushevich informed that those who are unable to evacuate on their own can call 0800330951 or write to a chat-bot.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "Yanushevich informed that those who are unable to evacuate on their own can call 0800330951 or write to a chat-bot.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "C06"
+        },
+        {
+          "text": "Those in need will be provided with an evacuation algorithm, help and support after leaving the occupation.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "Those in need will be provided with an evacuation algorithm, help and support after leaving the occupation.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "C07"
         }
       ]
     },
@@ -70,22 +296,24 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
           "text": "Russian President Vladimir Putin announced the immediate “partial mobilization” of Russian citizens on Wednesday, a move that threatens to escalate his faltering invasion of Ukraine following a string of defeats that caused recriminations in Moscow.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Vladimir Putin",
+              "role": "Russian President",
+              "country": "Russia",
+              "country_basis": "Country associated with the stated role or institution."
             }
+          ],
+          "topics": [
+            "timing_and_sequence",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Russian President Vladimir Putin announced the immediate “partial mobilization” of Russian citizens on Wednesday, a move that threatens to escalate his faltering invasion of Ukraine following a string of defeats that caused recriminations in Moscow.",
@@ -93,9 +321,102 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "CNN01"
+        },
+        {
+          "text": "Putin said in a speech that he would use “all the means at our disposal,” and even raised the specter of nuclear weapons, if he deemed the “territorial integrity” of Russia to be jeopardized.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Putin said in a speech that he would use “all the means at our disposal,” and even raised the specter of nuclear weapons, if he deemed the “territorial integrity” of Russia to be jeopardized.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "CNN02"
+        },
+        {
+          "text": "The mobilization means citizens who are in the reserve could be called up, and those with military experience would be subject to conscription, Putin said, adding that the necessary decree had already been signed and took effect on Wednesday.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The mobilization means citizens who are in the reserve could be called up, and those with military experience would be subject to conscription, Putin said, adding that the necessary decree had already been signed and took effect on Wednesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "CNN03"
+        },
+        {
+          "text": "Defense Minister Sergei Shoigu said on Russian television Wednesday morning that the country will call up 300,000 reservists.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Sergei Shoigu",
+              "role": "Defense Minister"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Defense Minister Sergei Shoigu said on Russian television Wednesday morning that the country will call up 300,000 reservists.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "CNN04"
         }
       ]
     },
@@ -113,22 +434,117 @@
       },
       "claims": [
         {
-          "id": "europeanpravda-01",
-          "text": "After announcing partial mobilization in the Russian Federation, President Vladimir Putin once again threatened Western countries with the nuclear weapons.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Zelenskyy says he does not believe other countries would let Putin use nuclear weapons.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "Volodymyr Zelenskyy",
+              "role": "Ukrainian president",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country associated with the stated role or institution."
             }
+          ],
+          "topics": [
+            "expected_international_constraint"
+          ],
+          "evidence": {
+            "quote": "I do not believe that the world will allow him to launch it,\" President Zelensky said in an interview with Bild.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-21.",
+          "id": "EP01"
+        },
+        {
+          "text": "Zelenskyy says Putin might still decide to launch a nuclear attack.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelenskyy",
+              "role": "Ukrainian president",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "uncertainty_about_use"
+          ],
+          "evidence": {
+            "quote": "At the same time, he does not rule out the possibility that Putin will decide to launch a nuclear attack.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-21.",
+          "id": "EP02"
+        },
+        {
+          "text": "Zelenskyy argues that others should not accede to the threats.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelenskyy",
+              "role": "Ukrainian president",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "response_to_nuclear_threats"
+          ],
+          "evidence": {
+            "quote": "However, according to him, one should not give in to Putin's threats.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-21.",
+          "id": "EP03"
+        },
+        {
+          "text": "After announcing partial mobilization in the Russian Federation, President Vladimir Putin once again threatened Western countries with the nuclear weapons.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "After announcing partial mobilization in the Russian Federation, President Vladimir Putin once again threatened Western countries with the nuclear weapons.",
@@ -136,9 +552,12 @@
               7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-09-21.",
+          "id": "EP04"
         }
       ]
     },
@@ -156,22 +575,88 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Moscow announced the “partial mobilisation” of 300,000 reservists ahead of heavily stage-managed votes in four occupied regions of Ukraine to join Russia.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Vladimir Putin during his televised address to Russia on Wednesday © Russian Presidential Press Service/APVladimir Putin has ordered the mobilisation of army reservists to support Moscow’s ailing campaign in Ukraine and warned that he would use Russia’s nuclear arsenal if its “territorial integrity” was “threatened”, declaring: “This is not a bluff.”",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
-              "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Ukraine and",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Vladimir Putin during his televised address to Russia on Wednesday © Russian Presidential Press Service/APVladimir Putin has ordered the mobilisation of army reservists to support Moscow’s ailing campaign in Ukraine and warned that he would use Russia’s",
+            "paragraphs": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Vladimir Putin during his televised address to Russia on Wednesday © Russian Presidential Press Service/APVladimir Putin has ordered the mobilisation of army reservists to support Moscow’s ailing campaign in Ukraine and warned that he would use Russia’s nuclear arsenal if its “territorial integrity” was “threatened”, declaring: “This is not a bluff.”",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "FT01"
+        },
+        {
+          "text": "The warning, which sparked immediate alarm in Washington and elsewhere, came as Putin claimed the west wanted to “weaken, divide and destroy Russia” and pressed on with plans to annex swaths of Ukrainian territory.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "The warning, which sparked immediate alarm in Washington and elsewhere, came as Putin claimed the west wanted to “weaken, divide and destroy Russia” and pressed on with plans to annex swaths of Ukrainian territory.",
+            "paragraphs": [
+              7,
+              8,
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "FT02"
+        },
+        {
+          "text": "Moscow announced the “partial mobilisation” of 300,000 reservists ahead of heavily stage-managed votes in four occupied regions of Ukraine to join Russia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Moscow",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
           ],
           "evidence": {
             "quote": "Moscow announced the “partial mobilisation” of 300,000 reservists ahead of heavily stage-managed votes in four occupied regions of Ukraine to join Russia.",
@@ -180,9 +665,212 @@
               17
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "FT03"
+        },
+        {
+          "text": "Western officials have estimated that at present there are between 150,000 and 190,000 Russian forces on the ground in Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Western officials have estimated that at present there are between 150,000 and 190,000 Russian forces on the ground in Ukraine.",
+            "paragraphs": [
+              18,
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "FT04"
+        },
+        {
+          "text": "Nato secretary-general Jens Stoltenberg attacked Putin’s “dangerous and reckless nuclear rhetoric”, adding: “He knows very well that a nuclear war should never be fought and cannot be won, and it will have unprecedented consequences for Russia.”",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Nato secretary-general Jens Stoltenberg attacked Putin’s “dangerous and reckless nuclear rhetoric”, adding: “He knows very well that a nuclear war should never be fought and cannot be won, and it will have unprecedented consequences for Russia.”",
+            "paragraphs": [
+              29,
+              30,
+              31,
+              32
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "FT05"
+        },
+        {
+          "text": "Other western officials said the rapid annexation plan and partial mobilisation were signs of Putin’s weakness.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Other western officials said the rapid annexation plan and partial mobilisation were signs of Putin’s weakness.",
+            "paragraphs": [
+              33,
+              34
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "FT06"
+        },
+        {
+          "text": "* Why Vladimir Putin is raising the stakes in Ukraine war “We are not at war with Ukraine, but with the collective west,” defence minister Sergei Shoigu said in a state television interview.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Sergei Shoigu",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "* Why Vladimir Putin is raising the stakes in Ukraine war “We are not at war with Ukraine, but with the collective west,” defence minister Sergei Shoigu said in a state television interview.",
+            "paragraphs": [
+              41,
+              42,
+              43
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "FT07"
+        },
+        {
+          "text": "He added Moscow would only call up reserves, rather than deploy the conscript army.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He added Moscow would only call up reserves, rather than deploy the conscript army.",
+            "paragraphs": [
+              44,
+              45
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "FT08"
+        },
+        {
+          "text": "This would add 300,000 people to Russia’s fighting force, he said, asserting that those called up would have combat experience and military specialisations.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "This would add 300,000 people to Russia’s fighting force, he said, asserting that those called up would have combat experience and military specialisations.",
+            "paragraphs": [
+              45,
+              46,
+              47
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "FT09"
         }
       ]
     },
@@ -200,22 +888,22 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
           "text": "Russian President Putin announced partial mobilization of reserves in Russia on September 21, 2022.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
-              "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Russian President Putin",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "timing_and_sequence",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Russian President Putin announced partial mobilization of reserves in Russia on September 21, 2022.",
@@ -223,9 +911,322 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "GT01"
+        },
+        {
+          "text": "Chinese experts said it is a clear sign of the Ukraine crisis escalation, particularly when the Western bloc has kidnapped the ongoing UN General Assembly (UNGA) and turned it into an anti-Russia stage, continuing to fan flames and further dim the chance for peace negotiations.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "Chinese experts said it is a clear sign of the Ukraine crisis escalation, particularly when the Western bloc has kidnapped the ongoing UN General Assembly (UNGA) and turned it into an anti-Russia stage, continuing to fan flames and further dim the chance for peace negotiations.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "GT02"
+        },
+        {
+          "text": "Putin said in a national televised address on Wednesday that the Russian Defense Ministry had recommended drawing military reservists into active service, and the measure is sensible and necessary under the circumstances, RT reported, \"The country is fighting the entire Western military machine in Ukraine,\" and Putin accused Kiev of backing away from peace talks with Moscow.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Putin said in a national televised address on Wednesday that the Russian Defense Ministry had recommended drawing military reservists into active service, and the measure is sensible and necessary under the circumstances, RT reported, \"The country is",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Putin said in a national televised address on Wednesday that the Russian Defense Ministry had recommended drawing military reservists into active service, and the measure is sensible and necessary under the circumstances, RT reported, \"The country is fighting the entire Western military machine in Ukraine,\" and Putin accused Kiev of backing away from peace talks with Moscow.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "GT03"
+        },
+        {
+          "text": "The mobilization decree will see 300,000 additional personnel called to serve in Ukraine, according to media reports.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "The mobilization decree will see 300,000 additional personnel called to serve in Ukraine, according to media reports.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "GT04"
+        },
+        {
+          "text": "Reuters said it is the country's first ordered mobilization since World War II and The New York Times described it as a rare address to the nation as \"Russia suffers steep losses.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Reuters",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Reuters said it is the country's first ordered mobilization since World War II and The New York Times described it as a rare address to the nation as \"Russia suffers steep losses.\"",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "GT05"
+        },
+        {
+          "text": "Part of the mobilization order shows that Russia has made tactical adjustments to the current operations and toward the Ukrainian counteroffensive, marking that the conflict has entered a new stage, Zhao Huirong, an Eastern European studies expert from the Chinese Academy of Social Sciences, told the Global Times on Wednesday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zhao Huirong",
+              "role": "an Eastern European studies expert from the Chinese Academy of Social Sciences",
+              "country": "China",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Part of the mobilization order shows that Russia has made tactical adjustments to the current operations and toward the Ukrainian counteroffensive, marking that the conflict has entered a new stage, Zhao Huirong, an Eastern European studies expert",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Part of the mobilization order shows that Russia has made tactical adjustments to the current operations and toward the Ukrainian counteroffensive, marking that the conflict has entered a new stage, Zhao Huirong, an Eastern European studies expert from the Chinese Academy of Social Sciences, told the Global Times on Wednesday.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "GT06"
+        },
+        {
+          "text": "\"It's inevitable that the confrontation will expand and be prolonged, and as both sides are eager to achieve an absolute advantage and even a final victory on the battlefield, the possibility of negotiations becomes less likely,\" Zhao said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zhao",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "\"It's inevitable that the confrontation will expand and be prolonged, and as both sides are eager to achieve an absolute advantage and even a final victory on the battlefield, the possibility of negotiations becomes less likely,\" Zhao said.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "GT07"
+        },
+        {
+          "text": "While Putin warned the West that he was not \"bluffing\" over using nuclear weapons, some Chinese experts believe it is a tactic to warn the West against providing more weapons to Ukraine.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "While Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "While Putin warned the West that he was not \"bluffing\" over using nuclear weapons, some Chinese experts believe it is a tactic to warn the West against providing more weapons to Ukraine.",
+            "paragraphs": [
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "GT08"
+        },
+        {
+          "text": "\"But as the conflict escalates, the risk of using larger lethal weapons and even nuclear weapons on the battlefield is rising, and reducing the risk requires dialogue between the two sides, especially between Russia and the West,\" she said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "While Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "\"But as the conflict escalates, the risk of using larger lethal weapons and even nuclear weapons on the battlefield is rising, and reducing the risk requires dialogue between the two sides, especially between Russia and the West,\" she said.",
+            "paragraphs": [
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "GT09"
+        },
+        {
+          "text": "UN Secretary-General Antonio Guterres said today's world is in \"great peril and paralyzed\" in his opening remarks at the UNGA, and some experts believe that holding referendums and partial mobilization will make the confrontation between Russia and the West even more fierce.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Antonio Guterres",
+              "role": "UN Secretary-General"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "UN Secretary-General Antonio Guterres said today's world is in \"great peril and paralyzed\" in his opening remarks at the UNGA, and some experts believe that holding referendums and partial mobilization will make the confrontation between Russia and the West even more fierce.",
+            "paragraphs": [
+              25
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "GT10"
+        },
+        {
+          "text": "Macron's criticism of neutral countries over Russia-Ukraine conflict showed that Europe has formed a relatively sharp confrontation [against Russia], Cui Hongjian, director of the Department of European Studies at the China Institute of International Studies, told the Global Times on Wednesday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Cui Hongjian",
+              "role": "director of the Department of European Studies at the China Institute of International Studies",
+              "country": "China",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Macron's criticism of neutral countries over Russia-Ukraine conflict showed that Europe has formed a relatively sharp confrontation [against Russia], Cui Hongjian, director of the Department of European Studies at the China Institute of International Studies, told the Global Times on Wednesday.",
+            "paragraphs": [
+              26
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "GT11"
         }
       ]
     },
@@ -243,22 +1244,23 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
           "text": "Официальный представитель Кремля Дмитрий Песков объяснил журналистам на брифинге 21 сентября, что решение об объявлении частичной мобилизации в стране было принято из-за того, что Россия на Украине сталкивается с военным потенциалом всего НАТО и ряда других недружественных стран.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "timing_and_sequence"
           ],
           "evidence": {
             "quote": "Официальный представитель Кремля Дмитрий Песков объяснил журналистам на брифинге 21 сентября, что решение об объявлении частичной мобилизации в стране было принято из-за того, что Россия на Украине сталкивается с военным потенциалом всего НАТО и ряда других недружественных стран.",
@@ -266,9 +1268,290 @@
               1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "I01"
+        },
+        {
+          "text": "Именно президент Путин рассказал о том, что фактически мы сейчас сталкиваемся с военным потенциалом НАТО и целого ряда других недружественных нам стран», — рассказал Песков.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Путин",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Именно президент Путин рассказал о том, что фактически мы сейчас сталкиваемся с военным потенциалом НАТО и целого ряда других недружественных нам стран», — рассказал Песков.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "I02"
+        },
+        {
+          "text": "Пресс-секретарь президента добавил, что правительство страны в кратчайшие сроки определит категории граждан, которые получат отсрочку от частичной мобилизации.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Пресс-секретарь президента добавил, что правительство страны в кратчайшие сроки определит категории граждан, которые получат отсрочку от частичной мобилизации.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "I03"
+        },
+        {
+          "text": "Также, отвечая на вопрос журналистов о том, на какой период рассчитана частичная мобилизация, Песков отметил, что в указе главы государства об этом не говорится.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Песков",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "legal_and_institutional_grounds"
+          ],
+          "evidence": {
+            "quote": "Также, отвечая на вопрос журналистов о том, на какой период рассчитана частичная мобилизация, Песков отметил, что в указе главы государства об этом не говорится.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "I04"
+        },
+        {
+          "text": "Кроме того, Песков рассказал, что факты атак на некоторые регионы России со стороны украинских войск, о которых упомянул в среду в обращении Путин, хорошо известны.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Песков",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Кроме того, Песков рассказал, что факты атак на некоторые регионы России со стороны украинских войск, о которых упомянул в среду в обращении Путин, хорошо известны.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "I05"
+        },
+        {
+          "text": "Вот там речь идет о количестве до 300 тыс. человек», — рассказал Песков.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Песков",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Вот там речь идет о количестве до 300 тыс. человек», — рассказал Песков.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "I06"
+        },
+        {
+          "text": "Ранее в среду президент РФ подписал указ о частичной мобилизации в стране.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Ранее в среду президент РФ подписал указ о частичной мобилизации в стране.",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "I07"
+        },
+        {
+          "text": "Глава государства указал в своем обращении к гражданам, что это решение было принято для защиты России, ее суверенитета, территориальной целостности и обеспечения безопасности российского народа.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Глава государства указал в своем обращении к гражданам, что это решение было принято для защиты России, ее суверенитета, территориальной целостности и обеспечения безопасности российского народа.",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "I08"
+        },
+        {
+          "text": "Он указал, что в России огромный мобилизационный ресурс тех, кто служил и имеет боевой опыт, — их почти 25 млн. Частичной мобилизации подлежит порядка 300 тыс. человек.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Он указал, что в России огромный мобилизационный ресурс тех, кто служил и имеет боевой опыт, — их почти 25 млн. Частичной мобилизации подлежит порядка 300 тыс. человек.",
+            "paragraphs": [
+              10
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "I09"
+        },
+        {
+          "text": "Председатель Совета Федерации РФ Валентина Матвиенко отметила, что льготы для участников спецоперации по защите Донбасса будут распространены и на тех, кто подпадет под частичную мобилизацию.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Совета Федерации РФ Валентина Матвиенко",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Председатель Совета Федерации РФ Валентина Матвиенко отметила, что льготы для участников спецоперации по защите Донбасса будут распространены и на тех, кто подпадет под частичную мобилизацию.",
+            "paragraphs": [
+              11
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "I10"
         }
       ]
     },
@@ -286,32 +1569,100 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "Following the announcement of \"partial mobilization\" in Russia, Commander-in-chief of Ukraine's Armed Forces Valery Zaluzhnyi said that no statements by Russian leaders will affect Ukraine's willingness to fight for its freedom and defend its land.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Commander-in-chief on Russian mobilization: We will destroy everyone who comes to our land with weapons Following the announcement of \"partial mobilization\" in Russia, Commander-in-chief of Ukraine's Armed Forces Valery Zaluzhnyi said that no statements by Russian leaders will affect Ukraine's willingness to fight for its freedom and defend its land.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Commander-in-chief of Ukraine's Armed Forces Valery Zaluzhnyi",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "security_and_military_implications"
+          ],
           "evidence": {
-            "quote": "Following the announcement of \"partial mobilization\" in Russia, Commander-in-chief of Ukraine's Armed Forces Valery Zaluzhnyi said that no statements by Russian leaders will affect Ukraine's willingness to fight for its freedom and defend its land.",
+            "quote": "Commander-in-chief on Russian mobilization: We will destroy everyone who comes to our land with weapons Following the announcement of \"partial mobilization\" in Russia, Commander-in-chief of Ukraine's Armed Forces Valery Zaluzhnyi said that no statements by Russian leaders",
             "paragraphs": [
+              1,
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Commander-in-chief on Russian mobilization: We will destroy everyone who comes to our land with weapons Following the announcement of \"partial mobilization\" in Russia, Commander-in-chief of Ukraine's Armed Forces Valery Zaluzhnyi said that no statements by Russian leaders will affect Ukraine's willingness to fight for its freedom and defend its land.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-09-21.",
+          "id": "KI01"
+        },
+        {
+          "text": "He said that the beginning of the full-scale invasion on Feb. 24 didn't scare the military and neither will the announced mobilization.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "He said that the beginning of the full-scale invasion on Feb. 24 didn't scare the military and neither will the announced mobilization.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-21.",
+          "id": "KI02"
+        },
+        {
+          "text": "\"We will destroy everyone who comes to our land with weapons — whether voluntarily or by mobilization.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We will destroy everyone who comes to our land with weapons — whether voluntarily or by mobilization.\"",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-21.",
+          "id": "KI03"
         }
       ]
     },
@@ -329,32 +1680,414 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "Putin also said that the West “has crossed every line in its aggressive anti-Russian policy,” adding that “we constantly hear threats against our country and our people.”Partial Mobilization in Russia In light of the latest developments in Donbass…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "In an address to the nation on Wednesday, Russian President Vladimir Putin focused on a number of pressing issues related to the West's stance on Russia and Moscow's special military operation in Ukraine.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "security_and_military_implications"
+          ],
           "evidence": {
-            "quote": "Putin also said that the West “has crossed every line in its aggressive anti-Russian policy,” adding that “we constantly hear threats against our country and our people.”Partial Mobilization in Russia In light of the latest developments in Donbass",
+            "quote": "In an address to the nation on Wednesday, Russian President Vladimir Putin focused on a number of pressing issues related to the West's stance on Russia and Moscow's special military operation in Ukraine.",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S01"
+        },
+        {
+          "text": "'The West Wants to Destroy Russia' Putin pointed out that the West’s current goal is to \"destroy Russia.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "'The West Wants to Destroy Russia' Putin pointed out that the West’s current goal is to \"destroy Russia.\"",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S02"
+        },
+        {
+          "text": "According to him, such plans have been hatched in the West for a long time, as they encouraged gangs of international terrorists in the Caucasus, promoted the installation of NATO's offensive infrastructure close to Russia's borders and made \"total Russophobia their weapon.\"Putin said that the Western elites are targeting Russia with their aggressive policy in order to maintain their dominance.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to him, such plans have been hatched in the West for a long time, as they encouraged gangs of international terrorists in the Caucasus, promoted the installation of NATO's offensive infrastructure close to Russia's borders and",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "According to him, such plans have been hatched in the West for a long time, as they encouraged gangs of international terrorists in the Caucasus, promoted the installation of NATO's offensive infrastructure close to Russia's borders and made \"total Russophobia their weapon.\"Putin said that the Western elites are targeting Russia with their aggressive policy in order to maintain their dominance.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S03"
+        },
+        {
+          "text": "Putin also said that the West “has crossed every line in its aggressive anti-Russian policy,” adding that “we constantly hear threats against our country and our people.”Partial Mobilization in Russia In light of the latest developments in Donbass, Putin announced he had signed a decree on partial mobilization in Russia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Putin also said that the West “has crossed every line in its aggressive anti-Russian policy,” adding that “we constantly hear threats against our country and our people.”Partial Mobilization in Russia In light of the latest developments in",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Putin also said that the West “has crossed every line in its aggressive anti-Russian policy,” adding that “we constantly hear threats against our country and our people.”Partial Mobilization in Russia In light of the latest developments in Donbass, Putin announced he had signed a decree on partial mobilization in Russia.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S04"
+        },
+        {
+          "text": "He added that mobilization will begin on Wednesday, noting that only reservists will be subject to conscription, first of all those who have relevant experience and military professions.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "He added that mobilization will begin on Wednesday, noting that only reservists will be subject to conscription, first of all those who have relevant experience and military professions.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S05"
+        },
+        {
+          "text": "Referendums in Donbass, Kherson and ZaporozhyeThe Russian president also said that Russia will do everything to ensure security at the upcoming self-determination referendums in Donbass and two Ukrainian regions which have appealed to Moscow, seeking its support.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Referendums in Donbass, Kherson and ZaporozhyeThe Russian president also said that Russia will do everything to ensure security at the upcoming self-determination referendums in Donbass and two Ukrainian regions which have appealed to Moscow, seeking its support.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S06"
+        },
+        {
+          "text": "Putin also referred to “the policy of intimidation, terror, and violence” pursued by Kiev with respect to Donbass residents, a policy that Putin said becomes “more massive, terrible and barbaric.”He noted that Kiev’s regime of repressions against its own citizens established shortly after the 2014 armed coup had been strengthened across Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Putin also referred to “the policy of intimidation, terror, and violence” pursued by Kiev with respect to Donbass residents, a policy that Putin said becomes “more massive, terrible and barbaric.”He noted that Kiev’s regime of repressions against",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Putin also referred to “the policy of intimidation, terror, and violence” pursued by Kiev with respect to Donbass residents, a policy that Putin said becomes “more massive, terrible and barbaric.”He noted that Kiev’s regime of repressions against its own citizens established shortly after the 2014 armed coup had been strengthened across Ukraine.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S07"
+        },
+        {
+          "text": "Putin emphasized that he knows that \"the majority of people living in the territories liberated from neo-Nazis, including first of all the historical lands of Novorossiya, do not want to be under the yoke of the neo-Nazi regime.”He added that up to 7.5 million people lived in the Donetsk and Luhansk People's Republics (DPR) and (LPR) as well as the Zaporozhye and Kherson regions before the outbreak of hostilities.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Putin emphasized that he knows that \"the majority of people living in the territories liberated from neo-Nazis, including first of all the historical lands of Novorossiya, do not want to be under the yoke of the neo-Nazi",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Putin emphasized that he knows that \"the majority of people living in the territories liberated from neo-Nazis, including first of all the historical lands of Novorossiya, do not want to be under the yoke of the neo-Nazi regime.”He added that up to 7.5 million people lived in the Donetsk and Luhansk People's Republics (DPR) and (LPR) as well as the Zaporozhye and Kherson regions before the outbreak of hostilities.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S08"
+        },
+        {
+          "text": "Putin also pledged to use “all means” to defend the new Russian territories.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "Putin also pledged to use “all means” to defend the new Russian territories.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S09"
+        },
+        {
+          "text": "He warned that “those trying to blackmail us with nuclear weapons should know that the tables can turn on them”.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "He warned that “those trying to blackmail us with nuclear weapons should know that the tables can turn on them”.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S10"
+        },
+        {
+          "text": "Russian Forces Act 'Competently' in UkraineTouching upon Russia’s ongoing special military operation in Ukraine, Putin said that Russian forces are acting competently, liberating the territory step by step.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Russian Forces Act 'Competently' in UkraineTouching upon Russia’s ongoing special military operation in Ukraine, Putin said that Russian forces are acting competently, liberating the territory step by step.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S11"
+        },
+        {
+          "text": "He noted that the Lugansk People's Republic had already been almost completely cleared of neo-Nazis, and that fighting in in the Donetsk People's Republic is underway.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "He noted that the Lugansk People's Republic had already been almost completely cleared of neo-Nazis, and that fighting in in the Donetsk People's Republic is underway.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S12"
+        },
+        {
+          "text": "He stressed that the main goal of the Russian special operation in Ukraine remains liberation of Donbass.FOLLOW OUR LIVE COVERAGE TO FIND OUT MORE ON UKRAINE:",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He stressed that the main goal of the Russian special operation in Ukraine remains liberation of Donbass.FOLLOW OUR LIVE COVERAGE TO FIND OUT MORE ON UKRAINE:",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "S13"
         }
       ]
     },
@@ -372,22 +2105,24 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "Russian President Vladimir Putin announced a partial mobilization in a televised address to the nation on Wednesday, pointing to the threats to the country’s existence posed by the West and the inevitable nature of the special military operation in Ukraine.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "Vladimir Putin",
+              "role": "Russian President",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country associated with the stated role or institution."
             }
+          ],
+          "topics": [
+            "timing_and_sequence",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Russian President Vladimir Putin announced a partial mobilization in a televised address to the nation on Wednesday, pointing to the threats to the country’s existence posed by the West and the inevitable nature of the special military operation in Ukraine.",
@@ -395,88 +2130,244 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "T01"
+        },
+        {
+          "text": "The stretched-out frontline, the constant shelling of Russian borderline areas by the Ukrainian military and attacks on liberated regions required the call-up of servicemen from the reserve, Putin explained.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The stretched-out frontline, the constant shelling of Russian borderline areas by the Ukrainian military and attacks on liberated regions required the call-up of servicemen from the reserve, Putin explained.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "T02"
+        },
+        {
+          "text": "The reservists and Donbass volunteers will be entitled to the same guarantees enjoyed by contract-enlisted servicemen.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The reservists and Donbass volunteers will be entitled to the same guarantees enjoyed by contract-enlisted servicemen.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "T03"
+        },
+        {
+          "text": "TASS has put together the highlights of Putin’s address broadcast live by Russian TV Channels.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "TASS has put together the highlights of Putin’s address broadcast live by Russian TV Channels.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "T04"
+        },
+        {
+          "text": "As proposed by the Russian General Staff and the Defense Ministry, Russia will call a partial mobilization and these measures will begin already on September 21.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "As proposed by the Russian General Staff and the Defense Ministry, Russia will call a partial mobilization and these measures will begin already on September 21.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "T05"
+        },
+        {
+          "text": "Russia will call up reservists, primarily those who served in the army.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Russia will call up reservists, primarily those who served in the army.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-21.",
+          "id": "T06"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "cnn",
       "target": "europeanpravda",
-      "source_claim": "cnn-01",
-      "target_claim": "europeanpravda-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN01",
+      "target_claim": "EP04",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “mobilization”, “president”, “vladimir”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "cnn",
       "target": "global_times",
-      "source_claim": "cnn-01",
-      "target_claim": "global_times-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN01",
+      "target_claim": "GT01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “mobilization”, “announced”, “president”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C03",
+      "relation": "neutral",
       "source": "europeanpravda",
       "target": "global_times",
-      "source_claim": "europeanpravda-01",
-      "target_claim": "global_times-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "EP04",
+      "target_claim": "GT01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “mobilization”, “president”, “partial”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E03",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C04",
+      "relation": "neutral",
       "source": "europeanpravda",
       "target": "tass",
-      "source_claim": "europeanpravda-01",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "EP04",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “mobilization”, “president”, “vladimir”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E04",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C05",
+      "relation": "neutral",
       "source": "global_times",
       "target": "tass",
-      "source_claim": "global_times-01",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "GT01",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “mobilization”, “announced”, “president”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E05",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -488,506 +2379,84 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-09-21",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "military_mobilization",
+        "framing_dimension_id": "mobilization_and_military_service",
         "framing_dimension_label": "Mobilization and military service"
+      },
+      {
+        "framing_dimension_id": "purpose_of_the_mobilization",
+        "framing_dimension_label": "Purpose of the mobilization"
+      },
+      {
+        "framing_dimension_id": "threat_and_responsibility_for_escalation",
+        "framing_dimension_label": "Threat and responsibility for escalation"
       }
     ],
     "edges": [
       {
-        "id": "F01",
-        "source": "censor",
+        "relation": "supportive",
+        "label": "The reservist figure gives scale to the escalation",
+        "shared_focus": "The reservist figure gives scale to the escalation",
+        "source_lens": "Moscow announced the “partial mobilisation” of 300,000 reservists ahead of heavily stage-managed votes in four occupied regions of Ukraine to join Russia",
+        "target_lens": "Russian President Vladimir Putin announced the immediate “partial mobilization” of Russian citizens on Wednesday, a move that threatens to escalate his faltering invasion of Ukraine following a string of defeats that caused recriminations in Moscow",
+        "reason": "The Financial Times reports an announced call-up of 300,000 reservists. That figure gives concrete scale to the expansion in military manpower that CNN says threatens to escalate the invasion.",
+        "caveat": "This is the announced figure, not an independently verified count of people mobilized.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "FT03",
+        "target_claim": "CNN01",
+        "source": "ft",
         "target": "cnn",
-        "source_claim": "censor-01",
-        "target_claim": "cnn-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "support_scope": "This is the announced figure, not an independently verified count of people mobilized.",
+        "framing_dimension_id": "mobilization_and_military_service",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target"
       },
       {
+        "relation": "contradiction",
+        "label": "Escalating an invasion versus a defensive necessity",
+        "shared_focus": "Escalating an invasion versus a defensive necessity",
+        "source_lens": "Russian President Vladimir Putin announced the immediate “partial mobilization” of Russian citizens on Wednesday, a move that threatens to escalate his faltering invasion of Ukraine following a string of defeats that caused recriminations in Moscow",
+        "target_lens": "Russian President Vladimir Putin announced a partial mobilization in a televised address to the nation on Wednesday, pointing to the threats to the country’s existence posed by the West and the inevitable nature of the special military operation in Ukraine",
+        "reason": "CNN describes mobilization as an escalation of Russia’s faltering invasion. TASS relays Putin’s justification of the same decision as necessary to address existential threats from the West.",
+        "caveat": "These are competing descriptions of the purpose of the policy. The announcement itself is common to both accounts.",
+        "direction_reason": "The arrow shows the review order for the two opposed accounts.",
+        "source_claim": "CNN01",
+        "target_claim": "T01",
+        "source": "cnn",
+        "target": "tass",
+        "framing_dimension_id": "purpose_of_the_mobilization",
         "id": "F02",
-        "source": "censor",
-        "target": "europeanpravda",
-        "source_claim": "censor-01",
-        "target_claim": "europeanpravda-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       },
       {
+        "relation": "contradiction",
+        "label": "A Russian threat to the West versus a response to Western threats",
+        "shared_focus": "A Russian threat to the West versus a response to Western threats",
+        "source_lens": "After announcing partial mobilization in the Russian Federation, President Vladimir Putin once again threatened Western countries with the nuclear weapons",
+        "target_lens": "Russian President Vladimir Putin announced a partial mobilization in a televised address to the nation on Wednesday, pointing to the threats to the country’s existence posed by the West and the inevitable nature of the special military operation in Ukraine",
+        "reason": "European Pravda presents Putin’s address as threatening Western countries with nuclear weapons. TASS foregrounds Putin’s own claim of threats from the West as the reason the mobilization was necessary.",
+        "caveat": "The passages frame who is escalating. They do not establish mutually exclusive facts about every threat or action.",
+        "direction_reason": "The arrow shows the review order for the two opposed accounts.",
+        "source_claim": "EP04",
+        "target_claim": "T01",
+        "source": "europeanpravda",
+        "target": "tass",
+        "framing_dimension_id": "threat_and_responsibility_for_escalation",
         "id": "F03",
-        "source": "censor",
-        "target": "ft",
-        "source_claim": "censor-01",
-        "target_claim": "ft-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilisation”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "censor",
-        "target": "global_times",
-        "source_claim": "censor-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "censor",
-        "target": "kyivpost",
-        "source_claim": "censor-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "censor",
-        "target": "sputnik",
-        "source_claim": "censor-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “Partial Mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F07",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F08",
-        "source": "cnn",
-        "target": "europeanpravda",
-        "source_claim": "cnn-01",
-        "target_claim": "europeanpravda-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F09",
-        "source": "cnn",
-        "target": "ft",
-        "source_claim": "cnn-01",
-        "target_claim": "ft-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilisation”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F10",
-        "source": "cnn",
-        "target": "global_times",
-        "source_claim": "cnn-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F11",
-        "source": "cnn",
-        "target": "kyivpost",
-        "source_claim": "cnn-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F12",
-        "source": "cnn",
-        "target": "sputnik",
-        "source_claim": "cnn-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “Partial Mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F13",
-        "source": "cnn",
-        "target": "tass",
-        "source_claim": "cnn-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F14",
-        "source": "europeanpravda",
-        "target": "global_times",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F15",
-        "source": "europeanpravda",
-        "target": "kyivpost",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F16",
-        "source": "europeanpravda",
-        "target": "sputnik",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “Partial Mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F17",
-        "source": "europeanpravda",
-        "target": "tass",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F18",
-        "source": "ft",
-        "target": "global_times",
-        "source_claim": "ft-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilisation” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F19",
-        "source": "ft",
-        "target": "kyivpost",
-        "source_claim": "ft-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilisation” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F20",
-        "source": "ft",
-        "target": "sputnik",
-        "source_claim": "ft-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilisation” and “Partial Mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F21",
-        "source": "ft",
-        "target": "tass",
-        "source_claim": "ft-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilisation” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F22",
-        "source": "global_times",
-        "target": "kyivpost",
-        "source_claim": "global_times-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F23",
-        "source": "global_times",
-        "target": "sputnik",
-        "source_claim": "global_times-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “Partial Mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F24",
-        "source": "global_times",
-        "target": "tass",
-        "source_claim": "global_times-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F25",
-        "source": "kyivpost",
-        "target": "sputnik",
-        "source_claim": "kyivpost-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “Partial Mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F26",
-        "source": "kyivpost",
-        "target": "tass",
-        "source_claim": "kyivpost-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “partial mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F27",
-        "source": "sputnik",
-        "target": "tass",
-        "source_claim": "sputnik-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military_mobilization",
-        "label": "Shared focus on mobilization and military service",
-        "shared_focus": "Mobilization and military service",
-        "source_lens": "Mobilization and military service",
-        "target_lens": "Mobilization and military service",
-        "reason": "The cited passages foreground this aspect through “Partial Mobilization” and “partial mobilization”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

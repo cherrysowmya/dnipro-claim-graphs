@@ -1,0 +1,787 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-03-17",
+    "date": "2022-03-17",
+    "label": "Survivors emerge after the Mariupol theatre bombing",
+    "description": "The strike on a shelter prompted accounts of survivors and conflicting attribution of the attack. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "rescue",
+      "label": "What was known about survivors",
+      "scope_note": "Separate people seen leaving, estimated shelter occupancy and unresolved casualties."
+    },
+    {
+      "id": "cause",
+      "label": "Attribution of the March 16 theatre bombing",
+      "scope_note": "Record which accounts name an actor, offer a denial or withhold confirmation."
+    },
+    {
+      "id": "civilians",
+      "label": "Evidence about civilian shelter",
+      "scope_note": "The marking and evidence about people seeking shelter warrant separate claims."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "d6f2ee0f-415d-41b5-8976-d50d2a41cb3a",
+        "title": "In Mariupol drama theater began to dismantle debris, people are alive – MP Taruta",
+        "url": "https://censor.net/en/news/3325996/in_mariupol_drama_theater_began_to_dismantle_debris_people_are_alive_mp_taruta",
+        "publication_date": "2022-03-17",
+        "text_sha256": "1d94b39f58908894f416cbe4e4c2fe0b3f8546f2b34ff76beec04e985281b912"
+      },
+      "attention": "Taruta’s rescue update leads, followed by a short description of the theatre’s use and the previous day’s attack.",
+      "claims": [
+        {
+          "id": "C01",
+          "text": "Taruta says the theatre’s shelter withstood the bombing.",
+          "topics": [
+            "rescue"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Serhiy Taruta",
+              "role": "Member of Ukraine’s parliament",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The structural condition is the basis of the initial positive news.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Mariupol, morning of March 17.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The bomb shelter withstood.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "C02",
+          "text": "Taruta says debris clearance had started and people were coming out alive.",
+          "topics": [
+            "rescue"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Serhiy Taruta",
+              "role": "Member of Ukraine’s parliament",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The report records a rescue in progress.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Mariupol, March 17.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The rubble began to be dismantled, people are coming out alive,\" Taruta said on his Facebook page.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "C03",
+          "text": "Censor.NET says Russian forces dropped a bomb on the theatre where residents were sheltering from shelling.",
+          "topics": [
+            "cause",
+            "civilians"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The narration directly attributes the March 16 strike.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-17.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "As reported, on March 16, Russian occupiers dropped a high-powered bomb on the building of the drama theatre in the city of Mariupol, Donetsk region, where residents of the city were hiding from shelling.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "45e068c3-6ab7-4ebb-9db5-4cb8ca35ef64",
+        "title": "Survivors emerge from rubble of Mariupol theater bombed by Russia",
+        "url": "https://www.cnn.com/2022/03/17/europe/ukraine-mariupol-bombing-theater-russia-intl/index.html",
+        "publication_date": "2022-03-17",
+        "text_sha256": "447b1d2b869e140a1ab19712b0afae213d871f111e482dfbce86f84ae6810e0c"
+      },
+      "attention": "The account leads with survivors, then contrasts civilian shelter evidence, the city council’s attribution and Russia’s denial.",
+      "claims": [
+        {
+          "id": "CNN01",
+          "text": "Denisova says adults and children were coming out alive, with the overall impact still unknown.",
+          "topics": [
+            "rescue",
+            "civilians"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Liudmyla Denisova",
+              "role": "Ukrainian parliament’s human rights commissioner",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The claim recognizes survivors and preserves uncertainty.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Mariupol, early March 17.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Liudmyla Denisova, the Ukrainian Parliament's commissioner for Human Rights, said earlier on Thursday that adults and children were coming out alive but the full extent of the impact remained unclear.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN02",
+          "text": "The council says Russian forces deliberately destroyed the theatre in central Mariupol.",
+          "topics": [
+            "cause"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mariupol City Council",
+              "role": "Municipal authorities in Mariupol",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The quoted statement assigns responsibility and alleges intent.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Following the March 16 attack.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "After the bombing on Wednesday, Mariupol City Council shared an image of the building and said Russian forces had \"purposefully and cynically destroyed the Drama Theater in the heart of Mariupol.\"",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN03",
+          "text": "CNN reports satellite images showed the word children written on both sides of the theatre before the attack.",
+          "topics": [
+            "civilians"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The images document markings around a civilian shelter.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Mariupol, before March 16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The word \"children\" was spelled out on two sides of the theater before it was bombed, according to satellite images.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN04",
+          "text": "CNN says it was unclear whether everyone who sheltered in the building survived.",
+          "topics": [
+            "rescue"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The report declines to extrapolate from known survivors to everyone.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-17.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "It was not yet clear whether all those who sheltered in the theater had survived.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "657ceaed-9d56-4e90-8941-c5f56fe74836",
+        "title": "Беженка из Мариуполя рассказала о подрыве драмтеатра националистами «Азова»",
+        "url": "https://iz.ru/1306474/2022-03-17/bezhenka-iz-mariupolia-rasskazala-o-podryve-dramteatra-natcionalistami-azova",
+        "publication_date": "2022-03-17",
+        "text_sha256": "a448ed41c1dd3ff33a3d63ab5eaea82556886c0dff8026a77926a83cf73297b8"
+      },
+      "attention": "The article foregrounds a resident who had escaped the city and Russia’s attribution of the explosion to Azov.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "An evacuee interviewed by Izvestia alleges that Azov fighters blew up the theatre while withdrawing.",
+          "topics": [
+            "cause"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mariupol evacuee",
+              "role": "Resident quoted by Izvestia without a name",
+              "country": "Unknown"
+            }
+          ],
+          "attention": "The article centers her allegation. Her vantage point at the moment of the blast is unspecified.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-17.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Отходя, они бомбоубежище — драмтеатр разбомбили и всё, людей к нам привезли с осколками», — рассказала она.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "An evacuee interviewed by Izvestia alleges that Azov fighters blew up the theatre while withdrawing."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "The evacuee says she and her children had hidden in a basement with other residents for 15 days.",
+          "topics": [
+            "civilians"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mariupol evacuee",
+              "role": "Resident quoted by Izvestia without a name",
+              "country": "Unknown"
+            }
+          ],
+          "attention": "The sheltering concerns her own experience and is separate from the theatre’s occupancy.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-17.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "По словам женщины, она с детьми и другими жителями города 15 дней пряталась в подвале.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "The evacuee says she and her children had hidden in a basement with other residents for 15 days."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "fc90b5f5-1f3f-4a47-a528-f80ea4834943",
+        "title": "LIVE UPDATES: Pentagon Official Says US Cannot Confirm Which Forces Struck Mariupol Theater",
+        "url": "https://sputniknews.com/20220317/live-updates-russias-emercom-supplying-2000-tonnes-of-humanitarian-aid-to-donbass-ukraine-1093944944.html",
+        "publication_date": "2022-03-17",
+        "text_sha256": "a50d93c48684f0e205ff16844e326c1081629b3be35892c4f24be5ac59f0fa49"
+      },
+      "attention": "The relevant live entries focus on the Pentagon’s stated inability to identify the attacker and summarize the Ukrainian account alongside that statement.",
+      "claims": [
+        {
+          "id": "S01",
+          "text": "A US defence official says Washington cannot confirm which force struck the theatre.",
+          "topics": [
+            "cause"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Senior US defence official",
+              "role": "Official cited by Sputnik without a name",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The statement explicitly withholds attribution.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 17.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The United States cannot confirm which force struck a drama theater building in Mariupol, a senior US defense official said on Thursday.",
+            "paragraphs": [
+              30
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S02",
+          "text": "Sputnik reports that Ukraine attributed destruction of the theatre to a Russian airstrike and said it was being used as a shelter.",
+          "topics": [
+            "cause",
+            "civilians"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukrainian authorities",
+              "role": "Ukraine’s account summarized in the live blog",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The Ukrainian attribution is presented as a claim alongside the US caveat.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-17.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "On Wednesday, Ukraine claimed that a Russian airstrike leveled a drama theater that was allegedly being used as a bomb shelter.",
+            "paragraphs": [
+              31
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "4cf473f8-19bb-4f79-a59e-f222bca279f1",
+        "title": "Russia vows to bring Kiev regime to justice for crimes against humanity",
+        "url": "https://tass.com/politics/1423549",
+        "publication_date": "2022-03-17",
+        "text_sha256": "f604298e0445881138d9ad44e6a8fca8fd26fcf59bfd19eedc0ede79c4f7c5e4"
+      },
+      "attention": "Zakharova’s accusation of blame-shifting leads, followed by Moscow’s alternative account of what destroyed the theatre.",
+      "claims": [
+        {
+          "id": "T01",
+          "text": "Zakharova accuses Kyiv of trying to shift responsibility for the explosion to Russia by alleging an airstrike.",
+          "topics": [
+            "cause"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Maria Zakharova",
+              "role": "Russian foreign ministry spokesperson",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "She contests Kyiv’s attribution and imputes a political motive.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 17 briefing.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"The blame for everything that happened in Mariupol, particularly in the context of the Drama Theater building bombing, the Kiev regime immediately tried to shift on the Russian troops who, allegedly dropped a bomb on the theater building,\" she said.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "Russia’s defence ministry says Azov fighters used explosives to demolish the theatre.",
+          "topics": [
+            "cause"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Defence",
+              "role": "Military ministry statement",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "Russia gives a competing account of the actor and means.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 16 statement carried March 17.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The Russian Defense Ministry announced late of Wednesday that militants of the Azov nationalist battalion blew up the Mariupol theater building, which they previously rigged with explosives.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "tass",
+      "target": "cnn",
+      "source_claim": "T02",
+      "target_claim": "CNN02",
+      "relation": "contradiction",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "cause",
+      "label": "Russia and Mariupol’s council name different attackers",
+      "reason": "The ministry describes an explosion attributed to Azov from inside. The council attributes the destruction to Russian forces.",
+      "caveat": "The accounts concern the same theatre and event and conflict about the responsible force.",
+      "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+    },
+    {
+      "id": "E02",
+      "source": "izvestia",
+      "target": "censor",
+      "source_claim": "I01",
+      "target_claim": "C03",
+      "relation": "contradiction",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "cause",
+      "label": "An account of demolition conflicts with an account of a Russian bomb",
+      "reason": "The evacuee says withdrawing fighters blew up the theatre. Censor.NET attributes the harm to a Russian bomb.",
+      "caveat": "The evacuee’s vantage point and the reporting outlet’s source for its own statement are not established by these passages.",
+      "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+    },
+    {
+      "id": "E03",
+      "source": "sputnik",
+      "target": "cnn",
+      "source_claim": "S01",
+      "target_claim": "CNN02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "cause",
+      "label": "Official uncertainty alongside the city’s attribution",
+      "reason": "The US official’s inability to confirm the actor does not itself disprove the attribution by the city.",
+      "caveat": "The comparison preserves what each source claims to know."
+    },
+    {
+      "id": "E04",
+      "source": "cnn",
+      "target": "censor",
+      "source_claim": "CNN01",
+      "target_claim": "C02",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "rescue",
+      "label": "The human rights commissioner gives a second official survivor account",
+      "reason": "Denisova separately says adults and children were emerging, supporting Taruta’s report of people leaving alive.",
+      "caveat": "The reports may rely on overlapping information. They provide no total.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E05",
+      "source": "cnn",
+      "target": "sputnik",
+      "source_claim": "CNN03",
+      "target_claim": "S02",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "civilians",
+      "label": "Exterior markings support the reported shelter use",
+      "reason": "The markings provide contextual evidence that children were understood to be inside or near the theatre before it was struck.",
+      "caveat": "The images do not count people or establish whether the attacker saw the marking.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "china_daily",
+      "outlet": "China Daily",
+      "country": "China",
+      "article_id": "f9f5239b-2f4a-4012-a0ba-4e0620228712",
+      "article_title": "US, NATO hold key to solving Ukraine crisis: FM spokesperson",
+      "article_url": "https://www.chinadaily.com.cn/a/202203/17/WS62333ad9a310fd2b29e51973.html",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda",
+      "country": "Ukraine",
+      "article_id": "df00848f-d3d1-41c8-ac76-b2ecc01f48b2",
+      "article_title": "ICJ First Order in the \"Genocide Case\" against Russia: Details and Implications",
+      "article_url": "https://www.eurointegration.com.ua/eng/articles/2022/03/17/7136140/",
+      "reason": "The closest available article overlaps on “Mariupol”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "ft",
+      "outlet": "Financial Times",
+      "country": "United Kingdom",
+      "article_id": "ae156544-b069-466e-b5d9-51d5aac73303",
+      "article_title": "Economic impact of war in Ukraine could go from bad to worse",
+      "article_url": "https://www.ft.com/content/9a7ab033-8569-4877-b543-7ab0db19654a",
+      "reason": "The closest available article overlaps on “Mariupol”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "global_times",
+      "outlet": "Global Times",
+      "country": "China",
+      "article_id": "cd1dce32-b091-45af-a8e4-82916a50ed6e",
+      "article_title": "FAO warns of food crisis from conflict in Ukraine",
+      "article_url": "https://www.globaltimes.cn/page/202203/1255136.shtml",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "The theatre was damaged on March 16. The articles dated March 17 cover initial survivors, civilian shelter and conflicting accounts of responsibility. Early survivor reports do not determine a final toll.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-03-17",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "responsibility_for_destruction_of_the_shelter",
+        "framing_dimension_label": "Responsibility for destruction of the shelter"
+      },
+      {
+        "framing_dimension_id": "survival_as_a_measure_of_the_shelter_s_condition",
+        "framing_dimension_label": "Survival as a measure of the shelter’s condition"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "cnn",
+        "target": "tass",
+        "source_claim": "CNN02",
+        "target_claim": "T01",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "responsibility_for_destruction_of_the_shelter",
+        "shared_focus": "Whether the explosion is presented as a deliberate Russian act or Kyiv’s misattribution",
+        "source_lens": "Deliberate destruction assigned to Russian forces",
+        "target_lens": "Russian involvement cast as a blame-shifting allegation",
+        "label": "Deliberate destruction assigned to Russian forces vs. Russian involvement cast as a blame-shifting allegation",
+        "reason": "The council assigns responsibility to Russia while Zakharova challenges the attribution and Kyiv’s stated purpose in making it.",
+        "caveat": "This records opposing official framings of the same event.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      },
+      {
+        "id": "F02",
+        "source": "cnn",
+        "target": "censor",
+        "source_claim": "CNN01",
+        "target_claim": "C01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "survival_as_a_measure_of_the_shelter_s_condition",
+        "shared_focus": "What the emergence of adults and children shows about the protective space",
+        "source_lens": "Survivors emerging with the wider toll still unclear",
+        "target_lens": "The shelter endured enough to protect some occupants",
+        "label": "Survivors emerging with the wider toll still unclear reinforces The shelter endured enough to protect some occupants",
+        "reason": "Denisova’s account of people leaving alive supplies concrete evidence for the limited protective claim.",
+        "caveat": "The evidence does not establish that the whole shelter remained intact or that everyone survived.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "Some shelter occupants survived and were able to emerge."
+      }
+    ]
+  }
+}

@@ -1,0 +1,838 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-03-13",
+    "date": "2022-03-13",
+    "label": "Strike on a Ukrainian military training site near the Polish border",
+    "description": "The strike drew attention to the proximity of the fighting to NATO territory and prompted conflicting accounts of casualties. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "casualties",
+      "label": "Reported effects of the Yavoriv attack",
+      "scope_note": "Check reporting time, geography and who is included in each count."
+    },
+    {
+      "id": "target",
+      "label": "What was hit and how the target was described",
+      "scope_note": "Distinguish historical use from competing descriptions of contemporary use."
+    },
+    {
+      "id": "border",
+      "label": "The attack’s wider geographic significance",
+      "scope_note": "Reports concern the western Ukrainian region and proximity to Poland."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "656b70c5-8e9d-46e5-9be0-388490e018dd",
+        "title": "Some 35 people killed, 134 wounded as result of shelling at Yavoriv training ground – Regional Military Administration",
+        "url": "https://censor.net/en/news/3324549/some_35_people_killed_134_wounded_as_result_of_shelling_at_yavoriv_training_ground_regional_military",
+        "publication_date": "2022-03-13",
+        "text_sha256": "fed10aa5a95a85a085219d8b6f4e205e1d70900354de6d3ae70deef3cc1fae64"
+      },
+      "attention": "The local military administration’s revised tally leads and is distinguished from the early number.",
+      "claims": [
+        {
+          "id": "C01",
+          "text": "Kozytskyi gives a revised toll of 35 killed and 134 injured at the Yavoriv center.",
+          "topics": [
+            "casualties"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Maksym Kozytskyi",
+              "role": "Head of the Lviv regional military administration",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The lead identifies the later toll as an update.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Yavoriv district, March 13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "According to updated data, as a result of a missile attack on the International Center for Peacekeeping and Security of the Hetman Sahaidachny National Academy of Land Forces in Yavoriv district of Lviv region",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "C02",
+          "text": "Censor.NET notes that the earlier reports counted nine people killed and 57 injured.",
+          "topics": [
+            "casualties"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The brief preserves the prior figures as an earlier update.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Yavoriv, earlier March 13 report.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Earlier it was reported about nine dead and 57 injured as a result of the missile attack.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "07596708-e7a1-4426-b835-c3e3f20cb963",
+        "title": "Dozens killed as Russian forces strike targets in western Ukraine",
+        "url": "https://www.cnn.com/2022/03/13/europe/russia-invasion-ukraine-03-13-intl-hnk/index.html",
+        "publication_date": "2022-03-13",
+        "text_sha256": "5d72a5ea61000590cea2f86476a6d3e1c8908e9d0c9d60061ecd4645566d4f86"
+      },
+      "attention": "CNN places the strike within a widening attack in western Ukraine, giving the base’s training history and Kyiv’s interpretation of proximity to NATO.",
+      "claims": [
+        {
+          "id": "CNN01",
+          "text": "CNN says the Yavoriv base between Lviv and Poland has hosted joint exercises with NATO and Western military personnel.",
+          "topics": [
+            "target",
+            "border"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The passage links the base to Western countries through training history.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Located between Lviv and the Polish border, the military base has held joint drills with NATO and Western military personnel, including the United States.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN02",
+          "text": "Reznikov condemns the strike as an attack on peace and security near the EU and NATO border.",
+          "topics": [
+            "border",
+            "target"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Oleksii Reznikov",
+              "role": "Ukrainian defense minister",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The minister stresses the proximity of the strike to alliance territory.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "near the EU-NATO border",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "supporting_sentence": "Local authorities say 35 people were killed and 134 injured at the military base, in what Ukraine's Minister of Defence Oleksii Reznikov described as a \"terrorist attack\" on peace and security \"near the EU-NATO border.\""
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN03",
+          "text": "CNN describes Lviv as a transit point for many displaced Ukrainians heading toward Poland.",
+          "topics": [
+            "border"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The context is the role of western Ukraine for people in flight.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Lviv, reported March 13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Hundreds of thousands of them have flooded into the city in search of relative safety, with many using it as a stopping point before making their way to the Polish border about 43 miles (70 kilometers) away.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "Financial Times",
+      "country": "United Kingdom",
+      "article": {
+        "id": "7dfdc25c-bed2-495f-8f15-953c3cebc32b",
+        "title": "Russian strike at west Ukraine base kills 35 as offensive widens",
+        "url": "https://www.ft.com/content/8a9c8e30-eada-4061-9765-9d8e71805512",
+        "publication_date": "2022-03-13",
+        "text_sha256": "ded8ae5da10401be385c719becbfd65e8afa0d57fc472e2cc599c60a67ecf0fc"
+      },
+      "attention": "The report foregrounds the wider geographic reach of the war and compares Ukrainian and Russian official assessments of the victims.",
+      "claims": [
+        {
+          "id": "FT01",
+          "text": "Kozytskyi says 35 people died and 134 were injured.",
+          "topics": [
+            "casualties"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Maksym Kozytskyi",
+              "role": "Head of the Lviv regional military administration",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The report ties its casualty headline to the regional official.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Maksym Kozytskyi, governor of Lviv region, said 35 people died and 134 were injured in the attack, which included up to 30 missiles in total. Russia’s",
+            "paragraphs": [
+              13,
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT02",
+          "text": "FT reports that Russia’s defence ministry suggests that as many as 180 foreign fighters were killed.",
+          "topics": [
+            "casualties",
+            "target"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Defence",
+              "role": "Military ministry statement",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The target population and upper-bound character of the estimate are distinct from the Ukrainian tally.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "injured in the attack, which included up to 30 missiles in total. Russia’s ministry of defence suggested up to 180 foreign fighters were killed. The claims",
+            "paragraphs": [
+              14,
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT03",
+          "text": "FT treats the strike as extending Russia’s assault close to the NATO boundary.",
+          "topics": [
+            "border"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The article gives regional scope to the strike rather than treating it only as an attack on a base.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The raid on the base, which has been used for training involving western instructors, took Putin’s military assault to within 10 miles of Nato’s border, underlining the danger that Europe’s biggest land invasion since 1945 could",
+            "paragraphs": [
+              9,
+              10,
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "Global Times",
+      "country": "China",
+      "article": {
+        "id": "9d606c32-a677-4746-b195-917600addacc",
+        "title": "Explosions heard in Ukraine's Lviv on Sunday morning",
+        "url": "https://www.globaltimes.cn/page/202203/1254709.shtml",
+        "publication_date": "2022-03-13",
+        "text_sha256": "66795ff58ddbe4fa352f437baa4a783e2595166fb995e8e75e64ffab98f50e78"
+      },
+      "attention": "The early brief describes what residents in Lviv heard and the preceding alerts before reporting identified a target.",
+      "claims": [
+        {
+          "id": "GT01",
+          "text": "Global Times says explosions were heard in Lviv early Sunday.",
+          "topics": [
+            "border"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The early brief locates the sounds, without yet identifying a target.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Lviv, around 6 a.m. March 13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Explosions were heard on Sunday in Ukraine's western city of Lviv at about 6 a.m. local time (0400 GMT).",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "GT02",
+          "text": "Global Times says earlier air-raid alerts sent Lviv residents to shelters.",
+          "topics": [
+            "border"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The brief records a direct effect on people in the city.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Lviv, around 3:30 a.m. March 13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Earlier in the day, air raid alerts went off in Lviv at 3:30 a.m. local time, with residents rushing to bomb shelters for security.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "2538d0ce-d1d8-40fc-8d9f-8e7239801f90",
+        "title": "Владимир Зеленский сменил главу СБУ в Львовской области",
+        "url": "https://iz.ru/1304515/2022-03-13/vladimir-zelenskii-smenil-glavu-sbu-v-lvovskoi-oblasti",
+        "publication_date": "2022-03-13",
+        "text_sha256": "f288923b0913052166971d712eb3eb6ea9a1a5af4d14c89dc43f336dc89f85e5"
+      },
+      "attention": "The story leads on a new regional security chief. It also gives two specific claims from the Russian defence ministry about the strike and what the sites were used for.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "Konashenkov says Russia struck Ukrainian training facilities at Starychi and the Yavoriv training ground.",
+          "topics": [
+            "target"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Igor Konashenkov",
+              "role": "Russian Ministry of Defence spokesperson",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "His statement covers two named locations.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Ранее в этот день официальный представитель Министерства обороны РФ генерал-майор Игорь Конашенков заявил, что утром 13 марта высокоточным оружием большой дальности был нанесен удар по учебным центрам вооруженных сил Украины в населенном пункте Старичи и на военном полигоне Яворовский.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Konashenkov says Russia struck Ukrainian training facilities at Starychi and the Yavoriv training ground."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "Konashenkov says the targets trained foreign fighters and stored equipment supplied by other countries.",
+          "topics": [
+            "target"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Igor Konashenkov",
+              "role": "Russian Ministry of Defence spokesperson",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The ministry foregrounds the claimed current role of the sites.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "По его словам, на этих объектах были развернуты пункты подготовки иностранных наемников, а также находилась база хранения поступающего от зарубежных стран вооружения и военной техники.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Konashenkov says the targets trained foreign fighters and stored equipment supplied by other countries."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "58e8a4bd-bca3-44ed-afa6-3f8730620b1e",
+        "title": "US Reportedly Dropped Plan to Train Ukrainian Militants For Fear of Provoking Russia",
+        "url": "https://sputniknews.com/20220313/us-reportedly-dropped-plan-to-train-ukrainian-militants-for-fear-of-provoking-russia-1093834591.html",
+        "publication_date": "2022-03-13",
+        "text_sha256": "e5b7fece1421fd68f46a82dcfd8d3e849f92abdda8401bb843fe24413c5c601b"
+      },
+      "attention": "A story on U.S. decisions about military training includes the strike as context and uses a higher figure framed around foreign fighters.",
+      "claims": [
+        {
+          "id": "S01",
+          "text": "Sputnik says up to 180 people it describes as foreign mercenaries were killed in the attack on the Yavoriv barracks.",
+          "topics": [
+            "casualties",
+            "target"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The report uses an upper bound and a contested description of the dead.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The Yavorov 'International Peacekeeping and Security Centre' barracks, just 12 miles from the border with NATO member Poland, was destroyed in a massive Russian missile strike on Sunday morning that killed up to 180 foreign mercenaries.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S02",
+          "text": "Sputnik cites documents describing training at Yavoriv by a Ukrainian unit with a history of working with US and British forces.",
+          "topics": [
+            "target"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "Historical training links are presented as context for the strike.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-13.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "a unit that has trained with US and British forces",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "supporting_sentence": "The documents say troops were specially selected and trained for that attack under the banner of the 80th Separate Air Assault Brigade in Yavorov near Lvov — a unit that has trained with US and British forces."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "censor",
+      "target": "ft",
+      "source_claim": "C01",
+      "target_claim": "FT01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "casualties",
+      "label": "The regional administration’s updated tally",
+      "reason": "Both passages attribute the same counts to Kozytskyi.",
+      "caveat": "One official supplies both figures."
+    },
+    {
+      "id": "E02",
+      "source": "censor",
+      "target": "sputnik",
+      "source_claim": "C01",
+      "target_claim": "S01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "casualties",
+      "label": "Different populations and form of estimate",
+      "reason": "Ukraine gives a total for deaths and injuries. Sputnik gives an upper bound for a claimed subgroup.",
+      "caveat": "The sources do not establish matching sites and counting windows. An upper bound of 180 does not assert that 180 were actually killed."
+    },
+    {
+      "id": "E03",
+      "source": "sputnik",
+      "target": "cnn",
+      "source_claim": "S02",
+      "target_claim": "CNN01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "target",
+      "label": "A named example of prior multinational training",
+      "reason": "Sputnik identifies a Ukrainian unit with British and US training links, supporting the base’s historical association with foreign participants.",
+      "caveat": "The history does not identify people at the base on the day of the attack.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E04",
+      "source": "cnn",
+      "target": "izvestia",
+      "source_claim": "CNN01",
+      "target_claim": "I02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "target",
+      "label": "Documented training history and a claim about current use",
+      "reason": "CNN describes past joint drills. The Russian ministry describes current training and storage as its justification.",
+      "caveat": "Historical use does not independently verify the ministry’s claims about March 13."
+    },
+    {
+      "id": "E05",
+      "source": "global_times",
+      "target": "ft",
+      "source_claim": "GT01",
+      "target_claim": "FT03",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "border",
+      "label": "Sounds in Lviv and a strike near the border",
+      "reason": "The city heard explosions and FT locates a strike farther west.",
+      "caveat": "The Global Times brief did not yet identify the target."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "china_daily",
+      "outlet": "China Daily",
+      "country": "China",
+      "article_id": "22e7217c-8e6a-49e5-9588-41ea8fa31099",
+      "article_title": "Putin, Macron, Scholz discuss Ukraine crisis over phone",
+      "article_url": "https://www.chinadaily.com.cn/a/202203/13/WS622d336ba310cdd39bc8c36d.html",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda",
+      "country": "Ukraine",
+      "article_id": "95957b0b-a50c-4920-93e2-d44088ab2ec9",
+      "article_title": "The Vast Majority of Europeans Support Arms Supplies to Ukraine and Sanctions against Russia",
+      "article_url": "https://www.eurointegration.com.ua/eng/news/2022/03/13/7135855/",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "tass",
+      "outlet": "TASS",
+      "country": "Russia",
+      "article_id": "fc95e44a-6a09-44e2-9712-780f9a1f4713",
+      "article_title": "Russia’s air forces shot down Ukraine’s Su-24 aircraft, two drones — Defense Ministry",
+      "article_url": "https://tass.com/politics/1421375",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "The Yavoriv strike and nearby military centers are described with different populations, locations and casualty estimates. Separate the target’s training history from who was present that morning. Lviv city’s early air alerts supply context rather than a strike location.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-03-13",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "how_the_military_target_was_justified_or_condemned",
+        "framing_dimension_label": "How the military target was justified or condemned"
+      },
+      {
+        "framing_dimension_id": "significance_of_a_strike_near_poland",
+        "framing_dimension_label": "Significance of a strike near Poland"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "izvestia",
+        "target": "cnn",
+        "source_claim": "I02",
+        "target_claim": "CNN02",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "how_the_military_target_was_justified_or_condemned",
+        "shared_focus": "What the attack on a site with links to Western training is said to mean",
+        "source_lens": "Target presented as supporting foreign fighters and weapons",
+        "target_lens": "A strike that endangered peace near NATO",
+        "label": "Target presented as supporting foreign fighters and weapons vs. A strike that endangered peace near NATO",
+        "reason": "The ministry justifies the choice of target through a claimed role in foreign military supplies. Reznikov foregrounds threat to international security instead.",
+        "caveat": "The opposing evaluations do not independently verify who or what was at the base.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      },
+      {
+        "id": "F02",
+        "source": "cnn",
+        "target": "ft",
+        "source_claim": "CNN01",
+        "target_claim": "FT03",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "significance_of_a_strike_near_poland",
+        "shared_focus": "Why the site brought NATO into the coverage",
+        "source_lens": "A base connected to NATO through past exercises",
+        "target_lens": "The widening war reaching a NATO member’s border",
+        "label": "A base connected to NATO through past exercises reinforces The widening war reaching a NATO member’s border",
+        "reason": "The base’s training history makes clear why proximity to Poland had political significance in FT’s coverage.",
+        "caveat": "The reports do not establish an attack on NATO territory.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The link to NATO in describing the location and training history."
+      }
+    ]
+  }
+}

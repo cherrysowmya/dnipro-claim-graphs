@@ -8,6 +8,34 @@
   },
   "topics": [
     {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "status_and_treatment_of_captives",
+      "label": "Status and treatment of captives"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +55,24 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
           "text": "Human rights groups from Russia and Ukraine – Memorial and the Center for Civil Liberties – have won the Nobel Peace Prize for 2022, along with the jailed Belarusian advocate Ales Bialiatski.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Human rights groups from Russia and Ukraine – Memorial and the Center for Civil Liberties – have won the Nobel Peace Prize for 2022, along with the jailed Belarusian advocate Ales Bialiatski.",
@@ -50,9 +80,484 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN01"
+        },
+        {
+          "text": "The new laureates were honored for “an outstanding effort to document war crimes, human right abuses and the abuse of power” in their respective countries.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The new laureates were honored for “an outstanding effort to document war crimes, human right abuses and the abuse of power” in their respective countries.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN02"
+        },
+        {
+          "text": "“They have for many years promoted the right to criticize power and protect the fundamental rights of citizens,” the Norwegian Nobel Committee said.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Norwegian Nobel Committee",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“They have for many years promoted the right to criticize power and protect the fundamental rights of citizens,” the Norwegian Nobel Committee said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN03"
+        },
+        {
+          "text": "The Ukrainian group, Center for Civil Liberties, has “engaged in efforts to identify and document Russian war crimes against the Ukrainian civilian population” since the invasion was launched in February, the committee said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "The Ukrainian group, Center for Civil Liberties, has “engaged in efforts to identify and document Russian war crimes against the Ukrainian civilian population” since the invasion was launched in February, the committee said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN04"
+        },
+        {
+          "text": "The head of the Center for Civil Liberties said the group was “proud” to win the prize, calling it “a recognition of work of many human rights activists in Ukraine and not only in Ukraine.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Center for Civil Liberties",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The head of the Center for Civil Liberties said the group was “proud” to win the prize, calling it “a recognition of work of many human rights activists in Ukraine and not only in Ukraine.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Oleksandra Matviichuk, the organization’s head, said on Facebook she was “happy” that the Center had received the prize “together with our friends and partners.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Oleksandra Matviichuk",
+              "role": "the organization’s head"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Oleksandra Matviichuk, the organization’s head, said on Facebook she was “happy” that the Center had received the prize “together with our friends and partners.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN06"
+        },
+        {
+          "text": "Memorial was founded in 1987 and, after the fall of the Soviet Union, became one of Russia’s most prominent human rights watchdogs.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Memorial was founded in 1987 and, after the fall of the Soviet Union, became one of Russia’s most prominent human rights watchdogs.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN07"
+        },
+        {
+          "text": "It has worked to expose the abuses and atrocities of the Stalinist era.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It has worked to expose the abuses and atrocities of the Stalinist era.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN08"
+        },
+        {
+          "text": "The group was shut down by Russian courts in the past year, in a major blow to the country’s hollowed-out civil rights landscape.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The group was shut down by Russian courts in the past year, in a major blow to the country’s hollowed-out civil rights landscape.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN09"
+        },
+        {
+          "text": "Bialiatski, meanwhile, has documented human rights abuses in Belarus since the 1980s.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Bialiatski, meanwhile, has documented human rights abuses in Belarus since the 1980s.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN10"
+        },
+        {
+          "text": "He founded the organization Viasna, or Spring, in 1996 after a referendum that consolidated the authoritarian powers of president and close Russian ally, Lukashenko.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He founded the organization Viasna, or Spring, in 1996 after a referendum that consolidated the authoritarian powers of president and close Russian ally, Lukashenko.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN11"
+        },
+        {
+          "text": "Despite tremendous personal hardship, Mr Bialiatski has not yielded an inch in his fight for human rights and democracy in Belarus,” the committee said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Despite tremendous personal hardship, Mr Bialiatski has not yielded an inch in his fight for human rights and democracy in Belarus,” the committee said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN12"
+        },
+        {
+          "text": "Reiss-Andersen said the prize was not intended to send a message to Putin or any other individual.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Reiss-Andersen",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Reiss-Andersen said the prize was not intended to send a message to Putin or any other individual.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN13"
+        },
+        {
+          "text": "But she added that he represents “an authoritarian government that is suppressing human rights activists.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "But she added that he represents “an authoritarian government that is suppressing human rights activists.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN14"
+        },
+        {
+          "text": "The three winners will share the prize money of 10,000,000 Swedish krona ($900,000).",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The three winners will share the prize money of 10,000,000 Swedish krona ($900,000).",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN15"
+        },
+        {
+          "text": "The Nobel Prizes will be officially awarded to the laureates at a ceremony on December 10, the anniversary of Alfred Nobel’s death.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The Nobel Prizes will be officially awarded to the laureates at a ceremony on December 10, the anniversary of Alfred Nobel’s death.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "CNN16"
         }
       ]
     },
@@ -70,33 +575,541 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Berit Reiss-Andersen, the Nobel committee chair, told reporters the prize was not awarded as a snub to Russian president Vladimir Putin, though it came on his",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Belarusian human rights activist Ales Bialiatski alongside logos for the Ukraine Center for Civil Liberties and the Russian rights group Memorial © FT montage/TT News Agency via ReutersThis year’s Nobel Peace Prize has been awarded to a jailed Belarusian human rights activist and two rights groups in Russia and Ukraine, in a statement of the award’s support for their opposition to Vladimir Putin’s aggression against Kyiv and his authoritarian rule in the region.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "Berit Reiss-Andersen, the Nobel committee chair, told reporters the prize was not awarded as a snub to Russian president Vladimir Putin, though it came on his",
+            "quote": "Belarusian human rights activist Ales Bialiatski alongside logos for the Ukraine Center for Civil Liberties and the Russian rights group Memorial © FT montage/TT News Agency via ReutersThis year’s Nobel Peace Prize has been awarded to a",
             "paragraphs": [
-              17,
-              18
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Belarusian human rights activist Ales Bialiatski alongside logos for the Ukraine Center for Civil Liberties and the Russian rights group Memorial © FT montage/TT News Agency via ReutersThis year’s Nobel Peace Prize has been awarded to a jailed Belarusian human rights activist and two rights groups in Russia and Ukraine, in a statement of the award’s support for their opposition to Vladimir Putin’s aggression against Kyiv and his authoritarian rule in the region.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT01"
+        },
+        {
+          "text": "Belarus rights activist Ales Bialiatski, the Russian group Memorial and Ukraine’s Center for Civil Liberties were joint winners of the award, the Nobel Committee said on Friday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Nobel Committee",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Belarus rights activist Ales Bialiatski, the Russian group Memorial and Ukraine’s Center for Civil Liberties were joint winners of the award, the Nobel Committee said on Friday.",
+            "paragraphs": [
+              8,
+              9,
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT02"
+        },
+        {
+          "text": "They have for many years promoted the right to criticise power and protect the fundamental rights of citizens,” the committee said.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "They have for many years promoted the right to criticise power and protect the fundamental rights of citizens,” the committee said.",
+            "paragraphs": [
+              12,
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT03"
+        },
+        {
+          "text": "“They have made an outstanding effort to document war crimes, human right abuses and the abuse of power.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“They have made an outstanding effort to document war crimes, human right abuses and the abuse of power.",
+            "paragraphs": [
+              13,
+              14,
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT04"
+        },
+        {
+          "text": "Berit Reiss-Andersen, the Nobel committee chair, told reporters the prize was not awarded as a snub to Russian president Vladimir Putin, though it came on his 70th birthday on Friday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Berit Reiss-Andersen",
+              "role": "the Nobel committee chair"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Berit Reiss-Andersen, the Nobel committee chair, told reporters the prize was not awarded as a snub to Russian president Vladimir Putin, though it came on his 70th birthday on Friday.",
+            "paragraphs": [
+              17,
+              18,
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT05"
+        },
+        {
+          "text": "“This prize is not addressing President Putin, not for his birthday or in any other sense, except that his government, as the government in Belarus, is representing an authoritarian government that is suppressing human rights activists,” she said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "“This prize is not addressing President Putin, not for his birthday or in any other sense, except that his government, as the government in Belarus, is representing an authoritarian government that is suppressing human rights activists,” she said.",
+            "paragraphs": [
+              20,
+              21,
+              22,
+              23
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT06"
+        },
+        {
+          "text": "Oleksandra Matviichuk, chair of Ukraine’s Center for Civil Liberties, left, with the group’s director Oleksandra Romantsova © FacebookUkraine’s Center for Civil Liberties has been active in documenting alleged Russian war crimes since Putin annexed the Crimean peninsula and fomented a slow-burning war in the eastern Donbas region in 2014.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Oleksandra Matviichuk, chair of Ukraine’s Center for Civil Liberties, left, with the group’s director Oleksandra Romantsova © FacebookUkraine’s Center for Civil Liberties has been active in documenting alleged Russian war crimes since Putin annexed the Crimean peninsula",
+            "paragraphs": [
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Oleksandra Matviichuk, chair of Ukraine’s Center for Civil Liberties, left, with the group’s director Oleksandra Romantsova © FacebookUkraine’s Center for Civil Liberties has been active in documenting alleged Russian war crimes since Putin annexed the Crimean peninsula and fomented a slow-burning war in the eastern Donbas region in 2014.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT07"
+        },
+        {
+          "text": "Oleksandra Matviichuk, the centre’s chair, wrote on Facebook: “Now the army is speaking because the voices of human rights activists in our region have not been heard before.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Oleksandra Matviichuk",
+              "role": "the centre’s chair"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Oleksandra Matviichuk, the centre’s chair, wrote on Facebook: “Now the army is speaking because the voices of human rights activists in our region have not been heard before.",
+            "paragraphs": [
+              33,
+              34,
+              35
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT08"
+        },
+        {
+          "text": "We may have been listened to at the UN Committee on Human Rights, but certainly not where decisions are made by people in power.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "We may have been listened to at the UN Committee on Human Rights, but certainly not where decisions are made by people in power.",
+            "paragraphs": [
+              35,
+              36
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT09"
+        },
+        {
+          "text": "Bialiatski is the founder of Viasna, a Belarusian human rights organisation that helps the families of political prisoners jailed by strongman leader Alexander Lukashenko’s regime.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "Bialiatski is the founder of Viasna, a Belarusian human rights organisation that helps the families of political prisoners jailed by strongman leader Alexander Lukashenko’s regime.",
+            "paragraphs": [
+              40,
+              41,
+              42
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT10"
+        },
+        {
+          "text": "Bialiatski has “devoted his life in very bleak and uncompromising times to the cause of Belarus and human rights,” said Nigel Gould-Davies, a former UK ambassador to Belarus.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Nigel Gould-Davies",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Bialiatski has “devoted his life in very bleak and uncompromising times to the cause of Belarus and human rights,” said Nigel Gould-Davies, a former UK ambassador to Belarus.",
+            "paragraphs": [
+              53,
+              54,
+              55
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT11"
+        },
+        {
+          "text": "It’s a polar opposite and it holds, regardless of whether anyone wants to equate all Russians to Putinists,” said Andrei Kolesnikov, a senior fellow at the Carnegie Endowment for International Peace.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Andrei Kolesnikov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It’s a polar opposite and it holds, regardless of whether anyone wants to equate all Russians to Putinists,” said Andrei Kolesnikov, a senior fellow at the Carnegie Endowment for International Peace.",
+            "paragraphs": [
+              66,
+              67,
+              68
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT12"
+        },
+        {
+          "text": "Memorial has faced particular pressure for its work documenting human rights abuses in Chechnya, whose strongman leader Ramzan Kadyrov has played a key role in the Ukraine campaign.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Memorial has faced particular pressure for its work documenting human rights abuses in Chechnya, whose strongman leader Ramzan Kadyrov has played a key role in the Ukraine campaign.",
+            "paragraphs": [
+              69,
+              70,
+              71
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT13"
+        },
+        {
+          "text": "Its lead researcher there, Natalia Estemirova, was abducted and murdered in 2009 shortly after Kadyrov threatened her personally.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Its lead researcher there, Natalia Estemirova, was abducted and murdered in 2009 shortly after Kadyrov threatened her personally.",
+            "paragraphs": [
+              71,
+              72
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT14"
+        },
+        {
+          "text": "Awarding the prize to Belarusian and Russian activists drew criticism from some quarters in Ukraine, which is facing daily missile and rocket launches from both countries.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Awarding the prize to Belarusian and Russian activists drew criticism from some quarters in Ukraine, which is facing daily missile and rocket launches from both countries.",
+            "paragraphs": [
+              76,
+              77,
+              78
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT15"
+        },
+        {
+          "text": "“Nobel Committee has an interesting understanding of word ‘peace’ if representatives of two countries that attacked a third one” receive the award, tweeted Mykhailo Podolyak, senior adviser to president Volodymyr Zelenskyy.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mykhailo Podolyak",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "“Nobel Committee has an interesting understanding of word ‘peace’ if representatives of two countries that attacked a third one” receive the award, tweeted Mykhailo Podolyak, senior adviser to president Volodymyr Zelenskyy.",
+            "paragraphs": [
+              79,
+              80,
+              81
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "FT16"
         }
       ]
     },
@@ -114,32 +1127,103 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "This year, the committee awarded the prize to one person, Belarusian activist Ales Bialiatski, and two organizations - Russian group Memorial, which is list as a foreign agent in Russia…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "This year, the committee awarded the prize to one person, Belarusian activist Ales Bialiatski, and two organizations - Russian group Memorial, which is list as a foreign agent in Russia, and the Ukrainian organization Center for Civil Liberties.A week of Nobel Prize announcements kicked off this Monday.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "people_affected",
+            "event_coverage"
+          ],
           "evidence": {
-            "quote": "This year, the committee awarded the prize to one person, Belarusian activist Ales Bialiatski, and two organizations - Russian group Memorial, which is list as a foreign agent in Russia",
+            "quote": "This year, the committee awarded the prize to one person, Belarusian activist Ales Bialiatski, and two organizations - Russian group Memorial, which is list as a foreign agent in Russia, and the Ukrainian organization Center for Civil",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "This year, the committee awarded the prize to one person, Belarusian activist Ales Bialiatski, and two organizations - Russian group Memorial, which is list as a foreign agent in Russia, and the Ukrainian organization Center for Civil Liberties.A week of Nobel Prize announcements kicked off this Monday.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "S01"
+        },
+        {
+          "text": "Frenchman Alain Aspect, American John F. Clauser and Austrian Anton Zeilinger jointly won the prize in physics for their works on quantum entanglementThe Nobel Prize in chemistry went to Americans Carolyn R. Bertozzi and K. Barry Sharpless and Danish scholar Morten Meldal for developing a way to let molecular building blocks snap together, which may boost cancer research.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Frenchman Alain Aspect, American John F. Clauser and Austrian Anton Zeilinger jointly won the prize in physics for their works on quantum entanglementThe Nobel Prize in chemistry went to Americans Carolyn R. Bertozzi and K. Barry Sharpless",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Frenchman Alain Aspect, American John F. Clauser and Austrian Anton Zeilinger jointly won the prize in physics for their works on quantum entanglementThe Nobel Prize in chemistry went to Americans Carolyn R. Bertozzi and K. Barry Sharpless and Danish scholar Morten Meldal for developing a way to let molecular building blocks snap together, which may boost cancer research.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "S02"
+        },
+        {
+          "text": "The winner of the 2022 Nobel Prize in economics is to be announced on Monday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "The winner of the 2022 Nobel Prize in economics is to be announced on Monday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "S03"
         }
       ]
     },
@@ -157,22 +1241,21 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "The Nobel Peace Prize ceased to be \"of any significance\" and has been completely discredited, Valery Fadeyev, head of the Presidential Council on Civil Society and Human Rights told TASS on Friday.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Civil Society and Human Rights",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "The Nobel Peace Prize ceased to be \"of any significance\" and has been completely discredited, Valery Fadeyev, head of the Presidential Council on Civil Society and Human Rights told TASS on Friday.",
@@ -180,27 +1263,32 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "T01"
         },
         {
-          "id": "tass-02",
           "text": "The official hit out at the decision to award the 2022 prize to Belarusian lawyer and whistleblower Ales Belyatsky, Russia’s Memorial (designated as a foreign agent) and Ukraine’s Center for Civil Liberties.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "diplomacy_and_policy",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The official hit out at the decision to award the 2022 prize to Belarusian lawyer and whistleblower Ales Belyatsky, Russia’s Memorial (designated as a foreign agent) and Ukraine’s Center for Civil Liberties.",
@@ -208,58 +1296,282 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "T02"
+        },
+        {
+          "text": "\"The Nobel Peace Prize has ceased to be, firstly, a prize of any significance, and secondly, it has ceased to be a peace prize, and it has been completely discredited by today's decision.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"The Nobel Peace Prize has ceased to be, firstly, a prize of any significance, and secondly, it has ceased to be a peace prize, and it has been completely discredited by today's decision.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "T03"
+        },
+        {
+          "text": "I want to note that in the past decades this prize was awarded to quite serious people.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "I want to note that in the past decades this prize was awarded to quite serious people.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "T04"
+        },
+        {
+          "text": "Now it’s this Ukrainian supposedly human rights organization,\" Fadeyev contended.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Now it’s this Ukrainian supposedly human rights organization,\" Fadeyev contended.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "T05"
+        },
+        {
+          "text": "He said Ukraine’s Center for Civil Liberties is collecting data about the alleged crimes of the Russian army.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "He said Ukraine’s Center for Civil Liberties is collecting data about the alleged crimes of the Russian army.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "T06"
+        },
+        {
+          "text": "\"Where was this organization during the previous eight years, when Donbass was bombed, when thousands of civilians, children, and the elderly were killed,\" Fadeyev pointed out.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "\"Where was this organization during the previous eight years, when Donbass was bombed, when thousands of civilians, children, and the elderly were killed,\" Fadeyev pointed out.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "T07"
+        },
+        {
+          "text": "It's not about the idea of defending human rights, it's an ideology of war,\" Fadeyev clarified.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It's not about the idea of defending human rights, it's an ideology of war,\" Fadeyev clarified.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "T08"
+        },
+        {
+          "text": "Fadeyev also criticized bestowing the prize to the Belarusian activist, saying that people like that alleged human rights advocate were on a mission to topple Belarusian statehood.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Fadeyev also criticized bestowing the prize to the Belarusian activist, saying that people like that alleged human rights advocate were on a mission to topple Belarusian statehood.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-07.",
+          "id": "T09"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "cnn",
       "target": "sputnik",
-      "source_claim": "cnn-01",
-      "target_claim": "sputnik-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN01",
+      "target_claim": "S01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “belarusian”, “bialiatski”, “memorial”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "cnn",
       "target": "tass",
-      "source_claim": "cnn-01",
-      "target_claim": "tass-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN01",
+      "target_claim": "T02",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “belarusian”, “liberties”, “memorial”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C03",
+      "relation": "neutral",
       "source": "sputnik",
       "target": "tass",
-      "source_claim": "sputnik-01",
-      "target_claim": "tass-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "S01",
+      "target_claim": "T02",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “belarusian”, “memorial”, “foreign”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E03",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -301,16 +1613,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-10-07",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
-    "framing_topics": [],
-    "edges": []
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "meaning_of_the_joint_nobel_award",
+        "framing_dimension_label": "Meaning of the joint Nobel award"
+      }
+    ],
+    "edges": [
+      {
+        "relation": "contradiction",
+        "source": "tass",
+        "target": "cnn",
+        "source_claim": "T03",
+        "target_claim": "CNN02",
+        "shared_focus": "Whether the 2022 choice of laureates gives the prize continuing significance",
+        "source_lens": "A selection that discredits the Peace Prize",
+        "target_lens": "Recognition of work documenting abuses and war crimes",
+        "label": "A selection that discredits the Peace Prize vs. Recognition of work documenting abuses and war crimes",
+        "reason": "Fadeyev presents the selection as destroying the prize’s worth. The Nobel Committee presents the same selection as a meaningful way to recognize work on abuses.",
+        "caveat": "The opposed evaluations concern the award decision. They do not establish a factual disagreement over every allegation studied by the laureates.",
+        "framing_dimension_id": "meaning_of_the_joint_nobel_award",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "Direction follows the analyst’s comparison order for the opposed positions."
+      }
+    ]
   }
 }

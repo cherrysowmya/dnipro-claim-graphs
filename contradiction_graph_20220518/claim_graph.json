@@ -8,6 +8,58 @@
   },
   "topics": [
     {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "vote_and_institutional_response",
+      "label": "Vote and institutional response"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "scope_of_proposed_assistance",
+      "label": "Scope of proposed assistance"
+    },
+    {
+      "id": "legal_and_institutional_grounds",
+      "label": "Legal and institutional grounds"
+    },
+    {
+      "id": "disputed_attribution",
+      "label": "Disputed attribution"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +79,23 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
           "text": "Istanbul, Turkey (CNN)Just when it seemed like Finland and Sweden's accession into NATO was imminent, Turkey has taken its allies by surprise by throwing a wrench into the works.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Istanbul, Turkey (CNN)Just when it seemed like Finland and Sweden's accession into NATO was imminent, Turkey has taken its allies by surprise by throwing a wrench into the works.",
@@ -50,9 +103,765 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN01"
+        },
+        {
+          "text": "President Recep Tayyip Erdogan said he didn't view \"positively\" the Nordic countries' desire to join the alliance, accusing the two of being \"like guesthouses for terror organizations.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Tayyip Erdogan",
+              "role": "President Recep"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "President Recep Tayyip Erdogan said he didn't view \"positively\" the Nordic countries' desire to join the alliance, accusing the two of being \"like guesthouses for terror organizations.\"",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN02"
+        },
+        {
+          "text": "He told his party lawmakers in Ankara on Wednesday that he expects NATO members to \"understand, respect and support\" Turkey's security issues.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He told his party lawmakers in Ankara on Wednesday that he expects NATO members to \"understand, respect and support\" Turkey's security issues.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN03"
+        },
+        {
+          "text": "Finland and Sweden formally applied to join NATO on Wednesday at Allied headquarters in Brussels, driven by Russia's invasion of Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Finland and Sweden formally applied to join NATO on Wednesday at Allied headquarters in Brussels, driven by Russia's invasion of Ukraine.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN04"
+        },
+        {
+          "text": "The decision represents a setback for Moscow, with the war in Ukraine triggering the kind of enlargement of the alliance that it invaded Ukraine to prevent.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The decision represents a setback for Moscow, with the war in Ukraine triggering the kind of enlargement of the alliance that it invaded Ukraine to prevent.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Turkey, which joined the alliance three years after it was established in 1949 and has the group's second largest army, has said it won't support the bids unless its demands are met.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Turkey, which joined the alliance three years after it was established in 1949 and has the group's second largest army, has said it won't support the bids unless its demands are met.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN06"
+        },
+        {
+          "text": "Erdogan accused the two countries of harboring members of the separatist militant Kurdistan's Workers Party, also known as PKK.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Erdogan accused the two countries of harboring members of the separatist militant Kurdistan's Workers Party, also known as PKK.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN07"
+        },
+        {
+          "text": "The PKK, which seeks an independent state in Turkey, has been in an armed struggle with that country for decades and has been designated a terrorist organization by Turkey, the United States and the European Union.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The PKK, which seeks an independent state in Turkey, has been in an armed struggle with that country for decades and has been designated a terrorist organization by Turkey, the United States and the European Union.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN08"
+        },
+        {
+          "text": "The wanted individuals are accused of having links to the PKK as well as FETO -- the group led by US-based cleric Fetullah Gulen whom Turkey believes was behind the 2016 failed coup attempt (an allegation Gulen denies).",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "The wanted individuals are accused of having links to the PKK as well as FETO -- the group led by US-based cleric Fetullah Gulen whom Turkey believes was behind the 2016 failed coup attempt (an allegation Gulen denies).",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN09"
+        },
+        {
+          "text": "Finland and Sweden voiced optimism on Tuesday that common ground can be found with Turkey over its objections.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Finland and Sweden",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Finland and Sweden voiced optimism on Tuesday that common ground can be found with Turkey over its objections.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Sweden's finance minister Mikael Damberg told public broadcaster SVT on Monday that his country is not a \"friend of terrorism,\" and that it takes \"very seriously anything that has to do with terrorism.\"",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mikael Damberg",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Sweden's finance minister Mikael Damberg told public broadcaster SVT on Monday that his country is not a \"friend of terrorism,\" and that it takes \"very seriously anything that has to do with terrorism.\"",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN11"
+        },
+        {
+          "text": "The government has said it is ready to iron out any obstacles in talks with Turkey.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The government has said it is ready to iron out any obstacles in talks with Turkey.",
+            "paragraphs": [
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN12"
+        },
+        {
+          "text": "Ankara has also demanded that Sweden and Finland drop an arms embargo that was slapped on Turkey in 2019 following its military offensive in northeastern Syria.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "Ankara has also demanded that Sweden and Finland drop an arms embargo that was slapped on Turkey in 2019 following its military offensive in northeastern Syria.",
+            "paragraphs": [
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN13"
+        },
+        {
+          "text": "Turkey launched the operation against the Kurdish-led YPG forces that were allied with the United States and other Western nations in their fight against ISIS.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Turkey launched the operation against the Kurdish-led YPG forces that were allied with the United States and other Western nations in their fight against ISIS.",
+            "paragraphs": [
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN14"
+        },
+        {
+          "text": "\"We would not say yes to those who impose sanctions on Turkey to join NATO,\" Erdogan told reporters Monday evening.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Erdogan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "\"We would not say yes to those who impose sanctions on Turkey to join NATO,\" Erdogan told reporters Monday evening.",
+            "paragraphs": [
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN15"
+        },
+        {
+          "text": "\"Because then NATO would cease to be a security organization and become a place where representatives of terrorist organizations are concentrated.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Erdogan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Because then NATO would cease to be a security organization and become a place where representatives of terrorist organizations are concentrated.\"",
+            "paragraphs": [
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN16"
+        },
+        {
+          "text": "Turkey goes to elections next year and experts believe the current state of the economy -- record-high inflation and a currency that has lost nearly half its value in the past year -- will cost Erdogan at the polls.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Turkey goes to elections next year and experts believe the current state of the economy -- record-high inflation and a currency that has lost nearly half its value in the past year -- will cost Erdogan at the polls.",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN17"
+        },
+        {
+          "text": "Analysts say that Turkey's veto in NATO may be used as leverage not just against future members, but current ones too.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "Analysts say that Turkey's veto in NATO may be used as leverage not just against future members, but current ones too.",
+            "paragraphs": [
+              18
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN18"
+        },
+        {
+          "text": "\"It may not all be about Sweden and Finland,\" Asli Aydintasbas, senior policy fellow at the European Council on Foreign Relations wrote in an article.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Foreign Relations",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"It may not all be about Sweden and Finland,\" Asli Aydintasbas, senior policy fellow at the European Council on Foreign Relations wrote in an article.",
+            "paragraphs": [
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN19"
+        },
+        {
+          "text": "\"The president almost certainly sees this as an opportune moment to air his grievances about existing NATO members, especially with the Biden administration, which has kept the Turkish leader at arm's length.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Foreign Relations",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"The president almost certainly sees this as an opportune moment to air his grievances about existing NATO members, especially with the Biden administration, which has kept the Turkish leader at arm's length.\"",
+            "paragraphs": [
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN20"
+        },
+        {
+          "text": "Erdogan complained to reporters last month that he and Biden didn't have the kind of relationship he had with Presidents Trump and Obama.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Erdogan complained to reporters last month that he and Biden didn't have the kind of relationship he had with Presidents Trump and Obama.",
+            "paragraphs": [
+              21
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN21"
+        },
+        {
+          "text": "\"Of course, there are some meetings from time to time, but they should've been more advanced,\" he said.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Of course, there are some meetings from time to time, but they should've been more advanced,\" he said.",
+            "paragraphs": [
+              21
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN22"
+        },
+        {
+          "text": "This isn't the first time Turkey has objected to new members, Aydintasbas pointed out.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This isn't the first time Turkey has objected to new members, Aydintasbas pointed out.",
+            "paragraphs": [
+              22
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN23"
+        },
+        {
+          "text": "\"It is unlikely that Erdogan had one specific policy goal in mind, but he will no doubt expect to be cajoled, persuaded, and eventually rewarded for his cooperation, as in the past,\" Aydintasbas wrote on Monday referring to previous Turkish veto threats within NATO.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Aydintasbas",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "\"It is unlikely that Erdogan had one specific policy goal in mind, but he will no doubt expect to be cajoled, persuaded, and eventually rewarded for his cooperation, as in the past,\" Aydintasbas wrote on Monday referring to previous Turkish veto threats within NATO.",
+            "paragraphs": [
+              23
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN24"
+        },
+        {
+          "text": "While Turkey has security concerns that even the NATO Secretary General Jens Stoltenberg has said must be addressed, the optics are far from flattering, with Turkey choosing to air its grievances and appear as a spoiler at a time when the alliance's unity may have never been more important.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "While Turkey has security concerns that even the NATO Secretary General Jens Stoltenberg has said must be addressed, the optics are far from flattering, with Turkey choosing to air its grievances and appear as a spoiler at",
+            "paragraphs": [
+              24
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "While Turkey has security concerns that even the NATO Secretary General Jens Stoltenberg has said must be addressed, the optics are far from flattering, with Turkey choosing to air its grievances and appear as a spoiler at a time when the alliance's unity may have never been more important.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "CNN25"
         }
       ]
     },
@@ -70,33 +879,646 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Nato ambassadors met on Wednesday with the aim of opening accession talks on the same day the two countries submitted their applications but Ankara’s opposition",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Nato secretary-general Jens Stoltenberg hailed the ‘historic moment’ of Sweden and Finland applying for membership to the transatlantic alliance © Johanna Geron/AFP/Getty ImagesTurkey has held up Nato’s plans to bring Finland and Sweden into the military alliance, throwing into doubt hopes that the two Nordic countries would swiftly join.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "security_and_military_implications"
+          ],
           "evidence": {
-            "quote": "Nato ambassadors met on Wednesday with the aim of opening accession talks on the same day the two countries submitted their applications but Ankara’s opposition",
+            "quote": "Nato secretary-general Jens Stoltenberg hailed the ‘historic moment’ of Sweden and Finland applying for membership to the transatlantic alliance © Johanna Geron/AFP/Getty ImagesTurkey has held up Nato’s plans to bring Finland and Sweden into the military alliance,",
             "paragraphs": [
-              7,
-              8
+              2,
+              3,
+              4,
+              5,
+              6
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Nato secretary-general Jens Stoltenberg hailed the ‘historic moment’ of Sweden and Finland applying for membership to the transatlantic alliance © Johanna Geron/AFP/Getty ImagesTurkey has held up Nato’s plans to bring Finland and Sweden into the military alliance, throwing into doubt hopes that the two Nordic countries would swiftly join.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT01"
+        },
+        {
+          "text": "Nato ambassadors met on Wednesday with the aim of opening accession talks on the same day the two countries submitted their applications but Ankara’s opposition stopped a vote, said a person with direct knowledge of the matter.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "Nato ambassadors met on Wednesday with the aim of opening accession talks on the same day the two countries submitted their applications but Ankara’s opposition stopped a vote, said a person with direct knowledge of the matter.",
+            "paragraphs": [
+              7,
+              8,
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT02"
+        },
+        {
+          "text": "The move raises doubt that Nato will be able to approve the first stage of Finland’s and Sweden’s applications within one or two weeks, as secretary-general Jens Stoltenberg indicated.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Jens Stoltenberg",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The move raises doubt that Nato will be able to approve the first stage of Finland’s and Sweden’s applications within one or two weeks, as secretary-general Jens Stoltenberg indicated.",
+            "paragraphs": [
+              10,
+              11,
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT03"
+        },
+        {
+          "text": "A Turkish official confirmed Ankara had put the brakes on the process, but insisted it was not ruling out the prospect of Sweden and Finland joining.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "A Turkish official confirmed Ankara had put the brakes on the process, but insisted it was not ruling out the prospect of Sweden and Finland joining.",
+            "paragraphs": [
+              14,
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT04"
+        },
+        {
+          "text": "“We’re not saying they can’t be Nato members,” the official said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "“We’re not saying they can’t be Nato members,” the official said.",
+            "paragraphs": [
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT05"
+        },
+        {
+          "text": "All 30 existing members of Nato have to ratify Finland’s and Sweden’s applications but that process only starts once the defence alliance issues an accession protocol and formally invites the two countries to join.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "All 30 existing members of Nato have to ratify Finland’s and Sweden’s applications but that process only starts once the defence alliance issues an accession protocol and formally invites the two countries to join.",
+            "paragraphs": [
+              21,
+              22,
+              23
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT06"
+        },
+        {
+          "text": "Nato declined to comment, other than to repeat Stoltenberg’s remarks that “the security interest of all allies have to be taken into account [and] we are determined to work through all issues and reach a rapid conclusion”.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Nato declined to comment, other than to repeat Stoltenberg’s remarks that “the security interest of all allies have to be taken into account [and] we are determined to work through all issues and reach a rapid conclusion”.",
+            "paragraphs": [
+              24,
+              25,
+              26
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT07"
+        },
+        {
+          "text": "US president Joe Biden, who will play host to the leaders of Finland and Sweden at the White House on Thursday to discuss their applications, said he strongly supported the membership bids.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "who will play host to the leaders of Finland and Sweden at the White House on Thursday to discuss their applications"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "US president Joe Biden, who will play host to the leaders of Finland and Sweden at the White House on Thursday to discuss their applications, said he strongly supported the membership bids.",
+            "paragraphs": [
+              27,
+              28,
+              29
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT08"
+        },
+        {
+          "text": "He added that he looked forward to “working with the US Congress and our Nato allies to quickly bring Finland and Sweden into the strongest defensive alliance in history”.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He added that he looked forward to “working with the US Congress and our Nato allies to quickly bring Finland and Sweden into the strongest defensive alliance in history”.",
+            "paragraphs": [
+              29,
+              30,
+              31
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT09"
+        },
+        {
+          "text": "Turkey’s president Recep Tayyip Erdoğan has attacked western allies for failing to respect Ankara’s “sensitivity” on terrorism and accused the latest Nato applicants of refusing to extradite 30 people accused of terrorism-related charges in his country.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Turkey’s president Recep Tayyip Erdoğan has attacked western allies for failing to respect Ankara’s “sensitivity” on terrorism and accused the latest Nato applicants of refusing to extradite 30 people accused of terrorism-related charges in his country.",
+            "paragraphs": [
+              32,
+              33,
+              34,
+              35
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT10"
+        },
+        {
+          "text": "Erdoğan, who has the power to veto the Nordic countries’ admission to Nato, said the alliance’s members should “understand, respect and support” Turkey’s sensitivities about these groups, but added: “None of our allies has shown the respect that we expected to our sensitivity.”",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Erdoğan",
+              "role": "who has the power to veto the Nordic countries’ admission to Nato"
+            }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "Erdoğan, who has the power to veto the Nordic countries’ admission to Nato, said the alliance’s members should “understand, respect and support” Turkey’s sensitivities about these groups, but added: “None of our allies has shown the respect that we expected to our sensitivity.”",
+            "paragraphs": [
+              39,
+              40,
+              41,
+              42
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT11"
+        },
+        {
+          "text": "Erdoğan’s opposition to their admission casts a shadow over what Nato leaders had sought to cast as a historic moment for the alliance.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Erdoğan’s opposition to their admission casts a shadow over what Nato leaders had sought to cast as a historic moment for the alliance.",
+            "paragraphs": [
+              46,
+              47
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT12"
+        },
+        {
+          "text": "* Finland and Sweden signal paradigm shift with push to join Nato “This is a good day at a critical moment for our security,” Stoltenberg said on Wednesday as the Finnish and Swedish ambassadors handed in their requests at a ceremony at Nato’s headquarters in Brussels.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Stoltenberg",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "* Finland and Sweden signal paradigm shift with push to join Nato “This is a good day at a critical moment for our security,” Stoltenberg said on Wednesday as the Finnish and Swedish ambassadors handed in their requests at a ceremony at Nato’s headquarters in Brussels.",
+            "paragraphs": [
+              49,
+              50,
+              51,
+              52
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT13"
+        },
+        {
+          "text": "Stoltenberg pledged Nato was “determined to work through all issues and reach rapid conclusions”, adding: “All allies agree on the importance of Nato enlargement.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "Stoltenberg pledged Nato was “determined to work through all issues and reach rapid conclusions”, adding: “All allies agree on the importance of Nato enlargement.",
+            "paragraphs": [
+              53,
+              54,
+              55
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT14"
+        },
+        {
+          "text": "Finland’s president Sauli Niinistö, who will visit Biden together with Sweden’s prime minister Magdalena Andersson, signalled that rapid US ratification could speed up the countries’ membership bids and even help overcome Turkish opposition: “If we have a quick process there, it helps the whole process and timetable.”",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Finland’s president Sauli Niinistö, who will visit Biden together with Sweden’s prime minister Magdalena Andersson, signalled that rapid US ratification could speed up the countries’ membership bids and even help overcome Turkish opposition: “If we have a",
+            "paragraphs": [
+              57,
+              58,
+              59,
+              60,
+              61
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Finland’s president Sauli Niinistö, who will visit Biden together with Sweden’s prime minister Magdalena Andersson, signalled that rapid US ratification could speed up the countries’ membership bids and even help overcome Turkish opposition: “If we have a quick process there, it helps the whole process and timetable.”",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT15"
+        },
+        {
+          "text": "Jake Sullivan, US national security adviser, said he spoke with his Turkish counterpart on Wednesday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Jake Sullivan",
+              "role": "US national security adviser",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Jake Sullivan, US national security adviser, said he spoke with his Turkish counterpart on Wednesday.",
+            "paragraphs": [
+              62,
+              63
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT16"
+        },
+        {
+          "text": "“Finland and Sweden are working directly with Turkey to do this, but we’re also talking to the Turks to try to help facilitate,” Sullivan said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Sullivan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“Finland and Sweden are working directly with Turkey to do this, but we’re also talking to the Turks to try to help facilitate,” Sullivan said.",
+            "paragraphs": [
+              64,
+              65,
+              66
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT17"
+        },
+        {
+          "text": "Turkey, a Nato member since 1952, is aggrieved by what it sees as Sweden’s failure to crack down on members of the Kurdistan Workers’ party (PKK), a militia that has waged an armed struggle against the Turkish state since the 1980s.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Turkey, a Nato member since 1952, is aggrieved by what it sees as Sweden’s failure to crack down on members of the Kurdistan Workers’ party (PKK), a militia that has waged an armed struggle against the Turkish state since the 1980s.",
+            "paragraphs": [
+              67,
+              68,
+              69,
+              70
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT18"
+        },
+        {
+          "text": "It has also accused Stockholm of harbouring exiled members of the Gulen movement, a secretive Islamic sect that Ankara blames for a violent coup attempt that rocked Turkey in 2016.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "It has also accused Stockholm of harbouring exiled members of the Gulen movement, a secretive Islamic sect that Ankara blames for a violent coup attempt that rocked Turkey in 2016.",
+            "paragraphs": [
+              70,
+              71,
+              72
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "FT19"
         }
       ]
     },
@@ -114,22 +1536,54 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Отмечалось, что президент Турции Реджеп Тайип Эрдоган пригласил главу российского государства на деловую встречу в Турцию.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Об этом 18 мая сообщил глава МИД Турции Мевлют Чавушоглу в ходе выступления в Вашингтоне Он напомнил, что контактная группа организована по предложению генерального секретаря ООН Антониу Гутерриша.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Вашингтоне Он",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Об этом 18 мая сообщил глава МИД Турции Мевлют Чавушоглу в ходе выступления в Вашингтоне Он напомнил, что контактная группа организована по предложению генерального секретаря ООН Антониу Гутерриша.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-05-18.",
+          "id": "I01"
+        },
+        {
+          "text": "Отмечалось, что президент Турции Реджеп Тайип Эрдоган пригласил главу российского государства на деловую встречу в Турцию.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "legal_and_institutional_grounds"
           ],
           "evidence": {
             "quote": "Отмечалось, что президент Турции Реджеп Тайип Эрдоган пригласил главу российского государства на деловую встречу в Турцию.",
@@ -137,9 +1591,42 @@
               4
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-05-18.",
+          "id": "I02"
+        },
+        {
+          "text": "2 мая Эрдоган заявил журналистам о планах провести телефонные переговоры с Путиным.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Эрдоган",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "2 мая Эрдоган заявил журналистам о планах провести телефонные переговоры с Путиным.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-05-18.",
+          "id": "I03"
         }
       ]
     },
@@ -157,21 +1644,402 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
+          "text": "Turkey has blocked NATO's decision to process requests by Finland and Sweden to join the bloc, Financial Times reported, citing a person \"with direct knowledge of the matter\".",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Turkey has blocked NATO's decision to process requests by Finland and Sweden to join the bloc, Financial Times reported, citing a person \"with direct knowledge of the matter\".",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S01"
+        },
+        {
+          "text": "According to the publication, NATO envoys met on Wednesday with the eye to launching accessions talks on the same day that Finland and Sweden submitted their applications but Turkey's opposition stopped any vote.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "According to the publication, NATO envoys met on Wednesday with the eye to launching accessions talks on the same day that Finland and Sweden submitted their applications but Turkey's opposition stopped any vote.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S02"
+        },
+        {
+          "text": "Earlier in the day, Turkish President Recep Tayyip Erdogan called on NATO allies to \"respect\" his country's concerns over Finland and Sweden's membership in the alliance.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Earlier in the day, Turkish President Recep Tayyip Erdogan called on NATO allies to \"respect\" his country's concerns over Finland and Sweden's membership in the alliance.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S03"
+        },
+        {
+          "text": "Regarding the two Nordic countries' bid to join the North Atlantic Treaty Organisation, he said it was \"controversial for countries to support terrorism and expect our approval\".",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Regarding the two Nordic countries' bid to join the North Atlantic Treaty Organisation, he said it was \"controversial for countries to support terrorism and expect our approval\".",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S04"
+        },
+        {
+          "text": "Sweden should not expect Turkey to approve its NATO bid without returning \"terrorists\", the president added, speaking at the governing Justice and Development Party's (AKP) parliamentary group meeting in Ankara.\"NATO is a security formation, a security organisation, so we cannot say 'yes' to depriving this security organisation of security\", underscored Erdogan.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Sweden should not expect Turkey to approve its NATO bid without returning \"terrorists\", the president added, speaking at the governing Justice and Development Party's (AKP) parliamentary group meeting in Ankara.\"NATO is a security formation, a security organisation,",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Sweden should not expect Turkey to approve its NATO bid without returning \"terrorists\", the president added, speaking at the governing Justice and Development Party's (AKP) parliamentary group meeting in Ankara.\"NATO is a security formation, a security organisation, so we cannot say 'yes' to depriving this security organisation of security\", underscored Erdogan.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S05"
+        },
+        {
+          "text": "According to him, the visit of delegations from Finland and Sweden to Turkey, scheduled for Monday to discuss NATO membership, is pointless.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to him, the visit of delegations from Finland and Sweden to Turkey, scheduled for Monday to discuss NATO membership, is pointless.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S06"
+        },
+        {
+          "text": "Turkey has accused the two Nordic states of failing to extradite dozens of suspected \"terrorists\", in a reference to Kurds allegedly linked to the Kurdistan Workers' Party (PKK), which Ankara designates as a terrorist organisation.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "disputed_attribution"
+          ],
+          "evidence": {
+            "quote": "Turkey has accused the two Nordic states of failing to extradite dozens of suspected \"terrorists\", in a reference to Kurds allegedly linked to the Kurdistan Workers' Party (PKK), which Ankara designates as a terrorist organisation.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S07"
+        },
+        {
+          "text": "Earlier, both Stockholm and Helsinki officially announced their intention to apply for NATO membership following the launch of Russia's special military operation in Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Earlier, both Stockholm and Helsinki officially announced their intention to apply for NATO membership following the launch of Russia's special military operation in Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S08"
+        },
+        {
+          "text": "In January, NATO Secretary General Jens Stoltenberg said that Finland and Sweden, if they apply for membership, will be able to quickly join the alliance.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Jens Stoltenberg",
+              "role": "NATO Secretary General"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In January, NATO Secretary General Jens Stoltenberg said that Finland and Sweden, if they apply for membership, will be able to quickly join the alliance.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S09"
+        },
+        {
+          "text": "However, Turkey, which joined the alliance in 1952, has been warning that it could block the expansion of the 30-member organisation.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "However, Turkey, which joined the alliance in 1952, has been warning that it could block the expansion of the 30-member organisation.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S10"
+        },
+        {
+          "text": "It has accused the two countries of supporting Kurdish militants, whom Ankara considers to be terrorists.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "It has accused the two countries of supporting Kurdish militants, whom Ankara considers to be terrorists.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S11"
+        },
+        {
+          "text": "According to Ankara, Sweden and Finland have so far rejected requests from Turkey to extradite a total of 33 suspects allegedly linked to the PKK and the Gulen movement, which, Erdogan's government believes was behind a failed coup attempt in 2016.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "disputed_attribution"
+          ],
+          "evidence": {
+            "quote": "According to Ankara, Sweden and Finland have so far rejected requests from Turkey to extradite a total of 33 suspects allegedly linked to the PKK and the Gulen movement, which, Erdogan's government believes was behind a failed coup attempt in 2016.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-18.",
+          "id": "S12"
+        },
+        {
+          "id": "S13",
           "text": "According to the publication, NATO envoys met on Wednesday with the eye to launching accessions  talks on the same day that Finland and Sweden submitted their applications but Turkey's opposition stopped any vote.",
           "topics": [
             "event_coverage"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Quoted report",
+            "status": "Passage carried forward from the earlier comparison review."
           },
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
           "evidence": {
@@ -180,28 +2048,28 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
           },
-          "context_only": false
+          "context_only": false,
+          "source_type": "outlet_narration"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "ft",
       "target": "sputnik",
-      "source_claim": "ft-01",
-      "target_claim": "sputnik-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "FT02",
+      "target_claim": "S13",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “applications”, “opposition”, “submitted”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -243,16 +2111,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-05-18",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
-    "framing_topics": [],
-    "edges": []
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "terrorism_objections_to_joining_nato",
+        "framing_dimension_label": "Terrorism objections to joining NATO"
+      }
+    ],
+    "edges": [
+      {
+        "relation": "contradiction",
+        "source": "sputnik",
+        "target": "cnn",
+        "source_claim": "S04",
+        "target_claim": "CNN11",
+        "shared_focus": "Whether Sweden’s approach justified withholding Turkey’s approval",
+        "source_lens": "Applicants framed as supporting groups Turkey calls terrorists",
+        "target_lens": "Sweden rejects being a friend of terrorism",
+        "label": "Applicants framed as supporting groups Turkey calls terrorists vs. Sweden rejects being a friend of terrorism",
+        "reason": "Erdoğan frames the applicants as backing terrorism. Damberg explicitly rejects that characterization of Sweden.",
+        "caveat": "Their statements do not determine the status or conduct of particular people.",
+        "framing_dimension_id": "terrorism_objections_to_joining_nato",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "Direction follows the analyst’s comparison order for the opposed positions."
+      }
+    ]
   }
 }

@@ -8,8 +8,24 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
     }
   ],
   "nodes": [
@@ -27,22 +43,21 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "The decision to grant Ukraine the status of a candidate country for accession to the European Union could be a turning point on its path to victory in the war with the Russian Federation, said Verkhovna Rada Speaker Ruslan Stefanchuk.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Verkhovna Rada Speaker Ruslan Stefanchuk.",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "The decision to grant Ukraine the status of a candidate country for accession to the European Union could be a turning point on its path to victory in the war with the Russian Federation, said Verkhovna Rada Speaker Ruslan Stefanchuk.",
@@ -50,27 +65,91 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C01"
         },
         {
-          "id": "censor-02",
-          "text": "According to the Ukrainian parliament's website, Stefanchuk stressed that the decision to grant Ukraine EU candidate status could be a turning point in the war and motivate every Ukrainian on his path to victory in the war with Russia.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"This is not just a decision that will be made on June 23-24.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"This is not just a decision that will be made on June 23-24.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C02"
+        },
+        {
+          "text": "This is a great political impetus that Ukraine will hear,\" Stefanchuk said at a meeting with Dutch colleagues - Speaker of the House of Representatives Vera Bergkamp and Senate Speaker Jan Anthony Brown on Friday, Censor.NET with reference to Interfax-Ukraine.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Stefanchuk",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This is a great political impetus that Ukraine will hear,\" Stefanchuk said at a meeting with Dutch colleagues - Speaker of the House of Representatives Vera Bergkamp and Senate Speaker Jan Anthony Brown on Friday, Censor.NET with reference to Interfax-Ukraine.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C03"
+        },
+        {
+          "text": "According to the Ukrainian parliament's website, Stefanchuk stressed that the decision to grant Ukraine EU candidate status could be a turning point in the war and motivate every Ukrainian on his path to victory in the war with Russia.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Stefanchuk",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "According to the Ukrainian parliament's website, Stefanchuk stressed that the decision to grant Ukraine EU candidate status could be a turning point in the war and motivate every Ukrainian on his path to victory in the war with Russia.",
@@ -78,9 +157,362 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C04"
+        },
+        {
+          "text": "According to the speaker of the Ukrainian parliament, this decision will be historic, and all Ukrainian citizens are waiting for it: President Volodymyr Zelensky, those who are far outside the country today, and those who defend it at the front.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to the speaker of the Ukrainian parliament, this decision will be historic, and all Ukrainian citizens are waiting for it: President Volodymyr Zelensky, those who are far outside the country today, and those who defend it at the front.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C05"
+        },
+        {
+          "text": "\"Ukraine clearly understands that the decision to become a candidate is not yet a decision to become a final member of the EU.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Ukraine clearly understands that the decision to become a candidate is not yet a decision to become a final member of the EU.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C06"
+        },
+        {
+          "text": "This is only the first legal starting point, after which there is a long difficult path.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "This is only the first legal starting point, after which there is a long difficult path.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C07"
+        },
+        {
+          "text": "But Ukraine is ready to pass it with honor and does not need concessions,\" assured Stefanchuk.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "But Ukraine is ready to pass it with honor and does not need concessions,\" assured Stefanchuk.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C08"
+        },
+        {
+          "text": "He noted that such a decision is needed not only in Ukraine, but also in the European Union.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He noted that such a decision is needed not only in Ukraine, but also in the European Union.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C09"
+        },
+        {
+          "text": "Today, 91% of Ukrainians support the path to the EU, while 66% of Europeans support this desire of Ukrainians,\" said a spokesman for the Verkhovna Rada.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Today, 91% of Ukrainians support the path to the EU, while 66% of Europeans support this desire of Ukrainians,\" said a spokesman for the Verkhovna Rada.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C10"
+        },
+        {
+          "text": "He expressed hope that the decision would be positive for Ukraine not without the help of the Netherlands.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He expressed hope that the decision would be positive for Ukraine not without the help of the Netherlands.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C11"
+        },
+        {
+          "text": "\"Now is the time for Ukraine to admire the common and powerful decision of the whole EU…",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Now is the time for Ukraine to admire the common and powerful decision of the whole EU…",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C12"
+        },
+        {
+          "text": "I hope that my arguments will give you the opportunity to convince your colleagues.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "I hope that my arguments will give you the opportunity to convince your colleagues.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C13"
+        },
+        {
+          "text": "This is really a very important decision for Ukrainians, so I ask you to pay maximum attention to its adoption,\" Stefanchuk said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Stefanchuk",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This is really a very important decision for Ukrainians, so I ask you to pay maximum attention to its adoption,\" Stefanchuk said.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C14"
+        },
+        {
+          "text": "For her part, Bergkamp assured that she understood Stefanchuk's messages.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "For her part, Bergkamp assured that she understood Stefanchuk's messages.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "C15"
         }
       ]
     },
@@ -98,22 +530,392 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Others argue Ukraine is so far from being in shape for EU membership that giving it candidate status would create unrealistic expectations.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "One divisive issue coming to a head before the summer break (and possibly as soon as next week) is the question of Ukraine’s candidate status — and the broader question of the bloc’s enlargement policy, which yesterday cost the Bulgarian prime minister his parliamentary majority.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "One divisive issue coming to a head before the summer break (and possibly as soon as next week) is the question of Ukraine’s candidate status — and the broader question of the bloc’s enlargement policy, which yesterday cost the Bulgarian prime minister his parliamentary majority.",
+            "paragraphs": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT01"
+        },
+        {
+          "text": "This cannot be a “game of promises”, she said, arguing that EU leaders needed to take the formal legal step of granting Ukraine status as an EU candidate at a summit.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "This cannot be a “game of promises”, she said, arguing that EU leaders needed to take the formal legal step of granting Ukraine status as an EU candidate at a summit.",
+            "paragraphs": [
+              21,
+              22,
+              23
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT02"
+        },
+        {
+          "text": "Failing to do so would have negative consequences for the EU as a whole, not just Ukraine, she argued.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Failing to do so would have negative consequences for the EU as a whole, not just Ukraine, she argued.",
+            "paragraphs": [
+              24,
+              25
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT03"
+        },
+        {
+          "text": "The problem is the EU member states are deeply divided on the subject, making for some highly charged discussions heading into the summit on June 23 and 24.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The problem is the EU member states are deeply divided on the subject, making for some highly charged discussions heading into the summit on June 23 and 24.",
+            "paragraphs": [
+              26,
+              27
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT04"
+        },
+        {
+          "text": "Ukraine applied for EU membership in late February, days after Russia invaded the country.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ukraine applied for EU membership in late February, days after Russia invaded the country.",
+            "paragraphs": [
+              28,
+              29
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT05"
+        },
+        {
+          "text": "The next step comes with the publication of a European Commission opinion on the topic, expected next week.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The next step comes with the publication of a European Commission opinion on the topic, expected next week.",
+            "paragraphs": [
+              29,
+              30
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT06"
+        },
+        {
+          "text": "Accordingly, expectations have been rising of a positive commission assessment of Ukraine’s prospects for EU membership.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Accordingly, expectations have been rising of a positive commission assessment of Ukraine’s prospects for EU membership.",
+            "paragraphs": [
+              33,
+              34
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT07"
+        },
+        {
+          "text": "Mark Rutte, the Dutch prime minister, has been among the sceptics and last month he told his parliament that the chances of Ukraine’s gaining candidate status were slim, given how many countries oppose the concept.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Mark Rutte, the Dutch prime minister, has been among the sceptics and last month he told his parliament that the chances of Ukraine’s gaining candidate status were slim, given how many countries oppose the concept.",
+            "paragraphs": [
+              40,
+              41,
+              42
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT08"
+        },
+        {
+          "text": "One of the risks of granting Ukraine candidate status, say opponents, is that it would alienate other countries that have long been waiting for their EU applications to be advanced.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "One of the risks of granting Ukraine candidate status, say opponents, is that it would alienate other countries that have long been waiting for their EU applications to be advanced.",
+            "paragraphs": [
+              43,
+              44,
+              45
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT09"
+        },
+        {
+          "text": "As one EU diplomat put it, it would create a precedent for countries to “jump the queue” if their application became sufficiently politicised.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "As one EU diplomat put it, it would create a precedent for countries to “jump the queue” if their application became sufficiently politicised.",
+            "paragraphs": [
+              45,
+              46,
+              47
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT10"
+        },
+        {
+          "text": "“The others will say, ‘if you give it to them, why not us?’”",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“The others will say, ‘if you give it to them, why not us?’”",
+            "paragraphs": [
+              47,
+              48
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT11"
+        },
+        {
+          "text": "Others argue Ukraine is so far from being in shape for EU membership that giving it candidate status would create unrealistic expectations.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Others argue Ukraine is so far from being in shape for EU membership that giving it candidate status would create unrealistic expectations.",
@@ -122,38 +924,314 @@
               51
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT12"
         },
         {
-          "id": "ft-03",
-          "text": "The risk Ukraine has run by pinning its hopes so firmly on attaining EU candidate status is that if",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Some capitals would be more comfortable with identifying Ukraine as a “potential” candidate for EU membership, as with countries such as Bosnia and Herzegovina, with a number of conditions laid out before it can move forward.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "The risk Ukraine has run by pinning its hopes so firmly on attaining EU candidate status is that if",
+            "quote": "Some capitals would be more comfortable with identifying Ukraine as a “potential” candidate for EU membership, as with countries such as Bosnia and Herzegovina, with a number of conditions laid out before it can move forward.",
             "paragraphs": [
-              72,
-              73
+              51,
+              52,
+              53,
+              54
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT13"
+        },
+        {
+          "text": "However, Stefanishyna said preconditions were not acceptable to Ukraine, arguing that any conditions should instead follow the granting of candidate status, which she observed would in any event be only the beginning of a complex process.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Stefanishyna",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "However, Stefanishyna said preconditions were not acceptable to Ukraine, arguing that any conditions should instead follow the granting of candidate status, which she observed would in any event be only the beginning of a complex process.",
+            "paragraphs": [
+              55,
+              56,
+              57,
+              58
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT14"
+        },
+        {
+          "text": "This is an idea backed by senior politicians including Charles Michel, the European Council president, and Emmanuel Macron of France, who has spoken of a wider European political “community” of EU neighbours.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This is an idea backed by senior politicians including Charles Michel, the European Council president, and Emmanuel Macron of France, who has spoken of a wider European political “community” of EU neighbours.",
+            "paragraphs": [
+              60,
+              61,
+              62,
+              63
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT15"
+        },
+        {
+          "text": "Countries like Ukraine look at such proposals with scepticism, given that admission to a newly created club of non-EU capitals could look like a consolation prize as EU membership applications remain in the slow lane.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Countries like Ukraine look at such proposals with scepticism, given that admission to a newly created club of non-EU capitals could look like a consolation prize as EU membership applications remain in the slow lane.",
+            "paragraphs": [
+              64,
+              65,
+              66
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT16"
+        },
+        {
+          "text": "Stefanishyna said that Kyiv was willing to consider new ideas but that they should not “undermine” any formal track Ukraine was on.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Stefanishyna",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Stefanishyna said that Kyiv was willing to consider new ideas but that they should not “undermine” any formal track Ukraine was on.",
+            "paragraphs": [
+              67,
+              68
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT17"
+        },
+        {
+          "text": "Even if the commission were to recommend granting Ukraine candidate status, that would become a reality only if all 27 EU member states agreed on it.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Even if the commission were to recommend granting Ukraine candidate status, that would become a reality only if all 27 EU member states agreed on it.",
+            "paragraphs": [
+              70,
+              71
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT18"
+        },
+        {
+          "text": "Despite the strong lobbying from Kyiv, that remains a very high bar.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Despite the strong lobbying from Kyiv, that remains a very high bar.",
+            "paragraphs": [
+              71,
+              72
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT19"
+        },
+        {
+          "text": "The risk Ukraine has run by pinning its hopes so firmly on attaining EU candidate status is that if it were granted anything less it would be perceived as a notable failure for all sides.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The risk Ukraine has run by pinning its hopes so firmly on attaining EU candidate status is that if it were granted anything less it would be perceived as a notable failure for all sides.",
+            "paragraphs": [
+              72,
+              73,
+              74,
+              75
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT20"
+        },
+        {
+          "text": "* Georgia on EU mind: Political wrangling and polarisation are eroding democracy in Georgia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "* Georgia on EU mind: Political wrangling and polarisation are eroding democracy in Georgia.",
+            "paragraphs": [
+              136,
+              137
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-10.",
+          "id": "FT21"
         }
       ]
     }
@@ -210,39 +1288,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-06-10",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "alliance_membership",
-        "framing_dimension_label": "Membership and accession decisions"
+        "framing_dimension_id": "significance_of_eu_candidate_status",
+        "framing_dimension_label": "Significance of EU candidate status"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "source": "ft",
+        "target": "censor",
+        "source_claim": "FT02",
+        "target_claim": "C01",
+        "shared_focus": "What formal candidacy would change on Ukraine’s path to the EU",
+        "source_lens": "A legal step needed beyond general assurances",
+        "target_lens": "Candidate status described as a turning point for Ukraine",
+        "label": "A legal step needed beyond general assurances reinforces Candidate status described as a turning point for Ukraine",
+        "reason": "The quoted demand for a formal designation supplies the institutional reason candidacy could be treated as a milestone.",
+        "caveat": "Neither passage establishes full membership or a military effect.",
+        "support_scope": "The political significance of the formal step.",
+        "framing_dimension_id": "significance_of_eu_candidate_status",
         "id": "F01",
-        "source": "censor",
-        "target": "ft",
-        "source_claim": "censor-02",
-        "target_claim": "ft-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "alliance_membership",
-        "label": "Shared focus on membership and accession decisions",
-        "shared_focus": "Membership and accession decisions",
-        "source_lens": "Membership and accession decisions",
-        "target_lens": "Membership and accession decisions",
-        "reason": "The cited passages foreground this aspect through “EU candidate status” and “EU candidate status”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

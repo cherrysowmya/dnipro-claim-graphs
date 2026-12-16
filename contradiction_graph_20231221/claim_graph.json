@@ -8,8 +8,32 @@
   },
   "topics": [
     {
+      "id": "scope_of_proposed_assistance",
+      "label": "Scope of proposed assistance"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
+    },
+    {
+      "id": "value_of_finland_s_december_aid_package",
+      "label": "Value of Finland’s December aid package"
     }
   ],
   "nodes": [
@@ -27,50 +51,119 @@
       },
       "claims": [
         {
-          "id": "censor-01",
-          "text": "According to the Ministry, it is worth approximately 106 million euros.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Finnish President Sauli Niinistö has approved another military aid package for Ukraine on the proposal of the government.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
           ],
           "evidence": {
-            "quote": "According to the Ministry, it is worth approximately 106 million euros.",
+            "quote": "Finnish President Sauli Niinistö has approved another military aid package for Ukraine on the proposal of the government.",
             "paragraphs": [
-              3
+              1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "C01"
         },
         {
-          "id": "censor-02",
-          "text": "This package of military aid to Ukraine is the twenty-first for Finland since the beginning of the full-scale invasion.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "This is the 21st aid package from the country.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "This is the 21st aid package from the country.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "C02"
+        },
+        {
+          "text": "This is reported by the Ministry of Defense of Finland, Censor.NET informs.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This is reported by the Ministry of Defense of Finland, Censor.NET informs.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "C03"
+        },
+        {
+          "text": "This package of military aid to Ukraine is the twenty-first for Finland since the beginning of the full-scale invasion.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "This package of military aid to Ukraine is the twenty-first for Finland since the beginning of the full-scale invasion.",
@@ -78,9 +171,107 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "C04"
+        },
+        {
+          "text": "According to the Ministry, it is worth approximately 106 million euros.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "According to the Ministry, it is worth approximately 106 million euros.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "C05"
+        },
+        {
+          "text": "\"Finland is committed to supporting Ukraine in both the short and long term.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Finland is committed to supporting Ukraine in both the short and long term.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "C06"
+        },
+        {
+          "text": "The total value of the defense equipment packages we have already delivered is 1.6 billion euros,\" said Finnish Defense Minister Antti Häkkänen.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Finnish Defense Minister Antti Häkkänen.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The total value of the defense equipment packages we have already delivered is 1.6 billion euros,\" said Finnish Defense Minister Antti Häkkänen.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "C07"
         }
       ]
     },
@@ -98,22 +289,22 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
           "text": "Finland will deliver military aid amounting to 106 million euros ($116 million), the Finnish Defense Ministry announced on Dec. 21.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Finnish Defense Ministry",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "timing_and_sequence",
+            "value_of_finland_s_december_aid_package"
           ],
           "evidence": {
             "quote": "Finland will deliver military aid amounting to 106 million euros ($116 million), the Finnish Defense Ministry announced on Dec. 21.",
@@ -121,27 +312,92 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "KI01"
         },
         {
-          "id": "kyivpost-02",
-          "text": "Finland has so far delivered 1.6 billion euros ($1.76 billion) worth of military aid to Ukraine, according to the ministry.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Details of the delivery were not made public \"for operational reasons and in order to guarantee the safe delivery of the aid,\" but the package takes into account \"both the needs of Ukraine and the resource situation\" of Finland's Armed Forces, the Defense Ministry said.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Defense Ministry",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Details of the delivery were not made public \"for operational reasons and in order to guarantee the safe delivery of the aid,\" but the package takes into account \"both the needs of Ukraine and the resource situation\" of Finland's Armed Forces, the Defense Ministry said.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "KI02"
+        },
+        {
+          "text": "\"Finland is committed to supporting Ukraine in both the short and long term,\" Defense Minister Antti Hakkanen said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Antti Hakkanen",
+              "role": "Defense Minister"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "\"Finland is committed to supporting Ukraine in both the short and long term,\" Defense Minister Antti Hakkanen said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "KI03"
+        },
+        {
+          "text": "Finland has so far delivered 1.6 billion euros ($1.76 billion) worth of military aid to Ukraine, according to the ministry.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Finland has so far delivered 1.6 billion euros ($1.76 billion) worth of military aid to Ukraine, according to the ministry.",
@@ -149,9 +405,234 @@
               4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "KI04"
+        },
+        {
+          "text": "Russia has made multiple thinly-veiled threats to Finland over the last week.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Russia has made multiple thinly-veiled threats to Finland over the last week.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "KI05"
+        },
+        {
+          "text": "Russian President Vladimir Putin said on Dec. 17 that Finland is \"now going to have problems\" because it joined NATO.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian President",
+              "country": "Russia",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Russian President Vladimir Putin said on Dec. 17 that Finland is \"now going to have problems\" because it joined NATO.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "KI06"
+        },
+        {
+          "text": "Finland joined NATO in March 2023, after applying for membership in May 2022 following the start of Russia's full-scale invasion of Ukraine.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Finland joined NATO in March 2023, after applying for membership in May 2022 following the start of Russia's full-scale invasion of Ukraine.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "KI07"
+        },
+        {
+          "text": "In an interview with state-run television, Putin promised that Russia would create a \"Leningrad military district\" on the border with Finland and concentrate forces there.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "In an interview with state-run television, Putin promised that Russia would create a \"Leningrad military district\" on the border with Finland and concentrate forces there.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "KI08"
+        },
+        {
+          "text": "Russian Foreign Ministry spokesperson Maria Zakharova said on Dec. 19 that the U.S.-Finland bilateral defense cooperation deal signed on Dec. 18 will not go \"unanswered.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Maria Zakharova",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Russian Foreign Ministry spokesperson Maria Zakharova said on Dec. 19 that the U.S.-Finland bilateral defense cooperation deal signed on Dec. 18 will not go \"unanswered.\"",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "KI09"
+        },
+        {
+          "text": "\"Finland knows almost better than anyone what is at stake for Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Finland knows almost better than anyone what is at stake for Ukraine.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "KI10"
+        },
+        {
+          "text": "In 1939, the Finns also faced a Russian invasion and proved that a free nation can put up an incredibly powerful and resilient resistance,\" U.S. Secretary of State Antony Blinken said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Antony Blinken",
+              "role": "U.S. Secretary of State",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In 1939, the Finns also faced a Russian invasion and proved that a free nation can put up an incredibly powerful and resilient resistance,\" U.S. Secretary of State Antony Blinken said.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "KI11"
         }
       ]
     },
@@ -169,22 +650,23 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "Finland intends to provide Ukraine with the 21st military aid package worth 106 million euros, the country’s Defense Ministry reported.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Defense Ministry",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance",
+            "event_coverage",
+            "value_of_finland_s_december_aid_package"
           ],
           "evidence": {
             "quote": "Finland intends to provide Ukraine with the 21st military aid package worth 106 million euros, the country’s Defense Ministry reported.",
@@ -192,58 +674,155 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "T01"
+        },
+        {
+          "text": "\"This is the 21st delivery of military equipment from Finland to Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"This is the 21st delivery of military equipment from Finland to Ukraine.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "T02"
+        },
+        {
+          "text": "Replacement of the equipment included in this batch is estimated to cost Finland about 106 million euros,\" the ministry said in a statement released by its press service.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Replacement of the equipment included in this batch is estimated to cost Finland about 106 million euros,\" the ministry said in a statement released by its press service.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "T03"
+        },
+        {
+          "text": "According to the country's Defense Minister Antti Hakkanen, the total cost of defense equipment delivered by Finland to Ukraine will amount to 1.6 billion euros.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "According to the country's Defense Minister Antti Hakkanen, the total cost of defense equipment delivered by Finland to Ukraine will amount to 1.6 billion euros.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-12-21.",
+          "id": "T04"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "kyivpost",
-      "source_claim": "censor-01",
-      "target_claim": "kyivpost-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C05",
+      "target_claim": "KI04",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “according”, “ministry”, “euros”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "censor",
       "target": "tass",
-      "source_claim": "censor-01",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C05",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “ministry”, “million”, “euros”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C03",
-      "source": "kyivpost",
-      "target": "tass",
-      "source_claim": "kyivpost-01",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “ministry”, “defense”, “finland”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "relation": "supportive",
+      "source": "tass",
+      "target": "kyivpost",
+      "source_claim": "T01",
+      "target_claim": "KI01",
+      "label": "Value of Finland’s December aid package",
+      "reason": "Both accounts attribute the €106 million figure to Finland’s Defence Ministry and describe the same aid package.",
+      "caveat": "Both cite the same ministry. The figure does not identify the equipment included or establish when it arrived.",
+      "topic": "value_of_finland_s_december_aid_package",
+      "id": "E03",
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
     }
   ],
   "excluded": [
@@ -291,74 +870,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2023-12-21",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "assistance",
-        "framing_dimension_label": "Military assistance"
+        "framing_dimension_id": "finland_s_commitment_beyond_one_aid_package",
+        "framing_dimension_label": "Finland’s commitment beyond one aid package"
       }
     ],
     "edges": [
       {
-        "id": "F01",
-        "source": "censor",
-        "target": "kyivpost",
-        "source_claim": "censor-02",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "assistance",
-        "label": "Shared focus on military assistance",
-        "shared_focus": "Military assistance",
-        "source_lens": "Military assistance",
-        "target_lens": "Military assistance",
-        "reason": "The cited passages foreground this aspect through “military aid” and “military aid”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-02",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "assistance",
-        "label": "Shared focus on military assistance",
-        "shared_focus": "Military assistance",
-        "source_lens": "Military assistance",
-        "target_lens": "Military assistance",
-        "reason": "The cited passages foreground this aspect through “military aid” and “military aid”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
+        "relation": "supportive",
         "source": "kyivpost",
-        "target": "tass",
-        "source_claim": "kyivpost-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "assistance",
-        "label": "Shared focus on military assistance",
-        "shared_focus": "Military assistance",
-        "source_lens": "Military assistance",
-        "target_lens": "Military assistance",
-        "reason": "The cited passages foreground this aspect through “military aid” and “military aid”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "target": "censor",
+        "source_claim": "KI04",
+        "target_claim": "C06",
+        "shared_focus": "Continuity of Finnish military support for Ukraine",
+        "source_lens": "A cumulative record of €1.6 billion in delivered military aid",
+        "target_lens": "The minister describes support over both the short and long term",
+        "label": "A cumulative record of €1.6 billion in delivered military aid reinforces The minister describes support over both the short and long term",
+        "reason": "The cumulative delivery figure places the new package in a series of material commitments and supports the continuity emphasized by the minister.",
+        "caveat": "Past deliveries cannot establish how much Finland will give in future.",
+        "support_scope": "The history of support underlying the minister’s assurance.",
+        "framing_dimension_id": "finland_s_commitment_beyond_one_aid_package",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

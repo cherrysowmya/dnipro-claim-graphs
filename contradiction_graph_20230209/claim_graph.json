@@ -8,6 +8,50 @@
   },
   "topics": [
     {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "legal_and_institutional_grounds",
+      "label": "Legal and institutional grounds"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "status_and_treatment_of_captives",
+      "label": "Status and treatment of captives"
+    },
+    {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "vote_and_institutional_response",
+      "label": "Vote and institutional response"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +71,24 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "This was stated by the President of the European Parliament, Roberta Metsola, Censor.NET reports.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "This was stated by the President of the European Parliament, Roberta Metsola, Censor.NET reports.",
@@ -50,9 +96,76 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "C01"
+        },
+        {
+          "text": "\"I am proud to say that this house of European democracy, its members, our European Union, has always stood with you.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"I am proud to say that this house of European democracy, its members, our European Union, has always stood with you.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "C02"
+        },
+        {
+          "text": "Therefore that Ukraine is Europe, and the future of your people is in the European Union,\" she emphasized.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Therefore that Ukraine is Europe, and the future of your people is in the European Union,\" she emphasized.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "C03"
         }
       ]
     },
@@ -70,50 +183,24 @@
       },
       "claims": [
         {
-          "id": "china_daily-01",
-          "text": "On Thursday, Zelensky, Macron and Scholz will meet again in Brussels during the special European Council meeting.",
-          "topics": [
-            "event_coverage"
-          ],
-          "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
-          },
-          "claimants": [
-            {
-              "name": "China Daily",
-              "role": "Reporting outlet",
-              "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
-            }
-          ],
-          "evidence": {
-            "quote": "On Thursday, Zelensky, Macron and Scholz will meet again in Brussels during the special European Council meeting.",
-            "paragraphs": [
-              6
-            ],
-            "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
-          },
-          "context_only": false
-        },
-        {
-          "id": "china_daily-02",
           "text": "PARIS - After his visit to the United Kingdom, Ukrainian President Volodymyr Zelensky stopped off in Paris Wednesday evening and met with French President Emmanuel Macron and German Chancellor Olaf Scholz.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "China Daily",
-              "role": "Reporting outlet",
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "PARIS - After his visit to the United Kingdom, Ukrainian President Volodymyr Zelensky stopped off in Paris Wednesday evening and met with French President Emmanuel Macron and German Chancellor Olaf Scholz.",
@@ -121,9 +208,136 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CD01"
+        },
+        {
+          "text": "Zelensky asked again for weapons, adding that Ukraine needed heavy armament and planes \"as soon as possible\".",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zelensky",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Zelensky asked again for weapons, adding that Ukraine needed heavy armament and planes \"as soon as possible\".",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CD02"
+        },
+        {
+          "text": "Macron and Scholz both said that France, Germany and the European Union intended to continue their \"efforts\" to deliver weapons.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Macron and Scholz both said that France, Germany and the European Union intended to continue their \"efforts\" to deliver weapons.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CD03"
+        },
+        {
+          "text": "Scholz stressed that Germany would continue to support Ukraine \"for as long as necessary\".",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Scholz",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Scholz stressed that Germany would continue to support Ukraine \"for as long as necessary\".",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CD04"
+        },
+        {
+          "text": "On Thursday, Zelensky, Macron and Scholz will meet again in Brussels during the special European Council meeting.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "On Thursday, Zelensky, Macron and Scholz will meet again in Brussels during the special European Council meeting.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CD05"
         }
       ]
     },
@@ -141,60 +355,634 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "Ukrainian President Volodymyr Zelensky made a heartfelt appeal to lawmakers in Brussels on Thursday to allow his country to become part of the European Union, insisting that Europe is Ukraine’s “home.” During an address to the European Parliament…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukrainian President Volodymyr Zelensky made a heartfelt appeal to lawmakers in Brussels on Thursday to allow his country to become part of the European Union, insisting that Europe is Ukraine’s “home.”",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "Ukrainian President Volodymyr Zelensky made a heartfelt appeal to lawmakers in Brussels on Thursday to allow his country to become part of the European Union, insisting that Europe is Ukraine’s “home.” During an address to the European Parliament",
+            "quote": "Ukrainian President Volodymyr Zelensky made a heartfelt appeal to lawmakers in Brussels on Thursday to allow his country to become part of the European Union, insisting that Europe is Ukraine’s “home.”",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN01"
         },
         {
-          "id": "cnn-02",
-          "text": "European Parliament President Roberta Metsola introduced Zelensky ahead of his address…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "During an address to the European Parliament, Zelensky said his country and the EU share the same values, and that the “European standard of life” and the “European rules of life” are “when the law rules.”",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Zelensky",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "legal_and_institutional_grounds"
+          ],
           "evidence": {
-            "quote": "European Parliament President Roberta Metsola introduced Zelensky ahead of his address",
+            "quote": "During an address to the European Parliament, Zelensky said his country and the EU share the same values, and that the “European standard of life” and the “European rules of life” are “when the law rules.”",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN02"
+        },
+        {
+          "text": "“This is our Europe, these are our rules, this is our way of life.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zelensky",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“This is our Europe, these are our rules, this is our way of life.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN03"
+        },
+        {
+          "text": "Zelensky’s emotional message was designed to try to connect with EU parliamentarians as he continues to push for Ukraine to join the bloc.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Zelensky’s emotional message was designed to try to connect with EU parliamentarians as he continues to push for Ukraine to join the bloc.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN04"
+        },
+        {
+          "text": "He underlined that Ukraine shares values with Europe, rather than with Russia, which he said is trying to take his country back in time.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He underlined that Ukraine shares values with Europe, rather than with Russia, which he said is trying to take his country back in time.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN05"
+        },
+        {
+          "text": "The president warned European lawmakers that Russia wants to return Europe to the xenophobia of the 1930s and 1940s.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The president warned European lawmakers that Russia wants to return Europe to the xenophobia of the 1930s and 1940s.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN06"
+        },
+        {
+          "text": "“The answer for us to that is no,” he said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“The answer for us to that is no,” he said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN07"
+        },
+        {
+          "text": "Zelensky thanked all the countries that have provided weapons and military assistance to Ukraine, while stressing that his country still needs modern tanks, long-range missiles and modern fighter jets to protect its security, which he said is also Europe’s security.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Zelensky thanked all the countries that have provided weapons and military assistance to Ukraine, while stressing that his country still needs modern tanks, long-range missiles and modern fighter jets to protect its security, which he said is also Europe’s security.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN08"
+        },
+        {
+          "text": "“We need artillery guns, ammunitions, modern tanks, the long-range missiles and modern fighter jets,” Zelensky said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zelensky",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "“We need artillery guns, ammunitions, modern tanks, the long-range missiles and modern fighter jets,” Zelensky said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN09"
+        },
+        {
+          "text": "European Parliament President Roberta Metsola introduced Zelensky ahead of his address, telling him: “Ukraine is Europe and your nation’s future is in the European Union.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "European Parliament President Roberta Metsola introduced Zelensky ahead of his address, telling him: “Ukraine is Europe and your nation’s future is in the European Union.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Zelensky also said Thursday he would have several bilateral meetings in Brussels to discuss the issue of providing fighter jets to Ukraine and that the discussions he has had so far in the Belgian capital have been “very concrete, very precise.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Zelensky also said Thursday he would have several bilateral meetings in Brussels to discuss the issue of providing fighter jets to Ukraine and that the discussions he has had so far in the Belgian capital have been “very concrete, very precise.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN11"
+        },
+        {
+          "text": "“I am very inspired by your statements that Europe will be with us until our victory.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“I am very inspired by your statements that Europe will be with us until our victory.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN12"
+        },
+        {
+          "text": "I have heard it from a number of European leaders and I am very grateful to them for this,” Zelensky said during a press conference following the European Council meeting.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zelensky",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "I have heard it from a number of European leaders and I am very grateful to them for this,” Zelensky said during a press conference following the European Council meeting.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN13"
+        },
+        {
+          "text": "Confident but coy During his trip to Brussels, Zelensky was expected to renew his pleas to European leaders to provide Ukraine with Typhoon and F-16 fighter jets.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Confident but coy During his trip to Brussels, Zelensky was expected to renew his pleas to European leaders to provide Ukraine with Typhoon and F-16 fighter jets.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN14"
+        },
+        {
+          "text": "When there, Zelensky seemed confident, yet coy about getting the jet fighters he wants, “there are certain agreements, which are not public, but are positive” he said during a press conference.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "When there, Zelensky seemed confident, yet coy about getting the jet fighters he wants, “there are certain agreements, which are not public, but are positive” he said during a press conference.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN15"
+        },
+        {
+          "text": "Surprise London visit Zelensky’s trip to Brussels on Thursday came a day after he made a surprise visit to London and Paris as part of an unannounced diplomatic tour of European capitals aimed at persuading the West to send more weapons and military support to counter an expected Russian spring offensive.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Surprise London visit Zelensky’s trip to Brussels on Thursday came a day after he made a surprise visit to London and Paris as part of an unannounced diplomatic tour of European capitals aimed at persuading the West",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Surprise London visit Zelensky’s trip to Brussels on Thursday came a day after he made a surprise visit to London and Paris as part of an unannounced diplomatic tour of European capitals aimed at persuading the West to send more weapons and military support to counter an expected Russian spring offensive.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN16"
+        },
+        {
+          "text": "His renewed appeal to join the EU comes after Ukraine officially became an EU candidate state last year.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "His renewed appeal to join the EU comes after Ukraine officially became an EU candidate state last year.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN17"
+        },
+        {
+          "text": "Scholz last June insisted that Ukraine “belongs to the European family.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "June",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Scholz last June insisted that Ukraine “belongs to the European family.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN18"
+        },
+        {
+          "text": "“My colleagues and I have come here to Kyiv today with a clear message: Ukraine belongs to the European family,” Scholz said during a joint news conference in Kyiv with Zelensky.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Scholz",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“My colleagues and I have come here to Kyiv today with a clear message: Ukraine belongs to the European family,” Scholz said during a joint news conference in Kyiv with Zelensky.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN19"
+        },
+        {
+          "text": "Earlier Wednesday, Zelensky addressed the UK parliament during a surprise visit to London, thanking Britain on behalf of his country’s “war heroes.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Earlier Wednesday, Zelensky addressed the UK parliament during a surprise visit to London, thanking Britain on behalf of his country’s “war heroes.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "CNN20"
         }
       ]
     },
@@ -212,32 +1000,250 @@
       },
       "claims": [
         {
-          "id": "europeanpravda-01",
-          "text": "French President Emmanuel Macron and German Chancellor Olaf Scholz have personally assured President Volodymyr Zelenskyy of their support for \"as long as necessary\".",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Macron and Scholz Assure Zelenskyy of Their Support French President Emmanuel Macron and German Chancellor Olaf Scholz have personally assured President Volodymyr Zelenskyy of their support for \"as long as necessary\".",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
+          ],
           "evidence": {
-            "quote": "French President Emmanuel Macron and German Chancellor Olaf Scholz have personally assured President Volodymyr Zelenskyy of their support for \"as long as necessary\".",
+            "quote": "Macron and Scholz Assure Zelenskyy of Their Support French President Emmanuel Macron and German Chancellor Olaf Scholz have personally assured President Volodymyr Zelenskyy of their support for \"as long as necessary\".",
             "paragraphs": [
+              1,
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "EP01"
+        },
+        {
+          "text": "\"It fights for peace and carries the values of our European Union: Ukraine will never be alone,\" Macron wrote on Twitter an hour after dinner at the Élysée Palace with Zelenskyy and Scholz.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Macron",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"It fights for peace and carries the values of our European Union: Ukraine will never be alone,\" Macron wrote on Twitter an hour after dinner at the Élysée Palace with Zelenskyy and Scholz.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "EP02"
+        },
+        {
+          "text": "\"Ukraine is fighting back heroically – with courage, bravery and perseverance – against the brutal Russian aggression.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Macron",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Ukraine is fighting back heroically – with courage, bravery and perseverance – against the brutal Russian aggression.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "EP03"
+        },
+        {
+          "text": "Together with Emmanuel Macron, I personally assured Volodymyr Zelenskyy today in Paris: We stand closely by Ukraine's side – for as long as necessary,\" wrote Scholz.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Scholz.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Together with Emmanuel Macron, I personally assured Volodymyr Zelenskyy today in Paris: We stand closely by Ukraine's side – for as long as necessary,\" wrote Scholz.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "EP04"
+        },
+        {
+          "text": "As reported, Zelenskyy arrived in Paris on Wednesday evening, 8 February, where he had a closed-door dinner with the leaders of France and Germany.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "As",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "As reported, Zelenskyy arrived in Paris on Wednesday evening, 8 February, where he had a closed-door dinner with the leaders of France and Germany.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "EP05"
+        },
+        {
+          "text": "Macron confirmed during the meeting with Zelenskyy that he wanted to \"support Ukraine to victory and peace\" and that Russia cannot and should not win.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Macron",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Macron confirmed during the meeting with Zelenskyy that he wanted to \"support Ukraine to victory and peace\" and that Russia cannot and should not win.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "EP06"
+        },
+        {
+          "text": "\"We will also insist that war crimes committed by Russian soldiers be punished,\" Macron said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Macron",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We will also insist that war crimes committed by Russian soldiers be punished,\" Macron said.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "EP07"
+        },
+        {
+          "text": "President Volodymyr Zelenskyy and UK Prime Minister Rishi Sunak signed the UK–Ukraine Declaration of Unity (London Declaration) during Zelenskyy’s visit to the UK on Wednesday, 8 February.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "President Volodymyr Zelenskyy and UK Prime Minister Rishi Sunak signed the UK–Ukraine Declaration of Unity (London Declaration) during Zelenskyy’s visit to the UK on Wednesday, 8 February.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "EP08"
         }
       ]
     },
@@ -255,22 +1261,21 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
           "text": "Глава Европарламента Роберта Метсола призвала страны Евросоюза (ЕС) предоставить Киеву истребители и ракетные системы дальнего действия.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
           },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Глава Европарламента Роберта Метсола",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "Глава Европарламента Роберта Метсола призвала страны Евросоюза (ЕС) предоставить Киеву истребители и ракетные системы дальнего действия.",
@@ -278,9 +1283,138 @@
               1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "I01"
+        },
+        {
+          "text": "«Страны ЕС должны предусмотреть в качестве следующего шага поставки ракетных систем дальнего действия и истребителей, в которых вы нуждаетесь, чтобы защитить свободу», — сказала Метсола, ее слова приводятся на сайте Европарламента.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Метсола",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "«Страны ЕС должны предусмотреть в качестве следующего шага поставки ракетных систем дальнего действия и истребителей, в которых вы нуждаетесь, чтобы защитить свободу», — сказала Метсола, ее слова приводятся на сайте Европарламента.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "I02"
+        },
+        {
+          "text": "Она добавила, что Украина борется не только за свои ценности, но и за общеевропейские.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Она добавила, что Украина борется не только за свои ценности, но и за общеевропейские.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "I03"
+        },
+        {
+          "text": "До этого, в среду, Зеленский прибыл в Лондон, где выступил перед парламентом Великобритании.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "До этого, в среду, Зеленский прибыл в Лондон, где выступил перед парламентом Великобритании.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "I04"
+        },
+        {
+          "text": "Он передал принимающей стороне летный шлем — подарок от украинских летчиков — и попросил поставить Киеву истребители.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Он передал принимающей стороне летный шлем — подарок от украинских летчиков — и попросил поставить Киеву истребители.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "I05"
         }
       ]
     },
@@ -298,32 +1432,187 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "Maximilian Krah, a member of the European Parliament, said lack of reaction from Scholz to the breakthrough report suggested that he must have been warned in advance about the covert sea operation…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Seymour Hersh, a Pulitzer Prize-winning journalist who blew the whistle on US atrocities in Vietnam War and more recently on prisoner torture at Abu Ghraib in Iraq, wrote in a blog post on Wednesday that American deep-water divers had planted explosives under three of the four Nord Stream pipelines that were detonated remotely last September at the order of President Joe Biden.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Seymour Hersh",
+              "role": "a Pulitzer Prize-winning journalist who blew the whistle on US atrocities in Vietnam War and more recently on prisoner torture at Abu Ghraib in Iraq",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
             }
           ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
           "evidence": {
-            "quote": "Maximilian Krah, a member of the European Parliament, said lack of reaction from Scholz to the breakthrough report suggested that he must have been warned in advance about the covert sea operation",
+            "quote": "Seymour Hersh, a Pulitzer Prize-winning journalist who blew the whistle on US atrocities in Vietnam War and more recently on prisoner torture at Abu Ghraib in Iraq, wrote in a blog post on Wednesday that American deep-water",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Seymour Hersh, a Pulitzer Prize-winning journalist who blew the whistle on US atrocities in Vietnam War and more recently on prisoner torture at Abu Ghraib in Iraq, wrote in a blog post on Wednesday that American deep-water divers had planted explosives under three of the four Nord Stream pipelines that were detonated remotely last September at the order of President Joe Biden.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "S01"
+        },
+        {
+          "text": "NATO allies said in the wake of what Kremlin said was a \"terrorist attack\" that the scale of the explosions in the Swedish and Danish waters suggested that a state was involved.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kremlin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "NATO allies said in the wake of what Kremlin said was a \"terrorist attack\" that the scale of the explosions in the Swedish and Danish waters suggested that a state was involved.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "S02"
+        },
+        {
+          "text": "Maximilian Krah, a member of the European Parliament, said lack of reaction from Scholz to the breakthrough report suggested that he must have been warned in advance about the covert sea operation, which was conducted under the cover of a NATO Baltic Sea exercise last summer.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Maximilian Krah",
+              "role": "a member of the European Parliament"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Maximilian Krah, a member of the European Parliament, said lack of reaction from Scholz to the breakthrough report suggested that he must have been warned in advance about the covert sea operation, which was conducted under the cover of a NATO Baltic Sea exercise last summer.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "S03"
+        },
+        {
+          "text": "Krah argued that the sabotage put an end to what had long been a headache for the Scholz government — the need to justify to Germans why the second leg of the natural gas pipeline had not been pumping cheap gas to his country.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Krah",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Krah argued that the sabotage put an end to what had long been a headache for the Scholz government — the need to justify to Germans why the second leg of the natural gas pipeline had not been pumping cheap gas to his country.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "S04"
+        },
+        {
+          "text": "Hersh wrote that cheap Russian gas had been a boon for the German economy, fueling its post-war rise to prosperity while diminishing Europe's dependence on the United States.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Hersh",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Hersh wrote that cheap Russian gas had been a boon for the German economy, fueling its post-war rise to prosperity while diminishing Europe's dependence on the United States.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "S05"
+        },
+        {
+          "text": "Krah said it had been obvious to everyone in the German opposition that the sabotage of the crucial energy infrastructure was NATO's doing.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Krah",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Krah said it had been obvious to everyone in the German opposition that the sabotage of the crucial energy infrastructure was NATO's doing.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-02-09.",
+          "id": "S06"
         }
       ]
     },
@@ -341,22 +1630,21 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "The European Parliament’s decision to set up a \"tribunal\" on Ukraine is part of a big political game and anti-Russian propaganda, Russian Permanent Representative to the Vienna-based international organizations Mikhail Ulyanov said in an interview with the Rossiya-24 TV channel.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Mikhail Ulyanov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "The European Parliament’s decision to set up a \"tribunal\" on Ukraine is part of a big political game and anti-Russian propaganda, Russian Permanent Representative to the Vienna-based international organizations Mikhail Ulyanov said in an interview with the Rossiya-24 TV channel.",
@@ -364,43 +1652,106 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2023-02-09.",
+          "id": "T01"
+        },
+        {
+          "text": "\"The European Parliament always makes some kind of bizarre decisions that hardly have anything to do with realpolitik. <…> This is just a part of a larger political game, a propaganda attack on Russia,\" he said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mikhail Ulyanov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "\"The European Parliament always makes some kind of bizarre decisions that hardly have anything to do with realpolitik. <…> This is just a part of a larger political game, a propaganda attack on Russia,\" he said.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2023-02-09.",
+          "id": "T02"
+        },
+        {
+          "text": "On January 19, the European Parliament called for the establishment of a \"tribunal\" on the events in Ukraine by adopting a resolution to this effect.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "On January 19, the European Parliament called for the establishment of a \"tribunal\" on the events in Ukraine by adopting a resolution to this effect.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2023-02-09.",
+          "id": "T03"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "cnn",
-      "source_claim": "censor-01",
-      "target_claim": "cnn-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "CNN10",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “parliament”, “president”, “european”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "china_daily",
       "target": "europeanpravda",
-      "source_claim": "china_daily-02",
-      "target_claim": "europeanpravda-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CD01",
+      "target_claim": "EP01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “chancellor”, “president”, “volodymyr”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -424,128 +1775,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2023-02-09",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "domestic",
-        "framing_dimension_label": "Domestic political decisions"
+        "framing_dimension_id": "what_continued_european_support_involves",
+        "framing_dimension_label": "What continued European support involves"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "source": "china_daily",
+        "target": "europeanpravda",
+        "source_claim": "CD03",
+        "target_claim": "EP01",
+        "shared_focus": "Commitments France and Germany communicated during the Paris visit",
+        "source_lens": "Continued efforts to supply weapons",
+        "target_lens": "An assurance to stay alongside Ukraine for as long as needed",
+        "label": "Continued efforts to supply weapons reinforces An assurance to stay alongside Ukraine for as long as needed",
+        "reason": "The two leaders’ pledges to continue work on weapon deliveries identify one form of the longer-term support recorded by European Pravda.",
+        "caveat": "These statements are from the same meeting and do not commit both governments to a specific aircraft delivery.",
+        "support_scope": "Military assistance as one part of the political assurance.",
+        "framing_dimension_id": "what_continued_european_support_involves",
         "id": "F01",
-        "source": "censor",
-        "target": "cnn",
-        "source_claim": "censor-01",
-        "target_claim": "cnn-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “Parliament” and “Parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "censor",
-        "target": "sputnik",
-        "source_claim": "censor-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “Parliament” and “Parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “Parliament” and “Parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "cnn",
-        "target": "sputnik",
-        "source_claim": "cnn-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “Parliament” and “Parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "cnn",
-        "target": "tass",
-        "source_claim": "cnn-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “Parliament” and “Parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "sputnik",
-        "target": "tass",
-        "source_claim": "sputnik-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “Parliament” and “Parliament”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

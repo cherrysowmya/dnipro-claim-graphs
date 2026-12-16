@@ -1,0 +1,826 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-03-26",
+    "date": "2022-03-26",
+    "label": "Biden says in Warsaw that Putin cannot remain in power",
+    "description": "The remark and subsequent explanations raised questions about US war aims and policy toward Russia’s leadership. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "power",
+      "label": "The speech and the White House interpretation",
+      "scope_note": "Separate the wording used from claims about whether it stated a policy."
+    },
+    {
+      "id": "sovereignty",
+      "label": "Who can decide Russia’s leadership",
+      "scope_note": "Distinguish the Kremlin’s claim about jurisdiction from what Biden said about Putin or Russian citizens."
+    },
+    {
+      "id": "allies",
+      "label": "Alliance cohesion and the expected length of the response",
+      "scope_note": "Compare the Warsaw appeals with reported cohesion and differences at earlier summits."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "China Daily",
+      "country": "China",
+      "article": {
+        "id": "eba86b54-3025-4348-b742-523edbd42c19",
+        "title": "Biden's day in Europe puts Ukraine issue in spotlight",
+        "url": "https://www.chinadaily.com.cn/a/202203/26/WS623e5565a310fd2b29e536c1.html",
+        "publication_date": "2022-03-26",
+        "text_sha256": "fea6b820bbac37001cda2a942d14f06b79ec87e32a6343f49f56211fe6991b5c"
+      },
+      "attention": "The earlier summit coverage reports Biden’s assertion of unity and contrasts it with a scholar’s account of differences on sanctions.",
+      "claims": [
+        {
+          "id": "CD01",
+          "text": "After the earlier Brussels meetings, Biden says allies are united on aid to Ukraine, sanctions and reinforcing NATO’s eastern flank.",
+          "topics": [
+            "allies"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "US president",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The claim gives three specific areas for his assessment of unity.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Brussels, March 24, reported March 26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "In a news conference on Thursday evening, Biden said he had achieved the goal of \"absolute unity\" on three key issues among NATO and European allies, namely, supporting Ukraine with military and humanitarian assistance,",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CD02",
+          "text": "Ding says EU states oppose Russia’s actions but differ over how far sanctions should go.",
+          "topics": [
+            "allies"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ding Chun",
+              "role": "European studies scholar at Fudan University",
+              "country": "China",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The analyst distinguishes goals from willingness to take certain measures.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"While EU member states are united in opposing Russia's military actions, they have differences regarding the extent of economic sanctions,\" he said.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "3c8a40cd-d2d3-4559-a574-82e41a3220b8",
+        "title": "Biden says Putin 'cannot remain in power'",
+        "url": "https://www.cnn.com/2022/03/26/politics/biden-warsaw-saturday/index.html",
+        "publication_date": "2022-03-26",
+        "text_sha256": "bce15e0c414208d211cf388916dbff628223c07a7330f7d087d123b298a52152"
+      },
+      "attention": "The report leads on the final unscripted line and the White House clarification, then places the speech in the longer case for a united NATO.",
+      "claims": [
+        {
+          "id": "CNN01",
+          "text": "Biden ends the Warsaw speech by saying Putin cannot remain in power.",
+          "topics": [
+            "power",
+            "sovereignty"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "US president",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The standalone final line is the reporting focus.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Royal Castle, Warsaw, March 26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"For God's sake, this man cannot remain in power,\" Biden announced at the conclusion of a capstone address delivered in the cold outside the Royal Castle in Warsaw.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN02",
+          "text": "A White House official says the line was not included in Biden’s prepared remarks.",
+          "topics": [
+            "power"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "White House officials",
+              "role": "US officials quoted by CNN",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The report distinguishes the line from the prepared text.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The line was not in Biden's prepared remarks, a separate White House official said.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN03",
+          "text": "Biden calls NATO’s Article 5 a sacred commitment and says allies must remain united.",
+          "topics": [
+            "allies"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "US president",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The statement foregrounds mutual defense among members.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Warsaw meeting with Poland’s president, March 26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"We take Article 5 as a sacred commitment, not a throwaway, a sacred commitment that relates to every member of NATO,\" Biden said, insisting that members must remain \"absolutely, completely thoroughly united.\"",
+            "paragraphs": [
+              22
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "Financial Times",
+      "country": "United Kingdom",
+      "article": {
+        "id": "dcc7bcb4-1cbf-4b5a-82b0-133f53538564",
+        "title": "Biden says Putin cannot ‘remain in power’ as he warns of ‘long fight’",
+        "url": "https://www.ft.com/content/ec964781-6e8f-4d00-a8bc-3033f2d9a722",
+        "publication_date": "2022-03-26",
+        "text_sha256": "9b04e0ff26a3746b9c357c5ae54ba2c8f0b3c089c492360e07756476cc68b582"
+      },
+      "attention": "The article pairs the final comment about Putin with the appeal to prepare for a long fight and interprets the apparent change in Washington’s position.",
+      "claims": [
+        {
+          "id": "FT01",
+          "text": "FT interprets the closing as suggesting Biden favors Putin’s removal, an apparent shift from Washington’s position.",
+          "topics": [
+            "power"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The article draws an inference from the words used.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Speaking just over a month after Russia invaded Ukraine, the US president took on Putin directly, suggesting he now favoured his removal from office, in a shift from Washington’s stance so far.",
+            "paragraphs": [
+              11,
+              12,
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT02",
+          "text": "Biden tells transatlantic democracies to prepare for a long fight to protect freedom in Europe.",
+          "topics": [
+            "allies"
+          ],
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "An attributed expectation or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "US president",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "Duration and allied political commitment are central to the speech.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "president Joe Biden said Vladimir Putin could not “remain in power” as he warned transatlantic democracies to steel themselves for a “long fight ahead” to protect freedom in Europe.",
+            "paragraphs": [
+              4,
+              5,
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "dbca499c-8964-4b47-885e-e31fc13bce3b",
+        "title": "Байден обратился к россиянам со словами «вы нам не враги»",
+        "url": "https://iz.ru/1311094/2022-03-26/baiden-obratilsia-k-rossiianam-so-slovami-vy-nam-ne-vragi",
+        "publication_date": "2022-03-26",
+        "text_sha256": "0880d5b4881bf7918c171e9900a3b0b53a30866c4dc356b2f3f7bc9d59341fe4"
+      },
+      "attention": "The report focuses on Biden’s address to Russian citizens and his same-day meeting in Warsaw with Ukrainian officials.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "Biden tells the Russian people that the United States does not consider them its enemies.",
+          "topics": [
+            "sovereignty"
+          ],
+          "kind": {
+            "label": "Framing / wording",
+            "status": "The words chosen to characterize the event."
+          },
+          "claim_type": "wording",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "US president",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The passage addresses citizens separately from their president.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Warsaw address, March 26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Позвольте мне сказать это, если вы можете слушать: вы, люди России, нам не враги», — отметил американский лидер.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Biden tells the Russian people that the United States does not consider them its enemies."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "Izvestia reports that Biden joined a Warsaw meeting involving the Ukrainian and U.S. foreign affairs and defence ministers.",
+          "topics": [
+            "allies"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The story puts a separate diplomatic meeting in the day’s timeline.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Ранее в этот день в Варшаве прошла встреча главы МИД Украины Дмитрия Кулебы и министра обороны Алексея Резникова с американскими коллегами Энтони Блинкеном и Ллойдом Остином с участием американского президента.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Izvestia reports that Biden joined a Warsaw meeting involving the Ukrainian and U.S. foreign affairs and defence ministers."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "20adc5d8-f65d-40df-b7ad-c13fae057bbb",
+        "title": "White House: Biden Was Not Discussing Regime Change in Russia in His Speech in Poland",
+        "url": "https://sputniknews.com/20220326/white-house-biden-was-not-discussing-regime-change-in-russia-in-his-speech-in-poland-1094224431.html",
+        "publication_date": "2022-03-26",
+        "text_sha256": "28c57282c6bd953c863d6fb17e8507ca8278ac5c9fbad01f1ecdf20d4112cf16"
+      },
+      "attention": "The clarification from the White House leads. The short dispatch places it alongside Peskov’s reply about who decides.",
+      "claims": [
+        {
+          "id": "S01",
+          "text": "A White House official says the Warsaw speech did not call for regime change in Russia.",
+          "topics": [
+            "power"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "White House official",
+              "role": "US official cited by Sputnik without a name",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The official frames the line as something other than a policy declaration.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "US President Joe Biden did not call for regime change in Russia during his speech in Warsaw on 26 March, a White House official has stated after POTUS said that \"this man cannot remain in power\", referring to Russian President Vladimir Putin.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S02",
+          "text": "Peskov says the US president does not have authority to decide Russia’s leadership.",
+          "topics": [
+            "sovereignty"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmitry Peskov",
+              "role": "Kremlin spokesperson",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The reply foregrounds national decision-making.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "it was not up to the US president to decide who the president of Russia is",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "29ea2469-ccd4-42b8-8bc2-de24bed5b5ad",
+        "title": "Kremlin hits back at White House remark: Russians, not Biden, elect president of Russia",
+        "url": "https://tass.com/politics/1427889",
+        "publication_date": "2022-03-26",
+        "text_sha256": "cf9b04faf761119758d6cdfc3a7050f2351a0fd145d26b24d1cae9857b16b4fc"
+      },
+      "attention": "Peskov’s objection about authority leads, with the Warsaw line and the White House explanation summarized afterward.",
+      "claims": [
+        {
+          "id": "T01",
+          "text": "Peskov argues Russia’s president is chosen by Russians.",
+          "topics": [
+            "sovereignty"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmitry Peskov",
+              "role": "Kremlin spokesperson",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The reply asserts who has decision-making authority under the Kremlin’s account.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The president of Russia is elected by Russians,\" Peskov told Reuters on Saturday, when asked to comment on Biden’s words in Warsaw.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "A White House official says the point was to rule out Putin exercising power over nearby countries or the region.",
+          "topics": [
+            "power"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "White House official",
+              "role": "US official quoted in TASS",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The interpretation gives power an external geographic meaning.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-26.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"The President’s point was that Putin cannot be allowed to exercise power over his neighbors or the region,\" a White House official said.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "cnn",
+      "target": "ft",
+      "source_claim": "CNN01",
+      "target_claim": "FT01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "power",
+      "label": "The spoken line supplies evidence for the interpretation",
+      "reason": "Biden’s wording provides the basis for FT’s reading as favoring removal.",
+      "caveat": "The quote supports that it was a plausible reading, not that it was a policy adopted by the administration.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E02",
+      "source": "cnn",
+      "target": "sputnik",
+      "source_claim": "CNN02",
+      "target_claim": "S01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "power",
+      "label": "An unscripted line and a statement about policy",
+      "reason": "The prepared text and declared policy are different kinds of evidence used in explaining the remark.",
+      "caveat": "An unprepared statement does not settle what Biden intended."
+    },
+    {
+      "id": "E03",
+      "source": "izvestia",
+      "target": "tass",
+      "source_claim": "I01",
+      "target_claim": "T01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "sovereignty",
+      "label": "Messages about citizens and political agency",
+      "reason": "Biden addresses Russians as people outside the enemy category. Peskov says they decide who leads Russia.",
+      "caveat": "The two statements address different questions."
+    },
+    {
+      "id": "E04",
+      "source": "china_daily",
+      "target": "cnn",
+      "source_claim": "CD02",
+      "target_claim": "CNN03",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "allies",
+      "label": "Divergence on sanctions and unity in mutual defence",
+      "reason": "Ding’s analysis covers economic tools. Biden’s pledge covers NATO’s collective-defense obligation.",
+      "caveat": "Divergent sanctions policies can coexist with the defense commitment."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "outlet": "Censor.NET",
+      "country": "Ukraine",
+      "article_id": "4d8cbc45-e0b7-42c5-bd99-977de1bd29d3",
+      "article_title": "Thanked his Polish colleague for accepting Ukrainian refugees - Zelensky and Duda held talks",
+      "article_url": "https://censor.net/en/news/3328885/thanked_his_polish_colleague_for_accepting_ukrainian_refugees_zelensky_and_duda_held_talks",
+      "reason": "The closest available article overlaps on “Poland”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda",
+      "country": "Ukraine",
+      "article_id": "957b357c-0048-4f53-8ccf-8cc571c2f241",
+      "article_title": "Ukraine hints at a deal with the United States on anti-missile defence systems",
+      "article_url": "https://www.eurointegration.com.ua/eng/news/2022/03/26/7136698/",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "outlet": "Global Times",
+      "country": "China",
+      "article_id": "0bf50f05-49ea-4027-8ed5-8604dbd2f17f",
+      "article_title": "US Embassy in China promotes Nazi-whitewashing Ukrainian organization",
+      "article_url": "https://www.globaltimes.cn/page/202203/1256850.shtml",
+      "reason": "The closest available article overlaps on “Poland”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "Distinguish Biden’s Warsaw words, what the White House said they meant, and the Kremlin’s response. References to earlier Brussels summits or Biden’s meeting with Poland’s president supply context for the trip.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-03-26",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "policy_meaning_of_the_closing_line",
+        "framing_dimension_label": "Policy meaning of the closing line"
+      },
+      {
+        "framing_dimension_id": "authority_to_speak_about_putin_staying_in_office",
+        "framing_dimension_label": "Authority to speak about Putin staying in office"
+      },
+      {
+        "framing_dimension_id": "who_the_confrontation_concerns",
+        "framing_dimension_label": "Who the confrontation concerns"
+      },
+      {
+        "framing_dimension_id": "durability_of_allied_resolve",
+        "framing_dimension_label": "Common ground for a sustained allied response"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "ft",
+        "target": "sputnik",
+        "source_claim": "FT01",
+        "target_claim": "S01",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "policy_meaning_of_the_closing_line",
+        "shared_focus": "Whether the Warsaw remark signals a change toward removing Putin",
+        "source_lens": "An apparent endorsement of Putin’s removal",
+        "target_lens": "A White House denial of regime change as the message",
+        "label": "An apparent endorsement of Putin’s removal vs. A White House denial of regime change as the message",
+        "reason": "FT foregrounds how the words sound as an apparent policy shift. The White House rejects that reading.",
+        "caveat": "This is a conflict between interpretation and clarification. The public remarks provide no operational policy of removing Putin.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      },
+      {
+        "id": "F02",
+        "source": "cnn",
+        "target": "tass",
+        "source_claim": "CNN01",
+        "target_claim": "T01",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "authority_to_speak_about_putin_staying_in_office",
+        "shared_focus": "Whether the US president should pronounce on Putin’s tenure",
+        "source_lens": "An international appeal against Putin staying in power",
+        "target_lens": "A choice reserved to Russian voters",
+        "label": "An international appeal against Putin staying in power vs. A choice reserved to Russian voters",
+        "reason": "The Kremlin answers the words reported from Warsaw by asserting exclusive domestic authority over who leads Russia.",
+        "caveat": "A statement of political judgment is not an exercise of decision-making authority.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      },
+      {
+        "id": "F03",
+        "source": "izvestia",
+        "target": "tass",
+        "source_claim": "I01",
+        "target_claim": "T02",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "who_the_confrontation_concerns",
+        "shared_focus": "How the speech and clarification drew boundaries around the dispute",
+        "source_lens": "A direct appeal separating Russian citizens from the US adversary",
+        "target_lens": "Opposition focused on Putin exercising power over neighboring states",
+        "label": "A direct appeal separating Russian citizens from the US adversary reinforces Opposition focused on Putin exercising power over neighboring states",
+        "reason": "The address to citizens gives evidence of a distinction between the people and Putin’s actions that is consistent with the geographic focus of the clarification.",
+        "caveat": "The address does not determine what Biden intended by the closing line.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The limited focus on Putin’s role rather than collective hostility toward Russians."
+      },
+      {
+        "id": "F04",
+        "source": "china_daily",
+        "target": "ft",
+        "source_claim": "CD02",
+        "target_claim": "FT02",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "durability_of_allied_resolve",
+        "shared_focus": "What political agreement already existed for the long response Biden urged",
+        "source_lens": "European agreement on opposing the invasion despite differences over sanctions",
+        "target_lens": "Transatlantic democracies preparing for a long effort to protect freedom in Europe",
+        "label": "European agreement on opposing the invasion despite differences over sanctions reinforces Transatlantic democracies preparing for a long effort to protect freedom in Europe",
+        "reason": "Ding identifies a point of agreement among EU members in their opposition to Russia’s military actions. That agreement gives a specific example of the political alignment Biden calls on allies to sustain.",
+        "caveat": "Ding’s assessment does not establish future unity or agreement on any particular sanctions policy.",
+        "support_scope": "The shared opposition to the invasion among EU countries within Biden’s broader appeal.",
+        "direction_reason": "The first passage supplies a concrete example supporting the part of the target’s framing named below."
+      }
+    ]
+  }
+}

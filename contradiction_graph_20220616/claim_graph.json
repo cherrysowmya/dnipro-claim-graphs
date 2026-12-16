@@ -8,6 +8,30 @@
   },
   "topics": [
     {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "finance_trade_and_sanctions",
+      "label": "Finance, trade and sanctions"
+    },
+    {
+      "id": "safety_and_plant_operations",
+      "label": "Safety and plant operations"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +51,22 @@
       },
       "claims": [
         {
-          "id": "china_daily-01",
           "text": "MOSCOW -- Russian gas giant Gazprom announced on Wednesday that it will shut down another turbine engine on the Nord Stream 1 natural gas pipeline, thus significantly reducing the amount of gas delivery to Europe.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "China Daily",
-              "role": "Reporting outlet",
-              "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Gazprom",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "energy_supply_and_disruption",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "MOSCOW -- Russian gas giant Gazprom announced on Wednesday that it will shut down another turbine engine on the Nord Stream 1 natural gas pipeline, thus significantly reducing the amount of gas delivery to Europe.",
@@ -50,27 +74,91 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "CD01"
         },
         {
-          "id": "china_daily-02",
-          "text": "Citing the same reason, Gazprom said on Tuesday that the amount of gas supply via the Nord Stream 1 pipeline would be cut from 167 million cubic meters per day to 100 million.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "As Germany's Siemens, the manufacturer of the gas turbine engines, failed to provide the overhaul service in time, Gazprom decided to stop the second engine at the Portovaya compressor station due to its technical condition, the company said on Telegram.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "China Daily",
-              "role": "Reporting outlet",
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "As Germany's Siemens, the manufacturer of the gas turbine engines, failed to provide the overhaul service in time, Gazprom decided to stop the second engine at the Portovaya compressor station due to its technical condition, the company said on Telegram.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "CD02"
+        },
+        {
+          "text": "The daily output of the Portovaya compressor station from 1:30 am Thursday Moscow Time (2230 GMT Wednesday) will be no more than 67 million cubic meters, sharply down from 100 million, Gazprom said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Gazprom",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The daily output of the Portovaya compressor station from 1:30 am Thursday Moscow Time (2230 GMT Wednesday) will be no more than 67 million cubic meters, sharply down from 100 million, Gazprom said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "CD03"
+        },
+        {
+          "text": "Citing the same reason, Gazprom said on Tuesday that the amount of gas supply via the Nord Stream 1 pipeline would be cut from 167 million cubic meters per day to 100 million.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Gazprom",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
           ],
           "evidence": {
             "quote": "Citing the same reason, Gazprom said on Tuesday that the amount of gas supply via the Nord Stream 1 pipeline would be cut from 167 million cubic meters per day to 100 million.",
@@ -78,9 +166,76 @@
               4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "CD04"
+        },
+        {
+          "text": "Completed in 2011, the Nord Stream 1 pipeline connects Vyborg City in northwestern Russia and Germany via the Baltic seabed.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Completed in 2011, the Nord Stream 1 pipeline connects Vyborg City in northwestern Russia and Germany via the Baltic seabed.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "CD05"
+        },
+        {
+          "text": "To relax its overload, the Nord Stream 2 pipeline was finished in 2021 but has been halted since Russia launched a special military operation in Ukraine in February.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "To relax its overload, the Nord Stream 2 pipeline was finished in 2021 but has been halted since Russia launched a special military operation in Ukraine in February.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "CD06"
         }
       ]
     },
@@ -98,22 +253,22 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
           "text": "Russian gas giant Gazprom announced on Wednesday that it will shut down another turbine engine on the Nord Stream 1 natural gas pipeline, thus significantly reducing the amount of gas delivery to Europe.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
-              "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Gazprom",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "energy_supply_and_disruption",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Russian gas giant Gazprom announced on Wednesday that it will shut down another turbine engine on the Nord Stream 1 natural gas pipeline, thus significantly reducing the amount of gas delivery to Europe.",
@@ -121,27 +276,91 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "GT01"
         },
         {
-          "id": "global_times-02",
-          "text": "Citing the same reason, Gazprom said on Tuesday that the amount of gas supply via the Nord Stream 1 pipeline would be cut from 167 million cubic meters per day to 100 million.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "As Germany's Siemens, the manufacturer of the gas turbine engines, failed to provide the overhaul service in time, Gazprom decided to stop the second engine at the Portovaya compressor station due to its technical condition, the company said on Telegram.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "As Germany's Siemens, the manufacturer of the gas turbine engines, failed to provide the overhaul service in time, Gazprom decided to stop the second engine at the Portovaya compressor station due to its technical condition, the company said on Telegram.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "GT02"
+        },
+        {
+          "text": "The daily output of the Portovaya compressor station from 1:30 a.m. Thursday Moscow Time (2230 GMT Wednesday) will be no more than 67 million cubic meters, sharply down from 100 million, Gazprom said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Gazprom",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The daily output of the Portovaya compressor station from 1:30 a.m. Thursday Moscow Time (2230 GMT Wednesday) will be no more than 67 million cubic meters, sharply down from 100 million, Gazprom said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "GT03"
+        },
+        {
+          "text": "Citing the same reason, Gazprom said on Tuesday that the amount of gas supply via the Nord Stream 1 pipeline would be cut from 167 million cubic meters per day to 100 million.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Gazprom",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
           ],
           "evidence": {
             "quote": "Citing the same reason, Gazprom said on Tuesday that the amount of gas supply via the Nord Stream 1 pipeline would be cut from 167 million cubic meters per day to 100 million.",
@@ -149,9 +368,76 @@
               4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "GT04"
+        },
+        {
+          "text": "Completed in 2011, the Nord Stream 1 pipeline connects Vyborg City in northwestern Russia and Germany via the Baltic seabed.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Completed in 2011, the Nord Stream 1 pipeline connects Vyborg City in northwestern Russia and Germany via the Baltic seabed.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "GT05"
+        },
+        {
+          "text": "To relax its overload, the Nord Stream 2 pipeline was finished in 2021 but has been halted since Russia launched a special military operation in Ukraine in February.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "To relax its overload, the Nord Stream 2 pipeline was finished in 2021 but has been halted since Russia launched a special military operation in Ukraine in February.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "GT06"
         }
       ]
     },
@@ -169,22 +455,209 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "While the German company is looking for a solution, the Russian company Gazprom announced on 14 June that Nord Stream's output capacity had fallen to 60% due to an inability to retrieve the turbine which had undergone maintenance.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Further problems with the repair and maintenance of turbines that pump the gas flowing through the Nord Stream pipeline could bring a halt to its operation, Russia's Permanent UN Ambassador Vladimir Chizhov has warned in his speech at the St. Petersburg International Economic Forum (SPIEF).",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Further problems with the repair and maintenance of turbines that pump the gas flowing through the Nord Stream pipeline could bring a halt to its operation, Russia's Permanent UN Ambassador Vladimir Chizhov has warned in his speech at the St. Petersburg International Economic Forum (SPIEF).",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "S01"
+        },
+        {
+          "text": "Such scenario would be a disaster for Germany, which significantly depends on gas supplies from this pipeline, Chizhov added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Chizhov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Such scenario would be a disaster for Germany, which significantly depends on gas supplies from this pipeline, Chizhov added.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "S02"
+        },
+        {
+          "text": "The UN envoy further called EU plans for a seventh sanctions package against Russia a \"strategic mistake\".",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "The UN envoy further called EU plans for a seventh sanctions package against Russia a \"strategic mistake\".",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "S03"
+        },
+        {
+          "text": "He added that Russia will start dealing with its consequences once the sanctions package is adopted.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "He added that Russia will start dealing with its consequences once the sanctions package is adopted.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "S04"
+        },
+        {
+          "text": "The anti-Russia sanctions are the reason why German giant Siemens can't return Russia's Nord Stream turbines, which had be sent to Canada for maintenance.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "The anti-Russia sanctions are the reason why German giant Siemens can't return Russia's Nord Stream turbines, which had be sent to Canada for maintenance.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "S05"
+        },
+        {
+          "text": "Siemens said that it was looking into ways to solve the problem.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Siemens",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Siemens said that it was looking into ways to solve the problem.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "S06"
+        },
+        {
+          "text": "While the German company is looking for a solution, the Russian company Gazprom announced on 14 June that Nord Stream's output capacity had fallen to 60% due to an inability to retrieve the turbine which had undergone maintenance.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Gazprom",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
           ],
           "evidence": {
             "quote": "While the German company is looking for a solution, the Russian company Gazprom announced on 14 June that Nord Stream's output capacity had fallen to 60% due to an inability to retrieve the turbine which had undergone maintenance.",
@@ -192,37 +665,140 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "S07"
         },
         {
-          "id": "sputnik-03",
-          "text": "Further problems with the repair and maintenance of turbines that pump the gas flowing through the Nord Stream pipeline could bring a halt to its operation, Russia's Permanent UN Ambassador Vladimir Chizhov has warned in his speech at the St.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Its output dropped to 100 million cubic metres versus 167 million per day at peak.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "Further problems with the repair and maintenance of turbines that pump the gas flowing through the Nord Stream pipeline could bring a halt to its operation, Russia's Permanent UN Ambassador Vladimir Chizhov has warned in his speech at the St.",
+            "quote": "Its output dropped to 100 million cubic metres versus 167 million per day at peak.",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "S08"
+        },
+        {
+          "text": "The company warned that it would be further reduced on 16 June to 67 million cubic metres per day for the same reason.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The company warned that it would be further reduced on 16 June to 67 million cubic metres per day for the same reason.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "S09"
+        },
+        {
+          "text": "On the news of a further reduction in Nord Stream output capacities, the price of gas in Europe jumped 25% in one day (15 June) exceeding $1,300 per thousand cubic metres.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "On the news of a further reduction in Nord Stream output capacities, the price of gas in Europe jumped 25% in one day (15 June) exceeding $1,300 per thousand cubic metres.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "S10"
+        },
+        {
+          "text": "On the trading day's opening the price was up 2% compared to around $1,069 per thousand cubic metres as of the close of the previous day's trading.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "On the trading day's opening the price was up 2% compared to around $1,069 per thousand cubic metres as of the close of the previous day's trading.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "S11"
         }
       ]
     },
@@ -240,51 +816,208 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "There is no way to settle the issue with repaired engines delivery for the Nord Stream gas pipeline so far, Gazprom CEO Alexey Miller said at the St.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "There is no way to settle the issue with repaired engines delivery for the Nord Stream gas pipeline so far, Gazprom CEO Alexey Miller said at the St. Petersburg International Economic Forum (SPIEF) on Thursday.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Gazprom CEO Alexey Miller",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
           "evidence": {
-            "quote": "There is no way to settle the issue with repaired engines delivery for the Nord Stream gas pipeline so far, Gazprom CEO Alexey Miller said at the St.",
+            "quote": "There is no way to settle the issue with repaired engines delivery for the Nord Stream gas pipeline so far, Gazprom CEO Alexey Miller said at the St. Petersburg International Economic Forum (SPIEF) on Thursday.",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "T01"
+        },
+        {
+          "text": "\"I can objectively tell you straightforward that for the time being, there is no way to solve the problem occurred at the Portovaya compressor station.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"I can objectively tell you straightforward that for the time being, there is no way to solve the problem occurred at the Portovaya compressor station.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "T02"
+        },
+        {
+          "text": "Siemens is silent so far, attempts to find the solution.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Siemens is silent so far, attempts to find the solution.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "T03"
+        },
+        {
+          "text": "Gazprom, naturally, lowers the volume of supplies to Europe,\" Miller said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Miller",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Gazprom, naturally, lowers the volume of supplies to Europe,\" Miller said.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "T04"
+        },
+        {
+          "text": "The problem with engines for the Nord Stream occurred because Siemens is repairing engines only at the plant in Canada, the top manager said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "The problem with engines for the Nord Stream occurred because Siemens is repairing engines only at the plant in Canada, the top manager said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "T05"
+        },
+        {
+          "text": "Canada slapped Gazprom with sanctions and Siemens cannot now take engines repaired for Gazprom, Miller added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Miller",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "Canada slapped Gazprom with sanctions and Siemens cannot now take engines repaired for Gazprom, Miller added.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-16.",
+          "id": "T06"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "china_daily",
       "target": "global_times",
-      "source_claim": "china_daily-01",
-      "target_claim": "global_times-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CD01",
+      "target_claim": "GT01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “significantly”, “announced”, “delivery”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -326,128 +1059,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-06-16",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "energy",
+        "framing_dimension_id": "energy_and_infrastructure",
         "framing_dimension_label": "Energy and infrastructure"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "label": "Unresolved turbine deliveries substantiate the maintenance risk",
+        "shared_focus": "Unresolved turbine deliveries substantiate the maintenance risk",
+        "source_lens": "There is no way to settle the issue with repaired engines delivery for the Nord Stream gas pipeline so far, Gazprom CEO Alexey Miller said at the St. Petersburg International Economic Forum (SPIEF) on Thursday",
+        "target_lens": "Further problems with the repair and maintenance of turbines that pump the gas flowing through the Nord Stream pipeline could bring a halt to its operation, Russia's Permanent UN Ambassador Vladimir Chizhov has warned in his speech at the St. Petersburg International Economic Forum (SPIEF)",
+        "reason": "TASS quotes Gazprom’s CEO saying delivery of repaired engines could not yet be resolved. That obstacle gives a concrete reason for the maintenance-related shutdown risk Sputnik quotes Chizhov describing.",
+        "caveat": "This supports the stated risk. It does not establish that maintenance was the exclusive cause of the supply cuts or that shutdown was inevitable.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "T01",
+        "target_claim": "S01",
+        "source": "tass",
+        "target": "sputnik",
+        "support_scope": "This supports the stated risk. It does not establish that maintenance was the exclusive cause of the supply cuts or that shutdown was inevitable.",
+        "framing_dimension_id": "energy_and_infrastructure",
         "id": "F01",
-        "source": "china_daily",
-        "target": "global_times",
-        "source_claim": "china_daily-02",
-        "target_claim": "global_times-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “gas supply” and “gas supply”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "china_daily",
-        "target": "sputnik",
-        "source_claim": "china_daily-01",
-        "target_claim": "sputnik-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “pipeline” and “pipeline”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "china_daily",
-        "target": "tass",
-        "source_claim": "china_daily-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “pipeline” and “pipeline”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "global_times",
-        "target": "sputnik",
-        "source_claim": "global_times-01",
-        "target_claim": "sputnik-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “pipeline” and “pipeline”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "global_times",
-        "target": "tass",
-        "source_claim": "global_times-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “pipeline” and “pipeline”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "sputnik",
-        "target": "tass",
-        "source_claim": "sputnik-03",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “pipeline” and “pipeline”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

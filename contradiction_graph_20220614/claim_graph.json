@@ -8,8 +8,16 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "export_routes_and_available_supply",
+      "label": "Export routes and available supply"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
     }
   ],
   "nodes": [
@@ -27,22 +35,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "The United States is working with European allies to remove grain from Ukraine by rail, in particular by building grain storage facilities at the Ukrainian border.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "The United States is working with European allies to remove grain from Ukraine by rail, in particular by building grain storage facilities at the Ukrainian border.",
@@ -50,27 +59,153 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-14.",
+          "id": "C01"
         },
         {
-          "id": "censor-02",
-          "text": "As reported, EU governments will consider providing Ukraine with temporary storage facilities for grain to help preserve the harvest and ensure future supplies to world markets.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "As reports Censor.NЕТ with reference to \"European truth\", this was announced on Tuesday by U.S. President Joe Biden.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "As reports Censor.NЕТ with reference to \"European truth\", this was announced on Tuesday by U.S. President Joe Biden.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-14.",
+          "id": "C02"
+        },
+        {
+          "text": "\"We are working closely with our European partners to get 20 million tons stuck in Ukraine to the market to reduce global food prices,\" the U.S. President stressed, adding that in his opinion, grain cannot be exported by the Black Sea because it \"would be blown up in the water.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "U.S. President",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "\"We are working closely with our European partners to get 20 million tons stuck in Ukraine to the market to reduce global food prices,\" the U.S. President stressed, adding that in his opinion, grain cannot be exported",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"We are working closely with our European partners to get 20 million tons stuck in Ukraine to the market to reduce global food prices,\" the U.S. President stressed, adding that in his opinion, grain cannot be exported by the Black Sea because it \"would be blown up in the water.\"",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-14.",
+          "id": "C03"
+        },
+        {
+          "text": "\"So we are working on a plan to take it out through other countries by rail.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "U.S. President",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"So we are working on a plan to take it out through other countries by rail.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-14.",
+          "id": "C04"
+        },
+        {
+          "text": "But Ukraine has the same railroad system as Russia, where the gauge is different than in Europe, so we will build temporary elevators on the Ukrainian border with, in particular, Poland, to move grain from Ukrainian railroad cars to (European) railroad cars and further into the ocean,\" Biden added.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Biden",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "But Ukraine has the same railroad system as Russia, where the gauge is different than in Europe, so we will build temporary elevators on the Ukrainian border with, in particular, Poland, to move grain from Ukrainian railroad",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "But Ukraine has the same railroad system as Russia, where the gauge is different than in Europe, so we will build temporary elevators on the Ukrainian border with, in particular, Poland, to move grain from Ukrainian railroad cars to (European) railroad cars and further into the ocean,\" Biden added.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-14.",
+          "id": "C05"
+        },
+        {
+          "text": "As reported, EU governments will consider providing Ukraine with temporary storage facilities for grain to help preserve the harvest and ensure future supplies to world markets.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "As",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "As reported, EU governments will consider providing Ukraine with temporary storage facilities for grain to help preserve the harvest and ensure future supplies to world markets.",
@@ -78,9 +213,12 @@
               5
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-14.",
+          "id": "C06"
         }
       ]
     },
@@ -98,22 +236,23 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
           "text": "The plan is to speed up grain exports by rail since Russia has blocked Ukraine's Black Sea ports.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "The plan is to speed up grain exports by rail since Russia has blocked Ukraine's Black Sea ports.",
@@ -121,27 +260,31 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-14.",
+          "id": "KI01"
         },
         {
-          "id": "kyivpost-02",
           "text": "This could help Ukraine to export 20 million tons of grain stuck in the country due to the war, U.S. President Joe Biden said.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Joe Biden",
+              "role": "U.S. President",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "This could help Ukraine to export 20 million tons of grain stuck in the country due to the war, U.S. President Joe Biden said.",
@@ -149,9 +292,12 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-14.",
+          "id": "KI02"
         }
       ]
     },
@@ -169,32 +315,67 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "Biden Says Has Plan to Build Temporary Silos on Ukraine Borders to Export Grain",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Biden Says Has Plan to Build Temporary Silos on Ukraine Borders to Export Grain US President Joe Biden said on Tuesday that he has a plan to build temporary silos on Ukraine's borders to export grain.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Export Grain US President Joe Biden",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
           "evidence": {
-            "quote": "Biden Says Has Plan to Build Temporary Silos on Ukraine Borders to Export Grain",
+            "quote": "Biden Says Has Plan to Build Temporary Silos on Ukraine Borders to Export Grain US President Joe Biden said on Tuesday that he has a plan to build temporary silos on Ukraine's borders to export grain.",
             "paragraphs": [
-              40
+              40,
+              41
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-14.",
+          "id": "S01"
+        },
+        {
+          "text": "So we are gonna build temporary silos on the borders of Ukraine including in Poland so that we could transfer it and get it out across the world,\" he said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "So we are gonna build temporary silos on the borders of Ukraine including in Poland so that we could transfer it and get it out across the world,\" he said.",
+            "paragraphs": [
+              42
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-14.",
+          "id": "S02"
         }
       ]
     }
@@ -245,75 +426,60 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-06-14",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "food",
+        "framing_dimension_id": "food_supplies_and_shipping",
         "framing_dimension_label": "Food supplies and shipping"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "label": "The blocked sea route explains the proposed rail plan",
+        "shared_focus": "The blocked sea route explains the proposed rail plan",
+        "source_lens": "The plan is to speed up grain exports by rail since Russia has blocked Ukraine's Black Sea ports",
+        "target_lens": "The United States is working with European allies to remove grain from Ukraine by rail, in particular by building grain storage facilities at the Ukrainian border",
+        "reason": "The Kyiv Independent identifies Russia’s blockade of the Black Sea ports as the reason to move grain by rail. That reinforces the export-route rationale for the border storage plan Censor.NET describes.",
+        "caveat": "The blockage supplies a rationale. The feasibility of constructing the storage sites is outside this link.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "KI01",
+        "target_claim": "C01",
+        "source": "kyivpost",
+        "target": "censor",
+        "support_scope": "The blockage supplies a rationale. The feasibility of constructing the storage sites is outside this link.",
+        "framing_dimension_id": "food_supplies_and_shipping",
         "id": "F01",
-        "source": "censor",
-        "target": "kyivpost",
-        "source_claim": "censor-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       },
       {
-        "id": "F02",
-        "source": "censor",
-        "target": "sputnik",
-        "source_claim": "censor-02",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “Grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
+        "relation": "supportive",
+        "label": "The stockpile gives a reason for temporary grain silos",
+        "shared_focus": "The stockpile gives a reason for temporary grain silos",
+        "source_lens": "This could help Ukraine to export 20 million tons of grain stuck in the country due to the war, U.S. President Joe Biden said",
+        "target_lens": "Biden Says Has Plan to Build Temporary Silos on Ukraine Borders to Export Grain US President Joe Biden said on Tuesday that he has a plan to build temporary silos on Ukraine's borders to export grain",
+        "reason": "The Kyiv Independent reports Biden’s estimate of 20 million tons stuck in Ukraine. That figure gives scale to the export bottleneck that the silo plan reported by Sputnik sought to address.",
+        "caveat": "The weight is Biden’s estimate and does not establish the amount that storage or rail could handle.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "KI02",
+        "target_claim": "S01",
         "source": "kyivpost",
         "target": "sputnik",
-        "source_claim": "kyivpost-02",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “Grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "support_scope": "The weight is Biden’s estimate and does not establish the amount that storage or rail could handle.",
+        "framing_dimension_id": "food_supplies_and_shipping",
+        "id": "F02",
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

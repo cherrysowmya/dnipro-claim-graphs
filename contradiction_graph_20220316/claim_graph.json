@@ -1,0 +1,689 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-03-16",
+    "date": "2022-03-16",
+    "label": "Russia leaves the Council of Europe",
+    "description": "The departure affected Russia’s membership in the regional human-rights system and the status of its citizens’ access to its institutions. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "departure",
+      "label": "The notice and institutional response",
+      "scope_note": "Russia’s notice and the Council’s decisions are different acts."
+    },
+    {
+      "id": "court",
+      "label": "Legal consequences of ending membership",
+      "scope_note": "The Court reports a procedural suspension pending assessment."
+    },
+    {
+      "id": "legitimacy",
+      "label": "Political accounts of the split",
+      "scope_note": "Officials disagree about why participation broke down and what the Council stands for."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "China Daily",
+      "country": "China",
+      "article": {
+        "id": "7f716ad6-6488-45d6-86ad-75dae470bc8a",
+        "title": "Russia launches procedure to quit Council of Europe",
+        "url": "https://www.chinadaily.com.cn/a/202203/16/WS62314336a310fd2b29e51287.html",
+        "publication_date": "2022-03-16",
+        "text_sha256": "ee9d1a4950de8a907cb588f56d3d3530f8b69acd160b200aae850d388e358a6b"
+      },
+      "attention": "The dispatch recounts the Russian notice and places the Foreign Ministry’s explanation at the center.",
+      "claims": [
+        {
+          "id": "CD01",
+          "text": "Russia’s Foreign Ministry says it sent a withdrawal notice on Tuesday to the Council’s secretary general.",
+          "topics": [
+            "departure"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Foreign Affairs",
+              "role": "Ministry statement cited in China Daily",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The ministry presents the notice as a formal Russian initiative.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 15 notice reported March 16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "MOSCOW - Russia on Tuesday sent a notice of withdrawal from the Council of Europe to the organization's Secretary General Marija Pejcinovic Buric, Russian Foreign Ministry said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CD02",
+          "text": "The ministry accuses NATO and EU states of abusing their Council majority and denying equal dialogue.",
+          "topics": [
+            "legitimacy"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Foreign Affairs",
+              "role": "Ministry statement cited in China Daily",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "Its explanation blames the other members for the breakdown.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"The states of NATO (North Atlantic Treaty Organization) and the European Union, abusing their majority in the Council of Europe, are consistently turning this organization into an instrument of anti-Russian policy, refusing equal dialogue",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "Global Times",
+      "country": "China",
+      "article": {
+        "id": "19ac16f9-c56a-412f-b900-4f1594a48c6f",
+        "title": "Russia launches procedure to quit Council of Europe",
+        "url": "https://www.globaltimes.cn/page/202203/1254985.shtml",
+        "publication_date": "2022-03-16",
+        "text_sha256": "12c6aca33c51bbdea89428aea66a6adf13fe61e4821f4902ec66a79834024522"
+      },
+      "attention": "The same notice dispatch appears here, including Russia’s stated openness to other contacts after its complaint about the Council.",
+      "claims": [
+        {
+          "id": "GT01",
+          "text": "Russia’s Foreign Ministry reports sending a formal withdrawal notice to Marija Pejčinović Burić.",
+          "topics": [
+            "departure"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Foreign Affairs",
+              "role": "Ministry statement cited in Global Times",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The report duplicates the notice language published by China Daily.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Russia on Tuesday sent a notice of withdrawal from the Council of Europe to the organization's Secretary General Marija Pejcinovic Buric, Russian Foreign Ministry said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "GT02",
+          "text": "The ministry says Russia remains open to pragmatic and equal contacts with Council members on issues of shared interest.",
+          "topics": [
+            "legitimacy"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Foreign Affairs",
+              "role": "Ministry statement cited in Global Times",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The ministry separates the withdrawal from other diplomatic channels.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Nevertheless, Russia remains open to pragmatic and equal interaction with the members of the Council of Europe on issues of mutual interest, it added.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "bd646242-3c49-43ff-b155-6b88a22c8d69",
+        "title": "ЕСПЧ приостановил рассмотрение всех жалоб против России",
+        "url": "https://iz.ru/1306210/2022-03-16/espch-priostanovit-rassmotrenie-vsekh-zhalob-protiv-rossii",
+        "publication_date": "2022-03-16",
+        "text_sha256": "50a743dd401a625c29e2b0c66c901a8e8fbef4d2d46dc1546a61977075fad80c"
+      },
+      "attention": "Izvestia leads on the European Court of Human Rights and describes the Assembly’s vote and reactions to the separation.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "The Court says it suspended consideration of applications against Russia pending assessment of the legal consequences of Russia ceasing to be a member on March 16.",
+          "topics": [
+            "departure",
+            "court"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "European Court of Human Rights",
+              "role": "Statement quoted by Izvestia",
+              "country": "Unknown"
+            }
+          ],
+          "attention": "The action affects case handling and is described as pending assessment.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "«В соответствии с постановлением комитета министров о том, что Российская Федерация перестает быть членом Совета Европы с 16 марта 2022 г., <...> суд постановил приостановить рассмотрение всех заявлений против Российской Федерации до рассмотрения им",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "The Court says it suspended consideration of applications against Russia pending assessment of the legal consequences of Russia ceasing to be a member on March 16."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "Izvestia reports 216 Parliamentary Assembly members voted for Russia’s exclusion and three abstained.",
+          "topics": [
+            "departure"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The report describes the Assembly’s part in the process.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Ранее в этот день представители Парламентской ассамблеи Совета Европы (ПАСЕ) проголосовали за исключение России из организации. За исключение РФ проголосовали 216 депутатов ПАСЕ, трое воздержались. Голосующих против не было.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Izvestia reports 216 Parliamentary Assembly members voted for Russia’s exclusion and three abstained."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I03",
+          "text": "Price says Russia does not share the Council’s values and treats the end of membership as justified.",
+          "topics": [
+            "legitimacy"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ned Price",
+              "role": "US State Department spokesperson quoted by Izvestia",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The US assessment explains the split through incompatibility of values.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Представитель Госдепартамента Нед Прайс, в свою очередь, заявил, что Россия не разделяет ценностей СЕ, следовательно, решение о выходе страны из организации является обоснованным.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Price says Russia does not share the Council’s values and treats the end of membership as justified."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "6f1889c3-befb-417f-91d1-033224a2f626",
+        "title": "Russian Foreign Ministry Calls Council of Europe NATO’s Propaganda Tool",
+        "url": "https://sputniknews.com/20220316/russian-foreign-ministry-calls-council-of-europe-natos-propaganda-tool-1093918661.html",
+        "publication_date": "2022-03-16",
+        "text_sha256": "363e4f7566b00dd7579dbdace339aabd3ddd6e69bb7795cc20fe342cfa18b856"
+      },
+      "attention": "Sputnik foregrounds Zakharova’s account of NATO influence and gives the vote and Russia’s notice as context.",
+      "claims": [
+        {
+          "id": "S01",
+          "text": "Zakharova calls the Council a tool of NATO propaganda.",
+          "topics": [
+            "legitimacy"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Maria Zakharova",
+              "role": "Russian foreign ministry spokesperson",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The phrase makes NATO influence the core explanation of the split.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"This organization [Council of Europe] became just a tool of NATO propaganda and I didn’t missay now.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S02",
+          "text": "Sputnik reports that Russia’s withdrawal notice was signed by Lavrov.",
+          "topics": [
+            "departure"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The dispatch identifies the signatory to the notice.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Earlier in the day, Russia sent a withdrawal notice signed by Russian Foreign Minister Sergey Lavrov asking to leave the council.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "01045620-a851-473f-9059-1e068bb8f298",
+        "title": "Speaker slams Council of Europe, says without Russia, it has no meaning, must be dissolved",
+        "url": "https://tass.com/politics/1422729",
+        "publication_date": "2022-03-16",
+        "text_sha256": "1df562898021f9be178e822bd16b74bff07d05f3fa08329e2c29034ccc954208"
+      },
+      "attention": "The article foregrounds Volodin’s argument that the Council’s actions had undermined dialogue and his call for it to dissolve.",
+      "claims": [
+        {
+          "id": "T01",
+          "text": "Volodin says the Council should dissolve following Russia’s exit.",
+          "topics": [
+            "legitimacy"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vyacheslav Volodin",
+              "role": "Speaker of Russia’s State Duma",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He argues that the institution has lost its purpose.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "There’s only one way out for them: they should dissolve themselves,\" Volodin noted.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "Volodin argues Russia’s attempts at dialogue were not heard and calls the Council’s approach unilateral and driven by double standards.",
+          "topics": [
+            "legitimacy"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vyacheslav Volodin",
+              "role": "Speaker of Russia’s State Duma",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He uses the asserted failure of dialogue to justify the notice.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-16.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "He added that Russia had always sought to engage in dialogue, but was not heard because \"the Council of Europe professed the principles of unilateralism and double standards.\" \"Under these conditions, dialogue with the",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "sputnik",
+      "target": "china_daily",
+      "source_claim": "S02",
+      "target_claim": "CD01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "departure",
+      "label": "The signatory gives detail on the official notice",
+      "reason": "The Sputnik dispatch names the signer of the document the ministry says was sent.",
+      "caveat": "The details concern the same Russian notice.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E02",
+      "source": "global_times",
+      "target": "china_daily",
+      "source_claim": "GT01",
+      "target_claim": "CD01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "departure",
+      "label": "Same dispatch on the withdrawal notice",
+      "reason": "Both outlets publish the same description of the ministry’s statement.",
+      "caveat": "The wording is one source account appearing twice."
+    },
+    {
+      "id": "E03",
+      "source": "china_daily",
+      "target": "izvestia",
+      "source_claim": "CD01",
+      "target_claim": "I01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "departure",
+      "label": "A notice and a separate institutional consequence",
+      "reason": "Moscow’s notice is distinct from the membership end date cited by the Court in suspending cases.",
+      "caveat": "The notice by itself cannot establish the legal implications of departure."
+    },
+    {
+      "id": "E04",
+      "source": "izvestia",
+      "target": "sputnik",
+      "source_claim": "I02",
+      "target_claim": "S02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "departure",
+      "label": "Both sides took official steps in the membership split",
+      "reason": "The Assembly vote supplies the Council’s institutional action alongside Russia’s notice.",
+      "caveat": "The passages concern different bodies and different procedural steps."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "outlet": "Censor.NET",
+      "country": "Ukraine",
+      "article_id": "e817b969-c0ed-4610-a63f-0b8151ac14ab",
+      "article_title": "Russian terrorists bomb sports center in Mariupol",
+      "article_url": "https://censor.net/en/news/3325841/russian_terrorists_bomb_sports_center_in_mariupol",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "cnn",
+      "outlet": "CNN",
+      "country": "United States",
+      "article_id": "31fa1de9-1680-49ae-94b5-24ae49fb30a8",
+      "article_title": "Why the US is flirting with authoritarians in countering Putin",
+      "article_url": "https://www.cnn.com/2022/03/16/opinions/venezuela-oil-russia-sanctions-miller/index.html",
+      "reason": "The closest available article overlaps on “withdrawal”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "ft",
+      "outlet": "Financial Times",
+      "country": "United Kingdom",
+      "article_id": "7ef9b64d-93b6-4f9f-bf93-d1a100e0912c",
+      "article_title": "Ukraine and Russia explore neutrality plan in peace talks",
+      "article_url": "https://www.ft.com/content/7b341e46-d375-4817-be67-802b7fa77ef1",
+      "reason": "The closest available article overlaps on “withdrawal”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "Russia’s withdrawal notice, the Parliamentary Assembly vote, the end of membership and the Court’s response are linked institutional steps. Separate the Council of Europe from NATO and the European Union.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda"
+    },
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-03-16",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "legitimacy_of_the_end_of_membership",
+        "framing_dimension_label": "Legitimacy of the end of membership"
+      },
+      {
+        "framing_dimension_id": "why_equal_dialogue_was_said_to_have_failed",
+        "framing_dimension_label": "Why equal dialogue was said to have failed"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "izvestia",
+        "target": "sputnik",
+        "source_claim": "I03",
+        "target_claim": "S01",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "legitimacy_of_the_end_of_membership",
+        "shared_focus": "What caused the separation between Russia and the Council",
+        "source_lens": "Departure justified by a mismatch of values",
+        "target_lens": "A Council characterized as a NATO propaganda instrument",
+        "label": "Departure justified by a mismatch of values vs. A Council characterized as a NATO propaganda instrument",
+        "reason": "Price frames the separation as a consequence of values. Zakharova frames it as the rejection of an institution controlled by Western interests.",
+        "caveat": "Both are official characterizations. The Council’s institutional relationship to NATO is a separate question.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      },
+      {
+        "id": "F02",
+        "source": "sputnik",
+        "target": "tass",
+        "source_claim": "S01",
+        "target_claim": "T02",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "why_equal_dialogue_was_said_to_have_failed",
+        "shared_focus": "Whether political control by other members explains the breakdown alleged by Russian officials",
+        "source_lens": "A forum treated as distributing NATO messages",
+        "target_lens": "A withdrawal justified by unilateral treatment",
+        "label": "A forum treated as distributing NATO messages reinforces A withdrawal justified by unilateral treatment",
+        "reason": "Zakharova supplies the asserted mechanism behind the unwillingness to hear Russia that Volodin criticizes.",
+        "caveat": "Two Russian officials’ aligned judgments do not independently establish institutional control.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The Russian political explanation for why dialogue broke down."
+      }
+    ]
+  }
+}

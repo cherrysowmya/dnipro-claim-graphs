@@ -8,8 +8,44 @@
   },
   "topics": [
     {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "reported_figures",
+      "label": "Reported figures"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
+    },
+    {
+      "id": "responsibility_and_denials",
+      "label": "Responsibility and denials"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
     }
   ],
   "nodes": [
@@ -27,22 +63,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "It is known about the first victims as a result of a missile strike by the Russian occupiers on a shopping mall in Kremenchuk in the Poltava region.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "It is known about the first victims as a result of a missile strike by the Russian occupiers on a shopping mall in Kremenchuk in the Poltava region.",
@@ -50,9 +87,138 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "C01"
+        },
+        {
+          "text": "The head of regional military administration Dmitro Lunin reported about it, informs Censor.NET.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmitro Lunin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The head of regional military administration Dmitro Lunin reported about it, informs Censor.NET.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "C02"
+        },
+        {
+          "text": "\"At the moment it is known about 20 wounded, 9 of them in serious condition.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reported_figures"
+          ],
+          "evidence": {
+            "quote": "\"At the moment it is known about 20 wounded, 9 of them in serious condition.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "C03"
+        },
+        {
+          "text": "It has already been confirmed that 2 people died.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "It has already been confirmed that 2 people died.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "C04"
+        },
+        {
+          "text": "The rescue operation is underway,\" the statement said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The rescue operation is underway,\" the statement said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "C05"
         }
       ]
     },
@@ -70,49 +236,117 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "French President Emmanuel Macron called the attack an \"abomination,\" in a tweet that included video of the burning shopping mall.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukrainian President Volodymyr Zelensky said after the strike that up to 1,000 people were in the mall before the air raid was announced.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Volodymyr Zelensky",
+              "role": "Ukrainian President",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "French President Emmanuel Macron called the attack an \"abomination,\" in a tweet that included video of the burning shopping mall.",
+            "quote": "Ukrainian President Volodymyr Zelensky said after the strike that up to 1,000 people were in the mall before the air raid was announced.",
             "paragraphs": [
-              17
+              2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "CNN01"
         },
         {
-          "id": "cnn-02",
+          "text": "Zelensky called the strike \"one of the most defiant terrorist attacks in European history,\" in his evening video address.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Zelensky called the strike \"one of the most defiant terrorist attacks in European history,\" in his evening video address.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "CNN02"
+        },
+        {
+          "text": "\"Only totally insane terrorists, who should have no place on earth, can strike missiles at such an object.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "\"Only totally insane terrorists, who should have no place on earth, can strike missiles at such an object.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "CNN03"
+        },
+        {
+          "id": "CNN04",
           "text": "And this is not an off-target missile strike, this is a calculated Russian strike -- exactly at this shopping mall…",
           "topics": [
             "event_coverage"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Quoted report",
+            "status": "Passage carried forward from the earlier comparison review."
           },
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
           "evidence": {
@@ -121,9 +355,138 @@
               10
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
           },
-          "context_only": false
+          "context_only": false,
+          "source_type": "outlet_narration"
+        },
+        {
+          "text": "The attack targeted a site in central Ukraine far away from the epicenter of Russia's war, which has recently been focused in the east of the country.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The attack targeted a site in central Ukraine far away from the epicenter of Russia's war, which has recently been focused in the east of the country.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "CNN05"
+        },
+        {
+          "text": "In a tweet Monday, US President Joe Biden condemned the attack, saying, \"Russia's attack on civilians at a shopping mall is cruel.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "In a tweet Monday, US President Joe Biden condemned the attack, saying, \"Russia's attack on civilians at a shopping mall is cruel.",
+            "paragraphs": [
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "CNN06"
+        },
+        {
+          "text": "French President Emmanuel Macron called the attack an \"abomination,\" in a tweet that included video of the burning shopping mall.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "French President Emmanuel Macron called the attack an \"abomination,\" in a tweet that included video of the burning shopping mall.",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "CNN07"
+        },
+        {
+          "text": "\"The Russian people have to see the truth,\" he said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "\"The Russian people have to see the truth,\" he said.",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "CNN08"
         }
       ]
     },
@@ -141,22 +504,126 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Footage on social media from Kremenchuk’s Amstor mall, close to the city centre, showed emergency services struggling to contain a huge fire on Monday afternoon.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Rescuers work at the site of a Russian missile strike on a shopping mall in the Ukrainian city of Kremenchuk © Via REUTERSA Russian missile hit a busy shopping mall in central Ukraine on Monday, triggering a blaze in which the number of dead may be “impossible to imagine”, said the country’s president.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Rescuers work at the site of a Russian missile strike on a shopping mall in the Ukrainian city of Kremenchuk © Via REUTERSA Russian missile hit a busy shopping mall in central Ukraine on Monday, triggering a",
+            "paragraphs": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Rescuers work at the site of a Russian missile strike on a shopping mall in the Ukrainian city of Kremenchuk © Via REUTERSA Russian missile hit a busy shopping mall in central Ukraine on Monday, triggering a blaze in which the number of dead may be “impossible to imagine”, said the country’s president.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "FT01"
+        },
+        {
+          "text": "Hours after Volodymyr Zelenskyy pleaded with G7 leaders for more missile defence systems following a series of attacks at the weekend, Ukraine’s president posted a video on Telegram of the missile attack in Kremenchuk, about 320km south-east of Kyiv on the Dnipro River, that showed the shopping mall ablaze.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Hours after Volodymyr Zelenskyy pleaded with G7 leaders for more missile defence systems following a series of attacks at the weekend, Ukraine’s president posted a video on Telegram of the missile attack in Kremenchuk, about 320km south-east",
+            "paragraphs": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Hours after Volodymyr Zelenskyy pleaded with G7 leaders for more missile defence systems following a series of attacks at the weekend, Ukraine’s president posted a video on Telegram of the missile attack in Kremenchuk, about 320km south-east of Kyiv on the Dnipro River, that showed the shopping mall ablaze.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "FT02"
+        },
+        {
+          "text": "“The occupiers fired missiles at the mall, where there were more than a thousand civilians,” Zelenskyy said in the post.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zelenskyy",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "“The occupiers fired missiles at the mall, where there were more than a thousand civilians,” Zelenskyy said in the post.",
+            "paragraphs": [
+              10,
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "FT03"
+        },
+        {
+          "text": "Footage on social media from Kremenchuk’s Amstor mall, close to the city centre, showed emergency services struggling to contain a huge fire on Monday afternoon.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Footage on social media from Kremenchuk’s Amstor mall, close to the city centre, showed emergency services struggling to contain a huge fire on Monday afternoon.",
@@ -165,9 +632,245 @@
               16
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "FT04"
+        },
+        {
+          "text": "In a Telegram video posted from the scene with rescue workers uncovering rubble behind him, Anton Gerashchenko, an adviser to Ukraine’s interior minister, said “the roof collapsed from the impact of a huge cruise missile . . . there may be many wounded under the ruins”.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Anton Gerashchenko",
+              "role": "an adviser to Ukraine’s interior minister",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "In a Telegram video posted from the scene with rescue workers uncovering rubble behind him, Anton Gerashchenko, an adviser to Ukraine’s interior minister, said “the roof collapsed from the impact of a huge cruise missile . . . there may be many wounded under the ruins”.",
+            "paragraphs": [
+              17,
+              18,
+              19,
+              20
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "FT05"
+        },
+        {
+          "text": "Zelenskyy said in the post that the shopping mall posed “no danger to the Russian army.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Zelenskyy",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Zelenskyy said in the post that the shopping mall posed “no danger to the Russian army.",
+            "paragraphs": [
+              35,
+              36
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "FT06"
+        },
+        {
+          "text": "Russian missile strikes in past months have hit the Kremenchuk refinery, Ukraine’s largest oil processing plant — about 15km from the Amstor mall — as well as fuel depots across the country, causing nationwide fuel shortages.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Russian missile strikes in past months have hit the Kremenchuk refinery, Ukraine’s largest oil processing plant — about 15km from the Amstor mall — as well as fuel depots across the country, causing nationwide fuel shortages.",
+            "paragraphs": [
+              42,
+              43,
+              44
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "FT07"
+        },
+        {
+          "text": "Antony Blinken, US secretary of state, said: “The world is horrified by Russia’s missile strike today, which hit a crowded Ukrainian shopping mall — the latest in a string of atrocities.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Antony Blinken",
+              "role": "US secretary of state",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Antony Blinken, US secretary of state, said: “The world is horrified by Russia’s missile strike today, which hit a crowded Ukrainian shopping mall — the latest in a string of atrocities.",
+            "paragraphs": [
+              45,
+              46,
+              47
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "FT08"
+        },
+        {
+          "text": "“We will continue to support our Ukrainian partners and hold Russia, including those responsible for atrocities, to account,” he added in a tweet.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Antony Blinken",
+              "role": "US secretary of state",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "responsibility_and_denials"
+          ],
+          "evidence": {
+            "quote": "“We will continue to support our Ukrainian partners and hold Russia, including those responsible for atrocities, to account,” he added in a tweet.",
+            "paragraphs": [
+              48,
+              49
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "FT09"
+        },
+        {
+          "text": "UK prime minister Boris Johnson condemned the attack on the Kremenchuk mall in Ukraine, saying it was illustrative of Putin’s “cruelty”.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "UK prime minister Boris Johnson condemned the attack on the Kremenchuk mall in Ukraine, saying it was illustrative of Putin’s “cruelty”.",
+            "paragraphs": [
+              50,
+              51
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "FT10"
+        },
+        {
+          "text": "“This appalling attack has shown once again the depths of cruelty and barbarism to which the Russian leader will sink,” he said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "“This appalling attack has shown once again the depths of cruelty and barbarism to which the Russian leader will sink,” he said.",
+            "paragraphs": [
+              52,
+              53
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "FT11"
         }
       ]
     },
@@ -185,22 +888,21 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
           "text": "Ситуация с пожаром с ТЦ в Кременчуге напоминает украинскую провокацию в Буче, заявил первый заместитель постоянного представителя России при ООН Дмитрий Полянский в понедельник, 27 июня, комментируя обвинения президента Украины Владимира Зеленского.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "России",
+              "role": "первый заместитель постоянного представителя"
             }
+          ],
+          "topics": [
+            "responsibility_and_denials"
           ],
           "evidence": {
             "quote": "Ситуация с пожаром с ТЦ в Кременчуге напоминает украинскую провокацию в Буче, заявил первый заместитель постоянного представителя России при ООН Дмитрий Полянский в понедельник, 27 июня, комментируя обвинения президента Украины Владимира Зеленского.",
@@ -208,9 +910,298 @@
               1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "I01"
+        },
+        {
+          "text": "Именно то, что нужно киевскому режиму, чтобы держать в центре внимания Украину перед саммитом НАТО», — написал дипломат в Twitter.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Именно то, что нужно киевскому режиму, чтобы держать в центре внимания Украину перед саммитом НАТО», — написал дипломат в Twitter.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "I02"
+        },
+        {
+          "text": "Так заместитель постпреда РФ при ООН прокомментировал сообщение в Telegram-канале украинского президента о том, что российские военные якобы «ударили ракетами по торговому центру, где было более тысячи гражданских».",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Так заместитель постпреда РФ при ООН прокомментировал сообщение в Telegram-канале украинского президента о том, что российские военные якобы «ударили ракетами по торговому центру, где было более тысячи гражданских».",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "I03"
+        },
+        {
+          "text": "«ТРЦ пылает, спасатели занимаются тушением пожара, количество жертв невозможно даже представить», — написал Зеленский.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Зеленский",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reported_figures"
+          ],
+          "evidence": {
+            "quote": "«ТРЦ пылает, спасатели занимаются тушением пожара, количество жертв невозможно даже представить», — написал Зеленский.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "I04"
+        },
+        {
+          "text": "Российские военные неоднократно заявляли о ведении точечных ударов по объектам военной инфраструктуры Украины в рамках кампании по денацификации и демилитаризации страны.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Российские военные неоднократно заявляли о ведении точечных ударов по объектам военной инфраструктуры Украины в рамках кампании по денацификации и демилитаризации страны.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "I05"
+        },
+        {
+          "text": "Президент РФ Владимир Путин в специальном телеобращении 24 февраля заявил, что в Донбассе будет проведена специальная военная операция с целью защиты мирного населения.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Президент РФ Владимир Путин в специальном телеобращении 24 февраля заявил, что в Донбассе будет проведена специальная военная операция с целью защиты мирного населения.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "I06"
+        },
+        {
+          "text": "Российский лидер подчеркнул, что России не оставили выбора, а ее действия связаны не с ущемлением интересов Украины, а с защитой самой себя от «тех, кто взял Украину в заложники».",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Российский лидер подчеркнул, что России не оставили выбора, а ее действия связаны не с ущемлением интересов Украины, а с защитой самой себя от «тех, кто взял Украину в заложники».",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "I07"
+        },
+        {
+          "text": "19 апреля российская сторона заявила о начале следующего этапа военной операции — «полном освобождении Донецкой и Луганской республик».",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "19 апреля российская сторона заявила о начале следующего этапа военной операции — «полном освобождении Донецкой и Луганской республик».",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "I08"
+        },
+        {
+          "text": "Власти Донецкой и Луганской народных республик объявили об эвакуации жителей в Россию и обратились за помощью к Москве.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "Власти Донецкой и Луганской народных республик объявили об эвакуации жителей в Россию и обратились за помощью к Москве.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "I09"
+        },
+        {
+          "text": "21 февраля президент РФ подписал указ о признании независимости ДНР и ЛНР.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "21 февраля президент РФ подписал указ о признании независимости ДНР и ЛНР.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-27.",
+          "id": "I10"
         }
       ]
     },
@@ -228,32 +1219,38 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "Russian First Deputy Representative to UN Dmitry Polyansky has taken to Twitter to comment on the claims of a \"missile stike\" on a shopping centre in Kremenchuk, calling it an apparent Bucha-style provocation.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Russian Deputy Envoy to UN Suggests 'Strike' on Kremenchuk Shopping Centre is Bucha-Style Provocation Russian First Deputy Representative to UN Dmitry Polyansky has taken to Twitter to comment on the claims of a \"missile stike\" on a shopping centre in Kremenchuk, calling it an apparent Bucha-style provocation.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "Russian First Deputy Representative to UN Dmitry Polyansky has taken to Twitter to comment on the claims of a \"missile stike\" on a shopping centre in Kremenchuk, calling it an apparent Bucha-style provocation.",
+            "quote": "Russian Deputy Envoy to UN Suggests 'Strike' on Kremenchuk Shopping Centre is Bucha-Style Provocation Russian First Deputy Representative to UN Dmitry Polyansky has taken to Twitter to comment on the claims of a \"missile stike\" on a",
             "paragraphs": [
+              26,
               27
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Russian Deputy Envoy to UN Suggests 'Strike' on Kremenchuk Shopping Centre is Bucha-Style Provocation Russian First Deputy Representative to UN Dmitry Polyansky has taken to Twitter to comment on the claims of a \"missile stike\" on a shopping centre in Kremenchuk, calling it an apparent Bucha-style provocation.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-06-27.",
+          "id": "S01"
         }
       ]
     }
@@ -292,75 +1289,58 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-06-27",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "military",
-        "framing_dimension_label": "Military operations"
+        "framing_dimension_id": "responsibility_for_the_shopping_centre_strike",
+        "framing_dimension_label": "Responsibility for the shopping-centre strike"
       }
     ],
     "edges": [
       {
-        "id": "F01",
-        "source": "censor",
-        "target": "cnn",
-        "source_claim": "censor-01",
-        "target_claim": "cnn-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
+        "relation": "contradiction",
+        "label": "Russian strike versus an alleged staged provocation",
+        "shared_focus": "Russian strike versus an alleged staged provocation",
+        "source_lens": "It is known about the first victims as a result of a missile strike by the Russian occupiers on a shopping mall in Kremenchuk in the Poltava region",
+        "target_lens": "Russian Deputy Envoy to UN Suggests 'Strike' on Kremenchuk Shopping Centre is Bucha-Style Provocation Russian First Deputy Representative to UN Dmitry Polyansky has taken to Twitter to comment on the claims of a \"missile stike\" on a shopping centre in Kremenchuk, calling it an apparent Bucha-style provocation",
+        "reason": "Censor.NET reports that Russian forces struck the Kremenchuk shopping centre. Sputnik quotes Russia’s deputy UN representative characterizing the allegation as an apparent provocation.",
+        "caveat": "The Russian official offers a rival account with qualified wording. The link records the clash in attribution without resolving it.",
+        "direction_reason": "The arrow shows the review order for the two opposed accounts.",
+        "source_claim": "C01",
+        "target_claim": "S01",
         "source": "censor",
         "target": "sputnik",
-        "source_claim": "censor-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "framing_dimension_id": "responsibility_for_the_shopping_centre_strike",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target"
       },
       {
-        "id": "F03",
+        "relation": "contradiction",
+        "label": "Deliberate strike versus an alleged staged provocation",
+        "shared_focus": "Deliberate strike versus an alleged staged provocation",
+        "source_lens": "And this is not an off-target missile strike, this is a calculated Russian strike -- exactly at this shopping mall…",
+        "target_lens": "Russian Deputy Envoy to UN Suggests 'Strike' on Kremenchuk Shopping Centre is Bucha-Style Provocation Russian First Deputy Representative to UN Dmitry Polyansky has taken to Twitter to comment on the claims of a \"missile stike\" on a shopping centre in Kremenchuk, calling it an apparent Bucha-style provocation",
+        "reason": "Zelensky, quoted by CNN, alleges Russia deliberately struck the shopping centre. Russia’s deputy UN representative, quoted by Sputnik, casts the reported strike as an apparent staged provocation.",
+        "caveat": "The contrast concerns the accounts of the same incident. It does not establish intent or an alternate cause.",
+        "direction_reason": "The arrow shows the review order for the two opposed accounts.",
+        "source_claim": "CNN04",
+        "target_claim": "S01",
         "source": "cnn",
         "target": "sputnik",
-        "source_claim": "cnn-02",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "framing_dimension_id": "responsibility_for_the_shopping_centre_strike",
+        "id": "F02",
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

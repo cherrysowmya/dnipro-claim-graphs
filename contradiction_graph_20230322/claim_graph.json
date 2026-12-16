@@ -8,6 +8,70 @@
   },
   "topics": [
     {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "status_and_treatment_of_captives",
+      "label": "Status and treatment of captives"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "vote_and_institutional_response",
+      "label": "Vote and institutional response"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "finance_trade_and_sanctions",
+      "label": "Finance, trade and sanctions"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
+      "id": "responsibility_and_denials",
+      "label": "Responsibility and denials"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "legal_and_institutional_grounds",
+      "label": "Legal and institutional grounds"
+    },
+    {
+      "id": "safety_and_plant_operations",
+      "label": "Safety and plant operations"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +91,24 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "Russian President Vladimir Putin did not discuss Ukraine’s \"peace plan\" with his Chinese counterpart Xi Jinping.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Russian President Vladimir Putin did not discuss Ukraine’s \"peace plan\" with his Chinese counterpart Xi Jinping.",
@@ -50,9 +116,44 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "C01"
+        },
+        {
+          "text": "\"Putin did not discuss the Ukrainian peace plan with the Chinese leader - there was an exchange of views on the Chinese initiative,\" he said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "\"Putin did not discuss the Ukrainian peace plan with the Chinese leader - there was an exchange of views on the Chinese initiative,\" he said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "C03"
         }
       ]
     },
@@ -70,50 +171,56 @@
       },
       "claims": [
         {
-          "id": "china_daily-01",
-          "text": "MOSCOW -- Chinese President Xi Jinping and his Russian counterpart, Vladimir Putin, on Tuesday agreed to strengthen bilateral ties based on principles of good-neighborliness, friendship and win-win cooperation…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "MOSCOW -- Chinese President Xi Jinping and his Russian counterpart, Vladimir Putin, on Tuesday agreed to strengthen bilateral ties based on principles of good-neighborliness, friendship and win-win cooperation, as well as to deepen the China-Russia comprehensive strategic partnership of coordination for a new era.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "China Daily",
-              "role": "Reporting outlet",
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "diplomacy_and_policy",
+            "event_coverage"
+          ],
           "evidence": {
-            "quote": "MOSCOW -- Chinese President Xi Jinping and his Russian counterpart, Vladimir Putin, on Tuesday agreed to strengthen bilateral ties based on principles of good-neighborliness, friendship and win-win cooperation",
+            "quote": "MOSCOW -- Chinese President Xi Jinping and his Russian counterpart, Vladimir Putin, on Tuesday agreed to strengthen bilateral ties based on principles of good-neighborliness, friendship and win-win cooperation, as well as to deepen the China-Russia comprehensive strategic partnership of coordination for a new era.",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CD01"
         },
         {
-          "id": "china_daily-02",
           "text": "Describing Xi's state visit to Russia as \"a journey of friendship, cooperation and peace,\" experts have said that strengthening China-Russia relations will promote regional peace and stability while contributing to balancing the global strategic landscape.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "China Daily",
-              "role": "Reporting outlet",
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Describing Xi's state visit to Russia as \"a journey of friendship, cooperation and peace,\" experts have said that strengthening China-Russia relations will promote regional peace and stability while contributing to balancing the global strategic landscape.",
@@ -121,9 +228,294 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CD02"
+        },
+        {
+          "text": "They had sincere, friendly and fruitful talks on the bilateral ties and major regional and international issues of mutual interest, and reached new, important common understandings in many fields.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "They had sincere, friendly and fruitful talks on the bilateral ties and major regional and international issues of mutual interest, and reached new, important common understandings in many fields.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CD03"
+        },
+        {
+          "text": "Noting that China and Russia are each other's biggest neighbor, Xi said that consolidating and developing long-term good-neighborly relations with Russia is consistent with historical logic and a strategic choice of China, which will not be changed by any turn of events.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Noting that China and Russia are each other's biggest neighbor, Xi said that consolidating and developing long-term good-neighborly relations with Russia is consistent with historical logic and a strategic choice of China, which will not be changed by any turn of events.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CD04"
+        },
+        {
+          "text": "Relations between the two countries have grown from strength to strength, showing the features of being more comprehensive, more practical, and more strategic, he added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Relations between the two countries have grown from strength to strength, showing the features of being more comprehensive, more practical, and more strategic, he added.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CD05"
+        },
+        {
+          "text": "No matter how the international landscape may change, China will stay committed to advancing China-Russia comprehensive strategic partnership of coordination for the new era, Xi said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "No matter how the international landscape may change, China will stay committed to advancing China-Russia comprehensive strategic partnership of coordination for the new era, Xi said.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CD06"
+        },
+        {
+          "text": "During the talks with Putin, Xi pointed out that as permanent members of the UN Security Council and major countries in the world, China and Russia have natural responsibilities to make joint efforts to steer and promote global governance in a direction that meets the expectations of the international community and promote the building of a community with a shared future for mankind.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "During the talks with Putin, Xi pointed out that as permanent members of the UN Security Council and major countries in the world, China and Russia have natural responsibilities to make joint efforts to steer and promote",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "During the talks with Putin, Xi pointed out that as permanent members of the UN Security Council and major countries in the world, China and Russia have natural responsibilities to make joint efforts to steer and promote global governance in a direction that meets the expectations of the international community and promote the building of a community with a shared future for mankind.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CD07"
+        },
+        {
+          "text": "He called on both sides to enhance communication and coordination on international affairs, especially in the United Nations, the Shanghai Cooperation Organization, BRICS and other multilateral frameworks, practice true multilateralism, oppose hegemonism and power politics, contribute to global post-COVID economic recovery, advance the trend toward a multi-polar world, and promote the reform and improvement of the global governance system.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He called on both sides to enhance communication and coordination on international affairs, especially in the United Nations, the Shanghai Cooperation Organization, BRICS and other multilateral frameworks, practice true multilateralism, oppose hegemonism and power politics, contribute to",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "He called on both sides to enhance communication and coordination on international affairs, especially in the United Nations, the Shanghai Cooperation Organization, BRICS and other multilateral frameworks, practice true multilateralism, oppose hegemonism and power politics, contribute to global post-COVID economic recovery, advance the trend toward a multi-polar world, and promote the reform and improvement of the global governance system.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CD08"
+        },
+        {
+          "text": "For his part, Putin congratulated China on helping to successfully bring about historic outcomes from the talks between Saudi Arabia and Iran in Beijing, adding that it has fully demonstrated China's important status and positive influence as a major country in the world.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "For his part, Putin congratulated China on helping to successfully bring about historic outcomes from the talks between Saudi Arabia and Iran in Beijing, adding that it has fully demonstrated China's important status and positive influence as a major country in the world.",
+            "paragraphs": [
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CD09"
+        },
+        {
+          "text": "Russia appreciates China for consistently upholding an objective and impartial position on international affairs, supports the Global Security Initiative, the Global Development Initiative, and the Global Civilization Initiative China has put forward and stands ready to further enhance international coordination with China, Putin said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Russia appreciates China for consistently upholding an objective and impartial position on international affairs, supports the Global Security Initiative, the Global Development Initiative, and the Global Civilization Initiative China has put forward and stands ready to further enhance international coordination with China, Putin said.",
+            "paragraphs": [
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CD10"
+        },
+        {
+          "text": "Meanwhile, Xi and Putin stressed on Tuesday that the Ukraine crisis should be solved through dialogues.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi and Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Meanwhile, Xi and Putin stressed on Tuesday that the Ukraine crisis should be solved through dialogues.",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CD11"
         }
       ]
     },
@@ -141,22 +533,151 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "In order to puncture the choreography of unity in Moscow this week, the White House mounted a public relations counter-offensive during the Xi-Putin summit.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "In the short term, China’s 12-point peace proposal for the war in Ukraine runs largely counter to US goals in punishing Moscow for its unprovoked invasion, although it appears to have little chance of gaining traction in Kyiv since it would lock in Putin’s seizure of swathes of Ukrainian territory.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In the short term, China’s 12-point peace proposal for the war in Ukraine runs largely counter to US goals in punishing Moscow for its unprovoked invasion, although it appears to have little chance of gaining traction in",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "In the short term, China’s 12-point peace proposal for the war in Ukraine runs largely counter to US goals in punishing Moscow for its unprovoked invasion, although it appears to have little chance of gaining traction in Kyiv since it would lock in Putin’s seizure of swathes of Ukrainian territory.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CNN01"
+        },
+        {
+          "text": "A separate peace plan proposed by Ukrainian President Volodymyr Zelensky – which would include a final peace treaty with Moscow and a special tribunal for alleged Russian war crimes – was not discussed between Putin and Xi on Tuesday, the Kremlin said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kremlin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "A separate peace plan proposed by Ukrainian President Volodymyr Zelensky – which would include a final peace treaty with Moscow and a special tribunal for alleged Russian war crimes – was not discussed between Putin and Xi on Tuesday, the Kremlin said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CNN02"
+        },
+        {
+          "text": "But even if China declines what the US says are Russian requests for lethal arms, the country’s expanding economic and trade ties with Moscow could help Putin stay in the war for much longer.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "But even if China declines what the US says are Russian requests for lethal arms, the country’s expanding economic and trade ties with Moscow could help Putin stay in the war for much longer.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CNN03"
+        },
+        {
+          "text": "A grueling attritional conflict could not only bleed Ukraine’s military manpower dry, it could also test the resolve of US and allied states to continue to bankroll Kyiv’s resistance and open the kind of Western political divides over the war already emerging in the Republican presidential primary.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "A grueling attritional conflict could not only bleed Ukraine’s military manpower dry, it could also test the resolve of US and allied states to continue to bankroll Kyiv’s resistance and open the kind of Western political divides",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "A grueling attritional conflict could not only bleed Ukraine’s military manpower dry, it could also test the resolve of US and allied states to continue to bankroll Kyiv’s resistance and open the kind of Western political divides over the war already emerging in the Republican presidential primary.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CNN04"
+        },
+        {
+          "text": "In order to puncture the choreography of unity in Moscow this week, the White House mounted a public relations counter-offensive during the Xi-Putin summit.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
           ],
           "evidence": {
             "quote": "In order to puncture the choreography of unity in Moscow this week, the White House mounted a public relations counter-offensive during the Xi-Putin summit.",
@@ -164,9 +685,42 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Former US ambassador to Beijing Gary Locke said Tuesday that the Xi and Putin talks were rooted in both nations’ mutual hostility to US power.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Beijing Gary Locke",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Former US ambassador to Beijing Gary Locke said Tuesday that the Xi and Putin talks were rooted in both nations’ mutual hostility to US power.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "CNN06"
         }
       ]
     },
@@ -184,50 +738,55 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
-          "text": "China-Russia relations go far beyond the bilateral scope and are crucial to the world and the future of mankind, Chinese President Xi Jinping made the remarks when jointly meeting the press with Russian President Vladimir Putin on Tuesday…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The two leaders jointly met the press after their talks.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
           ],
           "evidence": {
-            "quote": "China-Russia relations go far beyond the bilateral scope and are crucial to the world and the future of mankind, Chinese President Xi Jinping made the remarks when jointly meeting the press with Russian President Vladimir Putin on Tuesday",
+            "quote": "The two leaders jointly met the press after their talks.",
             "paragraphs": [
-              2
+              1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT01"
         },
         {
-          "id": "global_times-03",
           "text": "Xi continued his state visit in Russia, meeting with Putin and Prime Minister Mikhail Mishustin on Tuesday.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
           ],
           "evidence": {
             "quote": "Xi continued his state visit in Russia, meeting with Putin and Prime Minister Mikhail Mishustin on Tuesday.",
@@ -235,9 +794,701 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT02"
+        },
+        {
+          "text": "Xi and Putin held two rounds of talks in a restricted session and an expanded format, and the two heads of state signed joint statements after their meeting.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Xi and Putin held two rounds of talks in a restricted session and an expanded format, and the two heads of state signed joint statements after their meeting.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT03"
+        },
+        {
+          "text": "The Joint Statement of the People's Republic of China and the Russian Federation on Deepening the Comprehensive Strategic Partnership of Coordination for the New Era has been signed and released by Xi and Putin at Kremlin has been signed and released by Xi and Putin at Kremlin.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "The Joint Statement of the People's Republic of China and the Russian Federation on Deepening the Comprehensive Strategic Partnership of Coordination for the New Era has been signed and released by Xi and Putin at Kremlin has",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The Joint Statement of the People's Republic of China and the Russian Federation on Deepening the Comprehensive Strategic Partnership of Coordination for the New Era has been signed and released by Xi and Putin at Kremlin has been signed and released by Xi and Putin at Kremlin.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT04"
+        },
+        {
+          "text": "On the Ukraine issue, the two sides stressed talks as solution to the crisis and called for respect for security concerns of all countries in resolving the crisis, the Xinhua News Agency reported.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xinhua News Agency",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "On the Ukraine issue, the two sides stressed talks as solution to the crisis and called for respect for security concerns of all countries in resolving the crisis, the Xinhua News Agency reported.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT05"
+        },
+        {
+          "text": "Russia said it is committed to resumption of peace talks as soon as possible.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russia",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Russia said it is committed to resumption of peace talks as soon as possible.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT06"
+        },
+        {
+          "text": "The two presidents also signed a joint statement on the development planning for the key directions of China-Russia economic cooperation before 2030.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The two presidents also signed a joint statement on the development planning for the key directions of China-Russia economic cooperation before 2030.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT07"
+        },
+        {
+          "text": "Xi invited the two Russian leaders to visit China, as analysts said this shows that high-level mutual-trust and coordination between the two major powers are solid and will be elevated to a higher level despite the turbulence in the world.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Xi invited the two Russian leaders to visit China, as analysts said this shows that high-level mutual-trust and coordination between the two major powers are solid and will be elevated to a higher level despite the turbulence in the world.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT08"
+        },
+        {
+          "text": "Xi invited Putin to travel to China for the third Belt and Road Forum for International Cooperation this year.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Xi invited Putin to travel to China for the third Belt and Road Forum for International Cooperation this year.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT09"
+        },
+        {
+          "text": "When meeting Mishustin, Xi said the invitation was made in his informal meeting with Putin, according to the Xinhua.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "When meeting Mishustin, Xi said the invitation was made in his informal meeting with Putin, according to the Xinhua.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT10"
+        },
+        {
+          "text": "It fits the historical logic that Chinese leaders take Russia as a primary choice for their overseas visits, Xi said, adding that China and Russia are each other's biggest neighbor and comprehensive strategic partner of coordination, and that such a relationship has withstood the test of the world's profound changes.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It fits the historical logic that Chinese leaders take Russia as a primary choice for their overseas visits, Xi said, adding that China and Russia are each other's biggest neighbor and comprehensive strategic partner of coordination, and",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "It fits the historical logic that Chinese leaders take Russia as a primary choice for their overseas visits, Xi said, adding that China and Russia are each other's biggest neighbor and comprehensive strategic partner of coordination, and that such a relationship has withstood the test of the world's profound changes.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT11"
+        },
+        {
+          "text": "Xi also said that China is ready to expand cooperation with Russia in trade, investment, supply chain, mega projects, energy and hi-tech areas.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Xi also said that China is ready to expand cooperation with Russia in trade, investment, supply chain, mega projects, energy and hi-tech areas.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT12"
+        },
+        {
+          "text": "The Russian prime minister accepted the invitation and plans to travel to China, Boris Belyakov, a spokesperson for the prime minister, told TASS on Tuesday.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Boris Belyakov",
+              "role": "a spokesperson for the prime minister"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The Russian prime minister accepted the invitation and plans to travel to China, Boris Belyakov, a spokesperson for the prime minister, told TASS on Tuesday.",
+            "paragraphs": [
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT13"
+        },
+        {
+          "text": "The China-Russia strategic partnership is not just about coordination and cooperation on international affairs, but also includes cooperation on trade, finance, energy, science and technology, as well as the people-to-people exchanges on culture, sports, tourism and so on, said experts.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "The China-Russia strategic partnership is not just about coordination and cooperation on international affairs, but also includes cooperation on trade, finance, energy, science and technology, as well as the people-to-people exchanges on culture, sports, tourism and so on, said experts.",
+            "paragraphs": [
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT14"
+        },
+        {
+          "text": "It is important for the two heads of state and different governmental departments to establish communication and cooperation channels in different levels and sectors to better promote the development of bilateral ties not just in the field of strategy, but more comprehensively, analysts said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It is important for the two heads of state and different governmental departments to establish communication and cooperation channels in different levels and sectors to better promote the development of bilateral ties not just in the field of strategy, but more comprehensively, analysts said.",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT15"
+        },
+        {
+          "text": "Xi also met Putin on Monday after he arrived in Moscow.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Xi also met Putin on Monday after he arrived in Moscow.",
+            "paragraphs": [
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT16"
+        },
+        {
+          "text": "Xi said while having an in-depth exchange of views on the Ukrainian issue with Putin that \"China stands ready to continue to play a constructive role in promoting the political settlement of the Ukraine crisis,\" according to Xinhua.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "Xi said while having an in-depth exchange of views on the Ukrainian issue with Putin that \"China stands ready to continue to play a constructive role in promoting the political settlement of the Ukraine crisis,\" according to Xinhua.",
+            "paragraphs": [
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT17"
+        },
+        {
+          "text": "Xi stressed that, on the Ukraine issue, voices for peace and rationality are building.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Xi stressed that, on the Ukraine issue, voices for peace and rationality are building.",
+            "paragraphs": [
+              20
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT18"
+        },
+        {
+          "text": "When China keeps making efforts to promote peace and a cease-fire in the Ukraine crisis, most countries, including Russia and Ukraine, welcome or appreciate China's sincerity, and expect that China can actually bring positive change to the current situation, but there is one country - the US, that openly opposes and criticizes China's mediation effort.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "When China keeps making efforts to promote peace and a cease-fire in the Ukraine crisis, most countries, including Russia and Ukraine, welcome or appreciate China's sincerity, and expect that China can actually bring positive change to the",
+            "paragraphs": [
+              21
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "When China keeps making efforts to promote peace and a cease-fire in the Ukraine crisis, most countries, including Russia and Ukraine, welcome or appreciate China's sincerity, and expect that China can actually bring positive change to the current situation, but there is one country - the US, that openly opposes and criticizes China's mediation effort.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT19"
+        },
+        {
+          "text": "US Secretary of State Antony Blinken said on Monday that the \"world should not be fooled by a potential Chinese-Russian peace plan for Ukraine that would 'freeze' in place territory seized by Russian forces,\" Bloomberg reported.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Antony Blinken",
+              "role": "US Secretary of State",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "US Secretary of State Antony Blinken said on Monday that the \"world should not be fooled by a potential Chinese-Russian peace plan for Ukraine that would 'freeze' in place territory seized by Russian forces,\" Bloomberg reported.",
+            "paragraphs": [
+              22
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT20"
+        },
+        {
+          "text": "Chinese Foreign Ministry spokesperson Wang Wenbin said at a routine press conference on Tuesday that China is not responsible for creating the Ukraine crisis.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Wang Wenbin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "responsibility_and_denials"
+          ],
+          "evidence": {
+            "quote": "Chinese Foreign Ministry spokesperson Wang Wenbin said at a routine press conference on Tuesday that China is not responsible for creating the Ukraine crisis.",
+            "paragraphs": [
+              23
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT21"
+        },
+        {
+          "text": "We are not a party to the crisis, and has not provided weapons to any party to the conflict.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "We are not a party to the crisis, and has not provided weapons to any party to the conflict.",
+            "paragraphs": [
+              23
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT22"
+        },
+        {
+          "text": "Answering a query from US media about whether China is willing to work with the US to promote peace talks between Russia and Ukraine, Chinese Foreign Ministry spokesperson Wang said that China is willing to work with the international community to continue to play a constructive role in promoting the political settlement of the Ukrainian crisis. \" Perhaps you should ask the US side as well if they are willing to make peace talks happen.\"",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Wang",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Answering a query from US media about whether China is willing to work with the US to promote peace talks between Russia and Ukraine, Chinese Foreign Ministry spokesperson Wang said that China is willing to work with",
+            "paragraphs": [
+              27
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Answering a query from US media about whether China is willing to work with the US to promote peace talks between Russia and Ukraine, Chinese Foreign Ministry spokesperson Wang said that China is willing to work with the international community to continue to play a constructive role in promoting the political settlement of the Ukrainian crisis. \" Perhaps you should ask the US side as well if they are willing to make peace talks happen.\"",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT23"
+        },
+        {
+          "text": "\"If the US and the West want to see a peaceful political settlement for the Ukraine crisis, they may trust China's experience on mediation and support China's position,\" since China has successful record on mediating Saudi Arabia-Iran relations, \"so that we can prevent more innocent people from dying on the battlefields of Ukraine,\" Professor Wang Wen said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Professor Wang Wen",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "\"If the US and the West want to see a peaceful political settlement for the Ukraine crisis, they may trust China's experience on mediation and support China's position,\" since China has successful record on mediating Saudi Arabia-Iran",
+            "paragraphs": [
+              28
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"If the US and the West want to see a peaceful political settlement for the Ukraine crisis, they may trust China's experience on mediation and support China's position,\" since China has successful record on mediating Saudi Arabia-Iran relations, \"so that we can prevent more innocent people from dying on the battlefields of Ukraine,\" Professor Wang Wen said.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "GT24"
         }
       ]
     },
@@ -255,22 +1506,23 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
           "text": "Президент России Владимир Путин и председатель КНР Си Цзиньпин на переговорах в Москве не обсуждали украинский мирный план, лидеры обменялись мнениями по положениям китайского мирного плана.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
           ],
           "evidence": {
             "quote": "Президент России Владимир Путин и председатель КНР Си Цзиньпин на переговорах в Москве не обсуждали украинский мирный план, лидеры обменялись мнениями по положениям китайского мирного плана.",
@@ -278,9 +1530,44 @@
               1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "I01"
+        },
+        {
+          "text": "«Нет, украинский мирный план не обсуждался, был обмен мнениями по положениям, которые содержит китайский мирный план», — сказал он журналистам.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "«Нет, украинский мирный план не обсуждался, был обмен мнениями по положениям, которые содержит китайский мирный план», — сказал он журналистам.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "I02"
         }
       ]
     },
@@ -298,32 +1585,190 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "Russian President Vladimir Putin and Chinese President Xi Jinping signed a joint statement on deepening partnership and strategic cooperation on March 21, which stressed that Russian–Chinese relations are comprehensive, strategic, and \"at the highest level in history.\"",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "ISW: Evidence suggests Putin has not been able to secure no-limits bilateral partnership with China Russian President Vladimir Putin and Chinese President Xi Jinping signed a joint statement on deepening partnership and strategic cooperation on March 21, which stressed that Russian–Chinese relations are comprehensive, strategic, and \"at the highest level in history.\"",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "Russian President Vladimir Putin and Chinese President Xi Jinping signed a joint statement on deepening partnership and strategic cooperation on March 21, which stressed that Russian–Chinese relations are comprehensive, strategic, and \"at the highest level in history.\"",
+            "quote": "ISW: Evidence suggests Putin has not been able to secure no-limits bilateral partnership with China Russian President Vladimir Putin and Chinese President Xi Jinping signed a joint statement on deepening partnership and strategic cooperation on March 21,",
             "paragraphs": [
+              1,
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "ISW: Evidence suggests Putin has not been able to secure no-limits bilateral partnership with China Russian President Vladimir Putin and Chinese President Xi Jinping signed a joint statement on deepening partnership and strategic cooperation on March 21, which stressed that Russian–Chinese relations are comprehensive, strategic, and \"at the highest level in history.\"",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "KI01"
+        },
+        {
+          "text": "The Institute for the Study of War indicated in their latest report that the commitments made by Xi and Putin were \"notably lopsided.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Institute for the Study of War",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The Institute for the Study of War indicated in their latest report that the commitments made by Xi and Putin were \"notably lopsided.\"",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "KI02"
+        },
+        {
+          "text": "Xi praised Putin and amplified China’s position on a political settlement of the war in Ukraine but did not go much further than offering those statements.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Xi praised Putin and amplified China’s position on a political settlement of the war in Ukraine but did not go much further than offering those statements.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "KI03"
+        },
+        {
+          "text": "\"Putin, by contrast, announced a number of measures that signal Russia’s continued orientation towards and dependence on China in the energy and economic sectors, which appear very one-sided compared to Xi’s relatively tempered commitments,\" the ISW found.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "by contrast"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "\"Putin, by contrast, announced a number of measures that signal Russia’s continued orientation towards and dependence on China in the energy and economic sectors, which appear very one-sided compared to Xi’s relatively tempered commitments,\" the ISW found.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "KI04"
+        },
+        {
+          "text": "\"Xi additionally did not signal an intent to support Russia’s war in Ukraine beyond vague diplomatic assurances, which is likely a step down from what Putin hoped to secure in negotiations.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "by contrast"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "\"Xi additionally did not signal an intent to support Russia’s war in Ukraine beyond vague diplomatic assurances, which is likely a step down from what Putin hoped to secure in negotiations.\"",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "KI05"
+        },
+        {
+          "text": "\"Putin has likely failed to secure the exact sort of partnership that he needs and desires, and Xi will likely leave Moscow having secured assurances that are more one-sided than Putin intended them to be,\" the ISW said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "ISW",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Putin has likely failed to secure the exact sort of partnership that he needs and desires, and Xi will likely leave Moscow having secured assurances that are more one-sided than Putin intended them to be,\" the ISW said.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "KI06"
         }
       ]
     },
@@ -341,32 +1786,258 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "It pointed out that Moscow reaffirmed its commitment to the resumption of peace talks as soon as possible and welcomed China's \"willingness to play a positive role for the political and diplomatic settlement of the Ukraine crisis.\"In February…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"The Putin-Xi summit would be most likely recorded in history as one of the most important, most great, and most gargantuan geopolitical, geo-economic, strategic-military events in the 21st century,\" Dr. Kiyul Chung, editor-in-chief at 4th Media and a visiting professor at Tsinghua University, told Sputnik.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Dr. Kiyul Chung",
+              "role": "editor-in-chief at 4th Media and a visiting professor at Tsinghua University"
             }
           ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
           "evidence": {
-            "quote": "It pointed out that Moscow reaffirmed its commitment to the resumption of peace talks as soon as possible and welcomed China's \"willingness to play a positive role for the political and diplomatic settlement of the Ukraine crisis.\"In February",
+            "quote": "\"The Putin-Xi summit would be most likely recorded in history as one of the most important, most great, and most gargantuan geopolitical, geo-economic, strategic-military events in the 21st century,\" Dr. Kiyul Chung, editor-in-chief at 4th Media and a visiting professor at Tsinghua University, told Sputnik.",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "S01"
+        },
+        {
+          "text": "Kiyul outlined three major takeaways of the meeting: First, the two leaders made it clear that the arrival of the “multipolar world” is now “irreversible”.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Kiyul outlined three major takeaways of the meeting: First, the two leaders made it clear that the arrival of the “multipolar world” is now “irreversible”.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "S02"
+        },
+        {
+          "text": "Second, they kicked off the process of a tectonic shift from the Western-led colonial, dictatorial, and imperial “unipolar world order” to a multipolar world based on mutual respect, peaceful coexistence, and co-prosperity.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Second, they kicked off the process of a tectonic shift from the Western-led colonial, dictatorial, and imperial “unipolar world order” to a multipolar world based on mutual respect, peaceful coexistence, and co-prosperity.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "S03"
+        },
+        {
+          "text": "Third, the leaders voiced growing concerns with bellicose actions by the US and its NATO allies, encompassing “military biological activities”; the US “build-up of potential in precise non-nuclear weapons for conducting a disarming strike\" and \"aspiration to deploy ground-based missiles\" of various types in both Europe and the Asia-Pacific; and finally the US military buildup in the Asia Pacific within the framework of the AUKUS pact which includes the reinforcement of the Australian military with nuclear attack submarines.'China is Serious About Becoming Major Diplomatic Player'On Wednesday, Chinese media highlighted that the Xi-Putin meeting has sent an important signal to promote peace talks over Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Third, the leaders voiced growing concerns with bellicose actions by the US and its NATO allies, encompassing “military biological activities”; the US “build-up of potential in precise non-nuclear weapons for conducting a disarming strike\" and \"aspiration to",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Third, the leaders voiced growing concerns with bellicose actions by the US and its NATO allies, encompassing “military biological activities”; the US “build-up of potential in precise non-nuclear weapons for conducting a disarming strike\" and \"aspiration to deploy ground-based missiles\" of various types in both Europe and the Asia-Pacific; and finally the US military buildup in the Asia Pacific within the framework of the AUKUS pact which includes the reinforcement of the Australian military with nuclear attack submarines.'China is Serious About Becoming Major Diplomatic Player'On Wednesday, Chinese media highlighted that the Xi-Putin meeting has sent an important signal to promote peace talks over Ukraine.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "S04"
+        },
+        {
+          "text": "It pointed out that Moscow reaffirmed its commitment to the resumption of peace talks as soon as possible and welcomed China's \"willingness to play a positive role for the political and diplomatic settlement of the Ukraine crisis.\"In February, Beijing released a 12-point proposal that called for the resumption of peace talks between Kiev and Moscow; keeping nuclear power plants safe and reducing strategic risks; stopping unilateral sanctions and abandoning the Cold War mentality; and promoting post-conflict reconstruction in Ukraine.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "It pointed out that Moscow reaffirmed its commitment to the resumption of peace talks as soon as possible and welcomed China's \"willingness to play a positive role for the political and diplomatic settlement of the Ukraine crisis.\"In",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "It pointed out that Moscow reaffirmed its commitment to the resumption of peace talks as soon as possible and welcomed China's \"willingness to play a positive role for the political and diplomatic settlement of the Ukraine crisis.\"In February, Beijing released a 12-point proposal that called for the resumption of peace talks between Kiev and Moscow; keeping nuclear power plants safe and reducing strategic risks; stopping unilateral sanctions and abandoning the Cold War mentality; and promoting post-conflict reconstruction in Ukraine.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "S05"
+        },
+        {
+          "text": "The Biden administration immediately subjected Beijing to criticism and claimed that the peace proposal was nothing short of a distraction from the alleged \"imminent threat\" of China supplying lethal weapons to Russia, an assumption shredded by both Moscow and Beijing.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "The Biden administration immediately subjected Beijing to criticism and claimed that the peace proposal was nothing short of a distraction from the alleged \"imminent threat\" of China supplying lethal weapons to Russia, an assumption shredded by both Moscow and Beijing.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "S06"
+        },
+        {
+          "text": "Beijing's Global Security Initiative emphasizes: \"The Cold War mentality, unilateralism, bloc confrontation and hegemonism contradict the spirit of the UN Charter and must be resisted and rejected.\"West is Not Ready for New Multipolar OrderIt appears that the West has been caught off guard by the geopolitical changes propelled by Moscow and Beijing, according to Thomas W. Pauken II.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Thomas W. Pauken II.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "legal_and_institutional_grounds"
+          ],
+          "evidence": {
+            "quote": "Beijing's Global Security Initiative emphasizes: \"The Cold War mentality, unilateralism, bloc confrontation and hegemonism contradict the spirit of the UN Charter and must be resisted and rejected.\"West is Not Ready for New Multipolar OrderIt appears that the",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Beijing's Global Security Initiative emphasizes: \"The Cold War mentality, unilateralism, bloc confrontation and hegemonism contradict the spirit of the UN Charter and must be resisted and rejected.\"West is Not Ready for New Multipolar OrderIt appears that the West has been caught off guard by the geopolitical changes propelled by Moscow and Beijing, according to Thomas W. Pauken II.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "S07"
+        },
+        {
+          "text": "The decision by the Russian and Chinese leadership to further facilitate trade in national currency will in the long-run challenge to the dollar, Pauken admitted, adding, however, that the greenback is still deeply entrenched in the global financial system: hence the phrase, \"when America sneezes, the world catches a cold.\"However, given that Russia has been decoupled from the Western-led financial system since the beginning of the special military operation in Ukraine, Moscow's financial institutions have become to some extent \"immune\" from the banking crisis, engulfing the US and Europe, as per Kremlin spokesman Dmitry Peskov.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Pauken",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The decision by the Russian and Chinese leadership to further facilitate trade in national currency will in the long-run challenge to the dollar, Pauken admitted, adding, however, that the greenback is still deeply entrenched in the global",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The decision by the Russian and Chinese leadership to further facilitate trade in national currency will in the long-run challenge to the dollar, Pauken admitted, adding, however, that the greenback is still deeply entrenched in the global financial system: hence the phrase, \"when America sneezes, the world catches a cold.\"However, given that Russia has been decoupled from the Western-led financial system since the beginning of the special military operation in Ukraine, Moscow's financial institutions have become to some extent \"immune\" from the banking crisis, engulfing the US and Europe, as per Kremlin spokesman Dmitry Peskov.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "S08"
         }
       ]
     },
@@ -384,22 +2055,21 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "While Russian President Vladimir Putin and Chinese leader Xi Jinping are calling on the United States to de-escalate things, the opposite is taking place, Russian Deputy Foreign Minister Sergey Ryabkov told reporters on Wednesday.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Russian Deputy Foreign Minister Sergey Ryabkov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
           ],
           "evidence": {
             "quote": "While Russian President Vladimir Putin and Chinese leader Xi Jinping are calling on the United States to de-escalate things, the opposite is taking place, Russian Deputy Foreign Minister Sergey Ryabkov told reporters on Wednesday.",
@@ -407,28 +2077,126 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "T01"
+        },
+        {
+          "text": "\"Addressing [the United States as] our strategic adversaries, the leaders of Russia and China are calling for a de-escalation, a stabilization, and a return to dialogue while seeking a balance of interests and strategic stability,\" said the senior Russian diplomat.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "\"Addressing [the United States as] our strategic adversaries, the leaders of Russia and China are calling for a de-escalation, a stabilization, and a return to dialogue while seeking a balance of interests and strategic stability,\" said the senior Russian diplomat.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "T02"
+        },
+        {
+          "text": "The entire range of international stability issues was discussed during Xi’s visit to Moscow, Ryabkov underscored.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The entire range of international stability issues was discussed during Xi’s visit to Moscow, Ryabkov underscored.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "T03"
+        },
+        {
+          "text": "\"The documents adopted during the visit contain the most essential statements, including those on the inadmissibility of unleashing a nuclear war or deploying nukes outside national territory.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "\"The documents adopted during the visit contain the most essential statements, including those on the inadmissibility of unleashing a nuclear war or deploying nukes outside national territory.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-22.",
+          "id": "T04"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "china_daily",
-      "source_claim": "censor-01",
-      "target_claim": "china_daily-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "CD01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “counterpart”, “president”, “vladimir”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -446,78 +2214,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2023-03-22",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "diplomacy",
-        "framing_dimension_label": "Diplomacy and negotiations"
-      },
-      {
-        "framing_dimension_id": "diplomatic_visits",
-        "framing_dimension_label": "Diplomatic visits and leader-level meetings"
+        "framing_dimension_id": "economic_significance_of_the_moscow_talks",
+        "framing_dimension_label": "Economic significance of the Moscow talks"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "source": "global_times",
+        "target": "cnn",
+        "source_claim": "GT07",
+        "target_claim": "CNN03",
+        "shared_focus": "Whether long-term commercial ties could give Russia continuing resources during the war",
+        "source_lens": "A joint economic program extending toward 2030",
+        "target_lens": "Trade ties presented as a source of capacity to keep fighting",
+        "label": "A joint economic program extending toward 2030 reinforces Trade ties presented as a source of capacity to keep fighting",
+        "reason": "The long-term economic commitment gives a concrete reason for the assessment that closer economic ties could matter during a prolonged war.",
+        "caveat": "It does not establish what was implemented or imply promised military aid.",
+        "support_scope": "The growth of prospective economic cooperation.",
+        "framing_dimension_id": "economic_significance_of_the_moscow_talks",
         "id": "F01",
-        "source": "censor",
-        "target": "izvestia",
-        "source_claim": "censor-01",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomacy",
-        "label": "Shared focus on diplomacy and negotiations",
-        "shared_focus": "Diplomacy and negotiations",
-        "source_lens": "Diplomacy and negotiations",
-        "target_lens": "Diplomacy and negotiations",
-        "reason": "The cited passages foreground this aspect through “peace plan” and “переговорах”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "china_daily",
-        "target": "global_times",
-        "source_claim": "china_daily-02",
-        "target_claim": "global_times-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “state visit” and “state visit”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "izvestia",
-        "target": "sputnik",
-        "source_claim": "izvestia-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomacy",
-        "label": "Shared focus on diplomacy and negotiations",
-        "shared_focus": "Diplomacy and negotiations",
-        "source_lens": "Diplomacy and negotiations",
-        "target_lens": "Diplomacy and negotiations",
-        "reason": "The cited passages foreground this aspect through “переговорах” and “peace talks”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

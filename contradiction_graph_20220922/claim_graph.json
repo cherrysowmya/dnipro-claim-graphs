@@ -8,8 +8,28 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "status_and_treatment_of_captives",
+      "label": "Status and treatment of captives"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
     }
   ],
   "nodes": [
@@ -27,22 +47,87 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "The two Alabama men had been held by Russian-backed forces for months before their release, along with five British citizens, as part of a prisoner swap between Russia and Ukraine that was brokered by Saudi Arabia.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "(CNN)For months, the families of American veterans Alexander John-Robert Drueke and Andy Tai Ngoc Huynh, who were captured while fighting in Ukraine, had heard nothing from them.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "(CNN)For months, the families of American veterans Alexander John-Robert Drueke and Andy Tai Ngoc Huynh, who were captured while fighting in Ukraine, had heard nothing from them.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "CNN01"
+        },
+        {
+          "text": "Then, they got unexpected phone calls.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Then, they got unexpected phone calls.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "CNN02"
+        },
+        {
+          "text": "The two Alabama men had been held by Russian-backed forces for months before their release, along with five British citizens, as part of a prisoner swap between Russia and Ukraine that was brokered by Saudi Arabia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
           ],
           "evidence": {
             "quote": "The two Alabama men had been held by Russian-backed forces for months before their release, along with five British citizens, as part of a prisoner swap between Russia and Ukraine that was brokered by Saudi Arabia.",
@@ -50,27 +135,31 @@
               6
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "CNN03"
         },
         {
-          "id": "cnn-02",
           "text": "The families did not know the prisoner exchange was in the works.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
           ],
           "evidence": {
             "quote": "The families did not know the prisoner exchange was in the works.",
@@ -78,9 +167,44 @@
               7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "CNN04"
+        },
+        {
+          "text": "\"My mind just couldn't comprehend it because there had been no warning.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"My mind just couldn't comprehend it because there had been no warning.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "CNN05"
         }
       ]
     },
@@ -98,62 +222,274 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "In exchange, Kyiv released 55 Russian prisoners of war and Viktor Medvedchuk, a pro-Russian MP and ally of Vladimir Putin, who had been under arrest on treason",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "British prisoner Aiden Aslin arriving in Riyadh © SAUDI TV/AFP/Getty Images Russia has released a number of prisoners, including Britons and Americans, after mediation by Saudi Arabia’s Crown Prince Mohammed bin Salman, the official Saudi news agency reported on Wednesday.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
           "evidence": {
-            "quote": "In exchange, Kyiv released 55 Russian prisoners of war and Viktor Medvedchuk, a pro-Russian MP and ally of Vladimir Putin, who had been under arrest on treason",
+            "quote": "British prisoner Aiden Aslin arriving in Riyadh © SAUDI TV/AFP/Getty Images Russia has released a number of prisoners, including Britons and Americans, after mediation by Saudi Arabia’s Crown Prince Mohammed bin Salman, the official Saudi news agency reported on Wednesday.",
             "paragraphs": [
-              13,
-              14
+              2,
+              3,
+              4,
+              5
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "FT01"
         },
         {
-          "id": "ft-03",
-          "text": "The swap included about 200 Ukrainian prisoners of war…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The prisoners, who also included Swedish and Moroccan citizens, have been flown to the Gulf kingdom, from where they will be repatriated, the official Saudi Press Agency said, adding that their freedom was part of an exchange.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
-              "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Saudi Press Agency",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
           "evidence": {
-            "quote": "The swap included about 200 Ukrainian prisoners of war",
+            "quote": "The prisoners, who also included Swedish and Moroccan citizens, have been flown to the Gulf kingdom, from where they will be repatriated, the official Saudi Press Agency said, adding that their freedom was part of an exchange.",
             "paragraphs": [
-              9,
-              10
+              6,
+              7,
+              8
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "FT02"
+        },
+        {
+          "text": "The swap included about 200 Ukrainian prisoners of war, including 100 who had mounted a last defence of the city of Mariupol at the Azovstal steel works in May, Andriy Yermak, the head of President Volodymyr Zelenskyy’s office told Ukrainian television.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "The swap included about 200 Ukrainian prisoners of war, including 100 who had mounted a last defence of the city of Mariupol at the Azovstal steel works in May, Andriy Yermak, the head of President Volodymyr Zelenskyy’s office told Ukrainian television.",
+            "paragraphs": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "FT03"
+        },
+        {
+          "text": "In exchange, Kyiv released 55 Russian prisoners of war and Viktor Medvedchuk, a pro-Russian MP and ally of Vladimir Putin, who had been under arrest on treason charges.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "In exchange, Kyiv released 55 Russian prisoners of war and Viktor Medvedchuk, a pro-Russian MP and ally of Vladimir Putin, who had been under arrest on treason charges.",
+            "paragraphs": [
+              13,
+              14,
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "FT04"
+        },
+        {
+          "text": "James Cleverly, British foreign secretary, welcomed the release of the prisoners of war and one civilian, including five British nationals.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "James Cleverly, British foreign secretary, welcomed the release of the prisoners of war and one civilian, including five British nationals.",
+            "paragraphs": [
+              16,
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "FT05"
+        },
+        {
+          "text": "Russia has captured a number of foreign volunteers fighting with the Ukrainian army since it launched the invasion in February.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Russia has captured a number of foreign volunteers fighting with the Ukrainian army since it launched the invasion in February.",
+            "paragraphs": [
+              29,
+              30
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "FT06"
+        },
+        {
+          "text": "These included two British prisoners who in footage aired by Russian TV had pleaded for a prisoner exchange.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "These included two British prisoners who in footage aired by Russian TV had pleaded for a prisoner exchange.",
+            "paragraphs": [
+              30,
+              31,
+              32
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "FT07"
+        },
+        {
+          "text": "Russia has separately sought to negotiate a prisoner swap with Washington that would free basketball star Brittney Griner, who was imprisoned in Russia on drug charges, for an arms dealer in jail in the US.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Russia has separately sought to negotiate a prisoner swap with Washington that would free basketball star Brittney Griner, who was imprisoned in Russia on drug charges, for an arms dealer in jail in the US.",
+            "paragraphs": [
+              50,
+              51,
+              52
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "FT08"
         }
       ]
     },
@@ -171,22 +507,87 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Он также поблагодарил всех, кто занимался обменом пленных.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Освобожденный из украинского плена российский солдат Вячеслав Старостин 22 сентября рассказал «Известиям», как военнослужащие Вооруженных силы Украины (ВСУ) издевались над ними.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Освобожденный из украинского плена российский солдат Вячеслав Старостин 22 сентября рассказал «Известиям», как военнослужащие Вооруженных силы Украины (ВСУ) издевались над ними.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "I01"
+        },
+        {
+          "text": "Он сообщил, что россиян держали в сырах подвалах, редко кормили и избивали.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Он сообщил, что россиян держали в сырах подвалах, редко кормили и избивали.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "I02"
+        },
+        {
+          "text": "Он также поблагодарил всех, кто занимался обменом пленных.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
           ],
           "evidence": {
             "quote": "Он также поблагодарил всех, кто занимался обменом пленных.",
@@ -194,9 +595,76 @@
               4
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "I03"
+        },
+        {
+          "text": "«Дай бог сил и здоровья вернуться в бой до самого конца, прекратить тот бардак, что там происходит», — добавил солдат.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "«Дай бог сил и здоровья вернуться в бой до самого конца, прекратить тот бардак, что там происходит», — добавил солдат.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "I04"
+        },
+        {
+          "text": "Ранее другой освобожденный солдат, Константин Леонтьев, сообщил, что украинские военные заставляли его говорить под камеру «многие вещи», угрожая автоматами.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Ранее другой освобожденный солдат, Константин Леонтьев, сообщил, что украинские военные заставляли его говорить под камеру «многие вещи», угрожая автоматами.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "I05"
         }
       ]
     },
@@ -214,32 +682,69 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "U.S. National Security Advisor Jake Sullivan thanked Ukrainian President Volodymyr Zelensky and President's Office Head Andriy Yermak for securing the release of two U.S. citizens in a major prisoner exchange on Sept.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "U.S. official thanks Ukraine, Saudi Arabia for securing release of American POWs U.S. National Security Advisor Jake Sullivan thanked Ukrainian President Volodymyr Zelensky and President's Office Head Andriy Yermak for securing the release of two U.S. citizens in a major prisoner exchange on Sept. 21.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
           "evidence": {
-            "quote": "U.S. National Security Advisor Jake Sullivan thanked Ukrainian President Volodymyr Zelensky and President's Office Head Andriy Yermak for securing the release of two U.S. citizens in a major prisoner exchange on Sept.",
+            "quote": "U.S. official thanks Ukraine, Saudi Arabia for securing release of American POWs U.S. National Security Advisor Jake Sullivan thanked Ukrainian President Volodymyr Zelensky and President's Office Head Andriy Yermak for securing the release of two U.S. citizens in a major prisoner exchange on Sept. 21.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "KI01"
+        },
+        {
+          "text": "Sullivan also thanked the Crown Prince and the government of Saudi Arabia for mediating.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Sullivan also thanked the Crown Prince and the government of Saudi Arabia for mediating.",
             "paragraphs": [
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-22.",
+          "id": "KI02"
         }
       ]
     }
@@ -284,75 +789,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-09-22",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "prisoner_exchange",
-        "framing_dimension_label": "Exchange and release of prisoners"
+        "framing_dimension_id": "saudi_arabia_s_mediation_role",
+        "framing_dimension_label": "Saudi Arabia’s mediation role"
       }
     ],
     "edges": [
       {
-        "id": "F01",
-        "source": "cnn",
-        "target": "ft",
-        "source_claim": "cnn-01",
-        "target_claim": "ft-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "prisoner_exchange",
-        "label": "Shared focus on exchange and release of prisoners",
-        "shared_focus": "Exchange and release of prisoners",
-        "source_lens": "Exchange and release of prisoners",
-        "target_lens": "Exchange and release of prisoners",
-        "reason": "The cited passages foreground this aspect through “prisoner swap” and “The swap included about 200 Ukrainian prisoners of war”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "cnn",
-        "target": "kyivpost",
-        "source_claim": "cnn-02",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "prisoner_exchange",
-        "label": "Shared focus on exchange and release of prisoners",
-        "shared_focus": "Exchange and release of prisoners",
-        "source_lens": "Exchange and release of prisoners",
-        "target_lens": "Exchange and release of prisoners",
-        "reason": "The cited passages foreground this aspect through “prisoner exchange” and “prisoner exchange”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
+        "relation": "supportive",
         "source": "ft",
         "target": "kyivpost",
-        "source_claim": "ft-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "prisoner_exchange",
-        "label": "Shared focus on exchange and release of prisoners",
-        "shared_focus": "Exchange and release of prisoners",
-        "source_lens": "Exchange and release of prisoners",
-        "target_lens": "Exchange and release of prisoners",
-        "reason": "The cited passages foreground this aspect through “In exchange, Kyiv released” and “prisoner exchange”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "source_claim": "FT02",
+        "target_claim": "KI02",
+        "shared_focus": "Saudi Arabia’s role in the release of foreign prisoners",
+        "source_lens": "Riyadh was the transfer point before repatriation",
+        "target_lens": "US thanks to Saudi officials for brokering the release",
+        "label": "Riyadh was the transfer point before repatriation reinforces US thanks to Saudi officials for brokering the release",
+        "reason": "The Saudi Press Agency account of prisoners passing through the kingdom adds a concrete logistical role to Sullivan’s acknowledgment of Saudi mediation.",
+        "caveat": "This comparison does not establish the terms of the exchange or who negotiated each Ukrainian or Russian release.",
+        "support_scope": "Saudi involvement in securing and transferring foreign prisoners.",
+        "framing_dimension_id": "saudi_arabia_s_mediation_role",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

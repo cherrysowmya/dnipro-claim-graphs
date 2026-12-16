@@ -8,6 +8,26 @@
   },
   "topics": [
     {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +47,150 @@
       },
       "claims": [
         {
-          "id": "censor-01",
-          "text": "As a reminder, Sergei Surovikin was removed from the post of commander of the Joint Forces Group in Ukraine, and Chief of the General Staff of the Russian Federation Valery Gerasimov was appointed to this position.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Russia’s appointment of a new commander of the invasion of Ukraine is likely indicative of \"some of the systemic problems that the Russian military has faced since the start of the full-scale invasion.\"",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Russia’s appointment of a new commander of the invasion of Ukraine is likely indicative of \"some of the systemic problems that the Russian military has faced since the start of the full-scale invasion.\"",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "C01"
+        },
+        {
+          "text": "\"We've talked about some of these things in terms of problems with logistics, command and control, sustainment, morale, and to a large extent, a great inability to achieve the strategic goals that they've set for themselves,\" Ryder said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ryder",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We've talked about some of these things in terms of problems with logistics, command and control, sustainment, morale, and to a large extent, a great inability to achieve the strategic goals that they've set for themselves,\" Ryder said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "C03"
+        },
+        {
+          "text": "He stressed that the Pentagon will continue to monitor such personnel changes in Russia.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "He stressed that the Pentagon will continue to monitor such personnel changes in Russia.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "C04"
+        },
+        {
+          "text": "\"I think the world would prefer to see Russia focus on withdrawing its troops from Ukraine and saving innocent lives rather than wasting time on numerous personnel reshuffles.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "\"I think the world would prefer to see Russia focus on withdrawing its troops from Ukraine and saving innocent lives rather than wasting time on numerous personnel reshuffles.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "C05"
+        },
+        {
+          "text": "As a reminder, Sergei Surovikin was removed from the post of commander of the Joint Forces Group in Ukraine, and Chief of the General Staff of the Russian Federation Valery Gerasimov was appointed to this position.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "As a reminder, Sergei Surovikin was removed from the post of commander of the Joint Forces Group in Ukraine, and Chief of the General Staff of the Russian Federation Valery Gerasimov was appointed to this position.",
@@ -50,9 +198,12 @@
               6
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "C06"
         }
       ]
     },
@@ -70,22 +221,117 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Его заместителями были назначены главнокомандующий Воздушно-космическими силами генерал армии Сергей Суровикин, главнокомандующий Сухопутными войсками генерал армии Олег Салюков и замначальника Генштаба ВС России генерал-полковник Алексей Ким.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "В связи с назначением начальника Генерального штаба ВС РФ Валерия Герасимова командующим Объединенной группировкой войск (сил) новых задач специальной военной операции (СВО) не предполагается.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "В связи с назначением начальника Генерального штаба ВС РФ Валерия Герасимова командующим Объединенной группировкой войск (сил) новых задач специальной военной операции (СВО) не предполагается.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "I01"
+        },
+        {
+          "text": "Об этом 12 января заявил журналистам официальный представитель Кремля Дмитрий Песков.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Об этом 12 января заявил журналистам официальный представитель Кремля Дмитрий Песков.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "I02"
+        },
+        {
+          "text": "О назначении Герасимова командующим группировкой сил в зоне СВО в Минобороны России сообщили накануне, 11 января.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Минобороны России",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "О назначении Герасимова командующим группировкой сил в зоне СВО в Минобороны России сообщили накануне, 11 января.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "I03"
+        },
+        {
+          "text": "Его заместителями были назначены главнокомандующий Воздушно-космическими силами генерал армии Сергей Суровикин, главнокомандующий Сухопутными войсками генерал армии Олег Салюков и замначальника Генштаба ВС России генерал-полковник Алексей Ким.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
           ],
           "evidence": {
             "quote": "Его заместителями были назначены главнокомандующий Воздушно-космическими силами генерал армии Сергей Суровикин, главнокомандующий Сухопутными войсками генерал армии Олег Салюков и замначальника Генштаба ВС России генерал-полковник Алексей Ким.",
@@ -93,9 +339,44 @@
               4
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "I04"
+        },
+        {
+          "text": "С октября командующим объединенной группировкой войск в районе проведения специальной военной операции был Сергей Суровикин.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "С октября командующим объединенной группировкой войск в районе проведения специальной военной операции был Сергей Суровикин.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "I05"
         }
       ]
     },
@@ -113,22 +394,21 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "The appointment of Chief of Russia’s General Staff Valery Gerasimov as commander of the Russian group of forces in Ukraine is related to the broader scope of objectives in the special military operation, Kremlin Spokesman Dmitry Peskov said on Thursday.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Kremlin Spokesman Dmitry Peskov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "people_affected"
           ],
           "evidence": {
             "quote": "The appointment of Chief of Russia’s General Staff Valery Gerasimov as commander of the Russian group of forces in Ukraine is related to the broader scope of objectives in the special military operation, Kremlin Spokesman Dmitry Peskov said on Thursday.",
@@ -136,27 +416,96 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "T01"
         },
         {
-          "id": "tass-02",
-          "text": "Chief of the General Staff Army General Valery Gerasimov was appointed as commander of the integrated group of troops (forces) in Ukraine.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"The commentary [on Gerasimov’s appointment] was given by the Defense Ministry yesterday: it is linked with the expansion of the scope of objectives that will be addressed.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"The commentary [on Gerasimov’s appointment] was given by the Defense Ministry yesterday: it is linked with the expansion of the scope of objectives that will be addressed.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "T02"
+        },
+        {
+          "text": "I have nothing to add to this,\" the Russian presidential spokesman told reporters.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "I have nothing to add to this,\" the Russian presidential spokesman told reporters.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "T03"
+        },
+        {
+          "text": "Chief of the General Staff Army General Valery Gerasimov was appointed as commander of the integrated group of troops (forces) in Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Chief of the General Staff Army General Valery Gerasimov was appointed as commander of the integrated group of troops (forces) in Ukraine.",
@@ -164,28 +513,95 @@
               4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "T04"
+        },
+        {
+          "text": "His deputies are: Commander-in-Chief of the Aerospace Forces Army General Sergey Surovikin, Commander-in-Chief of the Ground Forces Army General Oleg Salyukov, and also Deputy Chief of the General Staff of the Russian Armed Forces Colonel-General Alexey Kim.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "His deputies are: Commander-in-Chief of the Aerospace Forces Army General Sergey Surovikin, Commander-in-Chief of the Ground Forces Army General Oleg Salyukov, and also Deputy Chief of the General Staff of the Russian Armed Forces Colonel-General Alexey Kim.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "T05"
+        },
+        {
+          "text": "The decision to raise the level of military command in the special military operation is related \"to the broader scope of missions tackled in its course and the need to organize closer coordination among military branches and services of the armed forces and also the increased quality of all types of logistics support and efficiency in command and control of the groups of troops (forces), the ministry said.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The decision to raise the level of military command in the special military operation is related \"to the broader scope of missions tackled in its course and the need to organize closer coordination among military branches and",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The decision to raise the level of military command in the special military operation is related \"to the broader scope of missions tackled in its course and the need to organize closer coordination among military branches and services of the armed forces and also the increased quality of all types of logistics support and efficiency in command and control of the groups of troops (forces), the ministry said.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-01-12.",
+          "id": "T06"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "tass",
-      "source_claim": "censor-01",
-      "target_claim": "tass-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C06",
+      "target_claim": "T04",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “appointed”, “commander”, “gerasimov”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -233,16 +649,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2023-01-12",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
-    "framing_topics": [],
-    "edges": []
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "command_coordination_after_the_russian_reshuffle",
+        "framing_dimension_label": "Command coordination after the Russian reshuffle"
+      }
+    ],
+    "edges": [
+      {
+        "relation": "supportive",
+        "source": "censor",
+        "target": "tass",
+        "source_claim": "C03",
+        "target_claim": "T06",
+        "shared_focus": "Why coordination was a concern for Russia’s military leadership",
+        "source_lens": "The Pentagon lists command-and-control problems",
+        "target_lens": "Moscow says the reshuffle is intended to improve coordination",
+        "label": "The Pentagon lists command-and-control problems reinforces Moscow says the reshuffle is intended to improve coordination",
+        "reason": "The Pentagon assessment identifies a coordination problem that gives context to the stated purpose of the command change.",
+        "caveat": "The two speakers offer different assessments of the wider war. A reported need for coordination does not confirm the Kremlin’s full rationale or the effectiveness of the reshuffle.",
+        "support_scope": "The reported problem with coordinating forces.",
+        "framing_dimension_id": "command_coordination_after_the_russian_reshuffle",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
+      }
+    ]
   }
 }

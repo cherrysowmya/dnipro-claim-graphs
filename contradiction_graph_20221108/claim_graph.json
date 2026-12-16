@@ -8,6 +8,34 @@
   },
   "topics": [
     {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "export_routes_and_available_supply",
+      "label": "Export routes and available supply"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,50 +55,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
-          "text": "\"The Armed Forces of Ukraine are already using two NASAMS air defense systems handed over to them by the United States, and the personnel have been trained in Europe,\" the spokesman added.",
-          "topics": [
-            "event_coverage"
-          ],
-          "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
-          },
-          "claimants": [
-            {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
-            }
-          ],
-          "evidence": {
-            "quote": "\"The Armed Forces of Ukraine are already using two NASAMS air defense systems handed over to them by the United States, and the personnel have been trained in Europe,\" the spokesman added.",
-            "paragraphs": [
-              4
-            ],
-            "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
-          },
-          "context_only": false
-        },
-        {
-          "id": "censor-02",
           "text": "NASAMS anti-aircraft missile systems are already in Ukraine and are used by Ukrainian Armed Forces units.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "NASAMS anti-aircraft missile systems are already in Ukraine and are used by Ukrainian Armed Forces units.",
@@ -78,9 +79,267 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "C01"
+        },
+        {
+          "text": "The Pentagon confirmed the transfer of two NASAMS air defense systems to Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Pentagon",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The Pentagon confirmed the transfer of two NASAMS air defense systems to Ukraine.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "C03"
+        },
+        {
+          "text": "However, Ryder refused to specify whether the delivery of ATACMS tactical missiles is possible.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "However, Ryder refused to specify whether the delivery of ATACMS tactical missiles is possible.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "C04"
+        },
+        {
+          "text": "\"The Armed Forces of Ukraine are already using two NASAMS air defense systems handed over to them by the United States, and the personnel have been trained in Europe,\" the spokesman added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "\"The Armed Forces of Ukraine are already using two NASAMS air defense systems handed over to them by the United States, and the personnel have been trained in Europe,\" the spokesman added.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "C05"
+        },
+        {
+          "text": "It should be noted that NASAMS is a mobile anti-aircraft missile system that can launch 72 missiles in 12 seconds.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "It should be noted that NASAMS is a mobile anti-aircraft missile system that can launch 72 missiles in 12 seconds.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "C06"
+        },
+        {
+          "text": "It is used to shoot down aircraft, helicopters and cruise missiles within a radius of 40 kilometers.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "It is used to shoot down aircraft, helicopters and cruise missiles within a radius of 40 kilometers.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "C07"
+        },
+        {
+          "text": "The operational-tactical missile system ATACMS (Army Tactical Missile System) is designed to destroy point targets such as command posts, missile launchers, air defense facilities, communication nodes, warehouses located deep in enemy defenses.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The operational-tactical missile system ATACMS (Army Tactical Missile System) is designed to destroy point targets such as command posts, missile launchers, air defense facilities, communication nodes, warehouses located deep in enemy defenses.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "C08"
+        },
+        {
+          "text": "The missile is launched using an upgraded M270 and M142 HIMARS MLRS launcher.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The missile is launched using an upgraded M270 and M142 HIMARS MLRS launcher.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "C09"
+        },
+        {
+          "text": "The complex is equipped with the MGM-140B missile, which is a tactical missile with a range of up to 300 km.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The complex is equipped with the MGM-140B missile, which is a tactical missile with a range of up to 300 km.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "C10"
         }
       ]
     },
@@ -98,22 +357,120 @@
       },
       "claims": [
         {
-          "id": "europeanpravda-01",
-          "text": "On Monday, Ukraine's defence minister announced that advanced air defence systems had arrived in Ukraine to counter Russian NASAMS missiles.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukraine Asks U.S. For C-RAM Air Defence Systems To Fight Iranian Drones - Media The Chairman of the Verkhovna Rada, Ruslan Stefanchuk, appealed to senoir members of Congress with a request to assist Ukraine with additional air defence systems to counter Iranian kamikaze drones.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ukraine Asks U.S. For C-RAM Air Defence Systems To Fight Iranian Drones - Media The Chairman of the Verkhovna Rada, Ruslan Stefanchuk, appealed to senoir members of Congress with a request to assist Ukraine with additional air defence systems to counter Iranian kamikaze drones.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-11-08.",
+          "id": "EP01"
+        },
+        {
+          "text": "Stefanchuk calls on the U.S. to provide Ukraine with highly mobile air defence systems known as C-RAMs, saying they would help protect \"important objects, especially crucial power plants,\" as reports ABC News that obtained the Stefanchuk's letter to Congress.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Stefanchuk calls on the U.S. to provide Ukraine with highly mobile air defence systems known as C-RAMs, saying they would help protect \"important objects, especially crucial power plants,\" as reports ABC News that obtained the Stefanchuk's letter to Congress.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-11-08.",
+          "id": "EP02"
+        },
+        {
+          "text": "In his letter, Stefanchuk also asks senior U.S. lawmakers to assist him in asking the Biden administration to provide longer-range missiles so that the Ukrainian military could destroy targets such as \"stocks of Iranian drones, deep behind the enemy lines on the occupied territory of Ukraine.\"",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "In his letter, Stefanchuk also asks senior U.S. lawmakers to assist him in asking the Biden administration to provide longer-range missiles so that the Ukrainian military could destroy targets such as \"stocks of Iranian drones, deep behind the enemy lines on the occupied territory of Ukraine.\"",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-11-08.",
+          "id": "EP03"
+        },
+        {
+          "text": "On Monday, Ukraine's defence minister announced that advanced air defence systems had arrived in Ukraine to counter Russian NASAMS missiles.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "On Monday, Ukraine's defence minister announced that advanced air defence systems had arrived in Ukraine to counter Russian NASAMS missiles.",
@@ -121,9 +478,42 @@
               11
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-11-08.",
+          "id": "EP04"
+        },
+        {
+          "text": "In August, the U.S. announced that it had promised six more NASAMS launchers to Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "U.S.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "In August, the U.S. announced that it had promised six more NASAMS launchers to Ukraine.",
+            "paragraphs": [
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-11-08.",
+          "id": "EP05"
         }
       ]
     },
@@ -141,22 +531,149 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Первые поставки NASAMS (Norwegian Advanced Surface to Air Missile System) украинской стороне от США датируются 1 июля.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "США действительно передали украинской стороне два комплекса противовоздушной обороны (ПВО) NASAMS, Вооруженные силы Украины (ВСУ) их уже используют.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "США действительно передали украинской стороне два комплекса противовоздушной обороны (ПВО) NASAMS, Вооруженные силы Украины (ВСУ) их уже используют.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "I01"
+        },
+        {
+          "text": "«Мы можем подтвердить доставку двух установок NASAMS», — сказал он на брифинге.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "«Мы можем подтвердить доставку двух установок NASAMS», — сказал он на брифинге.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "I02"
+        },
+        {
+          "text": "Накануне министр обороны Украины Алексей Резников сообщил, что в страну доставлены системы ПВО NASAMS и Aspide.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Украины Алексей Резников",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Накануне министр обороны Украины Алексей Резников сообщил, что в страну доставлены системы ПВО NASAMS и Aspide.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "I03"
+        },
+        {
+          "text": "4 ноября Пентагон объявил об очередном пакете военной помощи киевскому режиму на $400 млн. В него входят модернизированные танки Т-72, 250 бронетранспортеров M1117, 1,1 тыс. разведывательно-ударных дронов Phoenix Ghost, 40 бронекатеров речного класса и модернизированные противовоздушные системы (ПВО) Hawk.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "4 ноября Пентагон объявил об очередном пакете военной помощи киевскому режиму на $400 млн. В него входят модернизированные танки Т-72, 250 бронетранспортеров M1117, 1,1 тыс. разведывательно-ударных дронов Phoenix Ghost, 40 бронекатеров речного класса и модернизированные противовоздушные системы (ПВО) Hawk.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "I04"
+        },
+        {
+          "text": "Первые поставки NASAMS (Norwegian Advanced Surface to Air Missile System) украинской стороне от США датируются 1 июля.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "Первые поставки NASAMS (Norwegian Advanced Surface to Air Missile System) украинской стороне от США датируются 1 июля.",
@@ -164,9 +681,12 @@
               6
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "I05"
         }
       ]
     },
@@ -184,22 +704,21 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "US Department of Defense Press Secretary Brigadier General Patrick Ryder confirmed that Washington supplied Kiev with two NASAMS air defense systems at a briefing on Tuesday while refusing to specify whether delivering to Kiev ATACMS tactical missiles was possible.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Defense Press Secretary Brigadier General Patrick Ryder",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "US Department of Defense Press Secretary Brigadier General Patrick Ryder confirmed that Washington supplied Kiev with two NASAMS air defense systems at a briefing on Tuesday while refusing to specify whether delivering to Kiev ATACMS tactical missiles was possible.",
@@ -207,27 +726,96 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "T01"
         },
         {
-          "id": "tass-03",
-          "text": "According to the press secretary, the Ukrainian armed forces are already using these systems while Ukrainian troops completed training on these air defense systems in Europe.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "As the spokesman reiterated, the intention to supply Kiev with two NASAMS systems was announced by the US in summer.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "As the spokesman reiterated, the intention to supply Kiev with two NASAMS systems was announced by the US in summer.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "T02"
+        },
+        {
+          "text": "According to him, their delivery has been confirmed.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to him, their delivery has been confirmed.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "T03"
+        },
+        {
+          "text": "According to the press secretary, the Ukrainian armed forces are already using these systems while Ukrainian troops completed training on these air defense systems in Europe.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "According to the press secretary, the Ukrainian armed forces are already using these systems while Ukrainian troops completed training on these air defense systems in Europe.",
@@ -235,28 +823,30 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-11-08.",
+          "id": "T04"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "tass",
-      "source_claim": "censor-01",
-      "target_claim": "tass-03",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C05",
+      "target_claim": "T04",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “already”, “defense”, “systems”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -298,128 +888,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-11-08",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "military",
+        "framing_dimension_id": "military_operations",
         "framing_dimension_label": "Military operations"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "label": "Pentagon confirmation substantiates the reported delivery",
+        "shared_focus": "Pentagon confirmation substantiates the reported delivery",
+        "source_lens": "US Department of Defense Press Secretary Brigadier General Patrick Ryder confirmed that Washington supplied Kiev with two NASAMS air defense systems at a briefing on Tuesday while refusing to specify whether delivering to Kiev ATACMS tactical missiles was possible",
+        "target_lens": "NASAMS anti-aircraft missile systems are already in Ukraine and are used by Ukrainian Armed Forces units",
+        "reason": "TASS quotes the Pentagon confirming the US supplied two NASAMS units to Ukraine. That confirms arrival of the systems underlying Censor.NET’s account of them already being used.",
+        "caveat": "This uses the Pentagon statement as evidence of delivery. It does not independently establish the operational performance of either system.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "T01",
+        "target_claim": "C01",
+        "source": "tass",
+        "target": "censor",
+        "support_scope": "This uses the Pentagon statement as evidence of delivery. It does not independently establish the operational performance of either system.",
+        "framing_dimension_id": "military_operations",
         "id": "F01",
-        "source": "censor",
-        "target": "europeanpravda",
-        "source_claim": "censor-02",
-        "target_claim": "europeanpravda-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missiles”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "censor",
-        "target": "izvestia",
-        "source_claim": "censor-02",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “Missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-02",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missiles”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "europeanpravda",
-        "target": "izvestia",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missiles” and “Missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "europeanpravda",
-        "target": "tass",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missiles” and “missiles”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "izvestia",
-        "target": "tass",
-        "source_claim": "izvestia-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “Missile” and “missiles”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

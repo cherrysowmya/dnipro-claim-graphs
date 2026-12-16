@@ -8,8 +8,32 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "finance_trade_and_sanctions",
+      "label": "Finance, trade and sanctions"
+    },
+    {
+      "id": "status_and_treatment_of_captives",
+      "label": "Status and treatment of captives"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "export_routes_and_available_supply",
+      "label": "Export routes and available supply"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
     }
   ],
   "nodes": [
@@ -27,22 +51,23 @@
       },
       "claims": [
         {
-          "id": "china_daily-01",
           "text": "GENEVA - The outlook for the global economy has darkened since the outbreak of the Russia-Ukraine conflict, the World Trade Organization (WTO) said in its annual trade statistics and outlook report published on Tuesday.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "China Daily",
-              "role": "Reporting outlet",
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
           ],
           "evidence": {
             "quote": "GENEVA - The outlook for the global economy has darkened since the outbreak of the Russia-Ukraine conflict, the World Trade Organization (WTO) said in its annual trade statistics and outlook report published on Tuesday.",
@@ -50,27 +75,31 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "CD01"
         },
         {
-          "id": "china_daily-02",
           "text": "Global gross domestic product (GDP) at market exchange rates is projected by the WTO to grow by 2.8 percent in 2022, down 1.3 percentage points from the previous forecast of 4.1 percent.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "China Daily",
-              "role": "Reporting outlet",
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
           ],
           "evidence": {
             "quote": "Global gross domestic product (GDP) at market exchange rates is projected by the WTO to grow by 2.8 percent in 2022, down 1.3 percentage points from the previous forecast of 4.1 percent.",
@@ -78,9 +107,140 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "CD02"
+        },
+        {
+          "text": "Growth is expected to pick up to 3.2 percent in 2023, close to the average rate of 3.0 percent between 2010 and 2019.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Growth is expected to pick up to 3.2 percent in 2023, close to the average rate of 3.0 percent between 2010 and 2019.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "CD03"
+        },
+        {
+          "text": "The growth rate is estimated at 3.4 percent for 2023, but these projections are less certain than usual due to the fluid nature of the Russia-Ukraine conflict.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The growth rate is estimated at 3.4 percent for 2023, but these projections are less certain than usual due to the fluid nature of the Russia-Ukraine conflict.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "CD04"
+        },
+        {
+          "text": "According to Ngozi Okonjo-Iweala, director general of the WTO, the military conflict has \"damaged the global economy at a critical juncture.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "According to Ngozi Okonjo-Iweala, director general of the WTO, the military conflict has \"damaged the global economy at a critical juncture.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "CD05"
+        },
+        {
+          "text": "Its impact will be felt around the world, particularly in low-income countries, where food accounts for a large fraction of household spending.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Its impact will be felt around the world, particularly in low-income countries, where food accounts for a large fraction of household spending.\"",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "CD06"
         }
       ]
     },
@@ -98,51 +258,461 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Coffrini/AFP/Getty ImagesThe World Trade Organization has cut its goods trade growth forecast for this year by about a third to 3 per cent, warning that the decline in commodity",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ngozi Okonjo-Iweala on Tuesday called for humanitarian corridors to allow grain to leave Ukraine by truck or ship and for farmers to be able to work © Fabrice Coffrini/AFP/Getty ImagesThe World Trade Organization has cut its goods trade growth forecast for this year by about a third to 3 per cent, warning that the decline in commodity exports caused by the Ukraine war could cause mass hunger in developing countries.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
           },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
-            "quote": "Coffrini/AFP/Getty ImagesThe World Trade Organization has cut its goods trade growth forecast for this year by about a third to 3 per cent, warning that the decline in commodity",
+            "quote": "Ngozi Okonjo-Iweala on Tuesday called for humanitarian corridors to allow grain to leave Ukraine by truck or ship and for farmers to be able to work © Fabrice Coffrini/AFP/Getty ImagesThe World Trade Organization has cut its goods",
             "paragraphs": [
+              2,
+              3,
               4,
-              5
+              5,
+              6,
+              7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Ngozi Okonjo-Iweala on Tuesday called for humanitarian corridors to allow grain to leave Ukraine by truck or ship and for farmers to be able to work © Fabrice Coffrini/AFP/Getty ImagesThe World Trade Organization has cut its goods trade growth forecast for this year by about a third to 3 per cent, warning that the decline in commodity exports caused by the Ukraine war could cause mass hunger in developing countries.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT01"
         },
         {
-          "id": "ft-02",
-          "text": "The WTO’s forecast anticipates the global economic outlook published later this month by the IMF.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The Geneva-based body revised predicted growth in goods trade volumes down from 4.7 per cent, but said a protracted conflict and an embargo on Russian energy supplies could reduce it to 0.5 per cent.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "The Geneva-based body revised predicted growth in goods trade volumes down from 4.7 per cent, but said a protracted conflict and an embargo on Russian energy supplies could reduce it to 0.5 per cent.",
+            "paragraphs": [
+              8,
+              9,
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT02"
+        },
+        {
+          "text": "It also warned that lockdowns in Chinese cities to prevent the spread of coronavirus are again disrupting seaborne trade.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "It also warned that lockdowns in Chinese cities to prevent the spread of coronavirus are again disrupting seaborne trade.",
+            "paragraphs": [
+              12,
+              13,
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT03"
+        },
+        {
+          "text": "The conflict between Russia and Ukraine, big exporters of grain and fertiliser, could cause widespread hunger, said WTO director-general Ngozi Okonjo-Iweala as she warned against export restrictions or food hoarding.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "WTO",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The conflict between Russia and Ukraine, big exporters of grain and fertiliser, could cause widespread hunger, said WTO director-general Ngozi Okonjo-Iweala as she warned against export restrictions or food hoarding.",
+            "paragraphs": [
+              15,
+              16,
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT04"
+        },
+        {
+          "text": "“Smaller supplies and higher prices for food mean that the world’s poor could be forced to do without.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“Smaller supplies and higher prices for food mean that the world’s poor could be forced to do without.",
+            "paragraphs": [
+              18,
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT05"
+        },
+        {
+          "text": "Wheat prices in some states in sub-Saharan Africa could rise by up to 85 per cent without intervention, the WTO said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "WTO",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Wheat prices in some states in sub-Saharan Africa could rise by up to 85 per cent without intervention, the WTO said.",
+            "paragraphs": [
+              21,
+              22,
+              23
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT06"
+        },
+        {
+          "text": "Between them, Russia and Ukraine in 2019 supplied around 25 per cent of wheat, 15 per cent of barley and 45 per cent of sunflower product exports, used in animal feed, according to the WTO.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "WTO.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Between them, Russia and Ukraine in 2019 supplied around 25 per cent of wheat, 15 per cent of barley and 45 per cent of sunflower product exports, used in animal feed, according to the WTO.",
+            "paragraphs": [
+              32,
+              33,
+              34
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT07"
+        },
+        {
+          "text": "The WTO estimated a 3.4 per cent rise in trade volumes in 2023 but warned the numbers “are less certain than usual”.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "WTO",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "The WTO estimated a 3.4 per cent rise in trade volumes in 2023 but warned the numbers “are less certain than usual”.",
+            "paragraphs": [
+              35,
+              36
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT08"
+        },
+        {
+          "text": "Global trade contracted by 5 per cent in 2020 but rebounded by 9.8 per cent in 2021, as consumers shifted to buying more goods as spending on services was limited by Covid-19 restrictions.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "Global trade contracted by 5 per cent in 2020 but rebounded by 9.8 per cent in 2021, as consumers shifted to buying more goods as spending on services was limited by Covid-19 restrictions.",
+            "paragraphs": [
+              37,
+              38,
+              39
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT09"
+        },
+        {
+          "text": "Before the war in Ukraine, trade was expected to grow at a robust pace this year supported by savings that households in many countries had accumulated.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "Before the war in Ukraine, trade was expected to grow at a robust pace this year supported by savings that households in many countries had accumulated.",
+            "paragraphs": [
+              39,
+              40,
+              41
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT10"
+        },
+        {
+          "text": "The WTO forecasts that exports will contract in South America this year, while Asia is forecast to see export growth slowing to 2 per cent from 14 per cent in 2021.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The WTO forecasts that exports will contract in South America this year, while Asia is forecast to see export growth slowing to 2 per cent from 14 per cent in 2021.",
+            "paragraphs": [
+              44,
+              45,
+              46
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT11"
+        },
+        {
+          "text": "Exports growth is expected to more than halve in Europe compared with last year, while North America and Middle East oil exporting countries are set to see above average growth rates.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Exports growth is expected to more than halve in Europe compared with last year, while North America and Middle East oil exporting countries are set to see above average growth rates.",
+            "paragraphs": [
+              46,
+              47,
+              48
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT12"
+        },
+        {
+          "text": "* Global trade falls 2.8% as Russia’s war in Ukraine hits container traffic The CIS region that includes Russia is forecast to see a big drop in imports and GDP this year, but exports should grow by 4.9 per cent as other countries continue to rely on the country’s energy.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "* Global trade falls 2.8% as Russia’s war in Ukraine hits container traffic The CIS region that includes Russia is forecast to see a big drop in imports and GDP this year, but exports should grow by",
+            "paragraphs": [
+              50,
+              51,
+              52,
+              53
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "* Global trade falls 2.8% as Russia’s war in Ukraine hits container traffic The CIS region that includes Russia is forecast to see a big drop in imports and GDP this year, but exports should grow by 4.9 per cent as other countries continue to rely on the country’s energy.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT13"
+        },
+        {
+          "text": "The WTO’s forecast anticipates the global economic outlook published later this month by the IMF.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "The WTO’s forecast anticipates the global economic outlook published later this month by the IMF.",
@@ -151,9 +721,81 @@
               55
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT14"
+        },
+        {
+          "text": "The negative impact of the war on trade was laid bare by separate figures published this month by the Kiel Institute for the World Economy, which tracks shipping data from 500 ports in real time to create a global trade index.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The negative impact of the war on trade was laid bare by separate figures published this month by the Kiel Institute for the World Economy, which tracks shipping data from 500 ports in real time to create a global trade index.",
+            "paragraphs": [
+              56,
+              57,
+              58
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT15"
+        },
+        {
+          "text": "The company reported that the value of global trade fell 2.8 per cent between February and March, with Russia and the EU registering the sharpest contractions.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "The company reported that the value of global trade fell 2.8 per cent between February and March, with Russia and the EU registering the sharpest contractions.",
+            "paragraphs": [
+              58,
+              59,
+              60,
+              61
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "FT16"
         }
       ]
     },
@@ -171,22 +813,55 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
-          "text": "The projection, based on a global economic simulation model, was made by the World Trade Organization (WTO) Secretariat in a note issued on Monday.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The ongoing conflict between Russia and Ukraine has dealt a severe blow to the global economy, reducing forecasted global trade growth for 2022 from the 4.7 percent predicted last October to between 2.4 percent and 3 percent.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "The ongoing conflict between Russia and Ukraine has dealt a severe blow to the global economy, reducing forecasted global trade growth for 2022 from the 4.7 percent predicted last October to between 2.4 percent and 3 percent.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "GT01"
+        },
+        {
+          "text": "The projection, based on a global economic simulation model, was made by the World Trade Organization (WTO) Secretariat in a note issued on Monday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
           ],
           "evidence": {
             "quote": "The projection, based on a global economic simulation model, was made by the World Trade Organization (WTO) Secretariat in a note issued on Monday.",
@@ -194,9 +869,76 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "GT02"
+        },
+        {
+          "text": "According to the same model, the crisis could lower global GDP growth by 0.7-1.3 percentage points, bringing it to somewhere between 3.1 percent and 3.7 percent for 2022.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to the same model, the crisis could lower global GDP growth by 0.7-1.3 percentage points, bringing it to somewhere between 3.1 percent and 3.7 percent for 2022.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "GT03"
+        },
+        {
+          "text": "Disruptions to the supply of these materials could hit car producers at a time when the industry is just recovering from a shortage of semiconductors, the WTO highlighted.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "Disruptions to the supply of these materials could hit car producers at a time when the industry is just recovering from a shortage of semiconductors, the WTO highlighted.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-04-12.",
+          "id": "GT04"
         }
       ]
     }
@@ -247,39 +989,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-04-12",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "trade_outlook",
-        "framing_dimension_label": "Trade and growth forecasts"
+        "framing_dimension_id": "how_war_affects_trade",
+        "framing_dimension_label": "How war affects trade"
       }
     ],
     "edges": [
       {
-        "id": "F01",
-        "source": "china_daily",
+        "relation": "supportive",
+        "source": "global_times",
         "target": "ft",
-        "source_claim": "china_daily-02",
-        "target_claim": "ft-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "trade_outlook",
-        "label": "Shared focus on trade and growth forecasts",
-        "shared_focus": "Trade and growth forecasts",
-        "source_lens": "Trade and growth forecasts",
-        "target_lens": "Trade and growth forecasts",
-        "reason": "The cited passages foreground this aspect through “gross domestic product (GDP) at market exchange rates is projected” and “economic outlook”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "source_claim": "GT04",
+        "target_claim": "FT01",
+        "shared_focus": "What concrete supply disruptions can contribute to lower global goods trade growth",
+        "source_lens": "Inputs at risk in the car industry",
+        "target_lens": "A lower global trade forecast as war disrupts commerce",
+        "label": "Inputs at risk in the car industry reinforces A lower global trade forecast as war disrupts commerce",
+        "reason": "The car-industry example provides one channel by which shortages of inputs can impede goods trade.",
+        "caveat": "The reports draw on WTO analysis and do not establish realized output or trade volumes.",
+        "support_scope": "One proposed sector-level mechanism behind the wider trade concern.",
+        "framing_dimension_id": "how_war_affects_trade",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

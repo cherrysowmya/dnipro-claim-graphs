@@ -8,6 +8,38 @@
   },
   "topics": [
     {
+      "id": "export_routes_and_available_supply",
+      "label": "Export routes and available supply"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "scope_of_proposed_assistance",
+      "label": "Scope of proposed assistance"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "safety_and_plant_operations",
+      "label": "Safety and plant operations"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +59,22 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "At a meeting with Turkish President Recep Tayyip Erdogan in Sochi, Russian dictator Vladimir Putin said that Russia is ready to return to the Black Sea Grain Initiative and is \"open to negotiations\".",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Vladimir Putin",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "At a meeting with Turkish President Recep Tayyip Erdogan in Sochi, Russian dictator Vladimir Putin said that Russia is ready to return to the Black Sea Grain Initiative and is \"open to negotiations\".",
@@ -50,27 +82,216 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "C01"
         },
         {
-          "id": "censor-03",
-          "text": "Earlier it was reported that Turkish President Recep Tayyip Erdogan would hold talks on a \"grain deal\" with Russian dictator Vladimir Putin on 4 September in Sochi.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "According to Censor.NET, both presidents were quoted by Reuters.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Reuters.",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to Censor.NET, both presidents were quoted by Reuters.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "C02"
+        },
+        {
+          "text": "Erdogan said that the issue of the grain corridor from Ukraine is the most important in his talks with his Russian counterpart.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Erdogan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Erdogan said that the issue of the grain corridor from Ukraine is the most important in his talks with his Russian counterpart.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "C03"
+        },
+        {
+          "text": "\"The most important step that everyone is looking at today in relations between Turkey and Russia is the grain corridor.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "\"The most important step that everyone is looking at today in relations between Turkey and Russia is the grain corridor.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "C04"
+        },
+        {
+          "text": "I believe that the announcement at the press conference will be a very important step, especially for underdeveloped countries in Africa,\" said Erdogan, who is encouraging Russia to return to the grain initiative.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Erdogan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "I believe that the announcement at the press conference will be a very important step, especially for underdeveloped countries in Africa,\" said Erdogan, who is encouraging Russia to return to the grain initiative.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "C05"
+        },
+        {
+          "text": "At the same time, Putin told Erdogan that Russia was open to discussing the Black Sea grain deal.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "At the same time, Putin told Erdogan that Russia was open to discussing the Black Sea grain deal.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "C06"
+        },
+        {
+          "text": "We are open to negotiations on this issue,\" the Kremlin leader added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "We are open to negotiations on this issue,\" the Kremlin leader added.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "C07"
+        },
+        {
+          "text": "Earlier it was reported that Turkish President Recep Tayyip Erdogan would hold talks on a \"grain deal\" with Russian dictator Vladimir Putin on 4 September in Sochi.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Earlier it was reported that Turkish President Recep Tayyip Erdogan would hold talks on a \"grain deal\" with Russian dictator Vladimir Putin on 4 September in Sochi.",
@@ -78,9 +299,44 @@
               7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "C08"
+        },
+        {
+          "text": "He will also offer mediation in peace talks to end the war in Ukraine.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "He will also offer mediation in peace talks to end the war in Ukraine.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "C09"
         }
       ]
     },
@@ -98,22 +354,24 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
           "text": "Turkish President Recep Tayyip Erdogan and Russian leader Vladimir Putin met on Monday in Russia’s southern coastal city of Sochi amid efforts to bring Moscow back into the critical Black Sea grain deal that was abandoned by Putin in July.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Turkish President Recep Tayyip Erdogan and Russian leader Vladimir Putin met on Monday in Russia’s southern coastal city of Sochi amid efforts to bring Moscow back into the critical Black Sea grain deal that was abandoned by Putin in July.",
@@ -121,27 +379,61 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN01"
         },
         {
-          "id": "cnn-02",
-          "text": "In remarks ahead of their talks, Putin told Erdogan that Russia is “open to negotiations” on the grain deal.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Television footage showed the two men smiling and shaking hands upon Erdogan’s arrival to Putin’s residence, where the Russian president suggested that he take a vacation in the Black Sea resort.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Television footage showed the two men smiling and shaking hands upon Erdogan’s arrival to Putin’s residence, where the Russian president suggested that he take a vacation in the Black Sea resort.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN02"
+        },
+        {
+          "text": "In remarks ahead of their talks, Putin told Erdogan that Russia is “open to negotiations” on the grain deal.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "In remarks ahead of their talks, Putin told Erdogan that Russia is “open to negotiations” on the grain deal.",
@@ -149,9 +441,882 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN03"
+        },
+        {
+          "text": "Their discussions were also expected to tackle a proposal from Moscow to supply one million tons of Russian grain to Turkey, which with financial assistance from Qatar would then be distributed to countries most in need, the official Russian news agency TASS said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "Their discussions were also expected to tackle a proposal from Moscow to supply one million tons of Russian grain to Turkey, which with financial assistance from Qatar would then be distributed to countries most in need, the official Russian news agency TASS said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN04"
+        },
+        {
+          "text": "After several hours of talks, Erdogan told a joint news conference that he and his Russian counterpart “will be able to reach a solution which fulfils the expectations soon.”",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Erdogan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "After several hours of talks, Erdogan told a joint news conference that he and his Russian counterpart “will be able to reach a solution which fulfils the expectations soon.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Putin said that his country will be ready to consider reviving the grain deal “as soon as all the agreements on lifting restrictions on the export of Russian agricultural products are fully implemented.”",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Putin said that his country will be ready to consider reviving the grain deal “as soon as all the agreements on lifting restrictions on the export of Russian agricultural products are fully implemented.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN06"
+        },
+        {
+          "text": "The first in-person meeting between the two leaders in nearly a year took place amid what experts say is a possible reconfiguration of the Erdogan-Putin “special relationship,” as the Turkish strongman feels more secure in his final term in office.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "The first in-person meeting between the two leaders in nearly a year took place amid what experts say is a possible reconfiguration of the Erdogan-Putin “special relationship,” as the Turkish strongman feels more secure in his final term in office.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN07"
+        },
+        {
+          "text": "Shifting power balance Erdogan and Putin last met face-to-face in October on the sidelines of an Asia summit in the Kazakh capital Astana.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Shifting power balance Erdogan and Putin last met face-to-face in October on the sidelines of an Asia summit in the Kazakh capital Astana.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN08"
+        },
+        {
+          "text": "Today, they met as Russia’s war in Ukraine enters its 19th month, and as Erdogan voices clear support for Ukraine’s entry into the North Atlantic Treaty Organization (NATO), of which Ankara is already a member.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Today, they met as Russia’s war in Ukraine enters its 19th month, and as Erdogan voices clear support for Ukraine’s entry into the North Atlantic Treaty Organization (NATO), of which Ankara is already a member.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN09"
+        },
+        {
+          "text": "The two men have long boasted a close friendship marked by shared interests and a keenness to challenge Western dominance, but Erdogan has in recent months taken steps that were not to Putin’s liking.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The two men have long boasted a close friendship marked by shared interests and a keenness to challenge Western dominance, but Erdogan has in recent months taken steps that were not to Putin’s liking.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN10"
+        },
+        {
+          "text": "The shift is particularly clear when compared with the period preceding Erdogan’s victory in Turkey’s knife-edge May presidential election, in which Putin’s support was significant.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The shift is particularly clear when compared with the period preceding Erdogan’s victory in Turkey’s knife-edge May presidential election, in which Putin’s support was significant.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN11"
+        },
+        {
+          "text": "During Erdogan’s campaign, Putin agreed to defer gas payments as Ankara grappled with a pinching economic crisis.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "During Erdogan’s campaign, Putin agreed to defer gas payments as Ankara grappled with a pinching economic crisis.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN12"
+        },
+        {
+          "text": "The Russian leader also inaugurated Turkey’s first nuclear plant in a virtual ceremony that only solidified Moscow’s support for Erdogan, while his election rival Kemal Kilicdaroglu was seen as too friendly with the West.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "The Russian leader also inaugurated Turkey’s first nuclear plant in a virtual ceremony that only solidified Moscow’s support for Erdogan, while his election rival Kemal Kilicdaroglu was seen as too friendly with the West.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN13"
+        },
+        {
+          "text": "Ahead of his re-election, Erdogan hailed his “special” relationship with Putin as Western states pressured Ankara to join sanctions against Moscow.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "Ahead of his re-election, Erdogan hailed his “special” relationship with Putin as Western states pressured Ankara to join sanctions against Moscow.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN14"
+        },
+        {
+          "text": "Turkey is the only NATO member that has not imposed sanctions on Russia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "Turkey is the only NATO member that has not imposed sanctions on Russia.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN15"
+        },
+        {
+          "text": "“We have a positive relationship with Russia,” Erdogan told CNN’s Becky Anderson in a May interview, adding that “Russia and Turkey need each other in every field possible.”",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Erdogan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“We have a positive relationship with Russia,” Erdogan told CNN’s Becky Anderson in a May interview, adding that “Russia and Turkey need each other in every field possible.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN16"
+        },
+        {
+          "text": "But having secured his presidential seat, Erdogan now feels emboldened, said Asli Aydintasbas, a visiting fellow at the Brookings Institution in Washington, DC.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Asli Aydintasbas",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "But having secured his presidential seat, Erdogan now feels emboldened, said Asli Aydintasbas, a visiting fellow at the Brookings Institution in Washington, DC.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN17"
+        },
+        {
+          "text": "While the Turkish president may not be entirely “pivoting” to the West, he has shown an interest in improving Western ties, which have soured in recent years, she said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "While the Turkish president may not be entirely “pivoting” to the West, he has shown an interest in improving Western ties, which have soured in recent years, she said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN18"
+        },
+        {
+          "text": "“(Erdogan) wants to have better ties with NATO allies and the United States, but he also wants to make sure that he remains on good terms with Putin,” Aydintasbas told CNN.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Aydintasbas",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“(Erdogan) wants to have better ties with NATO allies and the United States, but he also wants to make sure that he remains on good terms with Putin,” Aydintasbas told CNN.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN19"
+        },
+        {
+          "text": "“(Erdogan) has not really gotten in the direction of trying to please Putin,” Ulgen told CNN.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ulgen",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“(Erdogan) has not really gotten in the direction of trying to please Putin,” Ulgen told CNN.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN20"
+        },
+        {
+          "text": "“On the contrary, we have seen actions that have generated discontent in Moscow.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ulgen",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“On the contrary, we have seen actions that have generated discontent in Moscow.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN21"
+        },
+        {
+          "text": "Moscow at the time denounced their release, saying their transfer violated that deal.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Moscow at the time denounced their release, saying their transfer violated that deal.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN22"
+        },
+        {
+          "text": "Erdogan has also strongly backed Ukraine’s prospects of joining NATO, having stalled the membership of Finland and Sweden, which had irked Western allies.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Erdogan has also strongly backed Ukraine’s prospects of joining NATO, having stalled the membership of Finland and Sweden, which had irked Western allies.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN23"
+        },
+        {
+          "text": "“Without a doubt, Ukraine deserves to be in NATO,” Erdogan said in July, following talks with Ukrainian President Volodymyr Zelensky that Russia said it was closely watching.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Erdogan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "“Without a doubt, Ukraine deserves to be in NATO,” Erdogan said in July, following talks with Ukrainian President Volodymyr Zelensky that Russia said it was closely watching.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN24"
+        },
+        {
+          "text": "Putin’s ‘window’ to the West Putin may have shown discontent with some of Erdogan’s recent actions, but he likely continues to value his ties with Turkey as his only “window” to the West, Ulgen said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ulgen",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Putin’s ‘window’ to the West Putin may have shown discontent with some of Erdogan’s recent actions, but he likely continues to value his ties with Turkey as his only “window” to the West, Ulgen said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN25"
+        },
+        {
+          "text": "“The change in the power relationship, which is to the detriment of Putin and to the benefit of Erdogan,” Ulgen said, has allowed Erdogan to “capitalize on a wider space” when it comes to his ties with Russia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ulgen",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“The change in the power relationship, which is to the detriment of Putin and to the benefit of Erdogan,” Ulgen said, has allowed Erdogan to “capitalize on a wider space” when it comes to his ties with Russia.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN26"
+        },
+        {
+          "text": "For Erdogan, Turkey’s close ties with Russia have helped counter reliance on the West and have even bolstered Turkey’s international stature as a crucial buffer between East and West.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "For Erdogan, Turkey’s close ties with Russia have helped counter reliance on the West and have even bolstered Turkey’s international stature as a crucial buffer between East and West.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN27"
+        },
+        {
+          "text": "The reconfigured power balance between the two leaders could yet yield positive results with the efforts to revive the Black Sea grain deal, experts say.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The reconfigured power balance between the two leaders could yet yield positive results with the efforts to revive the Black Sea grain deal, experts say.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN28"
+        },
+        {
+          "text": "The two leaders’ asymmetrical relationship has normally been defined with “Putin on top,” Aydintasbas said, adding that as Russia looks weaker, Erdogan is trying to increase Turkey’s influence in certain areas “without clashing with Putin.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Aydintasbas",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The two leaders’ asymmetrical relationship has normally been defined with “Putin on top,” Aydintasbas said, adding that as Russia looks weaker, Erdogan is trying to increase Turkey’s influence in certain areas “without clashing with Putin.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN29"
+        },
+        {
+          "text": "“Erdogan will make a case for the grain deal,” Aydintasbas said, “saying: this is good for you (Putin) and me (Erdogan).",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Aydintasbas",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "“Erdogan will make a case for the grain deal,” Aydintasbas said, “saying: this is good for you (Putin) and me (Erdogan).",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN30"
+        },
+        {
+          "text": "“This is the delicate balancing act,” she said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“This is the delicate balancing act,” she said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "CNN31"
         }
       ]
     },
@@ -169,22 +1334,341 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
-          "text": "Experts stressed that Turkey has played a major role not only in reviving the Black Sea grain deal but also as a mediator in regional issues, which is directly related to its unique location and national identity.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The basis for the potential renewal of the Black Sea grain deal is that the US-led West cannot use this channel to send weapons to Ukraine.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The basis for the potential renewal of the Black Sea grain deal is that the US-led West cannot use this channel to send weapons to Ukraine.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "GT01"
+        },
+        {
+          "text": "This is what Russia is most concerned about and it is also the most critical factor for the renewal of the agreement, analysts noted.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "This is what Russia is most concerned about and it is also the most critical factor for the renewal of the agreement, analysts noted.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "GT02"
+        },
+        {
+          "text": "Erdogan's chief foreign policy and security advisor Akif Cagatay Kilic revealed on Sunday that Monday talks would focus on the agreement over agricultural exports from Black Sea ports and that Turkey is committed to reactivating the agreement.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Erdogan's chief foreign policy and security advisor Akif Cagatay Kilic revealed on Sunday that Monday talks would focus on the agreement over agricultural exports from Black Sea ports and that Turkey is committed to reactivating the agreement.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "GT03"
+        },
+        {
+          "text": "Kilic acknowledged that many issues still need to be resolved in order to reactivate the agreement, especially regarding ensuring the trouble-free operation of Russian food exports and related international payment mechanisms.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kilic",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Kilic acknowledged that many issues still need to be resolved in order to reactivate the agreement, especially regarding ensuring the trouble-free operation of Russian food exports and related international payment mechanisms.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "GT04"
+        },
+        {
+          "text": "However, Ukraine used the safe grain corridor for military purposes, alleged Russian military expert Retired Сolonel Viktor Litovkin.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "However",
+              "role": "Ukraine used the safe grain corridor for military purposes",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "However, Ukraine used the safe grain corridor for military purposes, alleged Russian military expert Retired Сolonel Viktor Litovkin.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "GT05"
+        },
+        {
+          "text": "Interrupted shipments from Ukraine, known as the \"breadbasket of the world,\" exacerbated a global food crisis and sent grain prices soaring worldwide.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Interrupted shipments from Ukraine, known as the \"breadbasket of the world,\" exacerbated a global food crisis and sent grain prices soaring worldwide.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "GT06"
+        },
+        {
+          "text": "The conclusion of the agreement on food transportation is not difficult in itself, but the question is how to monitor it in a way accepted by both sides, so as to ensure the transparency of the mechanism, Cui Heng, an assistant research fellow at the Center for Russian Studies of East China Normal University, told the Global Times on Monday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Cui Heng",
+              "role": "an assistant research fellow at the Center for Russian Studies of East China Normal University"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The conclusion of the agreement on food transportation is not difficult in itself, but the question is how to monitor it in a way accepted by both sides, so as to ensure the transparency of the mechanism,",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The conclusion of the agreement on food transportation is not difficult in itself, but the question is how to monitor it in a way accepted by both sides, so as to ensure the transparency of the mechanism, Cui Heng, an assistant research fellow at the Center for Russian Studies of East China Normal University, told the Global Times on Monday.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "GT07"
+        },
+        {
+          "text": "It can be said that the success of grain transportation depends on whether the US-led West can show sincerity to abide by the agreement, including establishing a fair and effective third-party supervision mechanism to ensure that weapon shipments using the Black Sea grain deal will not occur again in the future, experts said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "It can be said that the success of grain transportation depends on whether the US-led West can show sincerity to abide by the agreement, including establishing a fair and effective third-party supervision mechanism to ensure that weapon",
+            "paragraphs": [
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "It can be said that the success of grain transportation depends on whether the US-led West can show sincerity to abide by the agreement, including establishing a fair and effective third-party supervision mechanism to ensure that weapon shipments using the Black Sea grain deal will not occur again in the future, experts said.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "GT08"
+        },
+        {
+          "text": "In fact, the UN has prepared a new package of proposals that would provide a conducive environment for reviving the grain initiative, including the integration of a subsidiary of the Russian Agricultural Bank (Rosselkhozbank) into the SWIFT banking payments system and the release of frozen assets of Russian fertilizer companies in Europe, according to reports from Turkish media outlet Anadolu Agency on Sunday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "In fact, the UN has prepared a new package of proposals that would provide a conducive environment for reviving the grain initiative, including the integration of a subsidiary of the Russian Agricultural Bank (Rosselkhozbank) into the SWIFT",
+            "paragraphs": [
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "In fact, the UN has prepared a new package of proposals that would provide a conducive environment for reviving the grain initiative, including the integration of a subsidiary of the Russian Agricultural Bank (Rosselkhozbank) into the SWIFT banking payments system and the release of frozen assets of Russian fertilizer companies in Europe, according to reports from Turkish media outlet Anadolu Agency on Sunday.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "GT09"
+        },
+        {
+          "text": "A source involved in the negotiations on the food agreement told Sputnik News Agency that Ankara has negotiated with the West on the re-access of the Russian Agricultural Bank to the SWIFT system, explaining that it is possible to revive the Black Sea grain deal if reliable guarantees are given.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "A source involved in the negotiations on the food agreement told Sputnik News Agency that Ankara has negotiated with the West on the re-access of the Russian Agricultural Bank to the SWIFT system, explaining that it is",
+            "paragraphs": [
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "A source involved in the negotiations on the food agreement told Sputnik News Agency that Ankara has negotiated with the West on the re-access of the Russian Agricultural Bank to the SWIFT system, explaining that it is possible to revive the Black Sea grain deal if reliable guarantees are given.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "GT10"
+        },
+        {
+          "text": "Experts stressed that Turkey has played a major role not only in reviving the Black Sea grain deal but also as a mediator in regional issues, which is directly related to its unique location and national identity.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Experts",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "Experts stressed that Turkey has played a major role not only in reviving the Black Sea grain deal but also as a mediator in regional issues, which is directly related to its unique location and national identity.",
@@ -192,26 +1676,29 @@
               17
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "GT11"
         },
         {
-          "id": "global_times-02",
+          "id": "GT12",
           "text": "The Russian side is open to negotiations on the grain deal, Russian President Vladimir Putin said during a meeting with Turkish President Recep Tayyip Erdogan in Sochi…",
           "topics": [
             "event_coverage"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Quoted report",
+            "status": "Passage carried forward from the earlier comparison review."
           },
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
-              "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Vladimir Putin",
+              "role": "Russian President",
+              "country": "Russia",
+              "country_basis": "Country associated with the stated role or institution."
             }
           ],
           "evidence": {
@@ -220,9 +1707,10 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
           },
-          "context_only": false
+          "context_only": false,
+          "source_type": "attributed_source"
         }
       ]
     },
@@ -240,22 +1728,23 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
           "text": "Президент Турции Реджеп Тайип Эрдоган во время переговоров с президентом России Владимиром Путиным в Сочи 4 сентября собирается заявить о своей готовности стать посредником по урегулированию конфликта на Украине.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
           ],
           "evidence": {
             "quote": "Президент Турции Реджеп Тайип Эрдоган во время переговоров с президентом России Владимиром Путиным в Сочи 4 сентября собирается заявить о своей готовности стать посредником по урегулированию конфликта на Украине.",
@@ -263,9 +1752,164 @@
               1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "I01"
+        },
+        {
+          "text": "«Президент Эрдоган подчеркнет важность установления прочного мира и стабильности в регионе и заявит, что готов взять на себя роль посредника и оказать всяческую поддержку, включая организацию прямых переговоров, для обеспечения прочного мира между сторонами войны», — отмечено в статье.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Президент Эрдоган",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "«Президент Эрдоган подчеркнет важность установления прочного мира и стабильности в регионе и заявит, что готов взять на себя роль посредника и оказать всяческую поддержку, включая организацию прямых переговоров, для обеспечения прочного мира между сторонами войны», — отмечено в статье.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "I02"
+        },
+        {
+          "text": "Также сообщается, что в Турции перед встречей лидеров двух стран «есть надежда, что Россия вернется к зерновой сделке».",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Также",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Также сообщается, что в Турции перед встречей лидеров двух стран «есть надежда, что Россия вернется к зерновой сделке».",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "I03"
+        },
+        {
+          "text": "Ранее, 4 сентября, источник в политических кругах в Анкаре заявил, что Эрдоган рассчитывает поднять тему продовольственных поставок на встрече с российским лидером в Сочи.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Анкаре",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ранее, 4 сентября, источник в политических кругах в Анкаре заявил, что Эрдоган рассчитывает поднять тему продовольственных поставок на встрече с российским лидером в Сочи.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "I04"
+        },
+        {
+          "text": "На повестке дня, в частности, будет вопрос о жизнеспособности зерновой сделки с новыми условиями ООН.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "На повестке дня, в частности, будет вопрос о жизнеспособности зерновой сделки с новыми условиями ООН.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "I05"
+        },
+        {
+          "text": "До этого, 1 сентября, пресс-служба Кремля сообщила, что в рамках встречи 4 сентября Путин и Эрдоган рассмотрят актуальную международную проблематику и развитие взаимовыгодного сотрудничества.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Кремля",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "До этого, 1 сентября, пресс-служба Кремля сообщила, что в рамках встречи 4 сентября Путин и Эрдоган рассмотрят актуальную международную проблематику и развитие взаимовыгодного сотрудничества.",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "I06"
         }
       ]
     },
@@ -283,22 +1927,24 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
           "text": "Putin and Erdogan will meet in the Russian city of Sochi on Monday, with the grain deal reportedly being high on the agenda.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Putin and Erdogan will meet in the Russian city of Sochi on Monday, with the grain deal reportedly being high on the agenda.",
@@ -306,9 +1952,170 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "S01"
+        },
+        {
+          "text": "\"These talks between the two leaders are of critical importance.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "\"These talks between the two leaders are of critical importance.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "S02"
+        },
+        {
+          "text": "There will be clarity on further steps as regards our [Black Sea grain] initiative as I have already said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "There will be clarity on further steps as regards our [Black Sea grain] initiative as I have already said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "S03"
+        },
+        {
+          "text": "As you know, there are risks of increase of prices on grain on global markets, that is why all details, statements, agreements will be very important.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "As you know, there are risks of increase of prices on grain on global markets, that is why all details, statements, agreements will be very important.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "S04"
+        },
+        {
+          "text": "We hope for a positive outcome,\" the source said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "We hope for a positive outcome,\" the source said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "S05"
+        },
+        {
+          "text": "Last week, Russian Foreign Minister Sergey Lavrov said that the Black Sea Grain Initiative proposals by the UN lacked guarantees for Russia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Foreign Minister Sergey Lavrov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Last week, Russian Foreign Minister Sergey Lavrov said that the Black Sea Grain Initiative proposals by the UN lacked guarantees for Russia.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "S06"
         }
       ]
     },
@@ -326,22 +2133,24 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "Turkey has prepared a new package of initiatives aimed at restarting the Black Sea Grain Initiative and hopes it will be reviewed positively, President of Turkey Recep Tayyip Erdogan said after talks with his Russian counterpart Vladimir Putin.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Tayyip Erdogan",
+              "role": "President of Turkey Recep",
+              "country": "Turkey",
+              "country_basis": "Country associated with the stated role or institution."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Turkey has prepared a new package of initiatives aimed at restarting the Black Sea Grain Initiative and hopes it will be reviewed positively, President of Turkey Recep Tayyip Erdogan said after talks with his Russian counterpart Vladimir Putin.",
@@ -349,118 +2158,240 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "T01"
+        },
+        {
+          "text": "\"We have prepared a new package of proposals [on grain deal restart] and hope to achieve a positive result,\" Erdogan said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Erdogan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "\"We have prepared a new package of proposals [on grain deal restart] and hope to achieve a positive result,\" Erdogan said.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "T02"
+        },
+        {
+          "text": "Proposals on revival of the deal were prepared jointly with the UN, the Turkish leader said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Proposals on revival of the deal were prepared jointly with the UN, the Turkish leader said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "T03"
+        },
+        {
+          "text": "\"I am confident the result can be achieved owing to a new process.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"I am confident the result can be achieved owing to a new process.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "T04"
+        },
+        {
+          "text": "I hope we will be able to find a solution in the near time that will meet expectations of Turkey,\" he added.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "I hope we will be able to find a solution in the near time that will meet expectations of Turkey,\" he added.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-09-04.",
+          "id": "T05"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "cnn",
-      "source_claim": "censor-03",
-      "target_claim": "cnn-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C08",
+      "target_claim": "CNN01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “vladimir”, “erdogan”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "censor",
       "target": "global_times",
-      "source_claim": "censor-01",
-      "target_claim": "global_times-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "GT12",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “negotiations”, “president”, “vladimir”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C03",
+      "relation": "neutral",
       "source": "censor",
       "target": "sputnik",
-      "source_claim": "censor-03",
-      "target_claim": "sputnik-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C08",
+      "target_claim": "S01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “erdogan”, “grain”, “putin”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E03",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C04",
+      "relation": "neutral",
       "source": "censor",
       "target": "tass",
-      "source_claim": "censor-01",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “initiative”, “president”, “vladimir”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E04",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C05",
+      "relation": "neutral",
       "source": "cnn",
       "target": "global_times",
-      "source_claim": "cnn-01",
-      "target_claim": "global_times-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN01",
+      "target_claim": "GT12",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “vladimir”, “erdogan”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E05",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C06",
+      "relation": "neutral",
       "source": "global_times",
       "target": "sputnik",
-      "source_claim": "global_times-02",
-      "target_claim": "sputnik-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "GT12",
+      "target_claim": "S01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “erdogan”, “grain”, “putin”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E06",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C07",
+      "relation": "neutral",
       "source": "global_times",
       "target": "tass",
-      "source_claim": "global_times-02",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "GT12",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “vladimir”, “erdogan”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E07",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -490,258 +2421,59 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2023-09-04",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "diplomacy",
-        "framing_dimension_label": "Diplomacy and negotiations"
-      },
-      {
-        "framing_dimension_id": "food",
+        "framing_dimension_id": "food_supplies_and_shipping",
         "framing_dimension_label": "Food supplies and shipping"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "label": "The Sochi meeting illustrates Turkey’s mediation",
+        "shared_focus": "The Sochi meeting illustrates Turkey’s mediation",
+        "source_lens": "Turkish President Recep Tayyip Erdogan and Russian leader Vladimir Putin met on Monday in Russia’s southern coastal city of Sochi amid efforts to bring Moscow back into the critical Black Sea grain deal that was abandoned by Putin in July",
+        "target_lens": "Experts stressed that Turkey has played a major role not only in reviving the Black Sea grain deal but also as a mediator in regional issues, which is directly related to its unique location and national identity",
+        "reason": "CNN describes Erdoğan meeting Putin to try to bring Russia back into the deal. It is a concrete instance of the mediation role Global Times describes.",
+        "caveat": "The meeting alone does not show that Turkey succeeded in reviving the agreement.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "CNN01",
+        "target_claim": "GT11",
+        "source": "cnn",
+        "target": "global_times",
+        "support_scope": "The meeting alone does not show that Turkey succeeded in reviving the agreement.",
+        "framing_dimension_id": "food_supplies_and_shipping",
         "id": "F01",
-        "source": "censor",
+        "directed": true,
+        "direction": "source_to_target"
+      },
+      {
+        "relation": "supportive",
+        "label": "Erdoğan’s new proposal substantiates the restart effort",
+        "shared_focus": "Erdoğan’s new proposal substantiates the restart effort",
+        "source_lens": "Turkey has prepared a new package of initiatives aimed at restarting the Black Sea Grain Initiative and hopes it will be reviewed positively, President of Turkey Recep Tayyip Erdogan said after talks with his Russian counterpart Vladimir Putin",
+        "target_lens": "Turkish President Recep Tayyip Erdogan and Russian leader Vladimir Putin met on Monday in Russia’s southern coastal city of Sochi amid efforts to bring Moscow back into the critical Black Sea grain deal that was abandoned by Putin in July",
+        "reason": "TASS quotes Erdoğan saying Turkey put forward a new package for restarting the initiative. That supplies a concrete step within the revival effort CNN reports.",
+        "caveat": "A proposal does not establish that Moscow accepted it or that ships resumed sailing.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "T01",
+        "target_claim": "CNN01",
+        "source": "tass",
         "target": "cnn",
-        "source_claim": "censor-01",
-        "target_claim": "cnn-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “Grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
+        "support_scope": "A proposal does not establish that Moscow accepted it or that ships resumed sailing.",
+        "framing_dimension_id": "food_supplies_and_shipping",
         "id": "F02",
-        "source": "censor",
-        "target": "global_times",
-        "source_claim": "censor-01",
-        "target_claim": "global_times-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “Grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "censor",
-        "target": "izvestia",
-        "source_claim": "censor-01",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomacy",
-        "label": "Shared focus on diplomacy and negotiations",
-        "shared_focus": "Diplomacy and negotiations",
-        "source_lens": "Diplomacy and negotiations",
-        "target_lens": "Diplomacy and negotiations",
-        "reason": "The cited passages foreground this aspect through “negotiations” and “переговоров”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "censor",
-        "target": "sputnik",
-        "source_claim": "censor-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “Grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “Grain” and “Grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "cnn",
-        "target": "global_times",
-        "source_claim": "cnn-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F07",
-        "source": "cnn",
-        "target": "izvestia",
-        "source_claim": "cnn-02",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomacy",
-        "label": "Shared focus on diplomacy and negotiations",
-        "shared_focus": "Diplomacy and negotiations",
-        "source_lens": "Diplomacy and negotiations",
-        "target_lens": "Diplomacy and negotiations",
-        "reason": "The cited passages foreground this aspect through “negotiations” and “переговоров”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F08",
-        "source": "cnn",
-        "target": "sputnik",
-        "source_claim": "cnn-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F09",
-        "source": "cnn",
-        "target": "tass",
-        "source_claim": "cnn-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “Grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F10",
-        "source": "global_times",
-        "target": "izvestia",
-        "source_claim": "global_times-02",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomacy",
-        "label": "Shared focus on diplomacy and negotiations",
-        "shared_focus": "Diplomacy and negotiations",
-        "source_lens": "Diplomacy and negotiations",
-        "target_lens": "Diplomacy and negotiations",
-        "reason": "The cited passages foreground this aspect through “negotiations” and “переговоров”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F11",
-        "source": "global_times",
-        "target": "sputnik",
-        "source_claim": "global_times-02",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F12",
-        "source": "global_times",
-        "target": "tass",
-        "source_claim": "global_times-02",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “Grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F13",
-        "source": "sputnik",
-        "target": "tass",
-        "source_claim": "sputnik-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “Grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

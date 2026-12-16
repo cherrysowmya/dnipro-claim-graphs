@@ -8,6 +8,42 @@
   },
   "topics": [
     {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "disputed_attribution",
+      "label": "Disputed attribution"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "scope_of_proposed_assistance",
+      "label": "Scope of proposed assistance"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +63,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "Units of the occupying forces \"DPR\" and \"LPR\" after the alleged capture of the entire Luhansk region are moving towards Donetsk.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "official_assessment"
           ],
           "evidence": {
             "quote": "Units of the occupying forces \"DPR\" and \"LPR\" after the alleged capture of the entire Luhansk region are moving towards Donetsk.",
@@ -50,9 +87,136 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "C01"
+        },
+        {
+          "text": "Denys Pushylin, the leader of the \"DPR\" terrorists, said this, Censor.NET informs with reference to the Russian mass media.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Denys Pushylin",
+              "role": "the leader of the \"DPR\" terrorists"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Denys Pushylin, the leader of the \"DPR\" terrorists, said this, Censor.NET informs with reference to the Russian mass media.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "C02"
+        },
+        {
+          "text": "The puppet of the Kremlin assures that Luhansk region is allegedly completely occupied.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "disputed_attribution"
+          ],
+          "evidence": {
+            "quote": "The puppet of the Kremlin assures that Luhansk region is allegedly completely occupied.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "C03"
+        },
+        {
+          "text": "\"We can already say that our corps, which participated..., is moving to the Donetsk direction.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We can already say that our corps, which participated..., is moving to the Donetsk direction.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "C04"
+        },
+        {
+          "text": "The second Luhansk corps will also be mixed in,\" Pushylin said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Pushylin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The second Luhansk corps will also be mixed in,\" Pushylin said.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "C05"
         }
       ]
     },
@@ -70,22 +234,54 @@
       },
       "claims": [
         {
-          "id": "china_daily-01",
-          "text": "Russia's Defense Minister Sergei Shoigu reported to Putin in a televised meeting on Monday that Russian forces had taken control of Lugansk, which together with the neighboring Donetsk Province makes up Ukraine's industrial heartland of Donbas.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "SIVERSK, Ukraine－Russian President Vladimir Putin on Monday declared victory in the eastern Ukrainian region of Lugansk, one day after Ukrainian forces withdrew from their last remaining bulwark of resistance in the province.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "China Daily",
-              "role": "Reporting outlet",
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "SIVERSK, Ukraine－Russian President Vladimir Putin on Monday declared victory in the eastern Ukrainian region of Lugansk, one day after Ukrainian forces withdrew from their last remaining bulwark of resistance in the province.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "CD01"
+        },
+        {
+          "text": "Russia's Defense Minister Sergei Shoigu reported to Putin in a televised meeting on Monday that Russian forces had taken control of Lugansk, which together with the neighboring Donetsk Province makes up Ukraine's industrial heartland of Donbas.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russia's Defense Minister Sergei Shoigu",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Russia's Defense Minister Sergei Shoigu reported to Putin in a televised meeting on Monday that Russian forces had taken control of Lugansk, which together with the neighboring Donetsk Province makes up Ukraine's industrial heartland of Donbas.",
@@ -93,9 +289,166 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "CD02"
+        },
+        {
+          "text": "Shoigu told Putin that \"the operation\" was completed on Sunday after Russian troops overran the city of Lysychansk, the last stronghold of Ukrainian forces in Lugansk.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Shoigu",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Shoigu told Putin that \"the operation\" was completed on Sunday after Russian troops overran the city of Lysychansk, the last stronghold of Ukrainian forces in Lugansk.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "CD03"
+        },
+        {
+          "text": "Putin's declaration came as Russian forces tried to press their offensive deeper into eastern Ukraine after the Ukrainian military confirmed that its forces had withdrawn from Lysychansk on Sunday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Putin's declaration came as Russian forces tried to press their offensive deeper into eastern Ukraine after the Ukrainian military confirmed that its forces had withdrawn from Lysychansk on Sunday.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "CD04"
+        },
+        {
+          "text": "The latest country to provide aid was Australia, after its Prime Minister Anthony Albanese on Sunday pledged further military support, including armored vehicles and drones during a meeting with Zelensky in Kyiv.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "The latest country to provide aid was Australia, after its Prime Minister Anthony Albanese on Sunday pledged further military support, including armored vehicles and drones during a meeting with Zelensky in Kyiv.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "CD05"
+        },
+        {
+          "text": "On Sunday, Moscow accused Kyiv of firing three cluster missiles at the Russian city of Belgorod near the Ukrainian border, which came a day after neighboring Belarus said it had intercepted Ukrainian missiles.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Belarus",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "On Sunday, Moscow accused Kyiv of firing three cluster missiles at the Russian city of Belgorod near the Ukrainian border, which came a day after neighboring Belarus said it had intercepted Ukrainian missiles.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "CD06"
+        },
+        {
+          "text": "In what would represent an escalation of the conflict, Russia said its anti-aircraft defenses shot down three Tochka-U cluster missiles launched by \"Ukrainian nationalists\" against Belgorod.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russia",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "In what would represent an escalation of the conflict, Russia said its anti-aircraft defenses shot down three Tochka-U cluster missiles launched by \"Ukrainian nationalists\" against Belgorod.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "CD07"
         }
       ]
     },
@@ -113,22 +466,146 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
-          "text": "On Sunday, Russian Defense Minister Sergei Shoigu informed President Vladimir Putin of the control of the Lugansk region, according to Russia's Defense Ministry.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukrainian presidential advisor Oleksiy Arestovych on Monday described as \"successful\" Ukraine's military operation in the key cities in the eastern Lugansk region.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
           },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Ukrainian presidential advisor Oleksiy Arestovych on Monday described as \"successful\" Ukraine's military operation in the key cities in the eastern Lugansk region.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "GT01"
+        },
+        {
+          "text": "\"The defense of the Lysychansk-Severodonetsk agglomeration is a successful military operation,\" Arestovych wrote on Facebook.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Arestovych",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"The defense of the Lysychansk-Severodonetsk agglomeration is a successful military operation,\" Arestovych wrote on Facebook.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "GT02"
+        },
+        {
+          "text": "He added that Ukraine has performed all four key tasks of the defensive operation, including interdicting key enemy forces, inflicting losses on the enemy forces, buying time for receiving weapons and creating conditions for offensive operations in other sectors of the frontline.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "He added that Ukraine has performed all four key tasks of the defensive operation, including interdicting key enemy forces, inflicting losses on the enemy forces, buying time for receiving weapons and creating conditions for offensive operations in other sectors of the frontline.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "GT03"
+        },
+        {
+          "text": "Currently, Ukraine is carrying out counterattacking actions in the eastern Donetsk region and in the southern Kherson and Zaporizhzhia regions, Arestovych said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Arestovych",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Currently, Ukraine is carrying out counterattacking actions in the eastern Donetsk region and in the southern Kherson and Zaporizhzhia regions, Arestovych said.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "GT04"
+        },
+        {
+          "text": "On Sunday, Russian Defense Minister Sergei Shoigu informed President Vladimir Putin of the control of the Lugansk region, according to Russia's Defense Ministry.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russia's Defense Ministry.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "On Sunday, Russian Defense Minister Sergei Shoigu informed President Vladimir Putin of the control of the Lugansk region, according to Russia's Defense Ministry.",
@@ -136,9 +613,44 @@
               5
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "GT05"
+        },
+        {
+          "text": "Late Sunday, Ukrainian President Volodymyr Zelensky confirmed that Ukrainian forces withdrew from Lysychanska, a key city of Lugansk, but vowed that Ukrainian forces \"will return.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelensky",
+              "role": "Ukrainian President",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Late Sunday, Ukrainian President Volodymyr Zelensky confirmed that Ukrainian forces withdrew from Lysychanska, a key city of Lugansk, but vowed that Ukrainian forces \"will return.\"",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "GT06"
         }
       ]
     },
@@ -156,22 +668,23 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
           "text": "Подразделения военных Донецкой и Луганской Народных Республик (ЛДНР) активно перебрасываются на Донецкое направление.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
           ],
           "evidence": {
             "quote": "Подразделения военных Донецкой и Луганской Народных Республик (ЛДНР) активно перебрасываются на Донецкое направление.",
@@ -179,9 +692,168 @@
               1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "I01"
+        },
+        {
+          "text": "Такое заявление во вторник, 5 июля, сделал глава ДНР Денис Пушилин.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Такое",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Такое заявление во вторник, 5 июля, сделал глава ДНР Денис Пушилин.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "I02"
+        },
+        {
+          "text": "Мы уже можем говорить, что и наш корпус, который принимал участие, помогая нашим братьям, — он перемещается на донецкое направление.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Мы уже можем говорить, что и наш корпус, который принимал участие, помогая нашим братьям, — он перемещается на донецкое направление.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "I03"
+        },
+        {
+          "text": "Также перемешается и второй корпус луганский», — рассказал Пушилин в ходе беседы с прессой.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Пушилин",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Также перемешается и второй корпус луганский», — рассказал Пушилин в ходе беседы с прессой.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "I04"
+        },
+        {
+          "text": "Министр обороны РФ Сергей Шойгу на встрече с российским лидером Владимиром Путиным накануне доложил ему о полном освобождении территории ЛНР и выходе армии Вооруженных сил РФ на установленные в 2014 году административные границы.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Министр обороны РФ Сергей Шойгу на встрече с российским лидером Владимиром Путиным накануне доложил ему о полном освобождении территории ЛНР и выходе армии Вооруженных сил РФ на установленные в 2014 году административные границы.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "I05"
+        },
+        {
+          "text": "Глава ЛНР Леонид Пасечник назвал операцию по освобождению Лисичанска практически молниеносной.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Глава ЛНР Леонид Пасечник назвал операцию по освобождению Лисичанска практически молниеносной.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "I06"
         }
       ]
     },
@@ -191,40 +863,77 @@
       "short_label": "Sputnik",
       "country": "Russia",
       "article": {
-        "id": "5737a765-c6a2-48d8-ac26-4dca9701c8bf",
-        "title": "Russia to Finish Testing New Air-to-Air Missiles for SU-57 Jets in 2022 - Shoigu",
-        "url": "https://sputniknews.com/20220705/russia-to-finish-testing-new-air-to-air-missiles-for-su-57-jets-in-2022---shoigu-1096985763.html",
+        "id": "25d4e43c-cbe5-45fa-ae8b-1b0db6f7eef0",
+        "title": "LIVE UPDATES: Border Areas of Russian Kursk Region Shelled Again by Ukrainian Forces - Governor",
+        "url": "https://sputniknews.com/20220705/live-updates-border-areas-of-russian-kursk-region-shelled-again-by-ukrainian-forces---governor-1096956865.html",
         "publication_date": "2022-07-05",
-        "text_sha256": "10f63f544ade12a65d272a1c85225b6d2addedd44fd07fe3019e1417c8f15a33"
+        "text_sha256": "8965d0eefbe69493bb1dfaacb2d459c6cc86782a42c00a4754db6ea941fc3bb1"
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "The new air-to-air missiles will enable the 5th generation Su-57 fighters to destroy small air targets equipped with stealth technology, Shoigu added.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "On 3 July, Russian Defense Minister Sergei Shoigu informed Russia's President Vladimir Putin that the Russian military had gained control of the whole of the Lugansk People's Republic (LPR) from Ukrainian forces.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
           "evidence": {
-            "quote": "The new air-to-air missiles will enable the 5th generation Su-57 fighters to destroy small air targets equipped with stealth technology, Shoigu added.",
+            "quote": "On 3 July, Russian Defense Minister Sergei Shoigu informed Russia's President Vladimir Putin that the Russian military had gained control of the whole of the Lugansk People's Republic (LPR) from Ukrainian forces.",
             "paragraphs": [
-              1
+              2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "S01"
+        },
+        {
+          "text": "\"During the past 24 hours, high-precision weapons hit two command posts in the areas of the villages of Zvanevka and Ivano-Darevka of the Donetsk People's Republic, four warehouses with ammunition, and rocket and artillery weapons in the Krasnoe district of the Kharkov region, as well as manpower and military equipment of the Ukrainian armed formations in 18 districts, including a point of temporary deployment of foreign mercenaries in the area of ​​the Limany village in the Nikolaev region,\" the ministry said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "\"During the past 24 hours, high-precision weapons hit two command posts in the areas of the villages of Zvanevka and Ivano-Darevka of the Donetsk People's Republic, four warehouses with ammunition, and rocket and artillery weapons in the",
+            "paragraphs": [
+              76
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"During the past 24 hours, high-precision weapons hit two command posts in the areas of the villages of Zvanevka and Ivano-Darevka of the Donetsk People's Republic, four warehouses with ammunition, and rocket and artillery weapons in the Krasnoe district of the Kharkov region, as well as manpower and military equipment of the Ukrainian armed formations in 18 districts, including a point of temporary deployment of foreign mercenaries in the area of ​​the Limany village in the Nikolaev region,\" the ministry said.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "S02"
         }
       ]
     },
@@ -242,22 +951,21 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "Work to ensure peaceful life in the territories under the control of the Russian troops will continue, Russian Defense Minister Sergey Shoigu said at a conference call on Tuesday.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Russian Defense Minister Sergey Shoigu",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
           ],
           "evidence": {
             "quote": "Work to ensure peaceful life in the territories under the control of the Russian troops will continue, Russian Defense Minister Sergey Shoigu said at a conference call on Tuesday.",
@@ -265,28 +973,250 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "T01"
+        },
+        {
+          "text": "\"Russian troops are providing all-round support to the population of the liberated [during the special military operation] cities.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"Russian troops are providing all-round support to the population of the liberated [during the special military operation] cities.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "T02"
+        },
+        {
+          "text": "Efforts to ensure peaceful life in the Russian-controlled territories will continue,\" Shoigu said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Shoigu",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Efforts to ensure peaceful life in the Russian-controlled territories will continue,\" Shoigu said.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "T03"
+        },
+        {
+          "text": "Shoigu stressed that the main priorities for the Russian Armed Forces today are the lives and health of the servicemen, as well as the safety of the civilian population.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Shoigu",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Shoigu stressed that the main priorities for the Russian Armed Forces today are the lives and health of the servicemen, as well as the safety of the civilian population.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "T04"
+        },
+        {
+          "text": "\"The special military operation will continue until the tasks set by the supreme commander-in-chief are fully fulfilled,\" the defense minister stressed.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "\"The special military operation will continue until the tasks set by the supreme commander-in-chief are fully fulfilled,\" the defense minister stressed.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "T05"
+        },
+        {
+          "text": "He reiterated that the Russian troops together with the people’s militias of the Donetsk and Lugansk People’s Republics continue the special military operation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "He reiterated that the Russian troops together with the people’s militias of the Donetsk and Lugansk People’s Republics continue the special military operation.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "T06"
+        },
+        {
+          "text": "The Lugansk People’s Republic has been fully liberated.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "The Lugansk People’s Republic has been fully liberated.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "T07"
+        },
+        {
+          "text": "Alone in the past two weeks, 670 kilometers of its territory have been taken under control.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Alone in the past two weeks, 670 kilometers of its territory have been taken under control.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-05.",
+          "id": "T08"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "china_daily",
       "target": "global_times",
-      "source_claim": "china_daily-01",
-      "target_claim": "global_times-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CD02",
+      "target_claim": "GT05",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “minister”, “control”, “defense”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -316,16 +1246,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-07-05",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
-    "framing_topics": [],
-    "edges": []
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "operations_following_the_capture_of_lysychansk",
+        "framing_dimension_label": "Operations following the capture of Lysychansk"
+      }
+    ],
+    "edges": [
+      {
+        "relation": "supportive",
+        "source": "censor",
+        "target": "tass",
+        "source_claim": "C01",
+        "target_claim": "T06",
+        "shared_focus": "What continuation of the offensive meant after the reported Luhansk gains",
+        "source_lens": "Units shifted toward the next region",
+        "target_lens": "Military operations said to continue after Luhansk",
+        "label": "Units shifted toward the next region reinforces Military operations said to continue after Luhansk",
+        "reason": "The reported movement of separatist units toward Donetsk gives a concrete example of how operations could continue beyond Luhansk.",
+        "caveat": "It does not establish a new territorial gain or confirm control of all of Luhansk.",
+        "support_scope": "The next geographic focus, as reported by Censor.NET.",
+        "framing_dimension_id": "operations_following_the_capture_of_lysychansk",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
+      }
+    ]
   }
 }

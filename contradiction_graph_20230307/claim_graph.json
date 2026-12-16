@@ -8,8 +8,36 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "vote_and_institutional_response",
+      "label": "Vote and institutional response"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "responsibility_and_denials",
+      "label": "Responsibility and denials"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
     }
   ],
   "nodes": [
@@ -27,22 +55,85 @@
       },
       "claims": [
         {
-          "id": "china_daily-01",
-          "text": "\"Human-caused-emission quantities of methane are considered to be a greater factor for near-term climate change than carbon dioxide,\" according to the report, which is titled \"Nord Stream pipeline attack: an act of war.\"",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "NEW YORK - Estimates are that half a million metric tons of methane exploded from the damaged Nord Stream pipelines, a larger quantity emitted at one time than any ever previously recorded, reported US news portal Workers World on Saturday about the Sept 26, 2022, explosion.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "China Daily",
-              "role": "Reporting outlet",
-              "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "US",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "NEW YORK - Estimates are that half a million metric tons of methane exploded from the damaged Nord Stream pipelines, a larger quantity emitted at one time than any ever previously recorded, reported US news portal Workers World on Saturday about the Sept 26, 2022, explosion.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CD01"
+        },
+        {
+          "text": "Methane, the main component in natural gas, traps heat 80 times more efficiently than carbon dioxide, and human-caused methane release occurs due to all fossil fuel development and landfills, in addition to livestock and rice fields.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Methane, the main component in natural gas, traps heat 80 times more efficiently than carbon dioxide, and human-caused methane release occurs due to all fossil fuel development and landfills, in addition to livestock and rice fields.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CD02"
+        },
+        {
+          "text": "\"Human-caused-emission quantities of methane are considered to be a greater factor for near-term climate change than carbon dioxide,\" according to the report, which is titled \"Nord Stream pipeline attack: an act of war.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "\"Human-caused-emission quantities of methane are considered to be a greater factor for near-term climate change than carbon dioxide,\" according to the report, which is titled \"Nord Stream pipeline attack: an act of war.\"",
@@ -50,9 +141,202 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CD03"
+        },
+        {
+          "text": "On Feb 21, representatives of UN Security Council members Ecuador, Gabon, Mozambique and others spoke about the explosion's incalculable source of pollution to marine life in the area; threats to aerial and marine navigation; the devastating climate consequences; and the dangers the explosion poses for the complex global geopolitical situation, in which any incident could trigger unpredictable consequences, said the report.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "On Feb 21, representatives of UN Security Council members Ecuador, Gabon, Mozambique and others spoke about the explosion's incalculable source of pollution to marine life in the area; threats to aerial and marine navigation; the devastating climate",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "On Feb 21, representatives of UN Security Council members Ecuador, Gabon, Mozambique and others spoke about the explosion's incalculable source of pollution to marine life in the area; threats to aerial and marine navigation; the devastating climate consequences; and the dangers the explosion poses for the complex global geopolitical situation, in which any incident could trigger unpredictable consequences, said the report.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CD04"
+        },
+        {
+          "text": "The United Arab Emirates was among many countries' representatives who called for an immediate independent investigation grounded in science and facts, not political posturing, it said.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The United Arab Emirates was among many countries' representatives who called for an immediate independent investigation grounded in science and facts, not political posturing, it said.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CD05"
+        },
+        {
+          "text": "\"Clearly, the (US) Pentagon is more interested in intensifying its proxy war against Russia than in aiding the transition to green energy,\" noted the report while citing Pulitzer Prize-winning investigative journalist Seymour Hersh's recent report which said the United States and Norway destroyed Russia's Nord Stream pipelines with sophisticated method.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Pulitzer Prize-winning in",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "\"Clearly, the (US) Pentagon is more interested in intensifying its proxy war against Russia than in aiding the transition to green energy,\" noted the report while citing Pulitzer Prize-winning investigative journalist Seymour Hersh's recent report which said",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"Clearly, the (US) Pentagon is more interested in intensifying its proxy war against Russia than in aiding the transition to green energy,\" noted the report while citing Pulitzer Prize-winning investigative journalist Seymour Hersh's recent report which said the United States and Norway destroyed Russia's Nord Stream pipelines with sophisticated method.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CD06"
+        },
+        {
+          "text": "US President Joe Biden said at a press briefing last year that \"if Russia invades (Ukraine) ... there will be no longer a Nord Stream 2.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "US President",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "US President Joe Biden said at a press briefing last year that \"if Russia invades (Ukraine) ... there will be no longer a Nord Stream 2.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CD07"
+        },
+        {
+          "text": "We will bring an end to it,\" according to the report.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "We will bring an end to it,\" according to the report.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CD08"
+        },
+        {
+          "text": "The Nord Stream pipelines run from Russia directly to Germany through the Baltic Sea, and supplied Germany with such a large surplus of Russian natural gas that Germany sold the excess to other countries in Western Europe, said the report.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Baltic Sea",
+              "role": "and supplied Germany with such a large surplus of Russian natural gas that Germany sold the excess to other countries in Western Europe"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "The Nord Stream pipelines run from Russia directly to Germany through the Baltic Sea, and supplied Germany with such a large surplus of Russian natural gas that Germany sold the excess to other countries in Western Europe, said the report.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CD09"
         }
       ]
     },
@@ -70,22 +354,23 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
           "text": "Ukraine has denied any involvement in the sabotage of the Nord Stream pipelines following a media report citing new intelligence that a “pro-Ukrainian group” may have been behind last year’s attack targeting Russia’s gas deliveries to Europe.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "Ukraine has denied any involvement in the sabotage of the Nord Stream pipelines following a media report citing new intelligence that a “pro-Ukrainian group” may have been behind last year’s attack targeting Russia’s gas deliveries to Europe.",
@@ -93,9 +378,265 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CNN01"
+        },
+        {
+          "text": "There is a section of the US intelligence community that believes that pro-Ukrainian actors would have had the motive to sabotage the pipelines because of how Russia was weaponizing them against Ukraine and Europe.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "There is a section of the US intelligence community that believes that pro-Ukrainian actors would have had the motive to sabotage the pipelines because of how Russia was weaponizing them against Ukraine and Europe.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CNN02"
+        },
+        {
+          "text": "The intelligence community has no evidence, however, that Ukrainian leaders, including Zelensky, had any knowledge of or involvement in the pipeline sabotage, the source said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "The intelligence community has no evidence, however, that Ukrainian leaders, including Zelensky, had any knowledge of or involvement in the pipeline sabotage, the source said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CNN03"
+        },
+        {
+          "text": "The incident, in which underwater explosions occurred before the pipelines burst in several places, remains a major point of contention between Russia and the West.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The incident, in which underwater explosions occurred before the pipelines burst in several places, remains a major point of contention between Russia and the West.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Russia, which has in the past publicly denied it was involved in striking the pipelines and blamed the West for the explosions, also pushed back on the latest assessment surfacing in the media.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "responsibility_and_denials"
+          ],
+          "evidence": {
+            "quote": "Russia, which has in the past publicly denied it was involved in striking the pipelines and blamed the West for the explosions, also pushed back on the latest assessment surfacing in the media.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Swedish prosecutors in November confirmed the blasts at the pipelines were an act of sabotage after investigators uncovered evidence of explosives at the sites, but their preliminary investigation had yet to determine any charges.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "November",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Swedish prosecutors in November confirmed the blasts at the pipelines were an act of sabotage after investigators uncovered evidence of explosives at the sites, but their preliminary investigation had yet to determine any charges.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CNN06"
+        },
+        {
+          "text": "“Several our European partners – in fact, three of them in Germany, Sweden and Denmark – have already opened investigations into what happened with the Nord Stream 2 pipeline, and those investigations are not closed.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "“Several our European partners – in fact, three of them in Germany, Sweden and Denmark – have already opened investigations into what happened with the Nord Stream 2 pipeline, and those investigations are not closed.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CNN07"
+        },
+        {
+          "text": "They’re still hard at work on that,” Kirby said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kirby",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "They’re still hard at work on that,” Kirby said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CNN08"
+        },
+        {
+          "text": "In the days following the incident, sightings of Russian vessels operating in the area where the leaks occured raised suspicions about the potential involvement of Russia, which at that time drew attention from both European and US officials as the only actor in the region believed to have both the capability and motivation to deliberately damage the pipelines.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "In the days following the incident, sightings of Russian vessels operating in the area where the leaks occured raised suspicions about the potential involvement of Russia, which at that time drew attention from both European and US",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "In the days following the incident, sightings of Russian vessels operating in the area where the leaks occured raised suspicions about the potential involvement of Russia, which at that time drew attention from both European and US officials as the only actor in the region believed to have both the capability and motivation to deliberately damage the pipelines.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "CNN09"
         }
       ]
     },
@@ -113,22 +654,175 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "The Nord Stream and Nord Stream 2 gas pipelines, built to deliver gas under the Baltic Sea from Russia to Germany, have been inoperable since they were hit by explosions last September.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "“The day after the blasts, I commented publicly that the U.S. was the only nation that could have carried this out,” Black said when asked to comment on the report.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Black",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“The day after the blasts, I commented publicly that the U.S. was the only nation that could have carried this out,” Black said when asked to comment on the report.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "S01"
+        },
+        {
+          "text": "“Even a child could see it wasn't Russia and no NATO country would dare act without U.S. approval, since the U.S. leads and dominates NATO.”",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Black",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“Even a child could see it wasn't Russia and no NATO country would dare act without U.S. approval, since the U.S. leads and dominates NATO.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "S02"
+        },
+        {
+          "text": "Earlier on Tuesday, the New York Times reported that US officials said intelligence indicated a pro-Ukrainian group was behind the attacks on the Nord Stream pipelines last year.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "New York Times",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Earlier on Tuesday, the New York Times reported that US officials said intelligence indicated a pro-Ukrainian group was behind the attacks on the Nord Stream pipelines last year.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "S03"
+        },
+        {
+          "text": "The saboteurs were most likely Ukrainian or Russian nationals, the report also said, adding that no US or UK nationals were involved.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The saboteurs were most likely Ukrainian or Russian nationals, the report also said, adding that no US or UK nationals were involved.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "S04"
+        },
+        {
+          "text": "The New York Times' report comes on the heels of a report by Pulitzer Prize-winning investigative journalist Seymour Hersh detailing the US’s alleged involvement in the destruction of the Nord Stream pipelines, which provided a substantial amount of gas to Germany.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "US’s",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "The New York Times' report comes on the heels of a report by Pulitzer Prize-winning investigative journalist Seymour Hersh detailing the US’s alleged involvement in the destruction of the Nord Stream pipelines, which provided a substantial amount of gas to Germany.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "S05"
+        },
+        {
+          "text": "The Nord Stream and Nord Stream 2 gas pipelines, built to deliver gas under the Baltic Sea from Russia to Germany, have been inoperable since they were hit by explosions last September.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
           ],
           "evidence": {
             "quote": "The Nord Stream and Nord Stream 2 gas pipelines, built to deliver gas under the Baltic Sea from Russia to Germany, have been inoperable since they were hit by explosions last September.",
@@ -136,9 +830,106 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "S06"
+        },
+        {
+          "text": "Nord Stream's operator, Nord Stream AG, said that the damage was unprecedented and it was impossible to estimate the time repairs might take.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Nord Stream's operator, Nord Stream AG, said that the damage was unprecedented and it was impossible to estimate the time repairs might take.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "S07"
+        },
+        {
+          "text": "There are no official results of the investigation yet, but Hersh wrote that the explosions were organized by the United States with the support of Norway.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Hersh",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "There are no official results of the investigation yet, but Hersh wrote that the explosions were organized by the United States with the support of Norway.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "S08"
+        },
+        {
+          "text": "Following Hersh's report, Moscow has reiterated its calls for an impartial and thorough investigation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Following Hersh's report, Moscow has reiterated its calls for an impartial and thorough investigation.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "S09"
         }
       ]
     },
@@ -156,22 +947,21 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "The West must respond to Russia’s official inquiries instead of organizing media leaks regarding the Nord Stream sabotage, Russian Foreign Ministry spokeswoman Maria Zakharova said on her Telegram channel Tuesday.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
           },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Maria Zakharova",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
           ],
           "evidence": {
             "quote": "The West must respond to Russia’s official inquiries instead of organizing media leaks regarding the Nord Stream sabotage, Russian Foreign Ministry spokeswoman Maria Zakharova said on her Telegram channel Tuesday.",
@@ -179,9 +969,108 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "T01"
+        },
+        {
+          "text": "\"The Western media are going crazy about the report saying the investigators came up with a version regarding the Nord Stream [sabotage] that a) Russia didn’t do it and b) Ukrainian groups did it.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"The Western media are going crazy about the report saying the investigators came up with a version regarding the Nord Stream [sabotage] that a) Russia didn’t do it and b) Ukrainian groups did it.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "T02"
+        },
+        {
+          "text": "The answer is: those who do not want to carry out the investigation within the legal frameworks and seek to divert the audience’s attention from facts by any means,\" the diplomat noted.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "The answer is: those who do not want to carry out the investigation within the legal frameworks and seek to divert the audience’s attention from facts by any means,\" the diplomat noted.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "T03"
+        },
+        {
+          "text": "\"Instead of media leaks, Western regimes, involved in the incident, must answer Russia’s official inquiries and, at the very least, take the materials of the journalist investigation [by US journalist Seymour Hersh - TASS] in the work, without substituting it with anonymous injections,\" she added.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "\"Instead of media leaks, Western regimes, involved in the incident, must answer Russia’s official inquiries and, at the very least, take the materials of the journalist investigation [by US journalist Seymour Hersh - TASS] in the work, without substituting it with anonymous injections,\" she added.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-03-07.",
+          "id": "T04"
         }
       ]
     }
@@ -226,75 +1115,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2023-03-07",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "energy",
-        "framing_dimension_label": "Energy and infrastructure"
+        "framing_dimension_id": "why_attribution_remained_open",
+        "framing_dimension_label": "Why attribution remained open"
       }
     ],
     "edges": [
       {
-        "id": "F01",
-        "source": "china_daily",
-        "target": "cnn",
-        "source_claim": "china_daily-01",
-        "target_claim": "cnn-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “pipeline” and “pipelines”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "china_daily",
-        "target": "sputnik",
-        "source_claim": "china_daily-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “pipeline” and “pipelines”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
+        "relation": "supportive",
         "source": "cnn",
-        "target": "sputnik",
-        "source_claim": "cnn-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "energy",
-        "label": "Shared focus on energy and infrastructure",
-        "shared_focus": "Energy and infrastructure",
-        "source_lens": "Energy and infrastructure",
-        "target_lens": "Energy and infrastructure",
-        "reason": "The cited passages foreground this aspect through “pipelines” and “pipelines”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "target": "china_daily",
+        "source_claim": "CNN03",
+        "target_claim": "CD05",
+        "shared_focus": "What unresolved evidence motivated calls for an independent inquiry",
+        "source_lens": "Intelligence source reports no evidence of leaders’ involvement",
+        "target_lens": "An investigation based on evidence treated as necessary",
+        "label": "Intelligence source reports no evidence of leaders’ involvement reinforces An investigation based on evidence treated as necessary",
+        "reason": "The absence of evidence tying Ukrainian leaders to the operation illustrates a specific question that remained unsettled in public accounts.",
+        "caveat": "The passage does not rule out every possible actor.",
+        "support_scope": "The need to investigate responsibility before assigning it.",
+        "framing_dimension_id": "why_attribution_remained_open",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

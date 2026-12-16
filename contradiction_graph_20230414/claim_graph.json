@@ -8,6 +8,54 @@
   },
   "topics": [
     {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "finance_trade_and_sanctions",
+      "label": "Finance, trade and sanctions"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "disputed_attribution",
+      "label": "Disputed attribution"
+    },
+    {
+      "id": "responsibility_and_denials",
+      "label": "Responsibility and denials"
+    },
+    {
+      "id": "reported_figures",
+      "label": "Reported figures"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "legal_and_institutional_grounds",
+      "label": "Legal and institutional grounds"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,50 +75,23 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Army intelligence analyst Chelsea Manning leaked 750,000 military and intelligence documents in 2010.",
-          "topics": [
-            "event_coverage"
-          ],
-          "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
-          },
-          "claimants": [
-            {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
-              "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
-            }
-          ],
-          "evidence": {
-            "quote": "Army intelligence analyst Chelsea Manning leaked 750,000 military and intelligence documents in 2010.",
-            "paragraphs": [
-              8
-            ],
-            "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
-          },
-          "context_only": false
-        },
-        {
-          "id": "ft-02",
           "text": "But investigations by Aric Toler of Bellingcat and other media organisations quickly revealed the source of the leak: Jack Teixeira, a 21-year-old Air National Guardsman, who is now in federal custody.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "But investigations by Aric Toler of Bellingcat and other media organisations quickly revealed the source of the leak: Jack Teixeira, a 21-year-old Air National Guardsman, who is now in federal custody.",
@@ -78,9 +99,76 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "FT01"
+        },
+        {
+          "text": "The US was lucky in that some of the information has been altered, which allows room to disparage the content and deny its accuracy (As South Korea and the UK have done).",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The US was lucky in that some of the information has been altered, which allows room to disparage the content and deny its accuracy (As South Korea and the UK have done).",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "FT02"
+        },
+        {
+          "text": "Army intelligence analyst Chelsea Manning leaked 750,000 military and intelligence documents in 2010.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Army intelligence analyst Chelsea Manning leaked 750,000 military and intelligence documents in 2010.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "FT03"
         }
       ]
     },
@@ -98,22 +186,83 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "«Согласно собственным документам Пентагона, конфликт Украины с Россией — дело безнадежное. <...> Российские силы обладают абсолютным, подавляющим материальным преимуществом во всех отношениях над силами Украины», — заявил Кинг.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Россия превосходит все причастные к конфликту на Украине страны по критерию энергетики и промышленности, заявил отставной офицер ВМС США Байрон Кинг для издания The Daily Reckoning.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "ВМС США Байрон Кинг",
+              "role": "отставной офицер"
             }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "Россия превосходит все причастные к конфликту на Украине страны по критерию энергетики и промышленности, заявил отставной офицер ВМС США Байрон Кинг для издания The Daily Reckoning.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "I01"
+        },
+        {
+          "text": "«В современных военных действиях преобладает армия, располагающая достаточным количеством топлива, снаряжения, боеприпасов и системой логистики и организации, предназначенной для того, чтобы полностью уничтожить другую сторону», — отметил бывший офицер.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "«В современных военных действиях преобладает армия, располагающая достаточным количеством топлива, снаряжения, боеприпасов и системой логистики и организации, предназначенной для того, чтобы полностью уничтожить другую сторону», — отметил бывший офицер.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "I02"
+        },
+        {
+          "text": "«Согласно собственным документам Пентагона, конфликт Украины с Россией — дело безнадежное. <...> Российские силы обладают абсолютным, подавляющим материальным преимуществом во всех отношениях над силами Украины», — заявил Кинг.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Кинг",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
           ],
           "evidence": {
             "quote": "«Согласно собственным документам Пентагона, конфликт Украины с Россией — дело безнадежное. <...> Российские силы обладают абсолютным, подавляющим материальным преимуществом во всех отношениях над силами Украины», — заявил Кинг.",
@@ -121,9 +270,202 @@
               5
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "I03"
+        },
+        {
+          "text": "Заключительный вывод, который сделал Кинг по дальнейшему развитию конфликта, заключается в потере Украиной контроля над своим воздушным пространством.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Заключительный вывод, который сделал Кинг по дальнейшему развитию конфликта, заключается в потере Украиной контроля над своим воздушным пространством.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "I04"
+        },
+        {
+          "text": "Так, 12 апреля бывший аналитик ЦРУ Фред Флейц заявил, что Украина проиграет в этом затяжном противостоянии.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "ЦРУ Фред Флейц",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Так, 12 апреля бывший аналитик ЦРУ Фред Флейц заявил, что Украина проиграет в этом затяжном противостоянии.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "I05"
+        },
+        {
+          "text": "Флейц также выразил сомнение, что страна сможет вернуть территории, вошедшие в состав РФ.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Флейц также выразил сомнение, что страна сможет вернуть территории, вошедшие в состав РФ.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "I06"
+        },
+        {
+          "text": "20 марта газета Asia Times заявила, что Россия сохранит Азовское море и большую часть Донбасса, а Украина рискует проиграть, несмотря на все усилия Запада.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "20 марта газета Asia Times заявила, что Россия сохранит Азовское море и большую часть Донбасса, а Украина рискует проиграть, несмотря на все усилия Запада.",
+            "paragraphs": [
+              9
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "I07"
+        },
+        {
+          "text": "Спецоперация по защите Донбасса, о начале которой Путин объявил 24 февраля прошлого года, продолжается.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Спецоперация по защите Донбасса, о начале которой Путин объявил 24 февраля прошлого года, продолжается.",
+            "paragraphs": [
+              10
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "I08"
+        },
+        {
+          "text": "Решение было принято на фоне обострения ситуации в регионе из-за обстрелов со стороны украинских военных.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Решение было принято на фоне обострения ситуации в регионе из-за обстрелов со стороны украинских военных.",
+            "paragraphs": [
+              10
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "I09"
         }
       ]
     },
@@ -141,22 +483,54 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "One of the leaked documents describes a plan for Ukrainian pilots to fly on donated helicopters from Croatia to Ukraine \"through Hungarian airspace,\" Politico wrote on April 14.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Politico: Hungary might secretly help transfer arms to Ukraine while France, Italy delay air defense delivery Hungary may be secretly helping with the delivery of weapons to Ukraine by letting allies use its airspace, according to unverified U.S. intelligence documents reviewed by Politico following their leak.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Politico: Hungary might secretly help transfer arms to Ukraine while France, Italy delay air defense delivery Hungary may be secretly helping with the delivery of weapons to Ukraine by letting allies use its airspace, according to unverified U.S. intelligence documents reviewed by Politico following their leak.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2023-04-14.",
+          "id": "KI01"
+        },
+        {
+          "text": "One of the leaked documents describes a plan for Ukrainian pilots to fly on donated helicopters from Croatia to Ukraine \"through Hungarian airspace,\" Politico wrote on April 14.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Politico",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "One of the leaked documents describes a plan for Ukrainian pilots to fly on donated helicopters from Croatia to Ukraine \"through Hungarian airspace,\" Politico wrote on April 14.",
@@ -164,27 +538,64 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2023-04-14.",
+          "id": "KI02"
         },
         {
-          "id": "kyivpost-03",
-          "text": "The leak of U.S. military and intelligence documents was first spotted on the online media platform Discord.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Another document, allegedly found by Politico in a larger trove of U.S. highly sensitive papers leaked online, claims France having told Italy on Feb. 22 that the SAMP-T air defense systems jointly pledged to Ukraine would not be ready for delivery until June.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "disputed_attribution"
+          ],
+          "evidence": {
+            "quote": "Another document, allegedly found by Politico in a larger trove of U.S. highly sensitive papers leaked online, claims France having told Italy on Feb. 22 that the SAMP-T air defense systems jointly pledged to Ukraine would not be ready for delivery until June.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2023-04-14.",
+          "id": "KI03"
+        },
+        {
+          "text": "The leak of U.S. military and intelligence documents was first spotted on the online media platform Discord.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The leak of U.S. military and intelligence documents was first spotted on the online media platform Discord.",
@@ -192,9 +603,106 @@
               9
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2023-04-14.",
+          "id": "KI04"
+        },
+        {
+          "text": "The Pentagon has since launched an investigation into the source of the leaks, which remains unknown.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The Pentagon has since launched an investigation into the source of the leaks, which remains unknown.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2023-04-14.",
+          "id": "KI05"
+        },
+        {
+          "text": "The information in the leaked documents covers a range of issues relating to Russia's all-out war in Ukraine, including a prediction that the war will continue \"well beyond\" 2023.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The information in the leaked documents covers a range of issues relating to Russia's all-out war in Ukraine, including a prediction that the war will continue \"well beyond\" 2023.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2023-04-14.",
+          "id": "KI06"
+        },
+        {
+          "text": "Although Ukrainian officials originally dismissed the documents as \"fake,\" a source close to President Volodymyr Zelensky told CNN that Kyiv had changed some of its military plans following the leak.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelensky",
+              "role": "President"
+            }
+          ],
+          "topics": [
+            "responsibility_and_denials"
+          ],
+          "evidence": {
+            "quote": "Although Ukrainian officials originally dismissed the documents as \"fake,\" a source close to President Volodymyr Zelensky told CNN that Kyiv had changed some of its military plans following the leak.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2023-04-14.",
+          "id": "KI07"
         }
       ]
     },
@@ -212,22 +720,23 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
           "text": "Twenty-one-year-old Airman 1st Class Jack Teixeira was arrested on Thursday over the much-discussed Pentagon \"leaks\".",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reported_figures"
           ],
           "evidence": {
             "quote": "Twenty-one-year-old Airman 1st Class Jack Teixeira was arrested on Thursday over the much-discussed Pentagon \"leaks\".",
@@ -235,9 +744,521 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S01"
+        },
+        {
+          "text": "He was charged with unauthorized retention and transmission of national defense information and unauthorized removal and retention of classified documents.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He was charged with unauthorized retention and transmission of national defense information and unauthorized removal and retention of classified documents.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S02"
+        },
+        {
+          "text": "In an affidavit accompanying the charges, an FBI special agent revealed that Teixeira had security clearance for the highest level of classification, “top secret/sensitive compartmented information” (TS/SCI).",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In an affidavit accompanying the charges, an FBI special agent revealed that Teixeira had security clearance for the highest level of classification, “top secret/sensitive compartmented information” (TS/SCI).",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S03"
+        },
+        {
+          "text": "The trove of documents was initially released on the Discord platform, popular with gamers, weeks ago.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The trove of documents was initially released on the Discord platform, popular with gamers, weeks ago.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S04"
+        },
+        {
+          "text": "Later, the alleged Pentagon files found their way to major social media platforms and eventually were picked by the US mainstream media.A Deliberate Leak and Here's WhyJohnson believes that it was a controlled leak, even though initially the former CIA analyst had been inclined to think that the leaked documents were the work of a frustrated whistleblower.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Later, the alleged Pentagon files found their way to major social media platforms and eventually were picked by the US mainstream media.A Deliberate Leak and Here's WhyJohnson believes that it was a controlled leak, even though initially",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Later, the alleged Pentagon files found their way to major social media platforms and eventually were picked by the US mainstream media.A Deliberate Leak and Here's WhyJohnson believes that it was a controlled leak, even though initially the former CIA analyst had been inclined to think that the leaked documents were the work of a frustrated whistleblower.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S05"
+        },
+        {
+          "text": "What struck Johnson was a document labeled \"CIA Operations Center Intelligence Update\" in the trove.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "What struck Johnson was a document labeled \"CIA Operations Center Intelligence Update\" in the trove.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S06"
+        },
+        {
+          "text": "One might ask why the leak was needed.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "One might ask why the leak was needed.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S07"
+        },
+        {
+          "text": "According to the CIA veteran, those who he claimed tricked Teixeira may have sought to kill several birds with one stone: to smear MAGA conservatives, justify new Internet restrictions and remove Joe Biden from the Oval Office.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "According to the CIA veteran, those who he claimed tricked Teixeira may have sought to kill several birds with one stone: to smear MAGA conservatives, justify new Internet restrictions and remove Joe Biden from the Oval Office.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S08"
+        },
+        {
+          "text": "Thus, Teixeira was immediately described as a right winger, as an anti-Semite, as a racist, a gun lover and a religious extremist: he \"checks all the boxes\" routinely smeared by the US mainstream press.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Thus, Teixeira was immediately described as a right winger, as an anti-Semite, as a racist, a gun lover and a religious extremist: he \"checks all the boxes\" routinely smeared by the US mainstream press.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S09"
+        },
+        {
+          "text": "As Johnson wittingly remarked in his blog earlier in the day, \"the only thing lacking is that the fellow, Jack Texeira, was not wearing a MAGA cap.\"\"There's current legislation being proposed that would not only ban Tik-Tok, but would expand the power of the US government to regulate anything posted on the Internet,\" So this could be an act designed to help create political support for that kind of authoritarian crackdown on information, a complete violation of the First Amendment.\"Another thing that set alarm bells ringing for Johnson was Bellingcat, which is characterized by the former State Department official as \"an Open Source Intelligence outfit that has been funded by US and British intelligence.\"",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "As Johnson wittingly remarked in his blog earlier in the day, \"the only thing lacking is that the fellow, Jack Texeira, was not wearing a MAGA cap.\"\"There's current legislation being proposed that would not only ban Tik-Tok,",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "As Johnson wittingly remarked in his blog earlier in the day, \"the only thing lacking is that the fellow, Jack Texeira, was not wearing a MAGA cap.\"\"There's current legislation being proposed that would not only ban Tik-Tok, but would expand the power of the US government to regulate anything posted on the Internet,\" So this could be an act designed to help create political support for that kind of authoritarian crackdown on information, a complete violation of the First Amendment.\"Another thing that set alarm bells ringing for Johnson was Bellingcat, which is characterized by the former State Department official as \"an Open Source Intelligence outfit that has been funded by US and British intelligence.\"",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S10"
+        },
+        {
+          "text": "It was Bellingcat that allegedly managed to trace the \"leak\" to a Discord server called “WowMao,” which seemed to have been sourced from the Thug Shaker Central channel.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "disputed_attribution"
+          ],
+          "evidence": {
+            "quote": "It was Bellingcat that allegedly managed to trace the \"leak\" to a Discord server called “WowMao,” which seemed to have been sourced from the Thug Shaker Central channel.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S11"
+        },
+        {
+          "text": "The story about \"leaked Pentagon files\" was also picked up by the New York Times and the Washington Post which are largely criticized for being in cahoots with the US federal government and its intelligence agencies.\"That's why I think it's a disinformation operation,\" Johnson said.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Johnson",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "The story about \"leaked Pentagon files\" was also picked up by the New York Times and the Washington Post which are largely criticized for being in cahoots with the US federal government and its intelligence agencies.\"That's why I think it's a disinformation operation,\" Johnson said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S12"
+        },
+        {
+          "text": "\"Bellingcat has been funded by both MI6 and the CIA and has worked really as what they call an open source intelligence operation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Johnson",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Bellingcat has been funded by both MI6 and the CIA and has worked really as what they call an open source intelligence operation.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S13"
+        },
+        {
+          "text": "The timing of this is just very unusual, that all of a sudden it's just discovered and the documents that are being leaked are very precisely focused on Ukraine, the conflict with Ukraine and Russia's activities in Ukraine.\"Convenient ScapegoatThe 21-year old appears to be more of a convenient scapegoat rather than a \"hero\", according to Johnson.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Johnson.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The timing of this is just very unusual, that all of a sudden it's just discovered and the documents that are being leaked are very precisely focused on Ukraine, the conflict with Ukraine and Russia's activities in",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The timing of this is just very unusual, that all of a sudden it's just discovered and the documents that are being leaked are very precisely focused on Ukraine, the conflict with Ukraine and Russia's activities in Ukraine.\"Convenient ScapegoatThe 21-year old appears to be more of a convenient scapegoat rather than a \"hero\", according to Johnson.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S14"
+        },
+        {
+          "text": "The former CIA analyst does not rule out that Teixeira will be punished alone – akin to William Calley in the My Lai Massacre case – while his chain of command will be let off the hook.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The former CIA analyst does not rule out that Teixeira will be punished alone – akin to William Calley in the My Lai Massacre case – while his chain of command will be let off the hook.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S15"
+        },
+        {
+          "text": "If convicted, Teixeira faces up to 15 years in prison.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "If convicted, Teixeira faces up to 15 years in prison.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S16"
+        },
+        {
+          "text": "Remarkably, the US mainstream press has not raised the question if Teixeira should be treated as a \"whistleblower.\"\"The government violating constitutional rights wouldn't shock me at all,\" remarked Johnson.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Remarkably, the US mainstream press has not raised the question if Teixeira should be treated as a \"whistleblower.\"\"The government violating constitutional rights wouldn't shock me at all,\" remarked Johnson.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "S17"
         }
       ]
     },
@@ -255,50 +1276,53 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "Earlier, US media reported that Teixeira, 21, headed a Discord group named Thug Shaker Central, where the leaked documents first appeared online.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "US law enforcement officers on Thursday arrested a US citizen, suspected of leaking classified documents of the US Department of Defense, US Attorney General Merrick Garland said.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "US Attorney General Merrick Garland",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "reported_figures"
           ],
           "evidence": {
-            "quote": "Earlier, US media reported that Teixeira, 21, headed a Discord group named Thug Shaker Central, where the leaked documents first appeared online.",
+            "quote": "US law enforcement officers on Thursday arrested a US citizen, suspected of leaking classified documents of the US Department of Defense, US Attorney General Merrick Garland said.",
             "paragraphs": [
-              7
+              2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "T01"
         },
         {
-          "id": "tass-03",
           "text": "\"Today, the Justice Department arrested Jack Douglas Teixeira in connection with the investigation into alleged unauthorized removal, retention and transmission of classified national defense information,\" he said.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "official_assessment"
           ],
           "evidence": {
             "quote": "\"Today, the Justice Department arrested Jack Douglas Teixeira in connection with the investigation into alleged unauthorized removal, retention and transmission of classified national defense information,\" he said.",
@@ -306,28 +1330,284 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "T02"
+        },
+        {
+          "text": "The official confirmed earlier reports that Teixeira is an employee of the US Air National Guard.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "The official confirmed earlier reports that Teixeira is an employee of the US Air National Guard.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "T03"
+        },
+        {
+          "text": "According to US media, he is a member of the Massachusetts Air National Guard.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to US media, he is a member of the Massachusetts Air National Guard.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "T04"
+        },
+        {
+          "text": "\"He will have an initial appearance at the US District Court for the District of Massachusetts,\" Garland said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Garland",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "legal_and_institutional_grounds"
+          ],
+          "evidence": {
+            "quote": "\"He will have an initial appearance at the US District Court for the District of Massachusetts,\" Garland said.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "T05"
+        },
+        {
+          "text": "\"This investigation is ongoing.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Garland",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"This investigation is ongoing.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "T06"
+        },
+        {
+          "text": "We will share more information at the appropriate time,\" the US official added.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "We will share more information at the appropriate time,\" the US official added.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "T07"
+        },
+        {
+          "text": "Earlier, US media reported that Teixeira, 21, headed a Discord group named Thug Shaker Central, where the leaked documents first appeared online.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "Earlier, US media reported that Teixeira, 21, headed a Discord group named Thug Shaker Central, where the leaked documents first appeared online.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "T08"
+        },
+        {
+          "text": "According to New York Times, the man was detained in Dighton, Massachusetts.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reported_figures"
+          ],
+          "evidence": {
+            "quote": "According to New York Times, the man was detained in Dighton, Massachusetts.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "T09"
+        },
+        {
+          "text": "Photographs from the site showed armored vehicles and heavily armed law enforcement officers present in the area.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "legal_and_institutional_grounds"
+          ],
+          "evidence": {
+            "quote": "Photographs from the site showed armored vehicles and heavily armed law enforcement officers present in the area.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-04-14.",
+          "id": "T10"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
-      "source": "kyivpost",
-      "target": "tass",
-      "source_claim": "kyivpost-03",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
+      "relation": "supportive",
+      "label": "The named Discord group supports the reported point of origin",
+      "reason": "TASS names the specific Discord group in which US media said the files first appeared. That supplies a concrete location within the platform identified by the Kyiv Independent.",
+      "caveat": "This supports where the leak was first noticed online. It does not independently establish who posted it or where it first left government custody.",
+      "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+      "source_claim": "T08",
+      "target_claim": "KI04",
+      "source": "tass",
+      "target": "kyivpost",
       "topic": "event_coverage",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “documents”, “discord”, “online”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "id": "E01",
+      "directed": true,
+      "direction": "source_to_target"
     }
   ],
   "excluded": [
@@ -363,38 +1643,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2023-04-14",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "accountability",
+        "framing_dimension_id": "investigation_and_accountability",
         "framing_dimension_label": "Investigation and accountability"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "label": "The arrest announcement supports the custody report",
+        "shared_focus": "The arrest announcement supports the custody report",
+        "source_lens": "\"Today, the Justice Department arrested Jack Douglas Teixeira in connection with the investigation into alleged unauthorized removal, retention and transmission of classified national defense information,\" he said",
+        "target_lens": "But investigations by Aric Toler of Bellingcat and other media organisations quickly revealed the source of the leak: Jack Teixeira, a 21-year-old Air National Guardsman, who is now in federal custody",
+        "reason": "TASS quotes the US Justice Department naming Teixeira and announcing his arrest in connection with the investigation. That is a concrete official basis for the Financial Times report that he was in federal custody.",
+        "caveat": "An arrest is not a finding that he committed the alleged offences.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "T02",
+        "target_claim": "FT01",
+        "source": "tass",
+        "target": "ft",
+        "support_scope": "An arrest is not a finding that he committed the alleged offences.",
+        "framing_dimension_id": "investigation_and_accountability",
         "id": "F01",
-        "source": "ft",
-        "target": "tass",
-        "source_claim": "ft-02",
-        "target_claim": "tass-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "accountability",
-        "label": "Shared focus on investigation and accountability",
-        "shared_focus": "Investigation and accountability",
-        "source_lens": "Investigation and accountability",
-        "target_lens": "Investigation and accountability",
-        "reason": "The cited passages foreground this aspect through “investigations” and “investigation”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

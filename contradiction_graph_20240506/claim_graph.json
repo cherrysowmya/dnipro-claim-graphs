@@ -8,8 +8,52 @@
   },
   "topics": [
     {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "finance_trade_and_sanctions",
+      "label": "Finance, trade and sanctions"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "status_and_treatment_of_captives",
+      "label": "Status and treatment of captives"
     }
   ],
   "nodes": [
@@ -27,50 +71,183 @@
       },
       "claims": [
         {
-          "id": "europeanpravda-01",
-          "text": "French President Emmanuel Macron will try to persuade the Chinese leader Xi Jinping to use China's leverage over Russia to bring the end of the war against Ukraine closer.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukraine to be one of topics of Macron's meeting with China's leader French President Emmanuel Macron will try to persuade the Chinese leader Xi Jinping to use China's leverage over Russia to bring the end of the war against Ukraine closer.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
+          ],
           "evidence": {
-            "quote": "French President Emmanuel Macron will try to persuade the Chinese leader Xi Jinping to use China's leverage over Russia to bring the end of the war against Ukraine closer.",
+            "quote": "Ukraine to be one of topics of Macron's meeting with China's leader French President Emmanuel Macron will try to persuade the Chinese leader Xi Jinping to use China's leverage over Russia to bring the end of the war against Ukraine closer.",
             "paragraphs": [
+              1,
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "EP01"
         },
         {
-          "id": "europeanpravda-03",
-          "text": "On the afternoon of 5 May, Xi Jinping arrived in France, beginning his several-day tour of European countries.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "As reported by AP, the Élysée Palace noted that diplomatic efforts to support Ukraine and put pressure on Russia are a top priority for France.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "As",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "As reported by AP, the Élysée Palace noted that diplomatic efforts to support Ukraine and put pressure on Russia are a top priority for France.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "EP02"
+        },
+        {
+          "text": "In a conversation with Chinese leader Xi Jinping, Macron will urge him to use the available levers of influence on Russia to help end the war in Ukraine.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In a conversation with Chinese leader Xi Jinping, Macron will urge him to use the available levers of influence on Russia to help end the war in Ukraine.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "EP03"
+        },
+        {
+          "text": "An official familiar with the preparations for the meeting, who spoke on condition of anonymity, said that Macron will raise the issue of Chinese companies supplying Russia with products that help it wage war against Ukraine and will urge Beijing to maintain a dialogue with Ukraine.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "An official familiar with the preparations for the meeting, who spoke on condition of anonymity, said that Macron will raise the issue of Chinese companies supplying Russia with products that help it wage war against Ukraine and will urge Beijing to maintain a dialogue with Ukraine.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "EP04"
+        },
+        {
+          "text": "The two leaders will also discuss climate change and trade disputes, including over electric vehicles, alcohol, and cosmetics.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "The two leaders will also discuss climate change and trade disputes, including over electric vehicles, alcohol, and cosmetics.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "EP05"
+        },
+        {
+          "text": "On the afternoon of 5 May, Xi Jinping arrived in France, beginning his several-day tour of European countries.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
           ],
           "evidence": {
             "quote": "On the afternoon of 5 May, Xi Jinping arrived in France, beginning his several-day tour of European countries.",
@@ -78,9 +255,108 @@
               7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "EP06"
+        },
+        {
+          "text": "He will be in France on Monday and Tuesday before heading to Serbia and Hungary.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He will be in France on Monday and Tuesday before heading to Serbia and Hungary.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "EP07"
+        },
+        {
+          "text": "This is his first visit to the continent since the onset of the coronavirus pandemic.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This is his first visit to the continent since the onset of the coronavirus pandemic.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "EP08"
+        },
+        {
+          "text": "Earlier, it was reported that Russian leader Vladimir Putin may pay a visit to China in May.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Earlier, it was reported that Russian leader Vladimir Putin may pay a visit to China in May.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "EP09"
         }
       ]
     },
@@ -98,22 +374,21 @@
       },
       "claims": [
         {
-          "id": "ft-01",
           "text": "Warren Buffett said Greg Abel should have the final decision on investments at Berkshire Hathaway, the US and Europe disagree on how to manage Russia’s frozen assets, and Chinese President Xi Jinping visits Europe.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
           },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
-              "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Warren Buffett",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
           ],
           "evidence": {
             "quote": "Warren Buffett said Greg Abel should have the final decision on investments at Berkshire Hathaway, the US and Europe disagree on how to manage Russia’s frozen assets, and Chinese President Xi Jinping visits Europe.",
@@ -121,9 +396,178 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "FT01"
+        },
+        {
+          "text": "Plus, college students in the US are calling for their universities to divest from Israel, but it’s not that simple.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Plus, college students in the US are calling for their universities to divest from Israel, but it’s not that simple.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "FT02"
+        },
+        {
+          "text": "Bonhomie and hardball: Xi Jinping visits Europe to avert trade war The clash over whether to commandeer Russia’s frozen assets Divestment is not as easy as it may seem Berkshire Hathaway’s cash pile hits record as Buffett cuts stake in Apple Buffett lays out expansive role for successor Greg Abel at poignant Berkshire AGM The FT News Briefing is produced by Fiona Symon, Sonja Hutson, Kasia Broussalian and Marc Filippino.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "Bonhomie and hardball: Xi Jinping visits Europe to avert trade war The clash over whether to commandeer Russia’s frozen assets Divestment is not as easy as it may seem Berkshire Hathaway’s cash pile hits record as Buffett",
+            "paragraphs": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Bonhomie and hardball: Xi Jinping visits Europe to avert trade war The clash over whether to commandeer Russia’s frozen assets Divestment is not as easy as it may seem Berkshire Hathaway’s cash pile hits record as Buffett cuts stake in Apple Buffett lays out expansive role for successor Greg Abel at poignant Berkshire AGM The FT News Briefing is produced by Fiona Symon, Sonja Hutson, Kasia Broussalian and Marc Filippino.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "FT03"
+        },
+        {
+          "text": "Topher Forhecz is the FT’s executive producer.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Topher Forhecz is the FT’s executive producer.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "FT04"
+        },
+        {
+          "text": "The FT’s global head of audio is Cheryl Brumley.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The FT’s global head of audio is Cheryl Brumley.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "FT05"
+        },
+        {
+          "text": "The show’s theme song is by Metaphor Music.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The show’s theme song is by Metaphor Music.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "FT06"
         }
       ]
     },
@@ -141,49 +585,524 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
-          "text": "In a written speech on Sunday upon his arrival for a state visit to France, Xi said over the past 60 years, China-France relations have long been at the forefront of China's ties with major Western countries…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Chinese President Xi Jinping arrives in Paris for a state visit to France at the invitation of French President Emmanuel Macron, May 5, 2024.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "In a written speech on Sunday upon his arrival for a state visit to France, Xi said over the past 60 years, China-France relations have long been at the forefront of China's ties with major Western countries",
+            "quote": "Chinese President Xi Jinping arrives in Paris for a state visit to France at the invitation of French President Emmanuel Macron, May 5, 2024.",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT01"
         },
         {
-          "id": "global_times-02",
+          "text": "(Photo:Xinhua)Chinese President Xi Jinping arrived in Paris on Sunday afternoon local time, the first stop of his visit to three European countries.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "(Photo:Xinhua)Chinese President Xi Jinping arrived in Paris on Sunday afternoon local time, the first stop of his visit to three European countries.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT02"
+        },
+        {
+          "text": "In a written speech on Sunday upon his arrival for a state visit to France, Xi said over the past 60 years, China-France relations have long been at the forefront of China's ties with major Western countries, setting a good example for the international community of peaceful coexistence and win-win cooperation between countries with different systems.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In a written speech on Sunday upon his arrival for a state visit to France, Xi said over the past 60 years, China-France relations have long been at the forefront of China's ties with major Western countries,",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "In a written speech on Sunday upon his arrival for a state visit to France, Xi said over the past 60 years, China-France relations have long been at the forefront of China's ties with major Western countries, setting a good example for the international community of peaceful coexistence and win-win cooperation between countries with different systems.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT03"
+        },
+        {
+          "text": "The development of China-France relations has not only brought benefits to the two peoples, but also injected stability and positive energy into the turbulent world, Xi said in the written speech.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "The development of China-France relations has not only brought benefits to the two peoples, but also injected stability and positive energy into the turbulent world, Xi said in the written speech.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT04"
+        },
+        {
+          "text": "Analysts believe the visit will boost leadership exchanges, strengthen political trust and offer an opportunity for China-Europe relations to move forward in a stable and steady manner.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Analysts believe the visit will boost leadership exchanges, strengthen political trust and offer an opportunity for China-Europe relations to move forward in a stable and steady manner.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT05"
+        },
+        {
+          "text": "\"President Xi will have comprehensive and in-depth strategic communication with French President Emmanuel Macron on China-France and China-Europe relations, encourage France to uphold strategic autonomy and openness in cooperation, so as to drive Europe to form a more independent, objective, and friendly understanding of China and resist negative trends such as 'de-risking' and 'reduced dependence' on China,\" Chinese ambassador to France Lu Shaye told a press briefing on April 29 after China made the announcement of the visit.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "France Lu Shaye",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"President Xi will have comprehensive and in-depth strategic communication with French President Emmanuel Macron on China-France and China-Europe relations, encourage France to uphold strategic autonomy and openness in cooperation, so as to drive Europe to form a",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"President Xi will have comprehensive and in-depth strategic communication with French President Emmanuel Macron on China-France and China-Europe relations, encourage France to uphold strategic autonomy and openness in cooperation, so as to drive Europe to form a more independent, objective, and friendly understanding of China and resist negative trends such as 'de-risking' and 'reduced dependence' on China,\" Chinese ambassador to France Lu Shaye told a press briefing on April 29 after China made the announcement of the visit.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT06"
+        },
+        {
+          "text": "Pierre Picquart, an expert in geopolitics and human geography from the University of Paris-VIII, told the Global Times that Xi's visit is significant on three levels.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Pierre Picquart",
+              "role": "an expert in geopolitics and human geography from the University of Paris-VIII"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Pierre Picquart, an expert in geopolitics and human geography from the University of Paris-VIII, told the Global Times that Xi's visit is significant on three levels.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT07"
+        },
+        {
+          "text": "On cultural and educational level, this trip could open up new opportunities for cooperation in the fields of education, research and culture, thereby strengthening exchanges between our peoples and deepening their mutual understanding,\" Picquart said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Picquart",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "On cultural and educational level, this trip could open up new opportunities for cooperation in the fields of education, research and culture, thereby strengthening exchanges between our peoples and deepening their mutual understanding,\" Picquart said.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT08"
+        },
+        {
+          "text": "The red banners that read \"Long live China-France friendship\" and \"Wish President Xi a successful visit to France\" were very eye-catching.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The red banners that read \"Long live China-France friendship\" and \"Wish President Xi a successful visit to France\" were very eye-catching.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT09"
+        },
+        {
+          "text": "Prior to Xi's visit, several events had been held in preparation for Xi's visit as well as to commemorate the 60th anniversary of the establishment of diplomatic relations between China and France.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Prior to Xi's visit, several events had been held in preparation for Xi's visit as well as to commemorate the 60th anniversary of the establishment of diplomatic relations between China and France.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT10"
+        },
+        {
+          "text": "Broussy believes it was \"the result of a rational analysis of the geopolitical situation at the time.\"",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Broussy believes it was \"the result of a rational analysis of the geopolitical situation at the time.\"",
+            "paragraphs": [
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT11"
+        },
+        {
+          "text": "Nowadays, France's call for \"strategic autonomy\" of both France and Europe has been repeatedly coming from French President Macron.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Nowadays, France's call for \"strategic autonomy\" of both France and Europe has been repeatedly coming from French President Macron.",
+            "paragraphs": [
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT12"
+        },
+        {
+          "text": "When co-chairing the 25th China-France Strategic Dialogue in Paris in February with French President's Diplomatic Counselor Emmanuel Bonne, Wang Yi, Member of the Political Bureau of the Communist Party of China (CPC) Central Committee and Director of the Office of the Central Commission for Foreign Affairs, said China supports Europe in strengthening its strategic autonomy and holding its future in its own hands.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Wang Yi",
+              "role": "Member of the Political Bureau of the Communist Party of China (CPC) Central Committee and Director of the Office of the Central Commission for Foreign Affairs",
+              "country": "China",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "When co-chairing the 25th China-France Strategic Dialogue in Paris in February with French President's Diplomatic Counselor Emmanuel Bonne, Wang Yi, Member of the Political Bureau of the Communist Party of China (CPC) Central Committee and Director of",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "When co-chairing the 25th China-France Strategic Dialogue in Paris in February with French President's Diplomatic Counselor Emmanuel Bonne, Wang Yi, Member of the Political Bureau of the Communist Party of China (CPC) Central Committee and Director of the Office of the Central Commission for Foreign Affairs, said China supports Europe in strengthening its strategic autonomy and holding its future in its own hands.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT13"
+        },
+        {
+          "text": "Sun Keqin, a research fellow at the China Institutes of Contemporary International Relations, told the Global Times that France also views China as an important external force to achieve strategic autonomy, as France has another ambition of strengthening France's leadership of Europe.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Sun Keqin",
+              "role": "a research fellow at the China Institutes of Contemporary International Relations",
+              "country": "China",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Sun Keqin, a research fellow at the China Institutes of Contemporary International Relations, told the Global Times that France also views China as an important external force to achieve strategic autonomy, as France has another ambition of strengthening France's leadership of Europe.",
+            "paragraphs": [
+              22
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT14"
+        },
+        {
+          "text": "\"France is one of the most important core members of the EU and its strategic orientations play a decisive role in the EU's integration process and the strategic and security pattern of the European continent.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"France is one of the most important core members of the EU and its strategic orientations play a decisive role in the EU's integration process and the strategic and security pattern of the European continent.",
+            "paragraphs": [
+              24
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT15"
+        },
+        {
+          "text": "As long as China and France maintain positive interaction, China-Europe relations will stay stable,\" said Xin.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xin.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "As long as China and France maintain positive interaction, China-Europe relations will stay stable,\" said Xin.",
+            "paragraphs": [
+              24
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "GT16"
+        },
+        {
+          "id": "GT17",
           "text": "Chinese President Xi Jinping arrives in Paris for a state visit to France at the invitation of French President Emmanuel Macron, May 5, 2024. (Photo:Xinhua)Chinese President Xi Jinping arrived in Paris on Sunday afternoon local time…",
           "topics": [
             "event_coverage"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Quoted report",
+            "status": "Passage carried forward from the earlier comparison review."
           },
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
           "evidence": {
@@ -192,9 +1111,10 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
           },
-          "context_only": false
+          "context_only": false,
+          "source_type": "outlet_narration"
         }
       ]
     },
@@ -212,22 +1132,23 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
           "text": "Об этом 6 мая заявил председатель КНР Си Цзиньпин в ходе трехсторонней встречи с президентом Франции Эммануэлем Макроном и главой Еврокомиссии Урсулой фон дер Ляйен в Париже.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Об этом 6 мая заявил председатель КНР Си Цзиньпин в ходе трехсторонней встречи с президентом Франции Эммануэлем Макроном и главой Еврокомиссии Урсулой фон дер Ляйен в Париже.",
@@ -235,9 +1156,202 @@
               1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "I01"
+        },
+        {
+          "text": "По словам китайского лидера, Пекин, Париж и Брюссель желают скорейшего прекращения огня и восстановления мира в Европе, а также поддерживают политическое урегулирование кризиса.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "По словам китайского лидера, Пекин, Париж и Брюссель желают скорейшего прекращения огня и восстановления мира в Европе, а также поддерживают политическое урегулирование кризиса.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "I02"
+        },
+        {
+          "text": "Си Цзиньпин в очередной раз подчеркнул, что Китай не является стороной конфликта и прилагает все усилия, чтобы способствовать переговорам.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Си Цзиньпин в очередной раз подчеркнул, что Китай не является стороной конфликта и прилагает все усилия, чтобы способствовать переговорам.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "I03"
+        },
+        {
+          "text": "Накануне председатель КНР прибыл с официальным визитом во Францию.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Накануне председатель КНР прибыл с официальным визитом во Францию.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "I04"
+        },
+        {
+          "text": "С 5 по 10 мая он посетит также Сербию и Венгрию.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "С 5 по 10 мая он посетит также Сербию и Венгрию.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "I05"
+        },
+        {
+          "text": "В колонке для французской газеты Le Figaro Си Цзиньпин указал, что страна намерена совместно с Францией и всем международным сообществом искать пути разрешения кризиса на Украине.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Си Цзиньпин",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "В колонке для французской газеты Le Figaro Си Цзиньпин указал, что страна намерена совместно с Францией и всем международным сообществом искать пути разрешения кризиса на Украине.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "I06"
+        },
+        {
+          "text": "Он отметил, что Китай всегда играл конструктивную роль в содействии мирному урегулированию конфликта.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Он отметил, что Китай всегда играл конструктивную роль в содействии мирному урегулированию конфликта.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "I07"
         }
       ]
     },
@@ -255,22 +1369,83 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "In addition, Xi told Macron and Von Der Leyen that the so-called \"China's overcapacity problem\" does not exist.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"China-EU relations have strong internal driving force and great development prospects, this relationship is not directed against any third party, it should not be influenced or dictated by any third party,\" Xi said, as quoted by the Chinese Foreign Ministry.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
           },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Xi",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"China-EU relations have strong internal driving force and great development prospects, this relationship is not directed against any third party, it should not be influenced or dictated by any third party,\" Xi said, as quoted by the Chinese Foreign Ministry.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "S01"
+        },
+        {
+          "text": "Xi also said that, hopefully, EU institutions \"will develop a correct perception of China and adopt positive policies\" in regard to Beijing.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Xi also said that, hopefully, EU institutions \"will develop a correct perception of China and adopt positive policies\" in regard to Beijing.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "S02"
+        },
+        {
+          "text": "In addition, Xi told Macron and Von Der Leyen that the so-called \"China's overcapacity problem\" does not exist.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "In addition, Xi told Macron and Von Der Leyen that the so-called \"China's overcapacity problem\" does not exist.",
@@ -278,9 +1453,138 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "S03"
+        },
+        {
+          "text": "Xi also said that all three sides \"want an early ceasefire and the restoration of peace in Europe,\" adding that they support a political solution to the crisis, according to the statement.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Xi also said that all three sides \"want an early ceasefire and the restoration of peace in Europe,\" adding that they support a political solution to the crisis, according to the statement.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "S04"
+        },
+        {
+          "text": "Beijing’s objective and just stance, as well as its constructive role, has been \"widely recognized\" by the international community, according to Xi.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Xi.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Beijing’s objective and just stance, as well as its constructive role, has been \"widely recognized\" by the international community, according to Xi.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "S05"
+        },
+        {
+          "text": "China, EU Should Deepen Strategic Cooperation\"China and the EU should firmly adhere to the position of partnership, firmly adhere to dialogue and cooperation, deepen strategic cooperation, promote strategic mutual trust,\" Xi underlined.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "China, EU Should Deepen Strategic Cooperation\"China and the EU should firmly adhere to the position of partnership, firmly adhere to dialogue and cooperation, deepen strategic cooperation, promote strategic mutual trust,\" Xi underlined.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "S06"
+        },
+        {
+          "text": "China Supports Palestine's Full UN MembershipXi also said that a two-state solution is the way to solve the Palestine-Israel conflict.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "China Supports Palestine's Full UN MembershipXi also said that a two-state solution is the way to solve the Palestine-Israel conflict.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2024-05-06.",
+          "id": "S07"
         }
       ]
     },
@@ -298,22 +1602,275 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "Xi Jinping and Macron were also expected to exchange their opinions on international and regional issues of mutual interest.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "China supports the initiative of the Olympic truce for the upcoming 2024 Summer Olympic Games, Chinese President Xi Jinping said at talks with French President Emmanuel Macron in Paris.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Xi Jinping",
+              "role": "Chinese President",
+              "country": "China",
+              "country_basis": "Country associated with the stated role or institution."
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "China supports the initiative of the Olympic truce for the upcoming 2024 Summer Olympic Games, Chinese President Xi Jinping said at talks with French President Emmanuel Macron in Paris.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2024-05-06.",
+          "id": "T01"
+        },
+        {
+          "text": "The 2024 Summer Olympic Games will be hosted by the French capital of Paris between July 26 and August 11.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The 2024 Summer Olympic Games will be hosted by the French capital of Paris between July 26 and August 11.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2024-05-06.",
+          "id": "T02"
+        },
+        {
+          "text": "Chinese President Xi Jinping is traveling to Europe for the first time in five years and he has scheduled visits to Paris, Belgrade and Budapest upon invitations of the leaders of France, Serbia and Hungary.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Chinese President Xi Jinping is traveling to Europe for the first time in five years and he has scheduled visits to Paris, Belgrade and Budapest upon invitations of the leaders of France, Serbia and Hungary.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2024-05-06.",
+          "id": "T03"
+        },
+        {
+          "text": "The Chinese Foreign Ministry reported earlier that the European tour of Xi Jinping will last between May 5 and 10.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Chinese Foreign Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The Chinese Foreign Ministry reported earlier that the European tour of Xi Jinping will last between May 5 and 10.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2024-05-06.",
+          "id": "T04"
+        },
+        {
+          "text": "Chinese Foreign Ministry Spokesperson Lin Jian stated earlier that President Xi Jinping's visits to European capitals would promote China's relations with France, Serbia, Hungary and Europe on the whole, as well as would boost global peaceful development.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Chinese Foreign Ministry Spokesperson Lin Jian",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Chinese Foreign Ministry Spokesperson Lin Jian stated earlier that President Xi Jinping's visits to European capitals would promote China's relations with France, Serbia, Hungary and Europe on the whole, as well as would boost global peaceful development.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2024-05-06.",
+          "id": "T05"
+        },
+        {
+          "text": "Xi Jinping arrived in France on May 5 and planned to stay there until May 7.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Xi Jinping arrived in France on May 5 and planned to stay there until May 7.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2024-05-06.",
+          "id": "T06"
+        },
+        {
+          "text": "According to the Chinese Foreign Ministry, Xi Jinping and French President Emmanuel Macron were set to discuss ties between Beijing and Paris, as well as the Chinese-European relations on the whole.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to the Chinese Foreign Ministry, Xi Jinping and French President Emmanuel Macron were set to discuss ties between Beijing and Paris, as well as the Chinese-European relations on the whole.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2024-05-06.",
+          "id": "T07"
+        },
+        {
+          "text": "During the China-France summit, a trilateral meeting is also expected to be held with the participation of European Commission President Ursula von der Leyen.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "During the China-France summit, a trilateral meeting is also expected to be held with the participation of European Commission President Ursula von der Leyen.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2024-05-06.",
+          "id": "T08"
+        },
+        {
+          "text": "Xi Jinping and Macron were also expected to exchange their opinions on international and regional issues of mutual interest.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
           ],
           "evidence": {
             "quote": "Xi Jinping and Macron were also expected to exchange their opinions on international and regional issues of mutual interest.",
@@ -321,28 +1878,62 @@
               8
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2024-05-06.",
+          "id": "T09"
+        },
+        {
+          "text": "The leaders were also set to discuss the ongoing conflict in Ukraine, the situation in the Middle East, as well as trade issues and global climate change cooperation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "The leaders were also set to discuss the ongoing conflict in Ukraine, the situation in the Middle East, as well as trade issues and global climate change cooperation.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2024-05-06.",
+          "id": "T10"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "europeanpravda",
       "target": "global_times",
-      "source_claim": "europeanpravda-01",
-      "target_claim": "global_times-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "EP01",
+      "target_claim": "GT17",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “emmanuel”, “chinese”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -372,111 +1963,17 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "framing_edge_note": "The French plans to ask China for pressure on Russia and China’s call for talks address different aspects of diplomacy."
   },
   "framing_network": {
     "id": "dnipro-frames-2024-05-06",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
-    "framing_topics": [
-      {
-        "framing_dimension_id": "diplomatic_visits",
-        "framing_dimension_label": "Diplomatic visits and leader-level meetings"
-      }
-    ],
-    "edges": [
-      {
-        "id": "F01",
-        "source": "europeanpravda",
-        "target": "global_times",
-        "source_claim": "europeanpravda-03",
-        "target_claim": "global_times-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “arrived in France” and “arrives in Paris”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "europeanpravda",
-        "target": "izvestia",
-        "source_claim": "europeanpravda-03",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “arrived in France” and “встречи с президентом”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "global_times",
-        "target": "izvestia",
-        "source_claim": "global_times-02",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “arrives in Paris” and “встречи с президентом”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "global_times",
-        "target": "tass",
-        "source_claim": "global_times-02",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “arrives in Paris” and “exchange their opinions”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "izvestia",
-        "target": "tass",
-        "source_claim": "izvestia-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "diplomatic_visits",
-        "label": "Shared focus on diplomatic visits and leader-level meetings",
-        "shared_focus": "Diplomatic visits and leader-level meetings",
-        "source_lens": "Diplomatic visits and leader-level meetings",
-        "target_lens": "Diplomatic visits and leader-level meetings",
-        "reason": "The cited passages foreground this aspect through “встречи с президентом” and “exchange their opinions”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      }
-    ]
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [],
+    "edges": []
   }
 }

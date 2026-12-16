@@ -8,8 +8,44 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "export_routes_and_available_supply",
+      "label": "Export routes and available supply"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "safe_routes_for_civilians",
+      "label": "Safe routes for civilians"
+    },
+    {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
     }
   ],
   "nodes": [
@@ -27,22 +63,55 @@
       },
       "claims": [
         {
-          "id": "censor-01",
-          "text": "The main topic of the conversation was the \"grain deal\".",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Turkish Defense Minister Hulusi Akar had a telephone conversation with his Russian counterpart Sergei Shoigu.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Turkish Defense Minister Hulusi Akar had a telephone conversation with his Russian counterpart Sergei Shoigu.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "C01"
+        },
+        {
+          "text": "The main topic of the conversation was the \"grain deal\".",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "The main topic of the conversation was the \"grain deal\".",
@@ -50,27 +119,91 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "C02"
         },
         {
-          "id": "censor-02",
-          "text": "During the conversation, Akar said that the \"grain agreement\" is essential.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ankara stressed the need to continue exporting Ukrainian food for objective reasons.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
           },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Ankara",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ankara stressed the need to continue exporting Ukrainian food for objective reasons.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "C03"
+        },
+        {
+          "text": "The press service of Turkish Ministry of Defense shared the following information, informs Censor.NЕТ referring to UNIAN.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The press service of Turkish Ministry of Defense shared the following information, informs Censor.NЕТ referring to UNIAN.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "C04"
+        },
+        {
+          "text": "During the conversation, Akar said that the \"grain agreement\" is essential.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Akar",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "During the conversation, Akar said that the \"grain agreement\" is essential.",
@@ -78,9 +211,74 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "C05"
+        },
+        {
+          "text": "It \"makes a great contribution to solving the global food crisis and shows that all problems can be solved through cooperation and dialogue\".",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "It \"makes a great contribution to solving the global food crisis and shows that all problems can be solved through cooperation and dialogue\".",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "C06"
+        },
+        {
+          "text": "\"We expect a review of the decision to terminate the grain export initiative, which is a purely human activity and should be separated from conflict situations,\" the Turkish Defense Ministry added after the phone conversation.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Turkish Defense Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "\"We expect a review of the decision to terminate the grain export initiative, which is a purely human activity and should be separated from conflict situations,\" the Turkish Defense Ministry added after the phone conversation.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "C07"
         }
       ]
     },
@@ -98,22 +296,553 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "In a statement to CNN, the UN said that under the Black Sea Grain Initiative, roughly 30% of “grains and other foodstuffs” have made it to low- and lower-middle-income countries.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Russia’s decision to pull out of an agreement that guaranteed safe passage for ships carrying vital grain exports from Ukraine has sparked “grave concerns” over global food supply at a time when the world is already facing a growing hunger crisis.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "safe_routes_for_civilians"
+          ],
+          "evidence": {
+            "quote": "Russia’s decision to pull out of an agreement that guaranteed safe passage for ships carrying vital grain exports from Ukraine has sparked “grave concerns” over global food supply at a time when the world is already facing a growing hunger crisis.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN01"
+        },
+        {
+          "text": "Global humanitarian organizations, the European Union, NATO and the United Nations have all pleaded with Moscow to reverse its decision, warning that any decline in exports coming from Ukraine could have potentially deadly consequences.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "Global humanitarian organizations, the European Union, NATO and the United Nations have all pleaded with Moscow to reverse its decision, warning that any decline in exports coming from Ukraine could have potentially deadly consequences.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN02"
+        },
+        {
+          "text": "The deal between Russia and Ukraine was brokered in July by the United Nations and Turkey.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The deal between Russia and Ukraine was brokered in July by the United Nations and Turkey.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN03"
+        },
+        {
+          "text": "It put in place a procedure that guaranteed the safety of ships carrying Ukrainian grain, fertilizer and other food stuff through a humanitarian corridor in the Black Sea.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "It put in place a procedure that guaranteed the safety of ships carrying Ukrainian grain, fertilizer and other food stuff through a humanitarian corridor in the Black Sea.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Under the deal, all vessels coming to and from Ukraine’s ports were inspected and monitored by international teams made up of officials from Russia, Ukraine, Turkey and the UN.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Under the deal, all vessels coming to and from Ukraine’s ports were inspected and monitored by international teams made up of officials from Russia, Ukraine, Turkey and the UN.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN05"
+        },
+        {
+          "text": "However, the Kremlin warned against the continuation of the deal.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kremlin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "However, the Kremlin warned against the continuation of the deal.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN06"
+        },
+        {
+          "text": "Asked if it was possible to maintain grain shipments without Russia’s participation, Kremlin spokesperson Dmitry Peskov told journalists Monday that without Russia guaranteeing navigation safety, “such a deal is hardly feasible.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmitry Peskov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Asked if it was possible to maintain grain shipments without Russia’s participation, Kremlin spokesperson Dmitry Peskov told journalists Monday that without Russia guaranteeing navigation safety, “such a deal is hardly feasible.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN07"
+        },
+        {
+          "text": "Despite Russia’s decision to pull out of the deal, Kyiv said 12 vessels were able to leave Ukraine’s Black Sea ports as of Monday morning.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kyiv",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Despite Russia’s decision to pull out of the deal, Kyiv said 12 vessels were able to leave Ukraine’s Black Sea ports as of Monday morning.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN08"
+        },
+        {
+          "text": "The impact of the war on global food markets was imminent and extremely painful, especially because Ukraine is a major supplier of grain to the World Food Program.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The impact of the war on global food markets was imminent and extremely painful, especially because Ukraine is a major supplier of grain to the World Food Program.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN09"
+        },
+        {
+          "text": "The Food and Agriculture Organization, an UN body, said that as many as 47 million people could be pushed into “acute food insecurity” because of the war.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Food and Agriculture Organization",
+              "role": "an UN body"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "The Food and Agriculture Organization, an UN body, said that as many as 47 million people could be pushed into “acute food insecurity” because of the war.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Shashwat Saraf, the East Africa Emergency Director at the International Rescue Committee, said a collapse of the deal would “hit those on the brink of starvation the most.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Shashwat Saraf",
+              "role": "the East Africa Emergency Director at the International Rescue Committee"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Shashwat Saraf, the East Africa Emergency Director at the International Rescue Committee, said a collapse of the deal would “hit those on the brink of starvation the most.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN11"
+        },
+        {
+          "text": "“The renewed blockade is prompting grave concerns about the growing global hunger crisis, especially in East Africa where over 20 million people are experiencing hunger, or in places like Yemen which relies on Russia and Ukraine for almost half its wheat import and where over 19 million people need food assistance,” he said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Shashwat Saraf",
+              "role": "the East Africa Emergency Director at the International Rescue Committee"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "“The renewed blockade is prompting grave concerns about the growing global hunger crisis, especially in East Africa where over 20 million people are experiencing hunger, or in places like Yemen which relies on Russia and Ukraine for",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "“The renewed blockade is prompting grave concerns about the growing global hunger crisis, especially in East Africa where over 20 million people are experiencing hunger, or in places like Yemen which relies on Russia and Ukraine for almost half its wheat import and where over 19 million people need food assistance,” he said.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN12"
+        },
+        {
+          "text": "“Any attempt to undermine the agreement is an attack on hungry families around the world whose lives and livelihoods are dependent on this initiative,” USAID Administrator Samantha Power said Sunday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "USAID Administrator Samantha Power",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "“Any attempt to undermine the agreement is an attack on hungry families around the world whose lives and livelihoods are dependent on this initiative,” USAID Administrator Samantha Power said Sunday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN13"
+        },
+        {
+          "text": "On Friday, United Nations Secretary General Antonio Guterres had called on all sides to renew the grain deal, saying: “If food and fertilizers do not reach global markets now, farmers will not have fertilizers at the right time and at a price they can afford as the planting season begins, endangering crops in all regions of the world in 2023 and 2024, with dramatic effect on food production and food prices worldwide.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "On Friday, United Nations Secretary General Antonio Guterres had called on all sides to renew the grain deal, saying: “If food and fertilizers do not reach global markets now, farmers will not have fertilizers at the right",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "On Friday, United Nations Secretary General Antonio Guterres had called on all sides to renew the grain deal, saying: “If food and fertilizers do not reach global markets now, farmers will not have fertilizers at the right time and at a price they can afford as the planting season begins, endangering crops in all regions of the world in 2023 and 2024, with dramatic effect on food production and food prices worldwide.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN14"
+        },
+        {
+          "text": "Russia had long threatened to pull out of the agreement, after complaining previously that the deal had not produced the promised benefits for Russian exports of grain and fertilizer.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Russia had long threatened to pull out of the agreement, after complaining previously that the deal had not produced the promised benefits for Russian exports of grain and fertilizer.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN15"
+        },
+        {
+          "text": "As part of the deal, the UN and Russia signed a memorandum of understanding that was meant to protect Russia’s exports of fertilizer and other agricultural products from the impacts of western sanctions.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "As part of the deal, the UN and Russia signed a memorandum of understanding that was meant to protect Russia’s exports of fertilizer and other agricultural products from the impacts of western sanctions.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN16"
+        },
+        {
+          "text": "Russian President Vladimir Putin last week threatened to restrict Ukraine’s export to Europe, falsely claiming that developing countries were not receiving their fair share of the grain.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Russian President Vladimir Putin last week threatened to restrict Ukraine’s export to Europe, falsely claiming that developing countries were not receiving their fair share of the grain.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN17"
+        },
+        {
+          "text": "In a statement to CNN, the UN said that under the Black Sea Grain Initiative, roughly 30% of “grains and other foodstuffs” have made it to low- and lower-middle-income countries.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "UN",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "In a statement to CNN, the UN said that under the Black Sea Grain Initiative, roughly 30% of “grains and other foodstuffs” have made it to low- and lower-middle-income countries.",
@@ -121,37 +850,12 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
-        },
-        {
-          "id": "cnn-02",
-          "text": "On Friday, United Nations Secretary General Antonio Guterres had called on all sides to renew the grain deal…",
-          "topics": [
-            "event_coverage"
-          ],
-          "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
-          },
-          "claimants": [
-            {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
-            }
-          ],
-          "evidence": {
-            "quote": "On Friday, United Nations Secretary General Antonio Guterres had called on all sides to renew the grain deal",
-            "paragraphs": [
-              1
-            ],
-            "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
-          },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "CNN18"
         }
       ]
     },
@@ -169,32 +873,262 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Moscow’s decision to suspend the Black Sea agreement will lead to fresh spike in prices, experts warn, Wall St bankers are under pressure to offer heavy discounts on debt issued to Elon Musk to fund his acquisition of Twitter…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Moscow’s decision to suspend the Black Sea agreement will lead to fresh spike in prices, experts warn, Wall St bankers are under pressure to offer heavy discounts on debt issued to Elon Musk to fund his acquisition of Twitter, European and US banks are offering higher interest rates to lure cash deposits, and thousands of Chinese workers have fled the world’s largest iPhone factory because of a coronavirus outbreak and intolerable lockdown measures.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
           "evidence": {
-            "quote": "Moscow’s decision to suspend the Black Sea agreement will lead to fresh spike in prices, experts warn, Wall St bankers are under pressure to offer heavy discounts on debt issued to Elon Musk to fund his acquisition of Twitter",
+            "quote": "Moscow’s decision to suspend the Black Sea agreement will lead to fresh spike in prices, experts warn, Wall St bankers are under pressure to offer heavy discounts on debt issued to Elon Musk to fund his acquisition",
             "paragraphs": [
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Moscow’s decision to suspend the Black Sea agreement will lead to fresh spike in prices, experts warn, Wall St bankers are under pressure to offer heavy discounts on debt issued to Elon Musk to fund his acquisition of Twitter, European and US banks are offering higher interest rates to lure cash deposits, and thousands of Chinese workers have fled the world’s largest iPhone factory because of a coronavirus outbreak and intolerable lockdown measures.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "FT01"
+        },
+        {
+          "text": "The FT News Briefing is produced by Fiona Symon, Sonja Hutson and Marc Filippino.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The FT News Briefing is produced by Fiona Symon, Sonja Hutson and Marc Filippino.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "FT02"
+        },
+        {
+          "text": "The show’s editor is Jess Smith.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The show’s editor is Jess Smith.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "FT03"
+        },
+        {
+          "text": "Topher Forhecz is the FT’s executive producer.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Topher Forhecz is the FT’s executive producer.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "FT04"
+        },
+        {
+          "text": "The FT’s global head of audio is Cheryl Brumley.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The FT’s global head of audio is Cheryl Brumley.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "FT05"
+        },
+        {
+          "text": "The show’s theme song is by Metaphor Music.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The show’s theme song is by Metaphor Music.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "FT06"
+        },
+        {
+          "text": "Read a transcript of this episode on FT.com Hosted on Acast.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Read a transcript of this episode on FT.com Hosted on Acast.",
+            "paragraphs": [
+              10,
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "FT07"
+        },
+        {
+          "text": "Transcripts are not currently available for all podcasts, view our accessibility guide .",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Transcripts are not currently available for all podcasts, view our accessibility guide .",
+            "paragraphs": [
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "FT08"
         }
       ]
     },
@@ -212,32 +1146,126 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "Regarding the UN-backed Black Sea Grain Initiative, Russia said it is “not withdrawing from them, but terminating their effect.” President Volodymyr Zelensky said Ukraine will continue to fulfill its side of the agreement…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Russia’s Defense Ministry said on Oct. 31 that safety guarantees for ships traveling through the UN-backed grain corridor are “out of the question,” accusing Ukraine of using the route for “military purposes.”",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Russia’s Defense Ministry",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
           "evidence": {
-            "quote": "Regarding the UN-backed Black Sea Grain Initiative, Russia said it is “not withdrawing from them, but terminating their effect.” President Volodymyr Zelensky said Ukraine will continue to fulfill its side of the agreement",
+            "quote": "Russia’s Defense Ministry said on Oct. 31 that safety guarantees for ships traveling through the UN-backed grain corridor are “out of the question,” accusing Ukraine of using the route for “military purposes.”",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "KI01"
+        },
+        {
+          "text": "The ministry also cited a drone attack on the Russian-occupied city of Sevastopol in Crimea on Oct. 29 as a reason for its decision.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The ministry also cited a drone attack on the Russian-occupied city of Sevastopol in Crimea on Oct. 29 as a reason for its decision.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "KI02"
+        },
+        {
+          "text": "Regarding the UN-backed Black Sea Grain Initiative, Russia said it is “not withdrawing from them, but terminating their effect.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russia",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Regarding the UN-backed Black Sea Grain Initiative, Russia said it is “not withdrawing from them, but terminating their effect.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "KI03"
+        },
+        {
+          "text": "President Volodymyr Zelensky said Ukraine will continue to fulfill its side of the agreement, saying he hopes the UN and Turkey will “calm down Russian rhetoric.”",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelensky",
+              "role": "President"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "President Volodymyr Zelensky said Ukraine will continue to fulfill its side of the agreement, saying he hopes the UN and Turkey will “calm down Russian rhetoric.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "KI04"
         }
       ]
     },
@@ -255,22 +1283,83 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "On Saturday, the Russian Defense Ministry said that Russia was suspending its participation in the grain deal following Ukraine's drone attack targeting vessels of the Russian Black Sea Fleet in Sevastopol.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The Joint Coordination Center in Istanbul (JCC), which controls the transportation of Ukrainian grain, announced on Sunday that Ukrainian, Turkish and UN delegations had agreed on the traffic route for October 31 for 14 vessels under the Black Sea Grain Initiative.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The Joint Coordination Center in Istanbul (JCC), which controls the transportation of Ukrainian grain, announced on Sunday that Ukrainian, Turkish and UN delegations had agreed on the traffic route for October 31 for 14 vessels under the Black Sea Grain Initiative.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "S01"
+        },
+        {
+          "text": "In a later update, the JCC said that the movement plan for two more ships was agreed upon, bringing the total number of vessels to 16 (12 outbound and 4 inbound).",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "JCC",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "In a later update, the JCC said that the movement plan for two more ships was agreed upon, bringing the total number of vessels to 16 (12 outbound and 4 inbound).",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "S02"
+        },
+        {
+          "text": "On Saturday, the Russian Defense Ministry said that Russia was suspending its participation in the grain deal following Ukraine's drone attack targeting vessels of the Russian Black Sea Fleet in Sevastopol.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Defense Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "On Saturday, the Russian Defense Ministry said that Russia was suspending its participation in the grain deal following Ukraine's drone attack targeting vessels of the Russian Black Sea Fleet in Sevastopol.",
@@ -278,9 +1367,139 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "S03"
+        },
+        {
+          "text": "The Russian foreign ministry, for its part, stressed that the deal has been \"suspended indefinitely,\" since Moscow cannot guarantee the safety of the civilian vessels amid Ukrainian attacks.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The Russian foreign ministry, for its part, stressed that the deal has been \"suspended indefinitely,\" since Moscow cannot guarantee the safety of the civilian vessels amid Ukrainian attacks.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "S04"
+        },
+        {
+          "text": "Meanwhile, Deputy Speaker of the Federation Council, upper chamber of the Russian parliament, Konstantin Kosachev has said that Russia is ready to completely replace Ukrainian grain on the world market, following Moscow’s decision to suspend its participation in the grain Initiative.\"At least 50 countries are critically dependent on our grain, including the poorest countries in Africa.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Meanwhile, Deputy Speaker of the Federation Council, upper chamber of the Russian parliament, Konstantin Kosachev has said that Russia is ready to completely replace Ukrainian grain on the world market, following Moscow’s decision to suspend its participation",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Meanwhile, Deputy Speaker of the Federation Council, upper chamber of the Russian parliament, Konstantin Kosachev has said that Russia is ready to completely replace Ukrainian grain on the world market, following Moscow’s decision to suspend its participation in the grain Initiative.\"At least 50 countries are critically dependent on our grain, including the poorest countries in Africa.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "S05"
+        },
+        {
+          "text": "Given the huge harvest in the country, Russia is ready to completely replace Ukrainian grain on the world market.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Given the huge harvest in the country, Russia is ready to completely replace Ukrainian grain on the world market.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "S06"
+        },
+        {
+          "text": "Our export potential in the current season is estimated at more than 50 million tonnes,\" Kosachev said on Telegram.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kosachev",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Our export potential in the current season is estimated at more than 50 million tonnes,\" Kosachev said on Telegram.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "S07"
         }
       ]
     },
@@ -298,22 +1517,21 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "The grain deal can hardly be implemented without Russia and it is becoming more risky by nature, Kremlin Spokesman Dmitry Peskov told reporters on Monday.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Kremlin Spokesman Dmitry Peskov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "The grain deal can hardly be implemented without Russia and it is becoming more risky by nature, Kremlin Spokesman Dmitry Peskov told reporters on Monday.",
@@ -321,27 +1539,121 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "T01"
         },
         {
-          "id": "tass-02",
-          "text": "Russia continues contacts with Ankara and the UN through the Ministry of Foreign Affairs, Peskov added, commenting on the intention of Turkey to proceed with implementation of the grain deal without Russia’s participation.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"In conditions when Russia speaks about impossibility of guaranteeing safe shipping in indicated areas, such deal certainly can hardly be implemented.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "\"In conditions when Russia speaks about impossibility of guaranteeing safe shipping in indicated areas, such deal certainly can hardly be implemented.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "T02"
+        },
+        {
+          "text": "It acquires a different nature, much more risky, dangerous and non-guaranteed,\" Peskov said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Peskov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It acquires a different nature, much more risky, dangerous and non-guaranteed,\" Peskov said.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "T03"
+        },
+        {
+          "text": "Exactly the actions of Kiev jeopardized the deal, the Kremlin Spokesman said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kremlin Spokesman",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Exactly the actions of Kiev jeopardized the deal, the Kremlin Spokesman said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "T04"
+        },
+        {
+          "text": "Russia continues contacts with Ankara and the UN through the Ministry of Foreign Affairs, Peskov added, commenting on the intention of Turkey to proceed with implementation of the grain deal without Russia’s participation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Peskov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "Russia continues contacts with Ankara and the UN through the Ministry of Foreign Affairs, Peskov added, commenting on the intention of Turkey to proceed with implementation of the grain deal without Russia’s participation.",
@@ -349,9 +1661,12 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-31.",
+          "id": "T05"
         }
       ]
     }
@@ -384,201 +1699,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-10-31",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "food",
-        "framing_dimension_label": "Food supplies and shipping"
+        "framing_dimension_id": "safety_guarantees_for_keeping_the_grain_corridor_open",
+        "framing_dimension_label": "Safety guarantees for keeping the grain corridor open"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "source": "kyivpost",
+        "target": "tass",
+        "source_claim": "KI01",
+        "target_claim": "T01",
+        "shared_focus": "Why operating the route without Russia was said to be riskier",
+        "source_lens": "Russia’s defence ministry refuses a safety guarantee",
+        "target_lens": "Kremlin casts continued implementation as increasingly risky",
+        "label": "Russia’s defence ministry refuses a safety guarantee reinforces Kremlin casts continued implementation as increasingly risky",
+        "reason": "The ministry’s refusal identifies the missing commitment that underlies the Kremlin’s warning about continued passage.",
+        "caveat": "Neither statement establishes that any ship was harmed or whether other parties could maintain passage.",
+        "support_scope": "The loss of the Russian assurance.",
+        "framing_dimension_id": "safety_guarantees_for_keeping_the_grain_corridor_open",
         "id": "F01",
-        "source": "censor",
-        "target": "cnn",
-        "source_claim": "censor-01",
-        "target_claim": "cnn-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "censor",
-        "target": "kyivpost",
-        "source_claim": "censor-02",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “Grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "censor",
-        "target": "sputnik",
-        "source_claim": "censor-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "cnn",
-        "target": "kyivpost",
-        "source_claim": "cnn-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “Grain” and “Grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "cnn",
-        "target": "sputnik",
-        "source_claim": "cnn-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “Grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F07",
-        "source": "cnn",
-        "target": "tass",
-        "source_claim": "cnn-02",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F08",
-        "source": "kyivpost",
-        "target": "sputnik",
-        "source_claim": "kyivpost-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “Grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F09",
-        "source": "kyivpost",
-        "target": "tass",
-        "source_claim": "kyivpost-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “Grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F10",
-        "source": "sputnik",
-        "target": "tass",
-        "source_claim": "sputnik-01",
-        "target_claim": "tass-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

@@ -1,0 +1,986 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-02-22",
+    "date": "2022-02-22",
+    "label": "Western sanctions follow Russia’s recognition of Donetsk and Luhansk separatists",
+    "description": "Early sanctions and Germany’s action on Nord Stream 2 show how Western governments responded before the full-scale invasion. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "uk",
+      "label": "The first British sanctions package",
+      "scope_note": "Compare its actual targets and competing assessments of the first wave."
+    },
+    {
+      "id": "eu",
+      "label": "The EU’s announced response",
+      "scope_note": "The EU leadership statement concerns the recognition decision and unspecified targets involved in it."
+    },
+    {
+      "id": "gas",
+      "label": "The Nord Stream 2 decision",
+      "scope_note": "Certification and the possible effect on prices or supplies are different claims."
+    },
+    {
+      "id": "effects",
+      "label": "Expected economic costs",
+      "scope_note": "Forecasts depend on the instruments, countries and sector in view."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "China Daily",
+      "country": "China",
+      "article": {
+        "id": "6ef88838-1b02-44a3-9c44-0eb2896fa0a5",
+        "title": "EU says to impose sanctions against Russia's recognition of two regions in eastern Ukraine",
+        "url": "https://www.chinadaily.com.cn/a/202202/22/WS62144054a310cdd39bc881b8.html",
+        "publication_date": "2022-02-22",
+        "text_sha256": "1d3400ba9ab8d1802ea0094e2edcfa64e3d32b80ae8f2bf7a5a3ebffd0dc553b"
+      },
+      "attention": "The announcement is presented through the EU leaders’ legal condemnation and their pledge of sanctions.",
+      "claims": [
+        {
+          "id": "CD01",
+          "text": "Michel and von der Leyen say Russia’s decision breaches international law and the Minsk agreements.",
+          "topics": [
+            "eu"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Charles Michel and Ursula von der Leyen",
+              "role": "Presidents of the European Council and European Commission",
+              "country": "European Union",
+              "country_basis": "Institutional affiliation stated in the article."
+            }
+          ],
+          "attention": "The legal violation supplies their justification for a response.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"This step is a blatant violation of international law as well as of the Minsk agreements,\" said the statement.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CD02",
+          "text": "The EU leaders pledge sanctions against people involved in recognition of the separatist entities.",
+          "topics": [
+            "eu"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Charles Michel and Ursula von der Leyen",
+              "role": "Presidents of the European Council and European Commission",
+              "country": "European Union",
+              "country_basis": "Institutional affiliation stated in the article."
+            }
+          ],
+          "attention": "The target is defined by involvement in the recognition decision.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"The Union will react with sanctions against those involved in this illegal act.\"",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "675f877e-7921-4ff2-8021-0e4fc45402d1",
+        "title": "Germany halts Nord Stream 2 and Russia responds with a stark warning",
+        "url": "https://www.cnn.com/2022/02/22/business/nord-stream-2-germany-russia/index.html",
+        "publication_date": "2022-02-22",
+        "text_sha256": "f686ff3da8c254329e32f5cf120b281364ff68311309d3ebb103eb927880e887"
+      },
+      "attention": "Certification opens the story. It goes on to explain the consequences for a completed pipeline and Europe’s supply exposure.",
+      "claims": [
+        {
+          "id": "CNN01",
+          "text": "Scholz says Germany is taking the administrative step needed to stop Nord Stream 2 certification.",
+          "topics": [
+            "gas"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Olaf Scholz",
+              "role": "German chancellor",
+              "country": "Germany",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He identifies certification as the lever.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Berlin, February 22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "It sounds very technocratic but it is the necessary administrative step in order to stop certification of the pipeline,\" Chancellor Olaf Scholz said in Berlin.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN02",
+          "text": "CNN explains that gas cannot flow through Nord Stream 2 from Russia to Germany without the missing certification.",
+          "topics": [
+            "gas",
+            "effects"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The article separates construction from operation.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Baltic Sea pipeline, February 22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Without that, natural gas cannot flow through the Baltic Sea pipeline from Russia to Germany.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN03",
+          "text": "Medvedev predicts a sharp rise in European gas prices after Germany’s move.",
+          "topics": [
+            "gas",
+            "effects"
+          ],
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "An attributed expectation or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmitry Medvedev",
+              "role": "Deputy chair of Russia’s Security Council",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The Russian response emphasizes potential costs to consumers.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Still, Dmitry Medvedev, deputy chairman of Russia's Security Council, warned after Germany's announcement that prices in Europe would skyrocket.",
+            "paragraphs": [
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "Financial Times",
+      "country": "United Kingdom",
+      "article": {
+        "id": "303c9807-b151-41fb-8544-b04ff4dedab7",
+        "title": "Boris Johnson under fire over ‘peashooter’ Russian sanctions",
+        "url": "https://www.ft.com/content/d9ec9b5d-1181-43fb-b6d2-44f0b5995d24",
+        "publication_date": "2022-02-22",
+        "text_sha256": "c46bf0d423a0403f07af1b8c4c19b1c841e1b4afa6b805ba89f5e0a10e563adf"
+      },
+      "attention": "Criticism of the first British package leads, followed by a detailed account of its targets, limits and possible next steps.",
+      "claims": [
+        {
+          "id": "FT01",
+          "text": "FT reports initial UK sanctions aimed at five medium-sized or small Russian banks and three wealthy individuals close to Putin.",
+          "topics": [
+            "uk"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The piece foregrounds the size and limited number of targets.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "House of Commons announcement, February 22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The reaction came after the UK prime minister announced punitive measures in the House of Commons that targeted five medium-sized or small Russian banks and three billionaires close to Vladimir Putin.",
+            "paragraphs": [
+              6,
+              7,
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT02",
+          "text": "Johnson describes his first measures as severe and says the response will be ratcheted up.",
+          "topics": [
+            "uk",
+            "effects"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Boris Johnson",
+              "role": "UK prime minister",
+              "country": "United Kingdom",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The prime minister presents initial measures as strong with capacity to escalate.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "“draconian”",
+            "paragraphs": [
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "supporting_sentence": "Johnson claimed the measures were “draconian” and would be ratcheted up, but Sir"
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT03",
+          "text": "Duncan Smith calls for heavier measures immediately.",
+          "topics": [
+            "uk",
+            "effects"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Iain Duncan Smith",
+              "role": "Conservative MP and former party leader",
+              "country": "United Kingdom",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The criticism is aimed at the timing and strength of the first round.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "House of Commons, February 22.",
+          "stance": {
+            "label": "Criticizes",
+            "target": "Strength of the first package"
+          },
+          "evidence": {
+            "quote": "Duncan Smith told MPs that Britain needed to hit Russia “hard and hit them now”.",
+            "paragraphs": [
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "Global Times",
+      "country": "China",
+      "article": {
+        "id": "6716a820-94a2-4b1b-8b58-382879927fdf",
+        "title": "Russia can withstand Western sanctions after years of preparation: Chinese analysts",
+        "url": "https://www.globaltimes.cn/page/202202/1252900.shtml",
+        "publication_date": "2022-02-22",
+        "text_sha256": "bd23556429dfcf90a81e5bcd5fe0da1bb25bc36fda0f1c36ca0745c16b007fe4"
+      },
+      "attention": "The article emphasizes assessments of Russian resilience and examines how a broader round of sanctions might increase the cost.",
+      "claims": [
+        {
+          "id": "GT01",
+          "text": "Cui argues the first wave avoids specific industries and the core of Russia’s economy, limiting its impact.",
+          "topics": [
+            "effects"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Cui Hongjian",
+              "role": "European studies scholar cited by Global Times",
+              "country": "China",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The analyst judges economic reach by which sectors and institutions the measures touch.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"The first batch of sanctions is not targeted at either specific industries or the core of the Russian economy, so the impact is minimal,\" Cui Hongjian, director of the Department of European Studies at",
+            "paragraphs": [
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "GT02",
+          "text": "Cui says follow-up measures could reach energy, finance and military activity.",
+          "topics": [
+            "effects"
+          ],
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "An attributed expectation or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Cui Hongjian",
+              "role": "European studies scholar cited by Global Times",
+              "country": "China",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "His forecasts separate the first wave from potential later restrictions.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Cui said that the follow-up measures, if they will be taken as threatened, could be more concrete and wide-ranging, involving energy, finance and military dimensions.",
+            "paragraphs": [
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "3528bf7d-2582-4638-a43c-33aa193e7fd2",
+        "title": "Глава МИД Британии подписала первый пакет санкций против России",
+        "url": "https://iz.ru/1295424/2022-02-22/glava-mid-britanii-podpisala-pervyi-paket-sanktcii-protiv-rossii",
+        "publication_date": "2022-02-22",
+        "text_sha256": "2d5b26339e1838b90bbca50e0e3a91651a8b4158ecc7fd3571d8ff96d2bee05a"
+      },
+      "attention": "Truss’s signing is the news hook, followed by a list of the banks and individuals and her condition for further steps.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "Truss says she signed a first wave directed at oligarchs and banks close to the Kremlin.",
+          "topics": [
+            "uk"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Liz Truss",
+              "role": "UK foreign secretary",
+              "country": "United Kingdom",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The article emphasizes signature and who was targeted.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "«Сегодня я подписала первую волну санкций, направленных против олигархов и банков, близких к Кремлю.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Truss says she signed a first wave directed at oligarchs and banks close to the Kremlin."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "Truss says sanctions will continue if Russia refuses to de-escalate.",
+          "topics": [
+            "uk"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Liz Truss",
+              "role": "UK foreign secretary",
+              "country": "United Kingdom",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The promise is conditional on Russian conduct.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Мы продолжим использовать санкции, если Россия откажется от деэскалации",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "supporting_sentence": "Мы продолжим использовать санкции, если Россия откажется от деэскалации», — написала Трасс в своем аккаунте в Twitter, прикрепив к публикации фотографию, как она ставит подпись под документом.",
+            "paraphrase": "Truss says sanctions will continue if Russia refuses to de-escalate."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I03",
+          "text": "Johnson identifies five targeted banks, including Bank Rossiya and Promsvyazbank.",
+          "topics": [
+            "uk"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Boris Johnson",
+              "role": "UK prime minister",
+              "country": "United Kingdom",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The announcement gives names behind the general category of targeted bank.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Ранее в этот день премьер-министр Соединенного Королевства Борис Джонсон объявил о введении санкций против банка «Россия», Генбанка, Промсвязьбанка, Черноморского банка развития и реконструкции, а также Индустриального сберегательного банка.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Johnson identifies five targeted banks, including Bank Rossiya and Promsvyazbank."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "f8be7d6f-195d-49d0-9773-91281c07dfd2",
+        "title": "Bundestag Committee: Nord Stream 2 Suspension Harms Many EU Countries",
+        "url": "https://sputniknews.com/20220222/bundestag-committee-nord-stream-2-suspension-harms-many-eu-countries-1093278242.html",
+        "publication_date": "2022-02-22",
+        "text_sha256": "4e42fa73faf325057dde1d0d959b4f450dcaa793f4af3c928e2311e6f84b11a3"
+      },
+      "attention": "The piece leads on German lawmakers’ warning about costs and then gives Baerbock’s account of certification and solidarity with Ukraine.",
+      "claims": [
+        {
+          "id": "S01",
+          "text": "The quoted German lawmakers argue freezing Nord Stream 2 harms Russia, Germany and twelve other EU countries.",
+          "topics": [
+            "gas",
+            "effects"
+          ],
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "An attributed expectation or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "German lawmakers cited by Sputnik",
+              "role": "Lawmakers quoted on the pipeline dispute",
+              "country": "Germany",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "Their warning broadens the set of countries expected to bear costs.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"The 'freezing' of Nord Stream 2 harms not only Russia, but also Germany and twelve other EU countries.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S02",
+          "text": "Baerbock says Russia must face consequences over Nord Stream 2 because it breached promises to return to dialogue.",
+          "topics": [
+            "gas"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Annalena Baerbock",
+              "role": "German foreign minister",
+              "country": "Germany",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "She frames the decision as a consequence of Moscow’s conduct.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Before an EU foreign ministers’ meeting, February 22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Russia has now breached everything which they were promising that they are coming back to the table of dialogue, and now they have to feel the consequences also in regards to Nord Stream 2,\"",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "4bfd7372-03c5-4818-8c4e-f3114e574f22",
+        "title": "London's sanctions will affect people who support ‘Russia’s war machine’",
+        "url": "https://tass.com/politics/1408157",
+        "publication_date": "2022-02-22",
+        "text_sha256": "b17ec6526fe89a5dc1652e80d71424c60a0b54265b5136d4de8d6d26677b4b88"
+      },
+      "attention": "Johnson’s characterization of who the sanctions are meant to affect leads, followed by the chronology in eastern Ukraine.",
+      "claims": [
+        {
+          "id": "T01",
+          "text": "Johnson says the UK will introduce a sanctions package immediately.",
+          "topics": [
+            "uk"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Boris Johnson",
+              "role": "UK prime minister",
+              "country": "United Kingdom",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The dispatch stresses the timing of the response.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"We will immediately institute a package of economic sanctions,\" Johnson told reporters.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "Johnson says the package will target interests inside Russia and affect people backing what he calls Russia’s war machine.",
+          "topics": [
+            "uk",
+            "effects"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Boris Johnson",
+              "role": "UK prime minister",
+              "country": "United Kingdom",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He emphasizes the intended pressure on economic supporters of the war.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-02-22.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "targeting Russian economic interests as hard as we can",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "supporting_sentence": "According to him, the sanctions would be \"targeted not just at entities in Donbass and Lugansk and Donetsk, but in Russia itself - targeting Russian economic interests as hard as we can.\" The restrictions would primarily affect those who support Russia’s war machine\""
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "izvestia",
+      "target": "ft",
+      "source_claim": "I03",
+      "target_claim": "FT01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "uk",
+      "label": "Named banks substantiate the five-bank list",
+      "reason": "Johnson’s list gives names for the banking portion of the package summarized by FT.",
+      "caveat": "Both passages refer to London’s initial package. The evidence here concerns banks.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E02",
+      "source": "izvestia",
+      "target": "tass",
+      "source_claim": "I01",
+      "target_claim": "T01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "uk",
+      "label": "A signed first wave follows the announcement",
+      "reason": "Truss describes signing the first wave of measures that Johnson said would be introduced immediately.",
+      "caveat": "The articles report different official statements about the same British response.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E03",
+      "source": "cnn",
+      "target": "sputnik",
+      "source_claim": "CNN02",
+      "target_claim": "S02",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "gas",
+      "label": "Certification gives the decision practical force",
+      "reason": "The missing approval prevents Nord Stream 2 from beginning operation, which explains the consequence Baerbock describes.",
+      "caveat": "The evidence concerns this unopened pipeline.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E04",
+      "source": "cnn",
+      "target": "sputnik",
+      "source_claim": "CNN03",
+      "target_claim": "S01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "effects",
+      "label": "Gas prices and wider economic harms",
+      "reason": "Both passages anticipate costs linked to the freeze. Medvedev discusses gas prices and the lawmakers give a broader geographic claim.",
+      "caveat": "Neither supplies a measure of actual country-by-country effects."
+    },
+    {
+      "id": "E05",
+      "source": "global_times",
+      "target": "ft",
+      "source_claim": "GT01",
+      "target_claim": "FT03",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "effects",
+      "label": "Economic reach and adequacy of the UK answer",
+      "reason": "Limited first-wave coverage provides a point of comparison with the UK MP’s call for greater force.",
+      "caveat": "Cui comments on a broader set of sanctions and the MP focuses on British policy."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "outlet": "Censor.NET",
+      "country": "Ukraine",
+      "article_id": "60067189-8a3a-436d-b0b5-aba3f2998f12",
+      "article_title": "Donbas update: Two soldiers killed, 12 wounded amid 84 ceasefire violations by enemy forces",
+      "article_url": "https://censor.net/en/news/3317875/donbas_update_two_soldiers_killed_12_wounded_amid_84_ceasefire_violations_by_enemy_forces",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "This day includes distinct UK, EU and German actions after recognition of the separatist entities. Keep the initial UK measures separate from possible future packages and from the German pipeline certification decision.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda"
+    },
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-02-22",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "credibility_of_initial_sanctions",
+        "framing_dimension_label": "Credibility of initial sanctions"
+      },
+      {
+        "framing_dimension_id": "energy_policy_as_a_consequence",
+        "framing_dimension_label": "Energy policy as a consequence"
+      },
+      {
+        "framing_dimension_id": "justifying_a_policy_response_to_recognition",
+        "framing_dimension_label": "Justifying a policy response to recognition"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "ft",
+        "target": "tass",
+        "source_claim": "FT03",
+        "target_claim": "T02",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "credibility_of_initial_sanctions",
+        "shared_focus": "Whether the first British response reflects the pressure London can exert",
+        "source_lens": "A first wave requiring immediate strengthening",
+        "target_lens": "An immediate effort to hit war backers hard",
+        "label": "A first wave requiring immediate strengthening vs. An immediate effort to hit war backers hard",
+        "reason": "Duncan Smith’s urgent demand questions the adequacy of the pressure foregrounded by Johnson.",
+        "caveat": "The comparison concerns British political judgments about the first round. It does not measure its eventual effects.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      },
+      {
+        "id": "F02",
+        "source": "cnn",
+        "target": "sputnik",
+        "source_claim": "CNN02",
+        "target_claim": "S02",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "energy_policy_as_a_consequence",
+        "shared_focus": "Why halting a certification process changes what Russia can do with Nord Stream 2",
+        "source_lens": "An unused pipeline held behind a regulatory gate",
+        "target_lens": "Withholding certification as a penalty for Moscow",
+        "label": "An unused pipeline held behind a regulatory gate reinforces Withholding certification as a penalty for Moscow",
+        "reason": "CNN explains the practical restriction behind the regulatory choice Baerbock describes as a consequence.",
+        "caveat": "Existing routes remain outside the claim.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The immediate leverage over the ability to start using this pipeline."
+      },
+      {
+        "id": "F03",
+        "source": "china_daily",
+        "target": "sputnik",
+        "source_claim": "CD01",
+        "target_claim": "S02",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "justifying_a_policy_response_to_recognition",
+        "shared_focus": "Why officials treated recognition as grounds for imposing penalties",
+        "source_lens": "Recognition framed as a breach of law and prior commitments",
+        "target_lens": "A consequence imposed through pipeline certification",
+        "label": "Recognition framed as a breach of law and prior commitments reinforces A consequence imposed through pipeline certification",
+        "reason": "The EU leaders identify the Minsk commitments that give substance to the German minister’s claim that Moscow had abandoned dialogue.",
+        "caveat": "The EU statement does not endorse this specific pipeline measure.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The justification for imposing a penalty in response to the recognition decision."
+      }
+    ]
+  }
+}

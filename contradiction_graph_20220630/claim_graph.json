@@ -8,6 +8,54 @@
   },
   "topics": [
     {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
+    },
+    {
+      "id": "export_routes_and_available_supply",
+      "label": "Export routes and available supply"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "safe_routes_for_civilians",
+      "label": "Safe routes for civilians"
+    },
+    {
+      "id": "reported_figures",
+      "label": "Reported figures"
+    },
+    {
+      "id": "disputed_attribution",
+      "label": "Disputed attribution"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +75,24 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "The withdrawal of Russian troops from Snake Island in the Black Sea is confirmed by recent satellite images.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The withdrawal of Russian troops from Snake Island in the Black Sea is confirmed by recent satellite images.",
@@ -50,9 +100,74 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "C01"
+        },
+        {
+          "text": "According to Censor.NЕТ, Sky News, published photos taken by Maxar Technologies.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to Censor.NЕТ, Sky News, published photos taken by Maxar Technologies.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "C02"
+        },
+        {
+          "text": "The photos appeared after Russia announced today the withdrawal of the garrison from the island.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russia",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "The photos appeared after Russia announced today the withdrawal of the garrison from the island.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "C03"
         }
       ]
     },
@@ -70,22 +185,22 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
           "text": "Russian troops have left Snake Island in the Black Sea, the Ukrainian Armed Forces said Thursday, after they carried out what they said was a “successful” operation.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Ukrainian Armed Forces",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "security_and_military_implications",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Russian troops have left Snake Island in the Black Sea, the Ukrainian Armed Forces said Thursday, after they carried out what they said was a “successful” operation.",
@@ -93,9 +208,673 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN01"
+        },
+        {
+          "text": "Known as Zmiinyi Ostriv in Ukrainian, Snake Island lies around 30 miles (48 kilometers) off the coast of Ukraine and is close to the sea lanes leading to the Bosphorus and Mediterranean.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Known as Zmiinyi Ostriv in Ukrainian, Snake Island lies around 30 miles (48 kilometers) off the coast of Ukraine and is close to the sea lanes leading to the Bosphorus and Mediterranean.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN02"
+        },
+        {
+          "text": "Moscow had never laid claim to Snake Island before this year, and it’s a long way from any part of the Russian mainland.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Moscow had never laid claim to Snake Island before this year, and it’s a long way from any part of the Russian mainland.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN03"
+        },
+        {
+          "text": "It’s more than 180 miles from Crimea, annexed by Russia in 2014, and so there is no geographical or historical basis for Russia to claim it now.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It’s more than 180 miles from Crimea, annexed by Russia in 2014, and so there is no geographical or historical basis for Russia to claim it now.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN04"
+        },
+        {
+          "text": "He paid tribute to those behind the manufacturing of the Ukrainian self-propelled howitzer ‘Bodogan,’ saying it “played an important role in the liberation of the island,” and said “Thanks to foreign partners for the provided means of destruction.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He paid tribute to those behind the manufacturing of the Ukrainian self-propelled howitzer ‘Bodogan,’ saying it “played an important role in the liberation of the island,” and said “Thanks to foreign partners for the provided means of destruction.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Zaluzhniy also thanked the Ukrainian Armed Forces from the Odesa region, which Snake Island is a part of, “who took the maximum measures to liberate a strategically important part of our territory.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Zaluzhniy also thanked the Ukrainian Armed Forces from the Odesa region, which Snake Island is a part of, “who took the maximum measures to liberate a strategically important part of our territory.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN06"
+        },
+        {
+          "text": "Ukraine’s armed forces had “achieved their goal” in driving Russian troops from Snake Island, spokeswoman for the Ukrainian Military’s Southern Command, Natalia Humenyuk, said, but she cautioned it may be “too early” to establish an outpost there.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukrainian Military’s Southern Command",
+              "role": "Natalia Humenyuk"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Ukraine’s armed forces had “achieved their goal” in driving Russian troops from Snake Island, spokeswoman for the Ukrainian Military’s Southern Command, Natalia Humenyuk, said, but she cautioned it may be “too early” to establish an outpost there.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN07"
+        },
+        {
+          "text": "“We can state that a powerful rocket artillery assault that we have been conducting for some time, during the entire military operation, on this small enemy outpost has achieved its goal.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukrainian Military’s Southern Command",
+              "role": "Natalia Humenyuk"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "“We can state that a powerful rocket artillery assault that we have been conducting for some time, during the entire military operation, on this small enemy outpost has achieved its goal.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN08"
+        },
+        {
+          "text": "Although the Ukrainian military saw Russian troops evacuate using speedboats, Humenyuk said investigation needs to take place into possible “diversion tools left behind” before claiming back the island.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Humenyuk",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "Although the Ukrainian military saw Russian troops evacuate using speedboats, Humenyuk said investigation needs to take place into possible “diversion tools left behind” before claiming back the island.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN09"
+        },
+        {
+          "text": "“Our forces haven’t landed on the island yet,” she added, clarifying it is not clear if Russian troops had withdrawn completely.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Humenyuk",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "“Our forces haven’t landed on the island yet,” she added, clarifying it is not clear if Russian troops had withdrawn completely.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN10"
+        },
+        {
+          "text": "However, Russia gave a slightly different narrative of the events on the island.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "However, Russia gave a slightly different narrative of the events on the island.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN11"
+        },
+        {
+          "text": "Russian army spokesman Igor Konashenkov said at a briefing that its forces left the island “as a gesture of goodwill.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Igor Konashenkov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Russian army spokesman Igor Konashenkov said at a briefing that its forces left the island “as a gesture of goodwill.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN12"
+        },
+        {
+          "text": "He added that “the Armed Forces of the Russian Federation finished fulfilling the assigned tasks in Snake Island and withdrew the garrison that had been operating there.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "He added that “the Armed Forces of the Russian Federation finished fulfilling the assigned tasks in Snake Island and withdrew the garrison that had been operating there.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN13"
+        },
+        {
+          "text": "Konashenkov intimated that the removal of Russian troops should allow an easing for the passage of grain, “this solution will prevent Kyiv from speculating on an impending grocery crisis citing the inability to export grain due to total control of the northwestern part of the Black Sea by Russia.”",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Konashenkov intimated that the removal of Russian troops should allow an easing for the passage of grain, “this solution will prevent Kyiv from speculating on an impending grocery crisis citing the inability to export grain due to",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Konashenkov intimated that the removal of Russian troops should allow an easing for the passage of grain, “this solution will prevent Kyiv from speculating on an impending grocery crisis citing the inability to export grain due to total control of the northwestern part of the Black Sea by Russia.”",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN14"
+        },
+        {
+          "text": "“In Russia, they say about the alleged withdrawal of troops from Snake Island and present it as a ‘gesture of goodwill.’",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "“In Russia, they say about the alleged withdrawal of troops from Snake Island and present it as a ‘gesture of goodwill.’",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN15"
+        },
+        {
+          "text": "“First, the Ukrainian Armed Forces have knocked the Russians out of Snake Island,” Yermak added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Yermak",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "“First, the Ukrainian Armed Forces have knocked the Russians out of Snake Island,” Yermak added.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN16"
+        },
+        {
+          "text": "Snake Island is part of the Odesa region, through which much of Ukraine’s agricultural wealth travels to global markets.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Snake Island is part of the Odesa region, through which much of Ukraine’s agricultural wealth travels to global markets.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN17"
+        },
+        {
+          "text": "In normal times, Ukraine would export around three-quarters of the grain it produces.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "In normal times, Ukraine would export around three-quarters of the grain it produces.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN18"
+        },
+        {
+          "text": "According to data from the European Commission, about 90% of these exports were shipped by sea, from Ukraine’s Black Sea ports.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "According to data from the European Commission, about 90% of these exports were shipped by sea, from Ukraine’s Black Sea ports.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN19"
+        },
+        {
+          "text": "Ukraine’s defense intelligence chief, Kyrylo Budanov, said in May that whoever holds Snake Island controls “the surface and to some extent the air situation in southern Ukraine.”",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ukraine’s defense intelligence chief, Kyrylo Budanov, said in May that whoever holds Snake Island controls “the surface and to some extent the air situation in southern Ukraine.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN20"
+        },
+        {
+          "text": "Last year, President Volodymyr Zelensky flew to Snake Island, where there are no voters but some sheep, to emphasize that it mattered.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Last year, President Volodymyr Zelensky flew to Snake Island, where there are no voters but some sheep, to emphasize that it mattered.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN21"
+        },
+        {
+          "text": "“This island, like the rest of our territory, is Ukrainian land, and we will defend it with all our might,” he said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“This island, like the rest of our territory, is Ukrainian land, and we will defend it with all our might,” he said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "CNN22"
         }
       ]
     },
@@ -113,32 +892,471 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "The defence ministry said its withdrawal from Snake Island would prevent Kyiv",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The recapture of the island gives Ukraine a strategic outpost close to key shipping lanes and other contested areas of the Black Sea © Planet Labs PBC/ReutersRussia withdrew forces from the strategic Black Sea outpost of Snake Island in what the defence ministry described as a “gesture of goodwill” to help restore Ukrainian grain shipments, but which Kyiv claimed was a humiliating retreat.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
           },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
-              "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Kyiv",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
           "evidence": {
-            "quote": "The defence ministry said its withdrawal from Snake Island would prevent Kyiv",
+            "quote": "The recapture of the island gives Ukraine a strategic outpost close to key shipping lanes and other contested areas of the Black Sea © Planet Labs PBC/ReutersRussia withdrew forces from the strategic Black Sea outpost of Snake",
             "paragraphs": [
-              56
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The recapture of the island gives Ukraine a strategic outpost close to key shipping lanes and other contested areas of the Black Sea © Planet Labs PBC/ReutersRussia withdrew forces from the strategic Black Sea outpost of Snake Island in what the defence ministry described as a “gesture of goodwill” to help restore Ukrainian grain shipments, but which Kyiv claimed was a humiliating retreat.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT01"
+        },
+        {
+          "text": "The ministry on Thursday said its troops had “finished fulfilling their tasks”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Thursday",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The ministry on Thursday said its troops had “finished fulfilling their tasks”",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT02"
+        },
+        {
+          "text": "Kyiv rejected this, saying it had driven Russian forces from Snake Island with an artillery bombardment.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Kyiv rejected this, saying it had driven Russian forces from Snake Island with an artillery bombardment.",
+            "paragraphs": [
+              11,
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT03"
+        },
+        {
+          "text": "Foreign minister Dmytro Kuleba said the victory showed that allies “should not be wary of providing Ukraine with more heavy weapons”.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmytro Kuleba",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Foreign minister Dmytro Kuleba said the victory showed that allies “should not be wary of providing Ukraine with more heavy weapons”.",
+            "paragraphs": [
+              12,
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT04"
+        },
+        {
+          "text": "Andriy Yermak, chief of staff to Ukraine’s president Volodymyr Zelenskyy, posted a picture on Twitter of plumes of smoke billowing from the island and hailed the “great job” of the armed forces.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Andriy Yermak, chief of staff to Ukraine’s president Volodymyr Zelenskyy, posted a picture on Twitter of plumes of smoke billowing from the island and hailed the “great job” of the armed forces.",
+            "paragraphs": [
+              14,
+              15,
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT05"
+        },
+        {
+          "text": "The recapture of Snake Island gives Ukraine a strategic outpost close to key shipping lanes and other contested areas of the Black Sea, as well as an important symbolic victory.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The recapture of Snake Island gives Ukraine a strategic outpost close to key shipping lanes and other contested areas of the Black Sea, as well as an important symbolic victory.",
+            "paragraphs": [
+              17,
+              18,
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT06"
+        },
+        {
+          "text": "Little more than an outcrop of rock, the 0.2 sq km island received global attention in the early days of the conflict when a Russian cruiser demanded the Ukrainian contingent based there surrender, only to receive the reply: “Russian warship, go fuck yourself!”",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Little more than an outcrop of rock, the 0.2 sq km island received global attention in the early days of the conflict when a Russian cruiser demanded the Ukrainian contingent based there surrender, only to receive the reply: “Russian warship, go fuck yourself!”",
+            "paragraphs": [
+              20,
+              21,
+              22,
+              23
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT07"
+        },
+        {
+          "text": "“The occupiers have left Snake Island after failing to cope with fire from our artillery, rocket, and air strikes,” Valery Zaluzhny, commander-in-chief of Ukraine’s armed forces, said in a statement.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Valery Zaluzhny",
+              "role": "commander-in-chief of Ukraine’s armed forces",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "“The occupiers have left Snake Island after failing to cope with fire from our artillery, rocket, and air strikes,” Valery Zaluzhny, commander-in-chief of Ukraine’s armed forces, said in a statement.",
+            "paragraphs": [
+              30,
+              31,
+              32
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT08"
+        },
+        {
+          "text": "Zaluzhny thanked “foreign partners for supplying offensive weapons” but did not say what other weapons Ukraine used to attack the island.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Zaluzhny thanked “foreign partners for supplying offensive weapons” but did not say what other weapons Ukraine used to attack the island.",
+            "paragraphs": [
+              33,
+              34
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT09"
+        },
+        {
+          "text": "Ukraine this month said it used US-made Harpoon anti-ship missiles to sink a Russian tugboat, the first time it has said it used western weapons against Russian targets in the Black Sea.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Ukraine this month said it used US-made Harpoon anti-ship missiles to sink a Russian tugboat, the first time it has said it used western weapons against Russian targets in the Black Sea.",
+            "paragraphs": [
+              39,
+              40,
+              41
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT10"
+        },
+        {
+          "text": "The increased Ukrainian firepower made the costs of retaining Snake Island too difficult for Russia, said defence analysts, and offers hope for unblocking grain shipments from the nearby port of Odesa.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The increased Ukrainian firepower made the costs of retaining Snake Island too difficult for Russia, said defence analysts, and offers hope for unblocking grain shipments from the nearby port of Odesa.",
+            "paragraphs": [
+              42,
+              43,
+              44
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT11"
+        },
+        {
+          "text": "Russia has blockaded all of Ukraine’s Black Sea ports, seized ports in the neighbouring Azov Sea and repeatedly struck key infrastructure for Ukraine’s grain exports, including railways and grain silos.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Russia has blockaded all of Ukraine’s Black Sea ports, seized ports in the neighbouring Azov Sea and repeatedly struck key infrastructure for Ukraine’s grain exports, including railways and grain silos.",
+            "paragraphs": [
+              45,
+              46,
+              47
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT12"
+        },
+        {
+          "text": "The defence ministry said its withdrawal from Snake Island would prevent Kyiv from speculating “on the coming food crisis by saying it cannot transport grain because of Russia’s total control of the north-western part of the Black Sea”.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The defence ministry said its withdrawal from Snake Island would prevent Kyiv from speculating “on the coming food crisis by saying it cannot transport grain because of Russia’s total control of the north-western part of the Black Sea”.",
+            "paragraphs": [
+              56,
+              57,
+              58
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT13"
+        },
+        {
+          "text": "However, Kyiv said UN-led talks have stalled because Moscow was intent on using them to cement its dominance of the Black Sea.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kyiv",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "However, Kyiv said UN-led talks have stalled because Moscow was intent on using them to cement its dominance of the Black Sea.",
+            "paragraphs": [
+              59,
+              60
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "FT14"
         }
       ]
     },
@@ -156,22 +1374,301 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Остров Змеиный в Черном море, входящий в состав Одесской области Украины, перешел под контроль ВС РФ в ходе проводимой Москвой с 24 февраля военной операции по защите Донецкой и Луганской народных республик (ДНР и ЛНР).",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Об этом решении сообщил 30 июня заместитель начальника оперативного управления украинского генштаба Алексей Громов.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Об этом решении сообщил 30 июня заместитель начальника оперативного управления украинского генштаба Алексей Громов.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "I01"
+        },
+        {
+          "text": "Такое заявление украинской стороны прозвучало после заявления Минобороны РФ о том, что Россия в качестве жеста доброй воли вывела со Змеиного свои войска.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Такое",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Такое заявление украинской стороны прозвучало после заявления Минобороны РФ о том, что Россия в качестве жеста доброй воли вывела со Змеиного свои войска.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "I02"
+        },
+        {
+          "text": "«В планах ВСУ есть установление физического контроля всего острова, на данный момент мы его контролируем с помощью нашего оружия», — заявил Громов на брифинге.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Громов",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "«В планах ВСУ есть установление физического контроля всего острова, на данный момент мы его контролируем с помощью нашего оружия», — заявил Громов на брифинге.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "I03"
+        },
+        {
+          "text": "В четверг на брифинге официальный представитель Министерства обороны России генерал-лейтенант Игорь Конашенков сообщил, что Вооруженные силы (ВС) РФ завершили выполнение задач на острове Змеиный и вывели находившийся там гарнизон.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Игорь Конашенков",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "В четверг на брифинге официальный представитель Министерства обороны России генерал-лейтенант Игорь Конашенков сообщил, что Вооруженные силы (ВС) РФ завершили выполнение задач на острове Змеиный и вывели находившийся там гарнизон.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "I04"
+        },
+        {
+          "text": "Как отметил Конашенков, тем самым мировому сообществу было продемонстрировано, что Россия не препятствует усилиям ООН для организации гуманитарного коридора по вывозу сельскохозяйственной продукции с территории Украины.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Как",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "safe_routes_for_civilians"
+          ],
+          "evidence": {
+            "quote": "Как отметил Конашенков, тем самым мировому сообществу было продемонстрировано, что Россия не препятствует усилиям ООН для организации гуманитарного коридора по вывозу сельскохозяйственной продукции с территории Украины.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "I05"
+        },
+        {
+          "text": "Как заявил тогда же доктор военных наук Константин Сивков, Украина не получит никаких «козырей» от изменения ситуации на острове, а попытки украинских военных высадиться на Змеиный будут нейтрализованы Россией.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Как",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Как заявил тогда же доктор военных наук Константин Сивков, Украина не получит никаких «козырей» от изменения ситуации на острове, а попытки украинских военных высадиться на Змеиный будут нейтрализованы Россией.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "I06"
+        },
+        {
+          "text": "Ранее, 26 июня, Конашенков доложил о провале очередной попытки вооруженных сил Украины (ВСУ) атаковать остров Змеиный.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Ранее, 26 июня, Конашенков доложил о провале очередной попытки вооруженных сил Украины (ВСУ) атаковать остров Змеиный.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "I07"
+        },
+        {
+          "text": "Российским зенитным ракетно-пушечным комплексом «Панцирь-С» были сбиты украинский самолет Су-25 и 12 реактивных снарядов.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Российским зенитным ракетно-пушечным комплексом «Панцирь-С» были сбиты украинский самолет Су-25 и 12 реактивных снарядов.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "I08"
+        },
+        {
+          "text": "По словам генерал-лейтенанта, жертв среди личного гарнизона и разрушений объектов нет.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reported_figures"
+          ],
+          "evidence": {
+            "quote": "По словам генерал-лейтенанта, жертв среди личного гарнизона и разрушений объектов нет.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "I09"
+        },
+        {
+          "text": "Остров Змеиный в Черном море, входящий в состав Одесской области Украины, перешел под контроль ВС РФ в ходе проводимой Москвой с 24 февраля военной операции по защите Донецкой и Луганской народных республик (ДНР и ЛНР).",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "Остров Змеиный в Черном море, входящий в состав Одесской области Украины, перешел под контроль ВС РФ в ходе проводимой Москвой с 24 февраля военной операции по защите Донецкой и Луганской народных республик (ДНР и ЛНР).",
@@ -179,9 +1676,12 @@
               7
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "I10"
         }
       ]
     },
@@ -199,22 +1699,23 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
           "text": "Images published by Maxar Technologies show several vehicles and buildings destroyed in the northern part of the Snake Island, located in the Black Sea 35 kilometers south of mainland Ukraine.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Images published by Maxar Technologies show several vehicles and buildings destroyed in the northern part of the Snake Island, located in the Black Sea 35 kilometers south of mainland Ukraine.",
@@ -222,9 +1723,44 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "KI01"
+        },
+        {
+          "text": "The Russian military fled the island shortly after Ukraine fired on them, allegedly using the Ukrainian-made Bohdana self-propelled howitzer.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "disputed_attribution"
+          ],
+          "evidence": {
+            "quote": "The Russian military fled the island shortly after Ukraine fired on them, allegedly using the Ukrainian-made Bohdana self-propelled howitzer.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "KI02"
         }
       ]
     },
@@ -242,22 +1778,207 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "Zmeiniy, or Snake Island is a patch of land with a combined area of just 0.17 square km (51 acres), which is situated 40 km from Romania, currently a NATO member.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The Russian Ministry of Defense announced on Thursday that troops had left Zmeiniy Island in the Black Sea, stressing it was a demonstration of Moscow's good will amid the special op.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Russian Ministry of Defense",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "The Russian Ministry of Defense announced on Thursday that troops had left Zmeiniy Island in the Black Sea, stressing it was a demonstration of Moscow's good will amid the special op.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "S01"
+        },
+        {
+          "text": "Moscow added that now it is up to Kiev to stop the blockade in the area, since Ukraine has not yet removed the sea mines which prevent ships from leaving Black Sea ports.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Moscow",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Moscow added that now it is up to Kiev to stop the blockade in the area, since Ukraine has not yet removed the sea mines which prevent ships from leaving Black Sea ports.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "S02"
+        },
+        {
+          "text": "The troop withdrawal also shows that Russia is not opposing the establishment of a UN humanitarian corridor which would allow shipments of grain to leave Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The troop withdrawal also shows that Russia is not opposing the establishment of a UN humanitarian corridor which would allow shipments of grain to leave Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "S03"
+        },
+        {
+          "text": "Previously, this became a critical issue after the UN warned of the threat of a food crisis due to a shortage of grain exported from Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "UN",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Previously, this became a critical issue after the UN warned of the threat of a food crisis due to a shortage of grain exported from Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "S04"
+        },
+        {
+          "text": "Moscow lambasted the reports suggesting that Russian forces may be impeding the deliveries, noting that the ports were blocked by the Ukrainian military.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Moscow lambasted the reports suggesting that Russian forces may be impeding the deliveries, noting that the ports were blocked by the Ukrainian military.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "S05"
+        },
+        {
+          "text": "At the same time, the Russian Foreign Ministry added that western countries have caused the crisis by their own decisions since Russian ships delivering grain abroad were sanctioned and could neither be insured nor accepted in European ports.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Foreign Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "At the same time, the Russian Foreign Ministry added that western countries have caused the crisis by their own decisions since Russian ships delivering grain abroad were sanctioned and could neither be insured nor accepted in European ports.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "S06"
+        },
+        {
+          "text": "Zmeiniy, or Snake Island is a patch of land with a combined area of just 0.17 square km (51 acres), which is situated 40 km from Romania, currently a NATO member.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Zmeiniy, or Snake Island is a patch of land with a combined area of just 0.17 square km (51 acres), which is situated 40 km from Romania, currently a NATO member.",
@@ -265,28 +1986,159 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "S07"
+        },
+        {
+          "text": "It became part of Ukraine after the collapse of the USSR, but Bucharest has claimed it for itself, citing disagreements with Kiev about the delimitation of the continental shelf.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "It became part of Ukraine after the collapse of the USSR, but Bucharest has claimed it for itself, citing disagreements with Kiev about the delimitation of the continental shelf.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "S08"
+        },
+        {
+          "text": "Over the past months, Ukrainian forces have tried to retake the island, but failed, losing warplanes, drones and troops.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Over the past months, Ukrainian forces have tried to retake the island, but failed, losing warplanes, drones and troops.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "S09"
+        },
+        {
+          "text": "Moscow launched the special operation on February 24 in order to put an end to an eight-year- long war, waged by Ukrainian forces in Donbass, which claimed over 13,000 lives since 2014.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Moscow launched the special operation on February 24 in order to put an end to an eight-year- long war, waged by Ukrainian forces in Donbass, which claimed over 13,000 lives since 2014.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "S10"
+        },
+        {
+          "text": "Russian President Vladimir Putin said that Kiev's actions in the region amount to genocide and stressed that Ukraine should be demilitarised and de-Nazified.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian President",
+              "country": "Russia",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Russian President Vladimir Putin said that Kiev's actions in the region amount to genocide and stressed that Ukraine should be demilitarised and de-Nazified.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-30.",
+          "id": "S11"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "supportive",
+      "label": "Satellite images support the reported withdrawal",
+      "reason": "Censor.NET cites recent Maxar satellite imagery, via Sky News, as confirmation that Russian troops left Snake Island. That supplies an observational basis for the Ukrainian military’s withdrawal claim carried by CNN.",
+      "caveat": "Imagery supports the departure. Its cause and how to characterize the Ukrainian operation are separate questions.",
+      "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+      "source_claim": "C01",
+      "target_claim": "CNN01",
       "source": "censor",
       "target": "cnn",
-      "source_claim": "censor-01",
-      "target_claim": "cnn-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
       "topic": "event_coverage",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “island”, “troops”, “black”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "id": "E01",
+      "directed": true,
+      "direction": "source_to_target"
     }
   ],
   "excluded": [
@@ -316,38 +2168,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-06-30",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "withdrawal",
+        "framing_dimension_id": "withdrawal_and_repositioning_of_forces",
         "framing_dimension_label": "Withdrawal and repositioning of forces"
       }
     ],
     "edges": [
       {
-        "id": "F01",
+        "relation": "supportive",
+        "label": "Satellite images reinforce the confirmed departure",
+        "shared_focus": "Satellite images reinforce the confirmed departure",
+        "source_lens": "The withdrawal of Russian troops from Snake Island in the Black Sea is confirmed by recent satellite images",
+        "target_lens": "The defence ministry said its withdrawal from Snake Island would prevent Kyiv from speculating “on the coming food crisis by saying it cannot transport grain because of Russia’s total control of the north-western part of the Black Sea”",
+        "reason": "The satellite imagery described by Censor.NET supports the withdrawal that Russia’s Defence Ministry discusses in the Financial Times account.",
+        "caveat": "The imagery says nothing about the ministry’s stated intentions or what the withdrawal would permit Kyiv to do.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "C01",
+        "target_claim": "FT13",
         "source": "censor",
         "target": "ft",
-        "source_claim": "censor-01",
-        "target_claim": "ft-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "withdrawal",
-        "label": "Shared focus on withdrawal and repositioning of forces",
-        "shared_focus": "Withdrawal and repositioning of forces",
-        "source_lens": "Withdrawal and repositioning of forces",
-        "target_lens": "Withdrawal and repositioning of forces",
-        "reason": "The cited passages foreground this aspect through “withdrawal of Russian troops” and “withdrawal from”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "support_scope": "The imagery says nothing about the ministry’s stated intentions or what the withdrawal would permit Kyiv to do.",
+        "framing_dimension_id": "withdrawal_and_repositioning_of_forces",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

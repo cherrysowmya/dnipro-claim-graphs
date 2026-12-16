@@ -1,0 +1,985 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-03-07",
+    "date": "2022-03-07",
+    "label": "Ukraine and Russia dispute the destinations of civilian evacuation corridors",
+    "description": "The disagreement shows how the route of an evacuation could matter as much as the ceasefire announcement. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "routes",
+      "label": "Destinations and civilian choice",
+      "scope_note": "Compare Russia’s offered routes, the Ukrainian alternative and evidence of civilian preferences."
+    },
+    {
+      "id": "safety",
+      "label": "Safety and usability of the routes",
+      "scope_note": "Separate the announcement of a pause from completed, safe passage."
+    },
+    {
+      "id": "request",
+      "label": "Who asked for Russian destinations",
+      "scope_note": "The French response directly disputes the Russian ministry’s account of the request."
+    },
+    {
+      "id": "round",
+      "label": "The third round and follow-up",
+      "scope_note": "Talks judgments concern the proposals considered and whether logistics were agreed."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "China Daily",
+      "country": "China",
+      "article": {
+        "id": "abdcdaaa-3c71-4367-9d4b-71b72c435bb9",
+        "title": "Moscow, Kyiv ready for new round of talks",
+        "url": "https://www.chinadaily.com.cn/a/202203/07/WS62253f5da310cdd39bc8ab60.html",
+        "publication_date": "2022-03-07",
+        "text_sha256": "730e5fa20abcbb145ba8736b501aeb72d670edc6db83c01138bde963d8cea770"
+      },
+      "attention": "Talks timing occupies the opening. The report later treats the breakdown of the previous evacuation attempt as context for the new round.",
+      "claims": [
+        {
+          "id": "CD01",
+          "text": "Arakhamia confirms the delegations will meet again and gives no further details.",
+          "topics": [
+            "round"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "David Arakhamia",
+              "role": "Member of the Ukrainian negotiating team",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The preview registers a meeting commitment ahead of the third round.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-07.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "David Arakhamia, a Ukrainian delegation member and the parliamentary faction leader of Ukrainian President Volodymyr Zelensky's party, confirmed in a social media post that new meetings will be held, but provided no details.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CD02",
+          "text": "China Daily reports that an earlier understanding opened the prospect of evacuation but a Saturday attempt failed amid fierce fighting.",
+          "topics": [
+            "safety"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The passage distinguishes agreement and implementation.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "March 5 attempt, recalled March 7.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Russia and Ukraine agreed on Thursday on a cease-fire to open humanitarian corridors so civilians could leave areas of fighting, but it failed on Saturday amid fierce fighting in a number of cities.",
+            "paragraphs": [
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "8db61962-5ed8-4e3e-a662-dd2a40b41d66",
+        "title": "Ukraine slams Moscow's offer to evacuate civilians to Russia and Belarus as 'immoral'",
+        "url": "https://www.cnn.com/2022/03/07/europe/russia-invasion-ukraine-03-07-intl/index.html",
+        "publication_date": "2022-03-07",
+        "text_sha256": "f040d3d648a69b17aa0bf4599007f6ea69de180c735a5fc16be35d625b1b7923"
+      },
+      "attention": "Ukraine’s rejection and the destinations lead, followed by the Red Cross’s account of unresolved details and the claim and denial about Macron.",
+      "claims": [
+        {
+          "id": "CNN01",
+          "text": "Vereshchuk asks Russia to accept Ukraine’s proposed routes and agree to a ceasefire, with routes largely inside Ukraine.",
+          "topics": [
+            "routes"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Iryna Vereshchuk",
+              "role": "Ukrainian deputy prime minister",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "Kyiv puts destination choice and mutual agreement first.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 7.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Ukrainian deputy prime minister Iryna Vereshchuk responded to Russia's announcement by demanding that Moscow \"accept options for our routes, as well as ... establish a ceasefire, which we will agree on.\" Ukraine has requested",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN02",
+          "text": "Stillhart says an agreed route out of Mariupol was found to be mined on Sunday.",
+          "topics": [
+            "safety"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dominik Stillhart",
+              "role": "Director of operations, International Committee of the Red Cross",
+              "country": "Unknown"
+            }
+          ],
+          "attention": "His example identifies a concrete barrier to using an agreed route.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Mariupol, March 6.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Illustrating his point, he said some ICRC staff had tried to get out of Mariupol along an agreed route on Sunday, but soon realized \"the road indicated to them was actually mined.\"",
+            "paragraphs": [
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN03",
+          "text": "The French presidency denies that Macron asked Putin for routes leading directly into Russia.",
+          "topics": [
+            "request"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Élysée Palace",
+              "role": "French presidency statement",
+              "country": "France",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The statement explicitly rejects Moscow’s attribution.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 7.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "But the Élysée Palace responded with a statement saying this was false. It added that the \"personal demand of the President of the (French) Republic, like the rest of the allies and partners, is",
+            "paragraphs": [
+              14,
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN04",
+          "text": "Dujarric says people must be able to go where they choose and where they are safe.",
+          "topics": [
+            "routes"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Stéphane Dujarric",
+              "role": "UN secretary-general’s spokesperson",
+              "country": "Unknown"
+            }
+          ],
+          "attention": "The UN assessment centers civilian choice.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-07.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"It's important that people be able to go where they choose and where it's safe,\" UN spokesman Stéphane Dujarric told reporters, rejecting the Kremlin's proposal.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "Financial Times",
+      "country": "United Kingdom",
+      "article": {
+        "id": "6a2dc49d-0bb1-4861-b857-2a77dc7762d0",
+        "title": "‘People don’t want to go to Russia’: Putin’s ‘humanitarian corridors’ spark anger",
+        "url": "https://www.ft.com/content/36fac8f4-234c-4499-ac68-38e27f0a7f21",
+        "publication_date": "2022-03-07",
+        "text_sha256": "bde69644d6a6c4c0bdfb854fba66c3c81dfbecc06842848d05d4795bd5e8a0a3"
+      },
+      "attention": "The report foregrounds how the proposals looked to people asked to evacuate, including objections to Russian destinations and accounts of earlier failures.",
+      "claims": [
+        {
+          "id": "FT01",
+          "text": "A Ukrainian quoted by FT says people want to go somewhere safe rather than to Russia.",
+          "topics": [
+            "routes"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "A Ukrainian quoted by the Financial Times",
+              "role": "Speaker giving their view of the proposed destinations",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The article uses civilian preferences to assess the announced offer.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 7.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "told the Financial Times by phone. “People don’t want to go to Russia, they want to stay in their homeland, Ukraine. No one wants to leave.”",
+            "paragraphs": [
+              15,
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT02",
+          "text": "FT reports that people who had hoped to catch buses had to return to shelters after evacuation attempts failed.",
+          "topics": [
+            "safety"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The report connects failure to what waiting civilians experienced.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Earlier attempts summarized March 7.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Over the weekend thousands of residents inMariupoland Volnovakha who boarded buses to flee Russian forces twice had to return to dark, freezing basements and shelled-out houses. The International Committee of the Red Cross said",
+            "paragraphs": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "Global Times",
+      "country": "China",
+      "article": {
+        "id": "6ff89562-4ab4-480a-b421-3bb4a6fdb950",
+        "title": "Russian forces announce ceasefire from 0700 GMT, Ukraine ready to discuss \"non-NATO models\"",
+        "url": "https://www.globaltimes.cn/page/202203/1254212.shtml",
+        "publication_date": "2022-03-07",
+        "text_sha256": "692d097c7352b5a590a944b275d2e8961a4a406b6c1be4a73f3e675ac153f204"
+      },
+      "attention": "The dispatch leads with the Russian ministry’s announced pause and its diplomatic justification.",
+      "claims": [
+        {
+          "id": "GT01",
+          "text": "Russia’s defence ministry announces a pause and corridors for four Ukrainian cities starting at 0700 GMT Monday.",
+          "topics": [
+            "safety",
+            "routes"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Defence",
+              "role": "Military ministry statement",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The announcement establishes the offer and stated start time.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 7.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The Russian armed forces announced a ceasefire and the opening of humanitarian corridors in four Ukrainian cities starting 10 a.m. Moscow time (0700 GMT) on Monday, according to the Russian Defense Ministry. Taking into",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "GT02",
+          "text": "The Russian ministry says the March 7 corridor decision was made at Macron’s personal request to Putin.",
+          "topics": [
+            "request"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Defence",
+              "role": "Military ministry statement",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The ministry uses the French leader’s role to explain the decision.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Russia’s March 7 announcement.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Taking into account the \"catastrophic humanitarian situation and its sharp aggravation in Kiev, Kharkov, Sumy and Mariupol,\" the decision was made at the personal request of French President Emmanuel Macron to Russian President Vladimir Putin, the ministry said in a statement.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "GT03",
+          "text": "Russia’s ministry says it published the routes and notified the UN, OSCE and Red Cross.",
+          "topics": [
+            "routes"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Defence",
+              "role": "Military ministry statement",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The announcement presents publication and notifications as steps toward implementing the proposal.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-07.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Russia has published evacuation routes from the four Ukrainian cities, and reported the information to the United Nations, the Organization for Security and Cooperation in Europe, and the International Committee of the Red Cross, according to the ministry.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "073787c2-d8da-4b21-8506-f8982d9ef3e5",
+        "title": "Минобороны РФ обвинило Киев в препятствии созданию гуманитарных коридоров",
+        "url": "https://iz.ru/1302008/2022-03-07/minoborony-rf-obvinilo-kiev-v-prepiatstvii-sozdaniiu-gumanitarnykh-koridorov",
+        "publication_date": "2022-03-07",
+        "text_sha256": "366253d117eda3cc926570058430ca1b1f973514c519bb702d52fed621035e1f"
+      },
+      "attention": "The Russian ministry’s accusations against Kyiv lead. The account also identifies proposed destinations and Ukraine’s demand for alternatives.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "Mizintsev says that by 13:00 Kyiv had fulfilled none of Russia’s conditions for creating the corridors.",
+          "topics": [
+            "safety"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mikhail Mizintsev",
+              "role": "Head of Russia’s National Defence Management Center",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He assigns blame for delays to Ukraine’s response to his stated conditions.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Russia’s March 7 claim.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "«По состоянию на 13 часов украинской стороной не выполнено ни одного условия по созданию гуманитарных коридоров», — сказал начальник Национального центра управления обороной РФ генерал-полковник Михаил Мизинцев.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Mizintsev says that by 13:00 Kyiv had fulfilled none of Russia’s conditions for creating the corridors."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "Izvestia says Russia proposed routes to Belgorod and Rostov-on-Don.",
+          "topics": [
+            "routes"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The article names destinations located inside Russia.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "March 7.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Россия предлагала открыть коридоры в российские Белгород и Ростов-на-Дону.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Izvestia says Russia proposed routes to Belgorod and Rostov-on-Don."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "705db09e-d471-48c1-9cd2-0a8f90855f6f",
+        "title": "Third Round of Talks: Ukraine Assures Humanitarian Corridors Will Start Working – Russian Negotiator",
+        "url": "https://sputniknews.com/20220307/ukrainian-negotiator-small-amount-of-progress-made-in-talks-with-russia-on-humanitarian-corridors-1093666395.html",
+        "publication_date": "2022-03-07",
+        "text_sha256": "9ba719f9470af60f6bfe0422a1cbde3da81047e0b24f1cb4b00a174db30ed661"
+      },
+      "attention": "The post-talk dispatch contrasts Medinsky’s account of assurances with Podolyak’s narrower report of progress on logistics.",
+      "claims": [
+        {
+          "id": "S01",
+          "text": "Medinsky says the Ukrainian delegation gave assurances that the corridors would start working normally Tuesday.",
+          "topics": [
+            "round",
+            "safety"
+          ],
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "An attributed expectation or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Medinsky",
+              "role": "Head of Russia’s negotiating delegation",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The post-talk report puts weight on an assurance about the next day.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "After March 7 talks.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The Ukrainian delegation has given their Russian counterparts assurances that the humanitarian corridors will start working normally on Tuesday after being confronted with the issue point-blank, Russian chief negotiator Vladimir Medinsky has said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S02",
+          "text": "Podolyak reports some progress on corridor logistics and says there is no major political breakthrough.",
+          "topics": [
+            "round"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mykhailo Podolyak",
+              "role": "Adviser to Ukraine’s president’s office and negotiator",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The account grounds progress in a narrow practical issue.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "After March 7 talks.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "a small amount of progress had been made in the talks regarding the need to improve the logistics of humanitarian corridors",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "b4163800-e91a-4a77-afc8-448679b9faf2",
+        "title": "Russia will try to discuss humanitarian corridors with Ukraine again — chief delegate",
+        "url": "https://tass.com/politics/1418289",
+        "publication_date": "2022-03-07",
+        "text_sha256": "d24eb58d0681b2b3c7af2f78c6971f2d675223b391fc56df9ae091abeed02ac9"
+      },
+      "attention": "The advance briefing foregrounds Medinsky’s claim that Russia opened earlier routes and his plan to bring them up again.",
+      "claims": [
+        {
+          "id": "T01",
+          "text": "Medinsky says Russian forces and their allies opened promised routes, paused fire and left civilians free to depart safely.",
+          "topics": [
+            "safety"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Medinsky",
+              "role": "Head of Russia’s negotiating delegation",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He presents implementation as already demonstrated at the promised locations.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Ahead of the March 7 talks.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"Once again we will try to discuss with the Ukrainian side the operation of humanitarian corridors, because in all cities where we promised such corridors were open by our army and Donbass forces and",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "Medinsky says he will raise the corridor issue again in the third round.",
+          "topics": [
+            "round"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Medinsky",
+              "role": "Head of Russia’s negotiating delegation",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The planned agenda reflects unresolved practical arrangements.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-07.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The Russian delegation to the negotiations with Ukraine in a third round of talks due on Monday will try to raise the issue of humanitarian corridors once again, Russia’s chief delegate, presidential aide Vladimir Medinsky has said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "cnn",
+      "target": "global_times",
+      "source_claim": "CNN03",
+      "target_claim": "GT02",
+      "relation": "contradiction",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "request",
+      "label": "French presidency disputes attribution of routes to Macron",
+      "reason": "CNN reports that France rejected the Russian account in the context of corridors leading into Russia. GT quotes the claim of a personal request in the March 7 announcement.",
+      "caveat": "The Élysée denied the Russia-bound proposal attribution. It did not deny that Macron sought protection for civilians.",
+      "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+    },
+    {
+      "id": "E02",
+      "source": "izvestia",
+      "target": "cnn",
+      "source_claim": "I02",
+      "target_claim": "CNN01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "routes",
+      "label": "Named Russian destinations explain the demand for alternatives",
+      "reason": "Izvestia identifies two Russian destinations. That gives specific context for Vereshchuk’s insistence on options inside Ukraine.",
+      "caveat": "The passages do not characterize every route on either side’s list.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E03",
+      "source": "cnn",
+      "target": "china_daily",
+      "source_claim": "CNN02",
+      "target_claim": "CD02",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "safety",
+      "label": "An example of why an announced route might not function",
+      "reason": "The Red Cross gives a concrete example of an unusable agreed route in the same period as the failed arrangements described by China Daily.",
+      "caveat": "The Red Cross example is on Sunday and the China Daily attempt is on Saturday. It supports the general operational risk.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E04",
+      "source": "sputnik",
+      "target": "tass",
+      "source_claim": "S01",
+      "target_claim": "T01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "safety",
+      "label": "A promise about Tuesday and a claim about earlier routes",
+      "reason": "The Russian negotiator addresses two different periods and two stages of the arrangements.",
+      "caveat": "Actual passage depends on city and route."
+    },
+    {
+      "id": "E05",
+      "source": "global_times",
+      "target": "ft",
+      "source_claim": "GT01",
+      "target_claim": "FT02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "safety",
+      "label": "A new announced pause and prior failed departures",
+      "reason": "A declared opening on Monday does not itself show whether civilians could pass. FT describes earlier attempts.",
+      "caveat": "The earlier failures do not establish what happened on every Monday route."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "outlet": "Censor.NET",
+      "country": "Ukraine",
+      "article_id": "fe2c028d-5f8f-4f00-a1d1-c88a24357f39",
+      "article_title": "National Guard launched successful counterattack near Mariupol. PHOTOS",
+      "article_url": "https://censor.net/en/photo_news/3322398/national_guard_launched_successful_counterattack_near_mariupol_photos",
+      "reason": "The closest available article overlaps on “Mariupol”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent",
+      "country": "Ukraine",
+      "article_id": "a6458436-946d-400e-abec-f0828ea39e38",
+      "article_title": "Deputy PM: Over 400 bodies of fallen soldiers returned to Ukraine",
+      "article_url": "https://kyivindependent.com/deputy-pm-over-400-bodies-of-fallen-soldiers-returned-to-ukraine/",
+      "reason": "The closest available article overlaps on “Kyiv”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "Russia announced proposed exits from four cities. The routes, Ukraine’s counterproposal, reported hazards and statements about who requested the offer are separate issues. Some firsthand reports concern earlier failed evacuations.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-03-07",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "why_destinations_matter",
+        "framing_dimension_label": "Why destinations matter"
+      },
+      {
+        "framing_dimension_id": "french_role_in_the_corridor_offer",
+        "framing_dimension_label": "French role in the corridor offer"
+      },
+      {
+        "framing_dimension_id": "what_the_third_round_achieved",
+        "framing_dimension_label": "Continued contact in the third round"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F02",
+        "source": "ft",
+        "target": "cnn",
+        "source_claim": "FT01",
+        "target_claim": "CNN01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "why_destinations_matter",
+        "shared_focus": "Whether a route into Russia answers what evacuees are asking for",
+        "source_lens": "An evacuee preference for safety outside Russia",
+        "target_lens": "Ukrainian demands for routes largely within the country",
+        "label": "An evacuee preference for safety outside Russia reinforces Ukrainian demands for routes largely within the country",
+        "reason": "The opinion reported by FT gives a concrete reason for Kyiv to seek different destinations.",
+        "caveat": "One person’s statement does not represent every resident’s choice.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The part requiring an alternative to Russian destinations."
+      },
+      {
+        "id": "F03",
+        "source": "cnn",
+        "target": "global_times",
+        "source_claim": "CNN03",
+        "target_claim": "GT02",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "french_role_in_the_corridor_offer",
+        "shared_focus": "Whether French diplomacy endorsed Russia-bound corridors",
+        "source_lens": "A French call to end the offensive with Russian destinations disavowed",
+        "target_lens": "The Russian offer presented as answering Macron’s personal request",
+        "label": "A French call to end the offensive with Russian destinations disavowed vs. The Russian offer presented as answering Macron’s personal request",
+        "reason": "The two accounts assign opposing roles to France in the proposal’s origin.",
+        "caveat": "The Élysée objection concerns the Russia-bound routes and does not rule out other French humanitarian appeals.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      },
+      {
+        "id": "F05",
+        "source": "sputnik",
+        "target": "china_daily",
+        "source_claim": "S02",
+        "target_claim": "CD01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "what_the_third_round_achieved",
+        "shared_focus": "Whether resuming direct talks led to further practical discussion",
+        "source_lens": "Limited progress on civilian evacuation logistics",
+        "target_lens": "Keeping the negotiating channel open through another meeting",
+        "label": "Limited progress on civilian evacuation logistics reinforces Keeping the negotiating channel open through another meeting",
+        "reason": "Arakhamia said the delegations would meet again. Podolyak’s post-meeting report identifies work on corridor logistics, showing that the renewed contact did lead to practical discussion.",
+        "caveat": "Progress on corridor logistics alone does not establish a political breakthrough or that routes opened.",
+        "support_scope": "The expectation that the delegations would resume talks and take up practical issues.",
+        "direction_reason": "The first passage supplies a concrete example supporting the part of the target’s framing named below."
+      }
+    ]
+  }
+}

@@ -8,8 +8,44 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "status_and_treatment_of_captives",
+      "label": "Status and treatment of captives"
     }
   ],
   "nodes": [
@@ -27,22 +63,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "Defenders of Severodonetsk will move away from the city to new, more fortified positions.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "Defenders of Severodonetsk will move away from the city to new, more fortified positions.",
@@ -50,9 +87,232 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "C01"
+        },
+        {
+          "text": "The head of the Luhansk regional military administration Sergey Haidai reported about it, informs Censor.NET.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Sergey Haidai",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The head of the Luhansk regional military administration Sergey Haidai reported about it, informs Censor.NET.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "C02"
+        },
+        {
+          "text": "According to him, such a decision has already been made.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "According to him, such a decision has already been made.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "C03"
+        },
+        {
+          "text": "\"They have already been ordered to retreat to new positions, from there to fight normally and defeat the enemy,\" Haidai added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Haidai",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"They have already been ordered to retreat to new positions, from there to fight normally and defeat the enemy,\" Haidai added.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "C04"
+        },
+        {
+          "text": "Он также сообщил, что Северодонецк расисты практически разрушили, критически важная инфраструктура разрушена, 90% города повреждено, 80% жилых домов придется снести - восстановлению они не подлежат.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Он также сообщил, что Северодонецк расисты практически разрушили, критически важная инфраструктура разрушена, 90% города повреждено, 80% жилых домов придется снести - восстановлению они не подлежат.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "C05"
+        },
+        {
+          "text": "Gaidai also informs that Russian troops are advancing in the direction of Lysychansk from Toshkivka-Zoloty.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Gaidai also informs that Russian troops are advancing in the direction of Lysychansk from Toshkivka-Zoloty.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "C06"
+        },
+        {
+          "text": "Enemy SRGs were already entering the area, and attacks into the city were repulsed.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Enemy SRGs were already entering the area, and attacks into the city were repulsed.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "C07"
+        },
+        {
+          "text": "Orcs transporting six \"Tochka -U\" orcs was recorded from occupied Starobilsk to Lysychansk",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Orcs transporting six \"Tochka -U\" orcs was recorded from occupied Starobilsk to Lysychansk",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "C08"
         }
       ]
     },
@@ -70,22 +330,184 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "\"All the infrastructure of the city is completely destroyed,\" he said of Severodonetsk on Friday.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "(CNN)Ukrainian forces are withdrawing from Severodonetsk, effectively ceding the city to Russia and putting the eastern Ukrainian region of Luhansk almost fully under Russian control following months of grueling and bloody fighting Severodonetsk was one of the last major Ukrainian strongholds in the area.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "(CNN)Ukrainian forces are withdrawing from Severodonetsk, effectively ceding the city to Russia and putting the eastern Ukrainian region of Luhansk almost fully under Russian control following months of grueling and bloody fighting Severodonetsk was one of the last major Ukrainian strongholds in the area.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "CNN01"
+        },
+        {
+          "text": "Serhiy Hayday, a top military commander in east Ukraine, said the military made the decision to evacuate \"because the number of dead in unfortified territories may grow every day.\"",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Serhiy Hayday",
+              "role": "a top military commander in east Ukraine",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "Serhiy Hayday, a top military commander in east Ukraine, said the military made the decision to evacuate \"because the number of dead in unfortified territories may grow every day.\"",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "CNN02"
+        },
+        {
+          "text": "Russian forces have diverted much of their firepower toward overrunning the city, simply destroying every defensive position the Ukrainians have adopted.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Russian forces have diverted much of their firepower toward overrunning the city, simply destroying every defensive position the Ukrainians have adopted.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "CNN03"
+        },
+        {
+          "text": "The strategy played out slowly, with the Russians making labored and sluggish gains around Severodonetsk throughout the spring and early summer.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The strategy played out slowly, with the Russians making labored and sluggish gains around Severodonetsk throughout the spring and early summer.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Hayday, the head of the Luhansk regional military administration, has repeatedly accused Moscow of scorched-earth tactics, flattening cities with little regard for casualties as it attempts to take them.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Hayday, the head of the Luhansk regional military administration, has repeatedly accused Moscow of scorched-earth tactics, flattening cities with little regard for casualties as it attempts to take them.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "CNN05"
+        },
+        {
+          "text": "\"All the infrastructure of the city is completely destroyed,\" he said of Severodonetsk on Friday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "\"All the infrastructure of the city is completely destroyed,\" he said of Severodonetsk on Friday.",
@@ -93,9 +515,140 @@
               10
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "CNN06"
+        },
+        {
+          "text": "The capture of Severodonetsk gives Putin an important propaganda victory in a war which, so far, has been mostly marked by Moscow's military setbacks.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The capture of Severodonetsk gives Putin an important propaganda victory in a war which, so far, has been mostly marked by Moscow's military setbacks.",
+            "paragraphs": [
+              18
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "CNN07"
+        },
+        {
+          "text": "Some experts have questioned whether Russia's efforts to take Severodonetsk were strategically worth it.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Some experts have questioned whether Russia's efforts to take Severodonetsk were strategically worth it.",
+            "paragraphs": [
+              25
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "CNN08"
+        },
+        {
+          "text": "\"The loss of Severodonetsk is a loss for Ukraine in the sense that any terrain captured by Russian forces is a loss -- but the battle of Severodonetsk will not be a decisive Russian victory,\" said the Institute for War.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"The loss of Severodonetsk is a loss for Ukraine in the sense that any terrain captured by Russian forces is a loss -- but the battle of Severodonetsk will not be a decisive Russian victory,\" said the Institute for War.",
+            "paragraphs": [
+              26
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "CNN09"
+        },
+        {
+          "text": "\"Ukrainian troops have succeeded for weeks in drawing substantial quantities of Russian personnel, weapons, and equipment into the area and have likely degraded Russian forces' overall capabilities while preventing Russian forces from focusing on more advantageous axes of advance.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "\"Ukrainian troops have succeeded for weeks in drawing substantial quantities of Russian personnel, weapons, and equipment into the area and have likely degraded Russian forces' overall capabilities while preventing Russian forces from focusing on more advantageous axes of advance.\"",
+            "paragraphs": [
+              27
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "CNN10"
         }
       ]
     },
@@ -113,33 +666,443 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Ratushniak/EPA/ShutterstockUkraine has ordered its troops to withdraw from the embattled city of Severodonetsk, the main focus of Russia’s assault in the east",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukrainian servicemen in the city of Severodonetsk on June 19 © Oleksandr Ratushniak/EPA/ShutterstockUkraine has ordered its troops to withdraw from the embattled city of Severodonetsk, the main focus of Russia’s assault in the east of the country, after withstanding months of relentless attack and artillery bombardment.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "Ratushniak/EPA/ShutterstockUkraine has ordered its troops to withdraw from the embattled city of Severodonetsk, the main focus of Russia’s assault in the east",
+            "quote": "Ukrainian servicemen in the city of Severodonetsk on June 19 © Oleksandr Ratushniak/EPA/ShutterstockUkraine has ordered its troops to withdraw from the embattled city of Severodonetsk, the main focus of Russia’s assault in the east of the country, after withstanding months of relentless attack and artillery bombardment.",
             "paragraphs": [
+              2,
               3,
-              4
+              4,
+              5,
+              6
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT01"
+        },
+        {
+          "text": "Serhiy Hayday, regional governor of the eastern Luhansk region, said Ukrainian forces had received “a command to withdraw to new positions, to new fortified regions, and from there to conduct normal battle operations”.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Serhiy Hayday",
+              "role": "regional governor of the eastern Luhansk region"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Serhiy Hayday, regional governor of the eastern Luhansk region, said Ukrainian forces had received “a command to withdraw to new positions, to new fortified regions, and from there to conduct normal battle operations”.",
+            "paragraphs": [
+              7,
+              8,
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT02"
+        },
+        {
+          "text": "In televised comments on Friday, he added: “Unfortunately . . . it will be necessary to withdraw.”",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In televised comments on Friday, he added: “Unfortunately . . . it will be necessary to withdraw.”",
+            "paragraphs": [
+              9,
+              10,
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT03"
+        },
+        {
+          "text": "Senior officials had no immediate comment on the decision to pull back from Severodonetsk, the provincial capital of Luhansk region, which is already more than 90 per cent occupied by Russian forces.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Senior officials had no immediate comment on the decision to pull back from Severodonetsk, the provincial capital of Luhansk region, which is already more than 90 per cent occupied by Russian forces.",
+            "paragraphs": [
+              12,
+              13,
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT04"
+        },
+        {
+          "text": "Alongside the nearby town Lysychansk, it is the only remaining city in the province not yet controlled by Russian troops.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Alongside the nearby town Lysychansk, it is the only remaining city in the province not yet controlled by Russian troops.",
+            "paragraphs": [
+              14,
+              15,
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT05"
+        },
+        {
+          "text": "The fall of Severodonetsk caps months of heavy artillery-led fighting and underlines Russia’s slow but steady advance in the eastern Donbas region where Moscow has refocused its military efforts following a near routing of its troops in their attempt to take the capital in the early days of the war.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The fall of Severodonetsk caps months of heavy artillery-led fighting and underlines Russia’s slow but steady advance in the eastern Donbas region where Moscow has refocused its military efforts following a near routing of its troops in",
+            "paragraphs": [
+              22,
+              23,
+              24,
+              25
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The fall of Severodonetsk caps months of heavy artillery-led fighting and underlines Russia’s slow but steady advance in the eastern Donbas region where Moscow has refocused its military efforts following a near routing of its troops in their attempt to take the capital in the early days of the war.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT06"
+        },
+        {
+          "text": "Outgunned by Russian artillery at a ratio of 10:1, according to Kyiv, Ukrainian troops in the Donbas were taking heavy casualties, with about 100 troops killed in action daily, and morale was suffering as they were encircled and pounded by Russian shells.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kyiv",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Outgunned by Russian artillery at a ratio of 10:1, according to Kyiv, Ukrainian troops in the Donbas were taking heavy casualties, with about 100 troops killed in action daily, and morale was suffering as they were encircled and pounded by Russian shells.",
+            "paragraphs": [
+              26,
+              27,
+              28,
+              29
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT07"
+        },
+        {
+          "text": "Still, analysts at the Institute for the Study of War commented that while the loss of Severodonetsk represented a loss of terrain for Ukraine, it was not a “major turning point in the war” nor a “decisive Russian victory”.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Still, analysts at the Institute for the Study of War commented that while the loss of Severodonetsk represented a loss of terrain for Ukraine, it was not a “major turning point in the war” nor a “decisive Russian victory”.",
+            "paragraphs": [
+              30,
+              31,
+              32
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT08"
+        },
+        {
+          "text": "“Ukrainian troops have succeeded for weeks in drawing substantial quantities of Russian personnel, weapons and equipment into the area and have likely degraded Russian forces’ overall capabilities,” they said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "“Ukrainian troops have succeeded for weeks in drawing substantial quantities of Russian personnel, weapons and equipment into the area and have likely degraded Russian forces’ overall capabilities,” they said.",
+            "paragraphs": [
+              33,
+              34,
+              35
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT09"
+        },
+        {
+          "text": "Describing the scene in Severodonetsk, from where most civilians have been evacuated, Hayday said more than 90 per cent of buildings had been bombed out after months of battles and “all infrastructure is completely destroyed”.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Hayday",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Describing the scene in Severodonetsk, from where most civilians have been evacuated, Hayday said more than 90 per cent of buildings had been bombed out after months of battles and “all infrastructure is completely destroyed”.",
+            "paragraphs": [
+              61,
+              62,
+              63
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT10"
+        },
+        {
+          "text": "Before the war, it had a population of about 100,000.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Before the war, it had a population of about 100,000.",
+            "paragraphs": [
+              63,
+              64
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT11"
+        },
+        {
+          "text": "In an intelligence update on Thursday, the UK defence ministry said Russian forces had been putting the Lysychansk-Severodonetsk pocket “under increasing pressure . . .",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "In an intelligence update on Thursday, the UK defence ministry said Russian forces had been putting the Lysychansk-Severodonetsk pocket “under increasing pressure . . .",
+            "paragraphs": [
+              68,
+              69,
+              70
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT12"
+        },
+        {
+          "text": "However, its efforts to achieve a deeper encirclement to take western Donetsk Oblast remain stalled.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "However, its efforts to achieve a deeper encirclement to take western Donetsk Oblast remain stalled.”",
+            "paragraphs": [
+              70,
+              71
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "FT13"
         }
       ]
     },
@@ -157,22 +1120,23 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
           "text": "Ukrainian forces were ordered to withdraw from Severodonetsk, the administrative center of the Ukraine-controlled part of the eastern Lugansk region, a regional governor said on Friday.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "Ukrainian forces were ordered to withdraw from Severodonetsk, the administrative center of the Ukraine-controlled part of the eastern Lugansk region, a regional governor said on Friday.",
@@ -180,9 +1144,102 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "GT01"
+        },
+        {
+          "text": "\"The soldiers of the Armed Forces of Ukraine and the National Guard were ordered to withdraw to new positions, to new fortified areas, and carry out full-fledged combat operations from those positions,\" Serhiy Haidai, head of the Lugansk regional military administration, said on Telegram.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Serhiy Haidai",
+              "role": "head of the Lugansk regional military administration"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"The soldiers of the Armed Forces of Ukraine and the National Guard were ordered to withdraw to new positions, to new fortified areas, and carry out full-fledged combat operations from those positions,\" Serhiy Haidai, head of the Lugansk regional military administration, said on Telegram.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "GT02"
+        },
+        {
+          "text": "About 90 percent of buildings in Severodonetsk were damaged in military actions, Haidai said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Haidai",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "About 90 percent of buildings in Severodonetsk were damaged in military actions, Haidai said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "GT03"
+        },
+        {
+          "text": "On June 20, Ukrainian Deputy Defense Minister Hanna Malyar said that Russian military forces aimed to capture Luhansk by June 26.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukrainian Deputy Defense Minister Hanna Malyar",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "On June 20, Ukrainian Deputy Defense Minister Hanna Malyar said that Russian military forces aimed to capture Luhansk by June 26.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "GT04"
         }
       ]
     },
@@ -200,22 +1257,55 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "В эфире украинского телеканала «Дом» он сообщил, что украинской стороне придется оставить Северодонецк.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Об этом в пятницу, 24 июня, заявил глава подконтрольной украинской стороне администрации Луганской области Сергей Гайдай.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Об этом в пятницу, 24 июня, заявил глава подконтрольной украинской стороне администрации Луганской области Сергей Гайдай.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "I01"
+        },
+        {
+          "text": "В эфире украинского телеканала «Дом» он сообщил, что украинской стороне придется оставить Северодонецк.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "В эфире украинского телеканала «Дом» он сообщил, что украинской стороне придется оставить Северодонецк.",
@@ -223,9 +1313,198 @@
               2
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "I02"
+        },
+        {
+          "text": "«Было принято такое решение <...> И солдаты Вооруженных сил Украины (ВСУ), и Национальная гвардия получили уже команду отходить на новые позиции, на новые укрепленные районы», — заявил Гайдай.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Гайдай",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "status_and_treatment_of_captives"
+          ],
+          "evidence": {
+            "quote": "«Было принято такое решение <...> И солдаты Вооруженных сил Украины (ВСУ), и Национальная гвардия получили уже команду отходить на новые позиции, на новые укрепленные районы», — заявил Гайдай.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "I03"
+        },
+        {
+          "text": "Ранее в этот день стало известно, что боевики националистического формирования «Айдар» (в отношении участников группировки в РФ возбуждены уголовные дела), которые заняли завод «Азот» в Северодонецке, заявили о готовности сдаться при условии прекращения огня.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ранее в этот день стало известно, что боевики националистического формирования «Айдар» (в отношении участников группировки в РФ возбуждены уголовные дела), которые заняли завод «Азот» в Северодонецке, заявили о готовности сдаться при условии прекращения огня.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "I04"
+        },
+        {
+          "text": "Днем ранее официальный представитель народной милиции ЛНР Иван Филипоненко заявил, что силы ЛНР контролируют воздушное пространство над Лисичанском и Северодонецком.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "ЛНР Иван Филипоненко",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Днем ранее официальный представитель народной милиции ЛНР Иван Филипоненко заявил, что силы ЛНР контролируют воздушное пространство над Лисичанском и Северодонецком.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "I05"
+        },
+        {
+          "text": "Он уточнил, что оба города так или иначе находятся в формате оперативного окружения.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Он уточнил, что оба города так или иначе находятся в формате оперативного окружения.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "I06"
+        },
+        {
+          "text": "В Москве пояснили, что в задачи спецоперации входят демилитаризация и денацификация Украины, реализация которых необходима для обеспечения безопасности России.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Москве",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "В Москве пояснили, что в задачи спецоперации входят демилитаризация и денацификация Украины, реализация которых необходима для обеспечения безопасности России.",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "I07"
+        },
+        {
+          "text": "Решение было принято на фоне обострения в регионе в результате обстрелов со стороны украинских военных.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Решение было принято на фоне обострения в регионе в результате обстрелов со стороны украинских военных.",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-06-24.",
+          "id": "I08"
         }
       ]
     }
@@ -264,75 +1543,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-06-24",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "withdrawal",
-        "framing_dimension_label": "Withdrawal and repositioning of forces"
+        "framing_dimension_id": "why_defenders_left_sievierodonetsk",
+        "framing_dimension_label": "Why defenders left Sievierodonetsk"
       }
     ],
     "edges": [
       {
-        "id": "F01",
+        "relation": "supportive",
         "source": "censor",
         "target": "ft",
-        "source_claim": "censor-01",
-        "target_claim": "ft-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "withdrawal",
-        "label": "Shared focus on withdrawal and repositioning of forces",
-        "shared_focus": "Withdrawal and repositioning of forces",
-        "source_lens": "Withdrawal and repositioning of forces",
-        "target_lens": "Withdrawal and repositioning of forces",
-        "reason": "The cited passages foreground this aspect through “move away from” and “withdraw from”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
-        "source": "censor",
-        "target": "global_times",
-        "source_claim": "censor-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "withdrawal",
-        "label": "Shared focus on withdrawal and repositioning of forces",
-        "shared_focus": "Withdrawal and repositioning of forces",
-        "source_lens": "Withdrawal and repositioning of forces",
-        "target_lens": "Withdrawal and repositioning of forces",
-        "reason": "The cited passages foreground this aspect through “move away from” and “forces were ordered to withdraw”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "ft",
-        "target": "global_times",
-        "source_claim": "ft-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "withdrawal",
-        "label": "Shared focus on withdrawal and repositioning of forces",
-        "shared_focus": "Withdrawal and repositioning of forces",
-        "source_lens": "Withdrawal and repositioning of forces",
-        "target_lens": "Withdrawal and repositioning of forces",
-        "reason": "The cited passages foreground this aspect through “withdraw from” and “forces were ordered to withdraw”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "source_claim": "C05",
+        "target_claim": "FT02",
+        "shared_focus": "How conditions in the city related to the choice of more defensible positions",
+        "source_lens": "Large-scale destruction and damage to infrastructure",
+        "target_lens": "Withdrawal framed as moving to fortified positions",
+        "label": "Large-scale destruction and damage to infrastructure reinforces Withdrawal framed as moving to fortified positions",
+        "reason": "Gaidai’s account of a heavily damaged city supplies local context for the reported choice to fight from new positions.",
+        "caveat": "The destruction is one condition and does not prove every reason for the order.",
+        "support_scope": "The material conditions relevant to the move.",
+        "framing_dimension_id": "why_defenders_left_sievierodonetsk",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

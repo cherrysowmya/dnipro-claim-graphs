@@ -1,0 +1,770 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-03-05",
+    "date": "2022-03-05",
+    "label": "Zelensky presses for a no-fly zone over Ukraine",
+    "description": "The proposal exposes disagreement over whether protecting Ukrainian airspace could bring NATO into direct conflict with Russia. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "zone",
+      "label": "The request and rationale for a no-fly zone",
+      "scope_note": "Compare proposed protection with criticism of Zelensky’s rationale."
+    },
+    {
+      "id": "escalation",
+      "label": "What enforcement would mean",
+      "scope_note": "Political and military actors assess the prospect of widening the war."
+    },
+    {
+      "id": "alternatives",
+      "label": "Fighter transfers as an alternative",
+      "scope_note": "Separate requests, preliminary discussions and any actual transfers."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "9cd56dc7-2c1f-4450-824f-0c4df0c02b5f",
+        "title": "Zelensky calls for no-fly zone and harsher sanctions on Russia in Zoom meeting with US lawmakers",
+        "url": "https://www.cnn.com/2022/03/05/politics/ukraine-russia-zelensky-us-lawmakers/index.html",
+        "publication_date": "2022-03-05",
+        "text_sha256": "ca565739e4e348009bfdc4180fbec08e25b6537a63ba1872d49b67a4d492732e"
+      },
+      "attention": "The account of Zelensky’s call leads with Ukraine’s request, then details aircraft alternatives, opposition to the zone and other measures.",
+      "claims": [
+        {
+          "id": "CNN01",
+          "text": "Zelensky tells US lawmakers that Ukraine urgently needs a no-fly zone among other forms of support.",
+          "topics": [
+            "zone"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelensky",
+              "role": "Ukrainian president",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The call puts air defense among Kyiv’s immediate requests.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "US congressional call, March 5.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Ukrainian President Volodymyr Zelensky told US lawmakers Saturday his country urgently needs more assistance from the US, including the establishment of a no-fly zone over Ukraine, as it fights against Russia’s invasion.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN02",
+          "text": "Zelensky asks Western countries to supply planes if they will not impose a no-fly zone.",
+          "topics": [
+            "alternatives"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelensky",
+              "role": "Ukrainian president",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The plea makes aircraft a specific fallback policy.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "US congressional call, March 5.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "He said if Western nations won’t impose a no-fly zone, they should give Ukraine planes.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN03",
+          "text": "The White House says it is discussing what it could provide to Poland if Warsaw transfers aircraft to Ukraine.",
+          "topics": [
+            "alternatives"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "White House spokesperson",
+              "role": "US administration spokesperson quoted by CNN",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The proposal is conditional on a Polish decision.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 5.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "As part of the conversations with Poland, the US is determining what “capabilities we could provide to backfill Poland if it decided to transfer planes to Ukraine,” said the spokesperson, who would not detail what backfill options are under consideration.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "Financial Times",
+      "country": "United Kingdom",
+      "article": {
+        "id": "84cc5ade-e574-43db-aefa-ff0630cc6a31",
+        "title": "Ukraine calls off Mariupol evacuation and accuses Russia of violating ceasefire",
+        "url": "https://www.ft.com/content/67c41711-027e-4bc3-b94a-cf220d1e8243",
+        "publication_date": "2022-03-05",
+        "text_sha256": "c3f595f0266b56962780f7a35e213a2796ddb7064a866f596914c0da5c6e2956"
+      },
+      "attention": "The report leads on Mariupol. Its relevant later passages put the air-protection proposal and aircraft alternatives alongside concern about a widened war.",
+      "claims": [
+        {
+          "id": "FT01",
+          "text": "FT says Ukraine wants a NATO no-fly zone to deter bombing from the air.",
+          "topics": [
+            "zone"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukrainian government",
+              "role": "Ukraine’s request summarized by FT",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The request is tied to preventing further bombing.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-05.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Ukraine has urged Nato to impose a no-fly zone to deter air bombing — a request the alliance has firmly rejected.",
+            "paragraphs": [
+              54,
+              55
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT02",
+          "text": "FT reports a request in the call with US lawmakers to provide aircraft from Eastern European countries.",
+          "topics": [
+            "alternatives"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelensky",
+              "role": "Ukrainian president",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The report records a form of military support distinct from an enforced zone.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-05.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "pressed them to help Ukraine obtain more aircraft. Chuck Schumer, the top Senate Democrat, said Zelensky made a “desperate plea” for eastern European countries to provide Russian-made planes.",
+            "paragraphs": [
+              57,
+              58,
+              59
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT03",
+          "text": "Putin warns that Russia would regard countries imposing a zone as participants in the conflict regardless of alliance membership.",
+          "topics": [
+            "escalation"
+          ],
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "An attributed expectation or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He frames enforcement itself as entry into the conflict.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-05.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Putin warned on Saturday that if any country attempted to impose a no-fly zone, “we would consider them participants in the military conflict” — whatever military alliance they belonged to.",
+            "paragraphs": [
+              64,
+              65,
+              66
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "ffaed204-cf0f-4049-890f-9dd8c6897e93",
+        "title": "Кулеба назвал позицию НАТО не вызывающей уважения",
+        "url": "https://iz.ru/1301200/2022-03-05/kuleba-nazval-pozitciiu-nato-ne-vyzyvaiushchei-uvazheniia",
+        "publication_date": "2022-03-05",
+        "text_sha256": "4ff2ece3634199fcf672180ef5a3d12cc542870df43dfc924b501299aa7366a4"
+      },
+      "attention": "Kuleba’s criticism of NATO leads. The brief also carries Stoltenberg’s explanation of why the alliance rejected a zone.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "Stoltenberg says imposing a zone could lead to a full-scale European war involving more countries.",
+          "topics": [
+            "escalation"
+          ],
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "An attributed expectation or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Jens Stoltenberg",
+              "role": "NATO secretary general",
+              "country": "NATO",
+              "country_basis": "Institutional affiliation stated in the article."
+            }
+          ],
+          "attention": "He makes risk of widening the war the stated reason for rejecting the request.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 4 remarks reported the next day.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "По его словам, НАТО не может сделать бесполетную зону над Украиной, так как это может привести к полномасштабной войне в Европе, в которой будет участвовать гораздо больше стран.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Stoltenberg says imposing a zone could lead to a full-scale European war involving more countries."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "Kuleba argues that NATO’s refusal of practical steps makes its promises to defend its territory look like words to Russia.",
+          "topics": [
+            "zone",
+            "escalation"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmytro Kuleba",
+              "role": "Ukrainian foreign minister",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The foreign minister sees alliance caution as a liability.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Television remarks, March 5.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "«Можно тысячу раз сказать, как это делают натовцы, что они будут отчаянно биться за каждый дюйм своей земли и за то, что они укрепляют восточный фланг НАТО, но когда они не одобряют каких-то практических решений, то Россия видит, что это всё слова.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Kuleba argues that NATO’s refusal of practical steps makes its promises to defend its territory look like words to Russia."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "3b135dd7-9cc1-4d82-ac5f-51c55bcb10e9",
+        "title": "Zelensky Wanted to Use Nuclear Plant Provocation to Make West Impose No-Fly Zone - Ex-Ukrainian PM",
+        "url": "https://sputniknews.com/20220305/zelensky-wanted-to-use-nuclear-plant-provocation-to-make-west-impose-no-fly-zone---ex-ukrainian-pm-1093604677.html",
+        "publication_date": "2022-03-05",
+        "text_sha256": "ffdbee8fb8f8487cf8249eeeb8b38b66cd0ddb4f0dacf9a7dfa2ae64f8c3732a"
+      },
+      "attention": "Azarov’s accusation about the plant fire and Zelensky’s motives leads, with the alliance’s stated policy recorded later.",
+      "claims": [
+        {
+          "id": "S01",
+          "text": "Azarov claims Zelensky wanted to use the nuclear plant fire to press the West to impose a no-fly zone.",
+          "topics": [
+            "zone"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Nikolay Azarov",
+              "role": "Former prime minister of Ukraine quoted by Sputnik",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The claim imputes a motive to Zelensky based on the timing of his appeal.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Following the Zaporizhzhia fire.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Ukrainian President Volodymyr Zelensky wanted to use a fire at the Zaporozhskaya nuclear power plant in order to make the West impose a no-fly zone over the country, former Ukrainian Prime Minister Nikolay Azarov has said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S02",
+          "text": "Stoltenberg says NATO discussed the request and believes NATO forces and aircraft should stay out of Ukraine.",
+          "topics": [
+            "zone",
+            "escalation"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Jens Stoltenberg",
+              "role": "NATO secretary general",
+              "country": "NATO",
+              "country_basis": "Institutional affiliation stated in the article."
+            }
+          ],
+          "attention": "The article distinguishes formal discussion from willingness to intervene.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 4 NATO meeting.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "On Friday, NATO Secretary General Jens Stoltenberg said the issue of introducing a no-fly zone was mentioned during the extraordinary meeting of the alliance's foreign ministers, but noted that NATO believes that its planes and forces should not be sent to Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "5b66683c-b65a-4335-abf5-56a6977accea",
+        "title": "Russia will view efforts to establish no-fly zone over Ukraine as taking part in conflict",
+        "url": "https://tass.com/politics/1417605",
+        "publication_date": "2022-03-05",
+        "text_sha256": "908faea752eff7694151996c17a56ca0d69a5d65803e54cd6ef2da5c603d3469"
+      },
+      "attention": "The dispatch centers on Putin’s warning that enforcing a zone would be treated as participation, along with his forecast of wider consequences.",
+      "claims": [
+        {
+          "id": "T01",
+          "text": "Putin says Russia would treat countries enforcing a no-fly zone as participants in hostilities.",
+          "topics": [
+            "escalation"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He sets out the prospective Russian response in terms of belligerency.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Russia, March 5.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Russia will regard any efforts to establish a no-fly zone over Ukraine as participation in the hostilities, Russian President Vladimir Putin said on Saturday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "Putin predicts that implementation of a zone would bring catastrophic consequences beyond Europe.",
+          "topics": [
+            "escalation"
+          ],
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "An attributed expectation or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The warning foregrounds the breadth of the consequences.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Russia, March 5.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Putin said the implementation of a no-fly zone would entail \"colossal and catastrophic consequences not only for Europe, but for the entire world.\"",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "ft",
+      "target": "cnn",
+      "source_claim": "FT01",
+      "target_claim": "CNN01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "zone",
+      "label": "Related accounts of the no-fly-zone request",
+      "reason": "CNN reports the request from the March 5 call. FT gives the broader Ukrainian proposal and its air-defense aim.",
+      "caveat": "They describe aligned requests without identifying separate evidence for what enforcement would achieve."
+    },
+    {
+      "id": "E02",
+      "source": "cnn",
+      "target": "ft",
+      "source_claim": "CNN03",
+      "target_claim": "FT02",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "alternatives",
+      "label": "Policy talks give a possible pathway for aircraft transfers",
+      "reason": "The White House describes a concrete discussion with Poland of how a transfer could be enabled following the Ukrainian request.",
+      "caveat": "A discussion does not establish delivery or even agreement.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E03",
+      "source": "tass",
+      "target": "izvestia",
+      "source_claim": "T01",
+      "target_claim": "I01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "escalation",
+      "label": "Russia’s warning gives a mechanism for escalation",
+      "reason": "Putin’s stated intention to treat enforcement as belligerency supplies a specific reason for Stoltenberg’s risk assessment.",
+      "caveat": "The statements are predictions about a policy that was never adopted in these accounts.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E04",
+      "source": "ft",
+      "target": "tass",
+      "source_claim": "FT03",
+      "target_claim": "T01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "escalation",
+      "label": "Two reports of the same Russian warning",
+      "reason": "Both trace the characterization to Putin’s March 5 remarks.",
+      "caveat": "These are accounts of one official position."
+    },
+    {
+      "id": "E05",
+      "source": "sputnik",
+      "target": "ft",
+      "source_claim": "S01",
+      "target_claim": "FT01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "zone",
+      "label": "An allegation of motive and the stated protection purpose",
+      "reason": "Azarov alleges political use of the fire, while FT summarizes Ukraine’s preventive aim.",
+      "caveat": "The passages cannot establish Zelensky’s underlying motive."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "china_daily",
+      "outlet": "China Daily",
+      "country": "China",
+      "article_id": "66b15ea1-6601-41d6-9f41-1c7450a7b4bf",
+      "article_title": "World food prices reach all-time high over supply issues, Ukraine crisis",
+      "article_url": "https://www.chinadaily.com.cn/a/202203/05/WS6222b4d2a310cdd39bc8a82b.html",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda",
+      "country": "Ukraine",
+      "article_id": "3caa77f7-bcdf-40f1-ac98-2b6b5fe56136",
+      "article_title": "Ukraine will win the war, but that is not enough",
+      "article_url": "https://www.eurointegration.com.ua/eng/experts/2022/03/5/7135333/",
+      "reason": "The closest available article overlaps on “NATO”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "global_times",
+      "outlet": "Global Times",
+      "country": "China",
+      "article_id": "01bda647-1dd8-427a-bbe2-3494024ff877",
+      "article_title": "Ukrainian parliament says President Zelensky remains in Kiev, after reports earlier he'd left to Poland: RT",
+      "article_url": "https://www.globaltimes.cn/page/202203/1253973.shtml",
+      "reason": "The closest available article overlaps on “Zelensky”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "The no-fly-zone proposals and objections turn on civilian protection, enforcement, and the risk of a wider war. Proposals about aircraft transfers or sanctions are separate measures.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "censor",
+      "outlet": "Censor.NET"
+    },
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-03-05",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "what_enforcement_would_accomplish",
+        "framing_dimension_label": "What enforcement would accomplish"
+      },
+      {
+        "framing_dimension_id": "risk_of_widening_the_war",
+        "framing_dimension_label": "Risk of widening the war"
+      },
+      {
+        "framing_dimension_id": "responsibility_of_the_alliance",
+        "framing_dimension_label": "Responsibility of the alliance"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "ft",
+        "target": "tass",
+        "source_claim": "FT01",
+        "target_claim": "T01",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "what_enforcement_would_accomplish",
+        "shared_focus": "Whether barring military flights should be understood as protection or intervention",
+        "source_lens": "Deterring bombing of Ukraine",
+        "target_lens": "Foreign enforcement treated as joining the war",
+        "label": "Deterring bombing of Ukraine vs. Foreign enforcement treated as joining the war",
+        "reason": "The passages assign opposed policy meanings to the same proposed action.",
+        "caveat": "Ukraine’s stated defensive aim and Russia’s threatened response describe different perspectives.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      },
+      {
+        "id": "F02",
+        "source": "tass",
+        "target": "izvestia",
+        "source_claim": "T01",
+        "target_claim": "I01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "risk_of_widening_the_war",
+        "shared_focus": "How a no-fly zone might bring more armed forces directly into the conflict",
+        "source_lens": "Russia would treat enforcers as belligerents",
+        "target_lens": "Alliance decisions driven by risk of a wider European war",
+        "label": "Russia would treat enforcers as belligerents reinforces Alliance decisions driven by risk of a wider European war",
+        "reason": "Putin’s declared response gives one concrete path to the broader risk that Stoltenberg identifies.",
+        "caveat": "The warning is conditional. The comparison does not estimate probability.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The mechanism by which enforcement could draw other countries into the war."
+      },
+      {
+        "id": "F03",
+        "source": "izvestia",
+        "target": "sputnik",
+        "source_claim": "I02",
+        "target_claim": "S02",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "responsibility_of_the_alliance",
+        "shared_focus": "What NATO’s caution tells Ukraine and Russia about the alliance’s role",
+        "source_lens": "Refusal to act sends a signal of weakness",
+        "target_lens": "Keeping NATO’s own forces out as a policy boundary",
+        "label": "Refusal to act sends a signal of weakness vs. Keeping NATO’s own forces out as a policy boundary",
+        "reason": "Kuleba regards reluctance as a risk to deterrence. Stoltenberg presents limits on direct intervention as alliance policy.",
+        "caveat": "The comparison concerns the meaning of the refusal. It does not establish what Moscow concluded.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      }
+    ]
+  }
+}

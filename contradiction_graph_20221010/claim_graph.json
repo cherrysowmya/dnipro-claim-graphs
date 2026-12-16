@@ -8,8 +8,84 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "scope_of_proposed_assistance",
+      "label": "Scope of proposed assistance"
+    },
+    {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "vote_and_institutional_response",
+      "label": "Vote and institutional response"
+    },
+    {
+      "id": "international_response",
+      "label": "International response"
+    },
+    {
+      "id": "political_meaning_of_the_strikes",
+      "label": "Political meaning of the strikes"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
+      "id": "legal_and_institutional_grounds",
+      "label": "Legal and institutional grounds"
+    },
+    {
+      "id": "energy_supply_and_disruption",
+      "label": "Energy supply and disruption"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "duration_of_eu_support",
+      "label": "Duration of EU support"
+    },
+    {
+      "id": "characterization_of_the_attacks",
+      "label": "Characterization of the attacks"
+    },
+    {
+      "id": "reported_figures",
+      "label": "Reported figures"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "finance_trade_and_sanctions",
+      "label": "Finance, trade and sanctions"
+    },
+    {
+      "id": "putin_s_stated_reason_for_the_october_10_strikes",
+      "label": "Putin’s stated reason for the October 10 strikes"
     }
   ],
   "nodes": [
@@ -27,22 +103,87 @@
       },
       "claims": [
         {
-          "id": "censor-01",
-          "text": "As Censor.NET informs, NATO Secretary General Jens Stoltenberg reacted to the massive Russian missile attack.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "NATO condemned attacks by Putin’s military on the civilian infrastructure of Ukraine.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "NATO condemned attacks by Putin’s military on the civilian infrastructure of Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "C01"
+        },
+        {
+          "text": "The North Atlantic Alliance promised further support to our country.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The North Atlantic Alliance promised further support to our country.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "C02"
+        },
+        {
+          "text": "As Censor.NET informs, NATO Secretary General Jens Stoltenberg reacted to the massive Russian missile attack.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "As Censor.NET informs, NATO Secretary General Jens Stoltenberg reacted to the massive Russian missile attack.",
@@ -50,9 +191,106 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "C03"
+        },
+        {
+          "text": "On October 10, he wrote on his Twitter page that the Alliance will support the Ukrainian people as long as necessary.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "On October 10, he wrote on his Twitter page that the Alliance will support the Ukrainian people as long as necessary.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "C04"
+        },
+        {
+          "text": "\"I spoke with the Minister of Foreign Affairs of Ukraine, Dmytro Kuleba, and condemned Russia's terrible and indiscriminate attacks on civilian infrastructure in Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "\"I spoke with the Minister of Foreign Affairs of Ukraine, Dmytro Kuleba, and condemned Russia's terrible and indiscriminate attacks on civilian infrastructure in Ukraine.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "C05"
+        },
+        {
+          "text": "NATO will continue to support the brave Ukrainian people in the fight against the Kremlin's aggression as long as it takes,\" Stoltenberg wrote.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Stoltenberg",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "NATO will continue to support the brave Ukrainian people in the fight against the Kremlin's aggression as long as it takes,\" Stoltenberg wrote.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "C06"
         }
       ]
     },
@@ -70,32 +308,388 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "President Joe Biden spoke with Ukrainian President Volodymyr Zelensky on Monday after a deluge of Russian missiles targeted cities across Ukraine, condemning the strikes and pledging continued US security assistance “including advanced air defense systems.” During the call…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "President Joe Biden spoke with Ukrainian President Volodymyr Zelensky on Monday after a deluge of Russian missiles targeted cities across Ukraine, condemning the strikes and pledging continued US security assistance “including advanced air defense systems.”",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "President Joe Biden spoke with Ukrainian President Volodymyr Zelensky on Monday after a deluge of Russian missiles targeted cities across Ukraine, condemning the strikes and pledging continued US security assistance “including advanced air defense systems.” During the call",
+            "quote": "President Joe Biden spoke with Ukrainian President Volodymyr Zelensky on Monday after a deluge of Russian missiles targeted cities across Ukraine, condemning the strikes and pledging continued US security assistance “including advanced air defense systems.”",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN01"
+        },
+        {
+          "text": "During the call, a White House statement said, Biden “expressed his condemnation of Russia’s missile strikes across Ukraine, including in Kyiv, and conveyed his condolences to the loved ones of those killed and injured in these senseless attacks.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "During the call, a White House statement said, Biden “expressed his condemnation of Russia’s missile strikes across Ukraine, including in Kyiv, and conveyed his condolences to the loved ones of those killed and injured in these senseless attacks.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN02"
+        },
+        {
+          "text": "President Biden pledged to continue providing Ukraine with the support needed to defend itself, including advanced air defense systems.”",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_proposed_assistance"
+          ],
+          "evidence": {
+            "quote": "President Biden pledged to continue providing Ukraine with the support needed to defend itself, including advanced air defense systems.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN03"
+        },
+        {
+          "text": "The White House did not specify which air defense systems Biden discussed with Zelensky, but the United States previously committed to providing Ukraine with National Advanced Surface-to-Air Missile Systems.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The White House did not specify which air defense systems Biden discussed with Zelensky, but the United States previously committed to providing Ukraine with National Advanced Surface-to-Air Missile Systems.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Biden, the statement said, “also underscored his ongoing engagement with allies and partners to continue imposing costs on Russia, holding Russia accountable for its war crimes and atrocities, and providing Ukraine with security, economic, and humanitarian assistance.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "Biden, the statement said, “also underscored his ongoing engagement with allies and partners to continue imposing costs on Russia, holding Russia accountable for its war crimes and atrocities, and providing Ukraine with security, economic, and humanitarian assistance.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Asked whether the attacks of the past 24 hours would change the calculus on what the US would consider offering Ukraine, a senior administration official said they had no announcements to make on that front, but that the US will continue to help provide Ukraine with short- and long-range air defense systems, as it has in the past.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Asked whether the attacks of the past 24 hours would change the calculus on what the US would consider offering Ukraine, a senior administration official said they had no announcements to make on that front, but that",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Asked whether the attacks of the past 24 hours would change the calculus on what the US would consider offering Ukraine, a senior administration official said they had no announcements to make on that front, but that the US will continue to help provide Ukraine with short- and long-range air defense systems, as it has in the past.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN06"
+        },
+        {
+          "text": "We enabled our Allies to transfer air defense systems of their own to Ukraine – including Slovakia’s transfer of a critical S-300 system in April.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "We enabled our Allies to transfer air defense systems of their own to Ukraine – including Slovakia’s transfer of a critical S-300 system in April.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN07"
+        },
+        {
+          "text": "We will continue to provide Ukraine with what it needs to defend itself.”",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "We will continue to provide Ukraine with what it needs to defend itself.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN08"
+        },
+        {
+          "text": "Russian President Vladimir Putin said the strikes were a response to what he described as acts of “terrorism” by Kyiv.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian President",
+              "country": "Russia",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Russian President Vladimir Putin said the strikes were a response to what he described as acts of “terrorism” by Kyiv.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN09"
+        },
+        {
+          "text": "Specifically, he referred to Saturday’s explosion on the Kerch Bridge linking Russia and Crimea – which he blamed on Ukraine’s “special services” – and a list of other alleged “crimes.”",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Specifically, he referred to Saturday’s explosion on the Kerch Bridge linking Russia and Crimea – which he blamed on Ukraine’s “special services” – and a list of other alleged “crimes.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Kuleba said that such claims were “nonsense,” writing in a tweet, “Putin is desperate because of battlefield defeats and uses missile terror to try to change the pace of war in his favor.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kuleba",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action",
+            "putin_s_stated_reason_for_the_october_10_strikes"
+          ],
+          "evidence": {
+            "quote": "Kuleba said that such claims were “nonsense,” writing in a tweet, “Putin is desperate because of battlefield defeats and uses missile terror to try to change the pace of war in his favor.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN11"
+        },
+        {
+          "text": "Dmitry Medvedev, the deputy head of Russia’s Security Council, also recently said he thinks Moscow should aim for the “complete dismantling” of Zelensky’s “regime.”",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "Dmitry Medvedev, the deputy head of Russia’s Security Council, also recently said he thinks Moscow should aim for the “complete dismantling” of Zelensky’s “regime.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "CNN12"
         }
       ]
     },
@@ -113,32 +707,99 @@
       },
       "claims": [
         {
-          "id": "europeanpravda-01",
-          "text": "Ukraine's Foreign Minister, Dmytro Kuleba, is urgently returning to Ukraine on Monday morning, interrupting his Africa tour, due to massive Russian missile attacks.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Kuleba Interrupts His African Tour and Heads Back to Ukraine Ukraine's Foreign Minister, Dmytro Kuleba, is urgently returning to Ukraine on Monday morning, interrupting his Africa tour, due to massive Russian missile attacks.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "Ukraine's Foreign Minister, Dmytro Kuleba, is urgently returning to Ukraine on Monday morning, interrupting his Africa tour, due to massive Russian missile attacks.",
+            "quote": "Kuleba Interrupts His African Tour and Heads Back to Ukraine Ukraine's Foreign Minister, Dmytro Kuleba, is urgently returning to Ukraine on Monday morning, interrupting his Africa tour, due to massive Russian missile attacks.",
             "paragraphs": [
+              1,
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-10-10.",
+          "id": "EP01"
+        },
+        {
+          "text": "Kuleba says he has been contacting foreign partners since early morning to coordinate a response.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmytro Kuleba",
+              "role": "Ukrainian foreign minister",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "international_response"
+          ],
+          "evidence": {
+            "quote": "Kuleba noted on his Twitter that he has been in constant contact with partners since early morning to coordinate a resolute response to Russian attacks.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-10-10.",
+          "id": "EP02"
+        },
+        {
+          "text": "Kuleba characterizes the strikes as a warning to people calling for negotiations with Putin.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmytro Kuleba",
+              "role": "Ukrainian foreign minister",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "political_meaning_of_the_strikes"
+          ],
+          "evidence": {
+            "quote": "Minister of Foreign Affairs Dmytro Kuleba emphasized that Ukraine will not break down and that these attacks were a response to all appeasers who want to talk with Putin about peace.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-10-10.",
+          "id": "EP03"
         }
       ]
     },
@@ -156,32 +817,635 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Ukraine has not claimed responsibility for the Kerch bridge attack, though",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "The Russian missile strikes in Kyiv on MondayVladimir Putin has described Russia’s air strikes on Ukraine, its most extensive since the early weeks of his seven-month invasion, as retaliation for the bombing of the bridge linking Russia to the Ukrainian peninsula of Crimea.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "reports_of_military_action",
+            "putin_s_stated_reason_for_the_october_10_strikes"
+          ],
           "evidence": {
-            "quote": "Ukraine has not claimed responsibility for the Kerch bridge attack, though",
+            "quote": "The Russian missile strikes in Kyiv on MondayVladimir Putin has described Russia’s air strikes on Ukraine, its most extensive since the early weeks of his seven-month invasion, as retaliation for the bombing of the bridge linking Russia to the Ukrainian peninsula of Crimea.",
             "paragraphs": [
-              40
+              2,
+              3,
+              4,
+              5
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT01"
+        },
+        {
+          "text": "Speaking at a meeting of his security council on Monday, the Russian president accused Kyiv of a “terrorist attack” at the Kerch bridge, damaged by an explosion on Saturday, and said “leaving such a crime without a response is just impossible”.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Speaking at a meeting of his security council on Monday, the Russian president accused Kyiv of a “terrorist attack” at the Kerch bridge, damaged by an explosion on Saturday, and said “leaving such a crime without a response is just impossible”.",
+            "paragraphs": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT02"
+        },
+        {
+          "text": "Though Putin claimed the targets were military, energy and communications assets, early footage and evidence of the damage showed that a playground and a bridge in central Kyiv were hit, as well as civilian infrastructure across the country.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Though Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "Though Putin claimed the targets were military, energy and communications assets, early footage and evidence of the damage showed that a playground and a bridge in central Kyiv were hit, as well as civilian infrastructure across the country.",
+            "paragraphs": [
+              10,
+              11,
+              12,
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT03"
+        },
+        {
+          "text": "Russia’s defence ministry said its strikes “hit all the assigned targets”.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Russia’s defence ministry said its strikes “hit all the assigned targets”.",
+            "paragraphs": [
+              13,
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT04"
+        },
+        {
+          "text": "The Russian army has been losing ground in regions of south-eastern Ukraine that Putin unilaterally claimed as part of Russia last month.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "The Russian army has been losing ground in regions of south-eastern Ukraine that Putin unilaterally claimed as part of Russia last month.",
+            "paragraphs": [
+              15,
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT05"
+        },
+        {
+          "text": "On Saturday, Moscow suffered a blow to its prestige after the attack on the bridge, a symbol of the 2014 Russian annexation of Crimea, which it had claimed to be well guarded.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "On Saturday, Moscow suffered a blow to its prestige after the attack on the bridge, a symbol of the 2014 Russian annexation of Crimea, which it had claimed to be well guarded.",
+            "paragraphs": [
+              16,
+              17,
+              18
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT06"
+        },
+        {
+          "text": "Dmytro Kuleba, Ukraine’s foreign minister, said on Twitter: “Russia had been constantly hitting Ukraine with missiles before the bridge, too.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmytro Kuleba",
+              "role": "Ukraine’s foreign minister",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Dmytro Kuleba, Ukraine’s foreign minister, said on Twitter: “Russia had been constantly hitting Ukraine with missiles before the bridge, too.",
+            "paragraphs": [
+              19,
+              20
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT07"
+        },
+        {
+          "text": "The missiles also struck Lviv, in western Ukraine; Dnipro, in the centre of the country; and several other cities, including Zaporizhzhia and Mykolayiv in the south, which are close to the frontline.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The missiles also struck Lviv, in western Ukraine; Dnipro, in the centre of the country; and several other cities, including Zaporizhzhia and Mykolayiv in the south, which are close to the frontline.",
+            "paragraphs": [
+              29,
+              30,
+              31
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT08"
+        },
+        {
+          "text": "There were reports of explosions in the Black Sea port of Odesa, and air raid alerts went off in every part of Ukraine, other than occupied Crimea.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "There were reports of explosions in the Black Sea port of Odesa, and air raid alerts went off in every part of Ukraine, other than occupied Crimea.",
+            "paragraphs": [
+              32,
+              33
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT09"
+        },
+        {
+          "text": "Putin warned he was prepared to repeat the strikes if Ukraine continued to hit Russian infrastructure targets.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Putin warned he was prepared to repeat the strikes if Ukraine continued to hit Russian infrastructure targets.",
+            "paragraphs": [
+              34,
+              35
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT10"
+        },
+        {
+          "text": "On Sunday, he accused Ukrainian intelligence services of hitting the Kerch bridge.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "On Sunday, he accused Ukrainian intelligence services of hitting the Kerch bridge.",
+            "paragraphs": [
+              35,
+              36
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT11"
+        },
+        {
+          "text": "Nobody should be in any doubt,” Putin said on Monday.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Nobody should be in any doubt,” Putin said on Monday.",
+            "paragraphs": [
+              38,
+              39
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT12"
+        },
+        {
+          "text": "Ukraine has not claimed responsibility for the Kerch bridge attack, though senior officials gloated on social media and the post office issued a stamp commemorating the blast.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Ukraine has not claimed responsibility for the Kerch bridge attack, though senior officials gloated on social media and the post office issued a stamp commemorating the blast.",
+            "paragraphs": [
+              40,
+              41,
+              42
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT13"
+        },
+        {
+          "text": "Three cruise missiles launched from Russian ships in the Black Sea had crossed Moldova’s airspace on Monday, said Moldova’s foreign minister Nicu Popescu, adding that he had summoned Russia’s ambassador to Chișinău, the capital.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Moldova’s for",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Three cruise missiles launched from Russian ships in the Black Sea had crossed Moldova’s airspace on Monday, said Moldova’s foreign minister Nicu Popescu, adding that he had summoned Russia’s ambassador to Chișinău, the capital.",
+            "paragraphs": [
+              43,
+              44,
+              45
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT14"
+        },
+        {
+          "text": "The strikes killed at least 10 people and injured at least 60, Maryanna Reva, a spokesperson for Ukraine’s police, said on state television, citing preliminary details.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Maryanna Reva",
+              "role": "a spokesperson for Ukraine’s police",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The strikes killed at least 10 people and injured at least 60, Maryanna Reva, a spokesperson for Ukraine’s police, said on state television, citing preliminary details.",
+            "paragraphs": [
+              46,
+              47,
+              48
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT15"
+        },
+        {
+          "text": "Russia’s missile attacks on Ukrainian cities on Monday “amount to war crimes”, the EU said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "EU",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Russia’s missile attacks on Ukrainian cities on Monday “amount to war crimes”, the EU said.",
+            "paragraphs": [
+              50,
+              51
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT16"
+        },
+        {
+          "text": "The strikes came two days after Russia appointed Sergei Surovikin, a former air force general known for his ruthlessness in leading Russia’s operations in Syria, as commander of its invasion operations.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The strikes came two days after Russia appointed Sergei Surovikin, a former air force general known for his ruthlessness in leading Russia’s operations in Syria, as commander of its invasion operations.",
+            "paragraphs": [
+              73,
+              74,
+              75
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT17"
+        },
+        {
+          "text": "Hardline Russian war supporters, who had criticised the army for its battlefield setbacks and called on Putin to escalate Russia’s efforts in the war, cheered Surovikin’s appointment and the strikes.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Hardline Russian war supporters, who had criticised the army for its battlefield setbacks and called on Putin to escalate Russia’s efforts in the war, cheered Surovikin’s appointment and the strikes.",
+            "paragraphs": [
+              76,
+              77,
+              78
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT18"
+        },
+        {
+          "text": "Zelenskyy released a short video saying Russia had used missiles and suicide drones to target “critical infrastructure” and ordinary citizens.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Zelenskyy released a short video saying Russia had used missiles and suicide drones to target “critical infrastructure” and ordinary citizens.",
+            "paragraphs": [
+              96,
+              97
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "FT19"
         }
       ]
     },
@@ -199,22 +1463,209 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Утром в понедельник президент России Владимир Путин заявил, что по предложению Минобороны РФ был нанесен массированный удар высокоточным оружием по объектам военной и энергетической инфраструктуры Украины.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Канцлер Германии Олаф Шольц в ходе телефонного разговора с украинским лидером Владимиром Зеленским осудил ракетные удары по Украине и пообещал свою поддержку.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Канцлер Германии Олаф Шольц в ходе телефонного разговора с украинским лидером Владимиром Зеленским осудил ракетные удары по Украине и пообещал свою поддержку.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "I01"
+        },
+        {
+          "text": "«Также была разрушена или тяжело повреждена гражданская инфраструктура, есть также раненые и погибшие.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "«Также была разрушена или тяжело повреждена гражданская инфраструктура, есть также раненые и погибшие.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "I02"
+        },
+        {
+          "text": "Канцлер Шольц сегодня утром обсудил это по телефону с президентом Украины Владимиром Зеленским», — сказал Хебештрайт на брифинге.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Хебештрайт",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "legal_and_institutional_grounds"
+          ],
+          "evidence": {
+            "quote": "Канцлер Шольц сегодня утром обсудил это по телефону с президентом Украины Владимиром Зеленским», — сказал Хебештрайт на брифинге.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "I03"
+        },
+        {
+          "text": "Как он подчеркнул, Шольц заверил Зеленского в «солидарности Германии и других стран G7» и готовности содействовать в дополнительной помощи в восстановлении поврежденных и разрушенных объектов гражданской инфраструктуры, отмечает «Газета.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Как он подчеркнул, Шольц заверил Зеленского в «солидарности Германии и других стран G7» и готовности содействовать в дополнительной помощи в восстановлении поврежденных и разрушенных объектов гражданской инфраструктуры, отмечает «Газета.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "I04"
+        },
+        {
+          "text": "Ранее в этот день Зеленский заявил, что договорился с канцлером ФРГ Олафом Шольцем о срочной встрече G7, на которой он планировал выступить.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Зеленский",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ранее в этот день Зеленский заявил, что договорился с канцлером ФРГ Олафом Шольцем о срочной встрече G7, на которой он планировал выступить.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "I05"
+        },
+        {
+          "text": "Также он сообщил, что согласовал свои действия с польским президентом Анджеем Дудой.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Также он сообщил, что согласовал свои действия с польским президентом Анджеем Дудой.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "I06"
+        },
+        {
+          "text": "Утром в понедельник президент России Владимир Путин заявил, что по предложению Минобороны РФ был нанесен массированный удар высокоточным оружием по объектам военной и энергетической инфраструктуры Украины.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "России Владимир Путин",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "Утром в понедельник президент России Владимир Путин заявил, что по предложению Минобороны РФ был нанесен массированный удар высокоточным оружием по объектам военной и энергетической инфраструктуры Украины.",
@@ -222,9 +1673,44 @@
               6
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "I07"
+        },
+        {
+          "text": "8 октября на автомобильной части Крымского моста со стороны Таманского полуострова произошел подрыв грузовика.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "8 октября на автомобильной части Крымского моста со стороны Таманского полуострова произошел подрыв грузовика.",
+            "paragraphs": [
+              9
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "I08"
         }
       ]
     },
@@ -242,22 +1728,21 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "European Commission President Ursula von der Leyen condemned Russia’s multiple missile strikes on Ukrainian cities, adding that the EU will continue supporting Ukraine as long as it takes.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Von der Leyen says EU support for Ukraine will continue as long as needed.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Ursula von der Leyen",
+              "role": "European Commission president"
             }
+          ],
+          "topics": [
+            "duration_of_eu_support"
           ],
           "evidence": {
             "quote": "European Commission President Ursula von der Leyen condemned Russia’s multiple missile strikes on Ukrainian cities, adding that the EU will continue supporting Ukraine as long as it takes.",
@@ -265,9 +1750,40 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-10-10.",
+          "id": "KI01"
+        },
+        {
+          "text": "Von der Leyen describes the strikes as expressing brutality and terror.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ursula von der Leyen",
+              "role": "European Commission president"
+            }
+          ],
+          "topics": [
+            "characterization_of_the_attacks"
+          ],
+          "evidence": {
+            "quote": "“Putin’s Russia has again shown the world what it stands for: brutality and terror,” she said in an appearance in the Estonian city of Narva on the Russian border alongside Estonian Prime Minister Kaja Kallas.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-10-10.",
+          "id": "KI02"
         }
       ]
     },
@@ -285,22 +1801,435 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "The German government condemned the Russian \"missile strikes\" on Ukrainian cities, Hebestreit said.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "A series of major explosions occurred in Kiev and a number of other regions of Ukraine, including Dnepropetrovsk, Odessa, Ivano-Frankovsk and Kharkov regions, on Monday morning.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "A series of major explosions occurred in Kiev and a number of other regions of Ukraine, including Dnepropetrovsk, Odessa, Ivano-Frankovsk and Kharkov regions, on Monday morning.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T01"
+        },
+        {
+          "text": "Ukrainian President Vladimir Zelensky declared a threat to energy infrastructure across the entire country.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Zelensky",
+              "role": "Ukrainian President",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "Ukrainian President Vladimir Zelensky declared a threat to energy infrastructure across the entire country.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T02"
+        },
+        {
+          "text": "Critical infrastructure facilities were damaged in Kiev.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Critical infrastructure facilities were damaged in Kiev.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T03"
+        },
+        {
+          "text": "There are casualties caused by explosions.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reported_figures"
+          ],
+          "evidence": {
+            "quote": "There are casualties caused by explosions.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T04"
+        },
+        {
+          "text": "Objects in downtown Kiev were damaged, rescuers are working at the scene.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Objects in downtown Kiev were damaged, rescuers are working at the scene.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T05"
+        },
+        {
+          "text": "- According to the Kiev Region administration head, explosions were heard at critical infrastructure sites in three districts of the region.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "- According to the Kiev Region administration head, explosions were heard at critical infrastructure sites in three districts of the region.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T06"
+        },
+        {
+          "text": "- According to Ukrainian Prime Minister Denis Shmygal, a total of 11 important infrastructure facilities were damaged in 8 regions and in Kiev, some regions were left without power.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "- According to Ukrainian Prime Minister Denis Shmygal, a total of 11 important infrastructure facilities were damaged in 8 regions and in Kiev, some regions were left without power.",
+            "paragraphs": [
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T07"
+        },
+        {
+          "text": "- In particular, damage was sustained by energy infrastructure facilities in Lvov, Sumy and Zhitomir Regions.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "energy_supply_and_disruption"
+          ],
+          "evidence": {
+            "quote": "- In particular, damage was sustained by energy infrastructure facilities in Lvov, Sumy and Zhitomir Regions.",
+            "paragraphs": [
+              16
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T08"
+        },
+        {
+          "text": "- In addition, explosions were heard on critical infrastructure objects in the Ivano-Frankovsk Region.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "- In addition, explosions were heard on critical infrastructure objects in the Ivano-Frankovsk Region.",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T09"
+        },
+        {
+          "text": "A missile landed near the Burshtyn thermal power plant.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "A missile landed near the Burshtyn thermal power plant.",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T10"
+        },
+        {
+          "text": "- In Lvov, the hot water supply is cut off after city heat and power stations were shut down after an explosion on a critical infrastructure object.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "finance_trade_and_sanctions"
+          ],
+          "evidence": {
+            "quote": "- In Lvov, the hot water supply is cut off after city heat and power stations were shut down after an explosion on a critical infrastructure object.",
+            "paragraphs": [
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T11"
+        },
+        {
+          "text": "- Utilities have already begun working to restore damaged infrastructure.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "- Utilities have already begun working to restore damaged infrastructure.",
+            "paragraphs": [
+              30
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T12"
+        },
+        {
+          "text": "Germany will do everything in order to mobilize additional aid to Ukraine - first and foremost, for the restoration of damaged infrastructure objects, German Cabinet spokesman Steffen Hebestreit said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Steffen Hebestreit",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Germany will do everything in order to mobilize additional aid to Ukraine - first and foremost, for the restoration of damaged infrastructure objects, German Cabinet spokesman Steffen Hebestreit said.",
+            "paragraphs": [
+              40
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T13"
+        },
+        {
+          "text": "The German government condemned the Russian \"missile strikes\" on Ukrainian cities, Hebestreit said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Hebestreit",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "The German government condemned the Russian \"missile strikes\" on Ukrainian cities, Hebestreit said.",
@@ -308,14 +2237,65 @@
               40
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T14"
+        },
+        {
+          "text": "- The Italian Foreign Ministry condemned the missile strikes on Ukraine and reaffirmed its support to Kiev.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "- The Italian Foreign Ministry condemned the missile strikes on Ukraine and reaffirmed its support to Kiev.",
+            "paragraphs": [
+              43
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-10-10.",
+          "id": "T15"
         }
       ]
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "relation": "contradiction",
+      "source": "cnn",
+      "target": "ft",
+      "source_claim": "CNN11",
+      "target_claim": "FT01",
+      "label": "Putin’s stated reason for the October 10 strikes",
+      "reason": "Kuleba rejects the account of retaliation and offers a different explanation based on Russian battlefield setbacks.",
+      "caveat": "The comparison records a dispute about motive. It does not determine the principal motive of the strikes.",
+      "topic": "putin_s_stated_reason_for_the_october_10_strikes",
+      "id": "E01",
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "Direction follows the analyst’s comparison order for the opposed positions."
+    }
+  ],
   "excluded": [
     {
       "source": "china_daily",
@@ -337,165 +2317,62 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-10-10",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "military",
-        "framing_dimension_label": "Military operations"
+        "framing_dimension_id": "civilian_places_hit_in_the_missile_wave",
+        "framing_dimension_label": "Civilian places hit in the missile wave"
+      },
+      {
+        "framing_dimension_id": "why_russia_launched_the_october_10_strikes",
+        "framing_dimension_label": "Why Russia launched the October 10 strikes"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "source": "ft",
+        "target": "censor",
+        "source_claim": "FT03",
+        "target_claim": "C05",
+        "shared_focus": "Effects of October 10 strikes on Ukrainian civilian life",
+        "source_lens": "Visible damage includes public spaces in Kyiv",
+        "target_lens": "Stoltenberg condemns the impacts on civilian infrastructure",
+        "label": "Visible damage includes public spaces in Kyiv reinforces Stoltenberg condemns the impacts on civilian infrastructure",
+        "reason": "The FT account cites public places hit in Kyiv, giving concrete examples of the civilian impact foregrounded by Stoltenberg.",
+        "caveat": "Damage to civilian sites does not by itself establish intended targets or settle the characterization of every strike.",
+        "support_scope": "That civilian sites were hit in the strike wave.",
+        "framing_dimension_id": "civilian_places_hit_in_the_missile_wave",
         "id": "F01",
-        "source": "censor",
-        "target": "europeanpravda",
-        "source_claim": "censor-01",
-        "target_claim": "europeanpravda-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       },
       {
+        "relation": "contradiction",
+        "source": "cnn",
+        "target": "ft",
+        "source_claim": "CNN11",
+        "target_claim": "FT01",
+        "shared_focus": "The competing public explanations for the attack on Ukrainian cities",
+        "source_lens": "Kuleba presents the attacks as an attempt to reverse battlefield setbacks",
+        "target_lens": "Putin presents the strikes as retaliation for the Crimea bridge explosion",
+        "label": "Kuleba presents the attacks as an attempt to reverse battlefield setbacks vs. Putin presents the strikes as retaliation for the Crimea bridge explosion",
+        "reason": "Kuleba explicitly rejects the retaliation explanation CNN attributes to Putin. The accounts assign different motives to the same strike wave.",
+        "caveat": "These are opposed explanations from officials. The timing of the strikes does not establish which motive drove the decision.",
+        "framing_dimension_id": "why_russia_launched_the_october_10_strikes",
         "id": "F02",
-        "source": "censor",
-        "target": "kyivpost",
-        "source_claim": "censor-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "cnn",
-        "target": "kyivpost",
-        "source_claim": "cnn-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missiles” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "cnn",
-        "target": "tass",
-        "source_claim": "cnn-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missiles” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "europeanpravda",
-        "target": "kyivpost",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F07",
-        "source": "europeanpravda",
-        "target": "tass",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F08",
-        "source": "kyivpost",
-        "target": "tass",
-        "source_claim": "kyivpost-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "Direction follows the analyst’s comparison order for the opposed positions."
       }
     ]
   }

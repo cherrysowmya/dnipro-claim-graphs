@@ -8,8 +8,12 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "export_routes_and_available_supply",
+      "label": "Export routes and available supply"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
     }
   ],
   "nodes": [
@@ -27,22 +31,55 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
-          "text": "Negotiations to free up grain exports currently blocked by Russian aggression are set to take place on July 22.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Foreign Affairs Ministry: Ukraine to only sign grain deal that ensures safety of southern regions Foreign Affairs Ministry spokesperson Oleh Nikolenko told Novoe Vremya news agency that Ukraine will only support decisions that ensure the safety of Ukraine’s southern regions, strong military positions in the Black Sea, and the safe export of Ukrainian products to global markets.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Oleh Nikolenko",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Foreign Affairs Ministry: Ukraine to only sign grain deal that ensures safety of southern regions Foreign Affairs Ministry spokesperson Oleh Nikolenko told Novoe Vremya news agency that Ukraine will only support decisions that ensure the safety of",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Foreign Affairs Ministry: Ukraine to only sign grain deal that ensures safety of southern regions Foreign Affairs Ministry spokesperson Oleh Nikolenko told Novoe Vremya news agency that Ukraine will only support decisions that ensure the safety of Ukraine’s southern regions, strong military positions in the Black Sea, and the safe export of Ukrainian products to global markets.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-07-21.",
+          "id": "KI01"
+        },
+        {
+          "text": "Negotiations to free up grain exports currently blocked by Russian aggression are set to take place on July 22.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "Negotiations to free up grain exports currently blocked by Russian aggression are set to take place on July 22.",
@@ -50,9 +87,12 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-07-21.",
+          "id": "KI02"
         }
       ]
     },
@@ -70,32 +110,130 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "UNITED NATIONS (Sputnik) - The United Nations cannot predict a  timeline for signing the Ukraine grain deal, as the situation remains fluid, spokesman Farhan Haq said on Thursday.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "UN Cannot Predict Timeline for Signing Ukraine Grain Deal UNITED NATIONS (Sputnik) - The United Nations cannot predict a timeline for signing the Ukraine grain deal, as the situation remains fluid, spokesman Farhan Haq said on Thursday.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Farhan Haq",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
           "evidence": {
-            "quote": "UNITED NATIONS (Sputnik) - The United Nations cannot predict a  timeline for signing the Ukraine grain deal, as the situation remains fluid, spokesman Farhan Haq said on Thursday.",
+            "quote": "UN Cannot Predict Timeline for Signing Ukraine Grain Deal UNITED NATIONS (Sputnik) - The United Nations cannot predict a timeline for signing the Ukraine grain deal, as the situation remains fluid, spokesman Farhan Haq said on Thursday.",
             "paragraphs": [
+              35,
               36
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-07-21.",
+          "id": "S01"
+        },
+        {
+          "text": "UN Confirms Guterres Will Travel to Turkey This Evening for Grain Talks UNITED NATIONS (Sputnik) - Secretary-General Antonio Guterres will travel to Istanbul this evening in an effort to reach an agreement between Russia and Ukraine on exporting food and fertilizers, spokesman Farhan Haq said on Thursday.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Farhan Haq",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "UN Confirms Guterres Will Travel to Turkey This Evening for Grain Talks UNITED NATIONS (Sputnik) - Secretary-General Antonio Guterres will travel to Istanbul this evening in an effort to reach an agreement between Russia and Ukraine on",
+            "paragraphs": [
+              43,
+              44
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "UN Confirms Guterres Will Travel to Turkey This Evening for Grain Talks UNITED NATIONS (Sputnik) - Secretary-General Antonio Guterres will travel to Istanbul this evening in an effort to reach an agreement between Russia and Ukraine on exporting food and fertilizers, spokesman Farhan Haq said on Thursday.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-07-21.",
+          "id": "S02"
+        },
+        {
+          "text": "\"The Secretary-General will travel to Istanbul, Turkey, this evening, as part of his efforts to ensure full global access to Ukraine's food products, and Russian food and fertilizer,\" Haq told a briefing.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Haq",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"The Secretary-General will travel to Istanbul, Turkey, this evening, as part of his efforts to ensure full global access to Ukraine's food products, and Russian food and fertilizer,\" Haq told a briefing.",
+            "paragraphs": [
+              45
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-07-21.",
+          "id": "S03"
+        },
+        {
+          "text": "Moscow: Talks on Ukrainian Grain Continue in Online Format, Sides Have Constructive Approach According to the Russian deputy foreign minister, the date of the face-to-face meeting on the exports of Ukrainian grain in Istanbul has not been agreed on yet.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Moscow: Talks on Ukrainian Grain Continue in Online Format, Sides Have Constructive Approach According to the Russian deputy foreign minister, the date of the face-to-face meeting on the exports of Ukrainian grain in Istanbul has not been agreed on yet.",
+            "paragraphs": [
+              53,
+              54
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-07-21.",
+          "id": "S04"
         }
       ]
     }
@@ -152,39 +290,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-07-21",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "food",
-        "framing_dimension_label": "Food supplies and shipping"
+        "framing_dimension_id": "why_timing_of_the_grain_deal_remained_uncertain",
+        "framing_dimension_label": "Why timing of the grain deal remained uncertain"
       }
     ],
     "edges": [
       {
-        "id": "F01",
+        "relation": "supportive",
         "source": "kyivpost",
         "target": "sputnik",
-        "source_claim": "kyivpost-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "source_claim": "KI01",
+        "target_claim": "S01",
+        "shared_focus": "What remained to be settled before Ukraine would sign",
+        "source_lens": "Safe southern regions treated as a precondition",
+        "target_lens": "UN reports no reliable timetable for signature",
+        "label": "Safe southern regions treated as a precondition reinforces UN reports no reliable timetable for signature",
+        "reason": "Ukraine’s stated conditions provide one specific reason the conclusion of the negotiations remained uncertain.",
+        "caveat": "The UN spokesperson does not identify every reason for uncertainty.",
+        "support_scope": "The need to resolve at least one condition before signature.",
+        "framing_dimension_id": "why_timing_of_the_grain_deal_remained_uncertain",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

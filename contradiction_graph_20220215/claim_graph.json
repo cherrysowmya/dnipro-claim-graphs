@@ -1,0 +1,809 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-02-15",
+    "date": "2022-02-15",
+    "label": "Biden leaves room for diplomacy as Russia announces some troop withdrawals",
+    "description": "The statements show contrasting assessments of whether Russia was de-escalating around Ukraine before the invasion. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "diplomacy",
+      "label": "Room for negotiations",
+      "scope_note": "Statements about willingness and concrete areas for negotiation."
+    },
+    {
+      "id": "troops",
+      "label": "What reported troop movements show",
+      "scope_note": "An announcement about part of the deployment and verification of a wider drawdown are distinct."
+    },
+    {
+      "id": "risk",
+      "label": "Risk of a wider assault",
+      "scope_note": "Distinguish troop estimates, warnings and the political effect of warnings."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "b5faf5b5-fe78-4379-9271-93c3bfb88174",
+        "title": "Biden says US ready to give 'diplomacy every chance to succeed' in defusing Russia-Ukraine crisis",
+        "url": "https://www.cnn.com/2022/02/15/politics/joe-biden-ukraine-speech/index.html",
+        "publication_date": "2022-02-15",
+        "text_sha256": "6d64f9f0ce4c687afa756a85f2da1ed963117d2e4cf4b6bff1e202ffb9f87fcd"
+      },
+      "attention": "Biden’s White House speech leads. The report develops both what Washington would negotiate and why it still treated an invasion as possible.",
+      "claims": [
+        {
+          "id": "CNN01",
+          "text": "Biden offers to discuss reciprocal arms control, transparency and strategic-stability measures with Russia.",
+          "topics": [
+            "diplomacy"
+          ],
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "A call for action or preferred policy."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "US president",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The wording specifies what an offer of talks could cover.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "White House address, February 15.",
+          "stance": {
+            "label": "Supports negotiations",
+            "target": "Mutual security measures"
+          },
+          "evidence": {
+            "quote": "The President said the US is \"proposing new arms control measures, new transparency measures (and) new strategic stability measures,\" adding that \"these measures apply to all parties -- NATO and Russia alike.\"",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN02",
+          "text": "Biden says the US has yet to verify that Russian units are returning to their bases.",
+          "topics": [
+            "troops"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "US president",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "Verification is a separate test from hearing an announcement.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "White House address, February 15.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"We have not yet verified the Russian military units are returning to their home bases.",
+            "paragraphs": [
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN03",
+          "text": "Biden cites more than 150,000 Russian troops near Ukraine and says an invasion remains possible.",
+          "topics": [
+            "risk"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "US president",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The troop estimate is the basis for retaining an invasion warning.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Ukraine and Belarus, February 15.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The President also underscored that \"Russia has more than 150,000 troops circling Ukraine and Belarus and along Ukraine's border, and invasion remains distinctly possible.\"",
+            "paragraphs": [
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "Financial Times",
+      "country": "United Kingdom",
+      "article": {
+        "id": "e6a67895-1121-40c3-a124-de7f88750152",
+        "title": "Joe Biden says there is still ‘room for diplomacy’ to solve Ukraine crisis",
+        "url": "https://www.ft.com/content/4f2dd5d6-8f9a-4b7d-97c1-8cf399e3c5e3",
+        "publication_date": "2022-02-15",
+        "text_sha256": "a42eba3a9aa12c7afc118042b48a7abda43d88c108b004dff2eb8fe6585057ee"
+      },
+      "attention": "The report alternates Biden’s address with Putin and Scholz’s Moscow meeting, then turns to the prospective US response.",
+      "claims": [
+        {
+          "id": "FT01",
+          "text": "Putin says Moscow is prepared to discuss intermediate-range missiles and confidence-building measures if the US and NATO discuss Russia’s security demands.",
+          "topics": [
+            "diplomacy"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The Moscow meeting supplies specific, conditional negotiating topics.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Moscow talks with Scholz, February 15.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Putin said he was prepared to hold negotiations on intermediate nuclear missile forces and confidence-building measures if the US and Nato agreed to discuss Moscow’s grievances with the transatlantic alliance — including its chief demand",
+            "paragraphs": [
+              28,
+              29,
+              30
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT02",
+          "text": "Scholz says the available diplomatic options are far from exhausted.",
+          "topics": [
+            "diplomacy"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Olaf Scholz",
+              "role": "German chancellor",
+              "country": "Germany",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The German chancellor publicly treats negotiation as still open.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Moscow talks with Putin, February 15.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Speaking alongside Putin, Scholz said diplomatic options were “not by any means exhausted”.",
+            "paragraphs": [
+              32,
+              33
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT03",
+          "text": "Putin says Russia is drawing down some troops from border areas.",
+          "topics": [
+            "troops"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vladimir Putin",
+              "role": "Russian president",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The reports of movement originate in Moscow’s announcement.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "After the Moscow talks, February 15.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "After three hours of talks with German chancellor Olaf Scholz, Vladimir Putin, Russia’s president, said Moscow was drawing down some troops from border areas to enable “dialogue” with the west, while still keeping the threat of invasion",
+            "paragraphs": [
+              24,
+              25,
+              26
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "db70b6aa-4d98-4191-bde0-b1676ae4358f",
+        "title": "Байден выступит с заявлением по Украине",
+        "url": "https://iz.ru/1291925/2022-02-15/baiden-vystupit-s-zaiavleniem-po-ukraine",
+        "publication_date": "2022-02-15",
+        "text_sha256": "e63f6fd9eb16ebcf1680c958d58cc17f7e34cfd1feb1939d19429ae931edb4a6"
+      },
+      "attention": "The short pre-speech notice gives the expected US message and puts it next to Scholz’s account of his Moscow meeting.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "The speech preview says the US and its allies remain open to high-level diplomatic contacts with Russia.",
+          "topics": [
+            "diplomacy"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "White House",
+              "role": "US presidential office cited via Bloomberg",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The advance notice foregrounds continuity of contacts.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Ahead of Biden’s February 15 speech.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "В тексте отмечается, что глава государства повторит, что «США вместе со своими союзниками остаются открытыми для продолжения дипломатических контактов на высоком уровне, опираясь на многочисленные дипломатические возможности, которые мы, а также наши союзники и партнеры предлагали России за последние месяцы».",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "The speech preview says the US and its allies remain open to high-level diplomatic contacts with Russia."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "Scholz describes his talks with Putin as intensive and conducted in a spirit of trust.",
+          "topics": [
+            "diplomacy"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Olaf Scholz",
+              "role": "German chancellor",
+              "country": "Germany",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The notice uses the chancellor’s description of the talks as context.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Moscow, earlier on February 15.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Ранее в этот день канцлер ФРГ Олаф Шольц отметил, что провел с президентом России Владимиром Путиным очень интенсивные и доверительные переговоры.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Scholz describes his talks with Putin as intensive and conducted in a spirit of trust."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "ff92d8f1-e986-4c79-a201-50243e2e8a7a",
+        "title": "US to 'Verify' Russia's Statements on Partial Troop Withdrawal From Border With Ukraine",
+        "url": "https://sputniknews.com/20220215/us-to-verify-russias-statements-on-partial-troop-withdrawal-from-border-with-ukraine-1093056011.html",
+        "publication_date": "2022-02-15",
+        "text_sha256": "3563f42e70515655b414fc6d6ffe3e5db7eceb5e432900fb6303e2169f72016f"
+      },
+      "attention": "The US verification response shares the opening with Russia’s claim that units were already returning. A later passage addresses why the movements were planned.",
+      "claims": [
+        {
+          "id": "S01",
+          "text": "Russia’s defence ministry says southern and western military units have begun to return to their permanent bases after drills.",
+          "topics": [
+            "troops"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Defence",
+              "role": "Military ministry statement",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The account specifies which units and what prompted the movement.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Russia, February 15.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "The Russian Defence Ministry earlier released a statement that its southern and western military units had started to return their troops to their bases of permanent deployment after the end of the drills.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S02",
+          "text": "Smith says Washington will check Russia’s account of the partial pullback.",
+          "topics": [
+            "troops"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Julianne Smith",
+              "role": "US ambassador to NATO",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The US response sets verification as the next step.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "February 15.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Washington plans to verify Russia's statements",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "supporting_sentence": "US Ambassador to NATO, Julianne Smith, has announced that Washington plans to verify Russia's statements regarding the partial withdrawal of troops stationed near Ukraine's borders.A Pentagon spokesperson echoed her statements."
+          },
+          "context_only": false
+        },
+        {
+          "id": "S03",
+          "text": "Lavrov says the redeployment was scheduled and independent of foreign demands.",
+          "topics": [
+            "troops"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Sergei Lavrov",
+              "role": "Russian foreign minister",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The explanation assigns the timing to Russia’s exercise schedule.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "February 15.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Russia's Foreign Minister Sergei Lavrov also commented on the troops' withdrawal and redeployment, stating that it was scheduled and not done to meet the demands of any foreign government.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "80830e57-23b3-4603-ba13-866eb49c2cee",
+        "title": "Biden’s claims Russia may attack Ukraine Feb 16 fans tensions — Kremlin",
+        "url": "https://tass.com/world/1403565",
+        "publication_date": "2022-02-15",
+        "text_sha256": "17993d707939ed96331b5e2baf1e1e53d0e9eb40bbade84892007780eb100f12"
+      },
+      "attention": "Most of the article is given to Peskov’s objection to US warnings and their effects on public anxiety.",
+      "claims": [
+        {
+          "id": "T01",
+          "text": "Peskov calls the US warnings an information campaign to heighten tensions in Europe.",
+          "topics": [
+            "risk"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmitry Peskov",
+              "role": "Kremlin spokesperson",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The Kremlin spokesperson foregrounds the effect of public warnings.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Moscow, February 15.",
+          "stance": {
+            "label": "Criticizes",
+            "target": "US invasion warnings"
+          },
+          "evidence": {
+            "quote": "This is nothing but an absolutely unprecedented information campaign for provoking and fanning tensions in Europe,\" Peskov told the media, when asked for a comment regarding Biden’s statement on this score.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "Peskov condemns rhetoric about attacks and moves to evacuate diplomats as harmful.",
+          "topics": [
+            "risk"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmitry Peskov",
+              "role": "Kremlin spokesperson",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "His examples extend the criticized conduct beyond the prediction itself.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Moscow, February 15.",
+          "stance": {
+            "label": "Criticizes",
+            "target": "Warnings and diplomatic evacuation"
+          },
+          "evidence": {
+            "quote": "He added that the Kremlin regarded as a \"very bad and harmful practice this careless rhetoric and accusations somebody attacks somebody, the beginning of the evacuation of diplomats and declarations that embassy equipment will be destroyed, telephone wires cut and so on.\"",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "cnn",
+      "target": "izvestia",
+      "source_claim": "CNN01",
+      "target_claim": "I01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "diplomacy",
+      "label": "Concrete content for diplomatic contacts",
+      "reason": "Biden’s list of arms and transparency measures supplies examples of what the advance White House message about continuing contacts could cover.",
+      "caveat": "Both statements communicate the US position. The list supplies details about the agenda.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E02",
+      "source": "izvestia",
+      "target": "ft",
+      "source_claim": "I02",
+      "target_claim": "FT02",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "diplomacy",
+      "label": "An active negotiating channel",
+      "reason": "Scholz’s description of a substantive meeting illustrates why he judged that options remained available.",
+      "caveat": "Both passages concern the same chancellor and meeting.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E03",
+      "source": "sputnik",
+      "target": "ft",
+      "source_claim": "S01",
+      "target_claim": "FT03",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "troops",
+      "label": "Units named in the reported pullback",
+      "reason": "The military statement identifies districts and gives a mechanism for the limited drawdown Putin described.",
+      "caveat": "Both accounts are Russian official statements. The movements remain unverified in these passages.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E04",
+      "source": "cnn",
+      "target": "sputnik",
+      "source_claim": "CNN02",
+      "target_claim": "S01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "troops",
+      "label": "Verification pending on reported withdrawals",
+      "reason": "Biden’s statement describes the state of US verification. Russia’s ministry makes the underlying assertion about movement.",
+      "caveat": "A pending verification is compatible with either outcome."
+    },
+    {
+      "id": "E05",
+      "source": "cnn",
+      "target": "tass",
+      "source_claim": "CNN03",
+      "target_claim": "T01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "risk",
+      "label": "A risk assessment and a criticism of warnings",
+      "reason": "Biden judges an invasion possible from deployment levels. Peskov objects to the purpose and effect of the warnings.",
+      "caveat": "Peskov’s cited criticism addresses rhetoric, not the headcount Biden gave."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "outlet": "Censor.NET",
+      "country": "Ukraine",
+      "article_id": "9e11df6d-936f-419a-95f1-574eec99c666",
+      "article_title": "Stoltenberg on Russian troops near Ukraine: We have not seen any de-escalation so far",
+      "article_url": "https://censor.net/en/news/3316321/stoltenberg_on_russian_troops_near_ukraine_we_have_not_seen_any_deescalation_so_far",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "china_daily",
+      "outlet": "China Daily",
+      "country": "China",
+      "article_id": "71211188-3ed3-41a3-84de-26f75903d64f",
+      "article_title": "Europe's 'third way'",
+      "article_url": "https://www.chinadaily.com.cn/a/202202/15/WS620af500a310cdd39bc8695c.html",
+      "reason": "The closest available article overlaps on “Biden”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "global_times",
+      "outlet": "Global Times",
+      "country": "China",
+      "article_id": "25f6f4fe-c327-4ef9-b882-01f99cc651cd",
+      "article_title": "World needs to reject US’ evil script in Asia and Europe",
+      "article_url": "https://www.globaltimes.cn/page/202202/1252330.shtml",
+      "reason": "The closest available article overlaps on “Biden”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "The Russian announcement concerned some units after exercises. Public signs of contact, confirmation of troop movement and judgment about wider invasion risk are separate questions.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda"
+    },
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-02-15",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "substance_of_diplomacy",
+        "framing_dimension_label": "Substance of diplomacy"
+      },
+      {
+        "framing_dimension_id": "signals_of_military_de_escalation",
+        "framing_dimension_label": "Signals of military de-escalation"
+      },
+      {
+        "framing_dimension_id": "purpose_of_invasion_warnings",
+        "framing_dimension_label": "Purpose of invasion warnings"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "cnn",
+        "target": "izvestia",
+        "source_claim": "CNN01",
+        "target_claim": "I01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "substance_of_diplomacy",
+        "shared_focus": "What US openness to contact would mean in practice",
+        "source_lens": "Negotiation through reciprocal security measures",
+        "target_lens": "Keeping senior diplomatic channels open",
+        "label": "Negotiation through reciprocal security measures reinforces Keeping senior diplomatic channels open",
+        "reason": "The White House offer of specific measures gives policy content to the more general message about sustained contact.",
+        "caveat": "One administration supplies both passages.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The part about practical scope for continued talks."
+      },
+      {
+        "id": "F02",
+        "source": "sputnik",
+        "target": "ft",
+        "source_claim": "S01",
+        "target_claim": "FT03",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "signals_of_military_de_escalation",
+        "shared_focus": "Whether movement of some units can be read as an initial easing",
+        "source_lens": "A post-exercise return of named units",
+        "target_lens": "A limited Russian drawdown signal",
+        "label": "A post-exercise return of named units reinforces A limited Russian drawdown signal",
+        "reason": "Specifying southern and western units makes Putin’s general statement more concrete as a limited military signal.",
+        "caveat": "Both are Russian official claims about part of the deployment.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The announced movement of some units."
+      },
+      {
+        "id": "F04",
+        "source": "tass",
+        "target": "cnn",
+        "source_claim": "T01",
+        "target_claim": "CNN03",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "purpose_of_invasion_warnings",
+        "shared_focus": "How to interpret public warnings as Russian forces massed",
+        "source_lens": "Warnings framed as deliberate escalation",
+        "target_lens": "Warnings framed as a response to military risk",
+        "label": "Warnings framed as deliberate escalation vs. Warnings framed as a response to military risk",
+        "reason": "Peskov foregrounds a campaign to generate tension. Biden foregrounds a military basis for treating invasion as possible. These are opposed readings of the warning.",
+        "caveat": "The opposed framing concerns the warning’s purpose and justification. It does not adjudicate troop levels.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      }
+    ]
+  }
+}

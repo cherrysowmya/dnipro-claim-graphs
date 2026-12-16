@@ -8,8 +8,32 @@
   },
   "topics": [
     {
+      "id": "export_routes_and_available_supply",
+      "label": "Export routes and available supply"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "safe_routes_for_civilians",
+      "label": "Safe routes for civilians"
+    },
+    {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
+    },
+    {
+      "id": "disputed_attribution",
+      "label": "Disputed attribution"
     }
   ],
   "nodes": [
@@ -27,22 +51,215 @@
       },
       "claims": [
         {
-          "id": "censor-01",
-          "text": "It will be recalled that Lithuania has proposed the creation of a naval coalition to lift the Russian blockade on Ukrainian grain exports across the Black Sea.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Croatia's Adriatic ports may offer an alternative route for transporting grain from Ukraine, whose Black Sea ports remain blocked.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Croatia's Adriatic ports may offer an alternative route for transporting grain from Ukraine, whose Black Sea ports remain blocked.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-05-24.",
+          "id": "C01"
+        },
+        {
+          "text": "Ten days ago, the European Commission presented an action plan to create \"solidarity strips\" for the export of grain and other agricultural products by land from Ukraine, whose ports were blocked after the Russian invasion.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Ten days ago, the European Commission presented an action plan to create \"solidarity strips\" for the export of grain and other agricultural products by land from Ukraine, whose ports were blocked after the Russian invasion.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-05-24.",
+          "id": "C02"
+        },
+        {
+          "text": "Prior to the Russian invasion, 90% of grain and oilseeds exports passed through Ukrainian Black Sea ports.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Prior to the Russian invasion, 90% of grain and oilseeds exports passed through Ukrainian Black Sea ports.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-05-24.",
+          "id": "C03"
+        },
+        {
+          "text": "Due to Russia's invasion of Ukraine and the blockade of its ports, grain and other agricultural products cannot be exported, posing a global threat to food.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Due to Russia's invasion of Ukraine and the blockade of its ports, grain and other agricultural products cannot be exported, posing a global threat to food.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-05-24.",
+          "id": "C04"
+        },
+        {
+          "text": "One third of Ukrainian exports go to Africa, which may now be starving.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "One third of Ukrainian exports go to Africa, which may now be starving.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-05-24.",
+          "id": "C05"
+        },
+        {
+          "text": "Huge quantities of grain must be brought to the EU by land and then transported from seaports to Africa.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Huge quantities of grain must be brought to the EU by land and then transported from seaports to Africa.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-05-24.",
+          "id": "C06"
+        },
+        {
+          "text": "It will be recalled that Lithuania has proposed the creation of a naval coalition to lift the Russian blockade on Ukrainian grain exports across the Black Sea.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "It will be recalled that Lithuania has proposed the creation of a naval coalition to lift the Russian blockade on Ukrainian grain exports across the Black Sea.",
@@ -50,9 +267,12 @@
               9
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-05-24.",
+          "id": "C07"
         }
       ]
     },
@@ -70,49 +290,21 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "According to The Times, the plan stipulates that the UK warships would help clear the area around Odessa from mines and then provide protection for Ukrainian freight ships loaded with grain as they head across the Black Sea.",
-          "topics": [
-            "event_coverage"
-          ],
-          "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
-          },
-          "claimants": [
-            {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
-            }
-          ],
-          "evidence": {
-            "quote": "According to The Times, the plan stipulates that the UK warships would help clear the area around Odessa from mines and then provide protection for Ukrainian freight ships loaded with grain as they head across the Black Sea.",
-            "paragraphs": [
-              1
-            ],
-            "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
-          },
-          "context_only": false
-        },
-        {
-          "id": "sputnik-02",
+          "id": "S01",
           "text": "With Russia’s special military operation under way in Ukraine, the UK is considering sending Royal Navy warships to provide safe passage for vital grain exports from the Ukrainian port of Odessa in order to avoid global famine…",
           "topics": [
             "event_coverage"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Quoted report",
+            "status": "Passage carried forward from the earlier comparison review."
           },
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
           "evidence": {
@@ -121,9 +313,264 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article."
           },
-          "context_only": false
+          "context_only": false,
+          "source_type": "outlet_narration"
+        },
+        {
+          "text": "Landsbergis added that some other NATO allies and countries which rely on the grain, such as Egypt, would be willing to provide military support for such a corridor.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Landsbergis",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Landsbergis added that some other NATO allies and countries which rely on the grain, such as Egypt, would be willing to provide military support for such a corridor.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "S02"
+        },
+        {
+          "text": "According to The Times, the plan stipulates that the UK warships would help clear the area around Odessa from mines and then provide protection for Ukrainian freight ships loaded with grain as they head across the Black Sea.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "According to The Times, the plan stipulates that the UK warships would help clear the area around Odessa from mines and then provide protection for Ukrainian freight ships loaded with grain as they head across the Black Sea.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "S03"
+        },
+        {
+          "text": "The Times reported that long-range missiles could also be deployed to deter any possible Russian attempts to sabotage the corridor.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Times",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The Times reported that long-range missiles could also be deployed to deter any possible Russian attempts to sabotage the corridor.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "S04"
+        },
+        {
+          "text": "Denmark has reportedly pledged a batch of its Harpoon anti-ship missiles and a launcher to Kiev to help Ukraine defend its freight vessels exporting grain.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Denmark has reportedly pledged a batch of its Harpoon anti-ship missiles and a launcher to Kiev to help Ukraine defend its freight vessels exporting grain.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "S05"
+        },
+        {
+          "text": "Reuters, in turn, quoted an unnamed Western official as saying that any corridor designed to secure safe passage for food exports out of Odessa could only occur with Russia’s consent.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safe_routes_for_civilians"
+          ],
+          "evidence": {
+            "quote": "Reuters, in turn, quoted an unnamed Western official as saying that any corridor designed to secure safe passage for food exports out of Odessa could only occur with Russia’s consent.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "S06"
+        },
+        {
+          "text": "This comes after Kremlin spokesman Dmitry Peskov underscored on Monday that Russia is not the source of the threat of global hunger, as the West accuses Moscow of blocking Ukrainian ports and disrupting grain supplies, which in turn purportedly threatens food shortages and political unrest in countries in Africa, the Middle East and Asia.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "This comes after Kremlin spokesman Dmitry Peskov underscored on Monday that Russia is not the source of the threat of global hunger, as the West accuses Moscow of blocking Ukrainian ports and disrupting grain supplies, which in",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "This comes after Kremlin spokesman Dmitry Peskov underscored on Monday that Russia is not the source of the threat of global hunger, as the West accuses Moscow of blocking Ukrainian ports and disrupting grain supplies, which in turn purportedly threatens food shortages and political unrest in countries in Africa, the Middle East and Asia.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "S07"
+        },
+        {
+          "text": "He said that Russia “absolutely agrees” with the UN’s stand that the conditions for a global food crisis are currently emerging, adding that the topic was discussed during a recent meeting between Russian President Vladimir Putin and UN Secretary General Antonio Guterres.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He said that Russia “absolutely agrees” with the UN’s stand that the conditions for a global food crisis are currently emerging, adding that the topic was discussed during a recent meeting between Russian President Vladimir Putin and UN Secretary General Antonio Guterres.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "S08"
+        },
+        {
+          "text": "According to Peskov, Russia and Ukraine have always been reliable grain exporters, but \"Ukraine's actions to mine the waters of the Azov and Black Seas have led to the fact that merchant shipping is virtually impossible [there], because it is dangerous.”“And in order for navigation to be resumed, special measures are needed.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "According to Peskov, Russia and Ukraine have always been reliable grain exporters, but \"Ukraine's actions to mine the waters of the Azov and Black Seas have led to the fact that merchant shipping is virtually impossible [there],",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "According to Peskov, Russia and Ukraine have always been reliable grain exporters, but \"Ukraine's actions to mine the waters of the Azov and Black Seas have led to the fact that merchant shipping is virtually impossible [there], because it is dangerous.”“And in order for navigation to be resumed, special measures are needed.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "S09"
         }
       ]
     },
@@ -141,22 +588,120 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "US President Joe Biden said on Tuesday that the global food crisis is being aggravated by Russia’s blocking grain exports from Ukraine.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "More than 8.5 million people in Ukraine are facing starvation and the humanitarian situation in Kiev-controlled regions is near-critical, Mikhail Mizintsev, chief of Russia’s National Defense Management Center, said on Tuesday.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "Mikhail Mizintsev",
+              "role": "chief of Russia’s National Defense Management Center",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country associated with the stated role or institution."
             }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "More than 8.5 million people in Ukraine are facing starvation and the humanitarian situation in Kiev-controlled regions is near-critical, Mikhail Mizintsev, chief of Russia’s National Defense Management Center, said on Tuesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "T01"
+        },
+        {
+          "text": "\"The humanitarian situation in Kiev-controlled regions is quickly deteriorating and is near-critical.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "\"The humanitarian situation in Kiev-controlled regions is quickly deteriorating and is near-critical.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "T02"
+        },
+        {
+          "text": "\"[Western countries] cynically declare their humanitarian support but instead are seeking to take grain from Ukraine as soon as possible via the so-called corridors of solidarity and care little about what will happen in Ukraine after its grain depots are emptied,\" he said, adding that the West never stops hysterically accusing Russia of allegedly creating a global food crisis.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "disputed_attribution"
+          ],
+          "evidence": {
+            "quote": "\"[Western countries] cynically declare their humanitarian support but instead are seeking to take grain from Ukraine as soon as possible via the so-called corridors of solidarity and care little about what will happen in Ukraine after its",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"[Western countries] cynically declare their humanitarian support but instead are seeking to take grain from Ukraine as soon as possible via the so-called corridors of solidarity and care little about what will happen in Ukraine after its grain depots are emptied,\" he said, adding that the West never stops hysterically accusing Russia of allegedly creating a global food crisis.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "T03"
+        },
+        {
+          "text": "US President Joe Biden said on Tuesday that the global food crisis is being aggravated by Russia’s blocking grain exports from Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Joe Biden",
+              "role": "US President",
+              "country": "United States",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "US President Joe Biden said on Tuesday that the global food crisis is being aggravated by Russia’s blocking grain exports from Ukraine.",
@@ -164,9 +709,43 @@
               4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "T04"
+        },
+        {
+          "text": "Russian Ambassador to the United States Anatoly Antonov said earlier that Washington was deliberately twisting the fact when it claims that the food crisis is caused by Russia’s actions in the Black and Azov Seas whereas Kiev authorities \"are mining ports to bar ships from delivering food and other goods to other states\" and ignore Russia’s attempts to agree humanitarian corridors.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "United States Anatoly Antonov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Russian Ambassador to the United States Anatoly Antonov said earlier that Washington was deliberately twisting the fact when it claims that the food crisis is caused by Russia’s actions in the Black and Azov Seas whereas Kiev",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Russian Ambassador to the United States Anatoly Antonov said earlier that Washington was deliberately twisting the fact when it claims that the food crisis is caused by Russia’s actions in the Black and Azov Seas whereas Kiev authorities \"are mining ports to bar ships from delivering food and other goods to other states\" and ignore Russia’s attempts to agree humanitarian corridors.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-05-24.",
+          "id": "T05"
         }
       ]
     }
@@ -217,75 +796,60 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-05-24",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "food",
+        "framing_dimension_id": "food_supplies_and_shipping",
         "framing_dimension_label": "Food supplies and shipping"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "label": "The reported food-supply pressure supports the proposal’s stated purpose",
+        "shared_focus": "The reported food-supply pressure supports the proposal’s stated purpose",
+        "source_lens": "US President Joe Biden said on Tuesday that the global food crisis is being aggravated by Russia’s blocking grain exports from Ukraine",
+        "target_lens": "It will be recalled that Lithuania has proposed the creation of a naval coalition to lift the Russian blockade on Ukrainian grain exports across the Black Sea",
+        "reason": "Biden’s assessment that blocked exports aggravated the food crisis gives a reason for Lithuania’s proposal to restore shipments, as reported by Censor.NET.",
+        "caveat": "This concerns the rationale for reopening the route, without assessing the feasibility of a naval coalition.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "T04",
+        "target_claim": "C07",
+        "source": "tass",
+        "target": "censor",
+        "support_scope": "This concerns the rationale for reopening the route, without assessing the feasibility of a naval coalition.",
+        "framing_dimension_id": "food_supplies_and_shipping",
         "id": "F01",
-        "source": "censor",
+        "directed": true,
+        "direction": "source_to_target"
+      },
+      {
+        "relation": "supportive",
+        "label": "Blocked grain exports support the food-security rationale",
+        "shared_focus": "Blocked grain exports support the food-security rationale",
+        "source_lens": "US President Joe Biden said on Tuesday that the global food crisis is being aggravated by Russia’s blocking grain exports from Ukraine",
+        "target_lens": "With Russia’s special military operation under way in Ukraine, the UK is considering sending Royal Navy warships to provide safe passage for vital grain exports from the Ukrainian port of Odessa in order to avoid global famine…",
+        "reason": "Biden’s assessment links the blockage to worsening global food supply. That reinforces the food-security rationale given in Sputnik’s account of the UK considering protection for grain ships.",
+        "caveat": "This does not establish that a Royal Navy plan was approved or that protecting shipments would avert famine.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "T04",
+        "target_claim": "S01",
+        "source": "tass",
         "target": "sputnik",
-        "source_claim": "censor-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
+        "support_scope": "This does not establish that a Royal Navy plan was approved or that protecting shipments would avert famine.",
+        "framing_dimension_id": "food_supplies_and_shipping",
         "id": "F02",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "sputnik",
-        "target": "tass",
-        "source_claim": "sputnik-02",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

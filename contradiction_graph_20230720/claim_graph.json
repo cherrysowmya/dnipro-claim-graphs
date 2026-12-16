@@ -8,8 +8,36 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "export_routes_and_available_supply",
+      "label": "Export routes and available supply"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
     }
   ],
   "nodes": [
@@ -27,22 +55,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "Russian shelling of Odesa’s port infrastructure causes losses not only among the civilian population, but also destroys grain warehouses, which will lead to a major food crisis in the world.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "Russian shelling of Odesa’s port infrastructure causes losses not only among the civilian population, but also destroys grain warehouses, which will lead to a major food crisis in the world.",
@@ -50,9 +79,300 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "C01"
+        },
+        {
+          "text": "\"Today, of course, we will discuss the situation in Ukraine.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Today, of course, we will discuss the situation in Ukraine.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "C03"
+        },
+        {
+          "text": "Minister Kuleba will be with us (Minister of Foreign Affairs of Ukraine Dmytro Kuleba will join via teleconference. - Ed.) at the moment when Russia is bombing and destroying the entire port infrastructure in Odesa and destroying grain for the third night.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Minister Kuleba will be with us (Minister of Foreign Affairs of Ukraine Dmytro Kuleba will join via teleconference. - Ed.) at the moment when Russia is bombing and destroying the entire port infrastructure in Odesa and destroying grain for the third night.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "C04"
+        },
+        {
+          "text": "More than 60,000 tons of grain were burned.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "More than 60,000 tons of grain were burned.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "C05"
+        },
+        {
+          "text": "So, they (the Russians. - Ed.) not only withdrew from the grain agreement regarding the export of grain from Ukraine, but they are burning this grain,\" he explained.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "So, they (the Russians. - Ed.) not only withdrew from the grain agreement regarding the export of grain from Ukraine, but they are burning this grain,\" he explained.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "C06"
+        },
+        {
+          "text": "According to Borrell, massive attacks on the port infrastructure in Odesa cause not only civilian casualties but also extensive destruction of grain warehouses located there.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "According to Borrell, massive attacks on the port infrastructure in Odesa cause not only civilian casualties but also extensive destruction of grain warehouses located there.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "C07"
+        },
+        {
+          "text": "These attacks, he added, will be taken into account today during the EU Council.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "These attacks, he added, will be taken into account today during the EU Council.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "C08"
+        },
+        {
+          "text": "\"What we already know is that such actions will create a big, huge food crisis in the world.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"What we already know is that such actions will create a big, huge food crisis in the world.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "C09"
+        },
+        {
+          "text": "This grain is not only blocked in warehouses but destroyed.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "This grain is not only blocked in warehouses but destroyed.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "C10"
+        },
+        {
+          "text": "This means that there will be a shortage of food, a shortage of grain in the world,\" added the senior EU representative.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "This means that there will be a shortage of food, a shortage of grain in the world,\" added the senior EU representative.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "C11"
         }
       ]
     },
@@ -70,22 +390,117 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "Grain infrastructure targeted Moscow launched an intense campaign of bombardment against Odesa, Mykolaiv and other settlements in southern Ukraine on Monday when Ukraine struck the key Crimea bridge.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukraine has been struggling to repel a wave of Russian strikes against the southern city of Odesa, its air defenses unable to cope with the types of missiles that Moscow has used to pummel the region this week.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Ukraine has been struggling to repel a wave of Russian strikes against the southern city of Odesa, its air defenses unable to cope with the types of missiles that Moscow has used to pummel the region this week.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN01"
+        },
+        {
+          "text": "Ukraine’s Air Force said it destroyed just five of 19 Russian cruise missiles fired at the country overnight into Thursday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukraine’s Air Force",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Ukraine’s Air Force said it destroyed just five of 19 Russian cruise missiles fired at the country overnight into Thursday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN02"
+        },
+        {
+          "text": "But unlike some shorter-range air defenses provided to Ukraine that are mobile, the large Patriot battery is a stationary system, which means it is impossible for the Ukrainian military to quickly redeploy it to different areas.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "But unlike some shorter-range air defenses provided to Ukraine that are mobile, the large Patriot battery is a stationary system, which means it is impossible for the Ukrainian military to quickly redeploy it to different areas.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN03"
+        },
+        {
+          "text": "Grain infrastructure targeted Moscow launched an intense campaign of bombardment against Odesa, Mykolaiv and other settlements in southern Ukraine on Monday when Ukraine struck the key Crimea bridge.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "Grain infrastructure targeted Moscow launched an intense campaign of bombardment against Odesa, Mykolaiv and other settlements in southern Ukraine on Monday when Ukraine struck the key Crimea bridge.",
@@ -93,55 +508,121 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN04"
         },
         {
-          "id": "cnn-02",
-          "text": "“Everyone is affected by this Russian terror,” Samantha Power, the administrator of the U.S. Agency for International Development, said Putin’s decision to withdraw from the grain deal would hit the poorest hard.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "It launched more strikes on Tuesday and Wednesday night.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "“Everyone is affected by this Russian terror,” Samantha Power, the administrator of the U.S. Agency for International Development, said Putin’s decision to withdraw from the grain deal would hit the poorest hard.",
+            "quote": "It launched more strikes on Tuesday and Wednesday night.",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN05"
         },
         {
-          "id": "cnn-03",
-          "text": "Moscow announced on Monday that it was suspending its participation in an agreement that allowed the export of Ukrainian grain through the Black Sea.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Russia’s Defense Ministry said the strikes were in retaliation for the bridge attack, and claimed that it targeted facilities associated with Ukraine’s seaborne attack drones.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Russia’s Defense Ministry",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Russia’s Defense Ministry said the strikes were in retaliation for the bridge attack, and claimed that it targeted facilities associated with Ukraine’s seaborne attack drones.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN06"
+        },
+        {
+          "text": "But Ukraine said Russia has been striking civilian infrastructure associated with grain exports.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "But Ukraine",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "But Ukraine said Russia has been striking civilian infrastructure associated with grain exports.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN07"
+        },
+        {
+          "text": "Moscow announced on Monday that it was suspending its participation in an agreement that allowed the export of Ukrainian grain through the Black Sea.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Moscow",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "Moscow announced on Monday that it was suspending its participation in an agreement that allowed the export of Ukrainian grain through the Black Sea.",
@@ -149,9 +630,258 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN08"
+        },
+        {
+          "text": "The announcement sparked fears over global food security, because Ukraine supplies 10% of the world wheat market, 15% of the corn market, and 13% of the barley market.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The announcement sparked fears over global food security, because Ukraine supplies 10% of the world wheat market, 15% of the corn market, and 13% of the barley market.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN09"
+        },
+        {
+          "text": "Ukrainian President Volodymyr Zelensky said Wednesday the attacks on the grain infrastructure showed Russia’s “target is not only Ukraine, and not only the lives of our people.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelensky",
+              "role": "Ukrainian President",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Ukrainian President Volodymyr Zelensky said Wednesday the attacks on the grain infrastructure showed Russia’s “target is not only Ukraine, and not only the lives of our people.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN10"
+        },
+        {
+          "text": "“About a million tons of food is stored in the ports that were attacked today.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelensky",
+              "role": "Ukrainian President",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "“About a million tons of food is stored in the ports that were attacked today.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN11"
+        },
+        {
+          "text": "“Everyone is affected by this Russian terror,” Samantha Power, the administrator of the U.S. Agency for International Development, said Putin’s decision to withdraw from the grain deal would hit the poorest hard.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin’s",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "“Everyone is affected by this Russian terror,” Samantha Power, the administrator of the U.S. Agency for International Development, said Putin’s decision to withdraw from the grain deal would hit the poorest hard.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN12"
+        },
+        {
+          "text": "“The idea that Putin would play roulette with the hungriest people in the world at the time of the greatest food crisis in our lifetimes is just deeply disturbing,” Power told CNN in an interview on Tuesday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Power",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "“The idea that Putin would play roulette with the hungriest people in the world at the time of the greatest food crisis in our lifetimes is just deeply disturbing,” Power told CNN in an interview on Tuesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN13"
+        },
+        {
+          "text": "European Union’s top diplomat Josep Borrell said on Thursday that Russia’s “barbarian” attacks were causing large scale destruction of grain storage.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Josep Borrell",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "European Union’s top diplomat Josep Borrell said on Thursday that Russia’s “barbarian” attacks were causing large scale destruction of grain storage.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN14"
+        },
+        {
+          "text": "“Not only they withdraw from the grain agreement in order to export grain from Ukraine, but they are burning the grain.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Josep Borrell",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "“Not only they withdraw from the grain agreement in order to export grain from Ukraine, but they are burning the grain.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN15"
+        },
+        {
+          "text": "What we already know is that this is going to create a big, a huge food crisis in the world,” Borrell said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Borrell",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "What we already know is that this is going to create a big, a huge food crisis in the world,” Borrell said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "CNN16"
         }
       ]
     },
@@ -169,60 +899,230 @@
       },
       "claims": [
         {
-          "id": "europeanpravda-01",
-          "text": "The European Union should urgently expand all available routes for Ukrainian grain exports, and any restrictions on grain transportation are unacceptable.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukraine's Foreign Minister Calls on EU to Urgently Expand Ways for Grain Exports from Ukraine The European Union should urgently expand all available routes for Ukrainian grain exports, and any restrictions on grain transportation are unacceptable.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
           },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
           "evidence": {
-            "quote": "The European Union should urgently expand all available routes for Ukrainian grain exports, and any restrictions on grain transportation are unacceptable.",
+            "quote": "Ukraine's Foreign Minister Calls on EU to Urgently Expand Ways for Grain Exports from Ukraine The European Union should urgently expand all available routes for Ukrainian grain exports, and any restrictions on grain transportation are unacceptable.",
             "paragraphs": [
+              1,
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "EP01"
         },
         {
-          "id": "europeanpravda-03",
-          "text": "According to Kuleba, while Russia is destroying the Black Sea Grain Initiative, striking at Ukrainian ports and trying to make money from rising food prices, Ukraine and the EU should make every effort to facilitate food exports from Ukraine…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "\"Under the current circumstances, it is necessary to open all doors instead of keeping some of them closed,\" Dmytro Kuleba, Minister for Foreign Affairs of Ukraine, said at a meeting of the EU Foreign Affairs Council on 20 July.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "Dmytro Kuleba",
+              "role": "Minister for Foreign Affairs of Ukraine",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country associated with the stated role or institution."
             }
           ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
           "evidence": {
-            "quote": "According to Kuleba, while Russia is destroying the Black Sea Grain Initiative, striking at Ukrainian ports and trying to make money from rising food prices, Ukraine and the EU should make every effort to facilitate food exports from Ukraine",
+            "quote": "\"Under the current circumstances, it is necessary to open all doors instead of keeping some of them closed,\" Dmytro Kuleba, Minister for Foreign Affairs of Ukraine, said at a meeting of the EU Foreign Affairs Council on 20 July.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "EP02"
+        },
+        {
+          "text": "According to Kuleba, while Russia is destroying the Black Sea Grain Initiative, striking at Ukrainian ports and trying to make money from rising food prices, Ukraine and the EU should make every effort to facilitate food exports from Ukraine, in particular by maximising the capacity of alternative transport corridors, the Solidarity Roads.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "According to Kuleba, while Russia is destroying the Black Sea Grain Initiative, striking at Ukrainian ports and trying to make money from rising food prices, Ukraine and the EU should make every effort to facilitate food exports",
             "paragraphs": [
               4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "According to Kuleba, while Russia is destroying the Black Sea Grain Initiative, striking at Ukrainian ports and trying to make money from rising food prices, Ukraine and the EU should make every effort to facilitate food exports from Ukraine, in particular by maximising the capacity of alternative transport corridors, the Solidarity Roads.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "EP03"
+        },
+        {
+          "text": "The Foreign Minister has stressed that all alternative routes for exporting Ukrainian grain should now be operating at full capacity and expanding, and that statements about any restrictions are unacceptable.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The Foreign Minister has stressed that all alternative routes for exporting Ukrainian grain should now be operating at full capacity and expanding, and that statements about any restrictions are unacceptable.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "EP04"
+        },
+        {
+          "text": "He has outlined Ukraine's concrete proposals to increase the capacity of transport corridors, including a call to jointly develop the Danube cluster, as well as the Adriatic and Baltic transport corridors.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He has outlined Ukraine's concrete proposals to increase the capacity of transport corridors, including a call to jointly develop the Danube cluster, as well as the Adriatic and Baltic transport corridors.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "EP05"
+        },
+        {
+          "text": "The day before, Polish Prime Minister Mateusz Morawiecki threatened not to open the border with Ukraine for grain products after 15 September.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The day before, Polish Prime Minister Mateusz Morawiecki threatened not to open the border with Ukraine for grain products after 15 September.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "EP06"
+        },
+        {
+          "text": "Following the failure of the Black Sea Grain Initiative, Deputy Prime Minister for European and Euro-Atlantic Integration Olha Stefanishyna criticised the Polish authorities' threats to close the border to Ukrainian grain.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Following the failure of the Black Sea Grain Initiative, Deputy Prime Minister for European and Euro-Atlantic Integration Olha Stefanishyna criticised the Polish authorities' threats to close the border to Ukrainian grain.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "EP07"
         }
       ]
     },
@@ -240,22 +1140,23 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
           "text": "Российские силы продолжили нанесение ударов возмездия высокоточным оружием морского и воздушного базирования в районах Одесской области.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "Российские силы продолжили нанесение ударов возмездия высокоточным оружием морского и воздушного базирования в районах Одесской области.",
@@ -263,9 +1164,328 @@
               1
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "I01"
+        },
+        {
+          "text": "Об этом 20 июля сообщил официальный представитель Минобороны генерал-лейтенант Игорь Конашенков.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Об этом 20 июля сообщил официальный представитель Минобороны генерал-лейтенант Игорь Конашенков.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "I02"
+        },
+        {
+          "text": "По его словам, удары были нанесены по цехам производства и местам хранения безэкипажных катеров в районах города Одессы и Ильичевск Одесской области.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "По его словам, удары были нанесены по цехам производства и местам хранения безэкипажных катеров в районах города Одессы и Ильичевск Одесской области.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "I03"
+        },
+        {
+          "text": "Кроме того, в Николаеве были уничтожены объекты топливной инфраструктуры и склады боеприпасов Вооруженных сил Украины (ВСУ).",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Кроме того, в Николаеве были уничтожены объекты топливной инфраструктуры и склады боеприпасов Вооруженных сил Украины (ВСУ).",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "I04"
+        },
+        {
+          "text": "Все назначенные объекты поражены», — уточнили в МО.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Все назначенные объекты поражены», — уточнили в МО.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "I05"
+        },
+        {
+          "text": "Также в течение суток ВСУ предпринимали попытки наступательных действий на донецком, краснолиманском и южнодонецком направлениях.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Также в течение суток ВСУ предпринимали попытки наступательных действий на донецком, краснолиманском и южнодонецком направлениях.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "I06"
+        },
+        {
+          "text": "По сообщению Конашенкова, оперативно-тактической и армейской авиацией, ракетными войсками и артиллерией группировок войск ВС России было нанесено поражение 94-м артиллерийским подразделениям украинских боевиков на огневых позициях, а также живой силе и военной технике противника в 103 районах.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "По",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "По сообщению Конашенкова, оперативно-тактической и армейской авиацией, ракетными войсками и артиллерией группировок войск ВС России было нанесено поражение 94-м артиллерийским подразделениям украинских боевиков на огневых позициях, а также живой силе и военной технике противника в 103 районах.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "I07"
+        },
+        {
+          "text": "Накануне в Минобороны сообщили о нанесении группового удара высокоточным оружием морского и воздушного базирования по объектам военной промышленности, топливной инфраструктуры и складам боеприпасов ВСУ в районе города Одессы.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Минобороны",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Накануне в Минобороны сообщили о нанесении группового удара высокоточным оружием морского и воздушного базирования по объектам военной промышленности, топливной инфраструктуры и складам боеприпасов ВСУ в районе города Одессы.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "I08"
+        },
+        {
+          "text": "Также в ночь на среду, 19 июля, высокоточный удар был нанесен по авиабазе Канатово воздушных сил Украины в Кировоградской области.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Также в ночь на среду, 19 июля, высокоточный удар был нанесен по авиабазе Канатово воздушных сил Украины в Кировоградской области.",
+            "paragraphs": [
+              9
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "I09"
+        },
+        {
+          "text": "Спецоперация по защите Донбасса, о начале которой президент России Владимир Путин объявил 24 февраля 2022 года, продолжается.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Спецоперация по защите Донбасса, о начале которой президент России Владимир Путин объявил 24 февраля 2022 года, продолжается.",
+            "paragraphs": [
+              10
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "I10"
+        },
+        {
+          "text": "Решение было принято на фоне обострения ситуации в регионе из-за обстрелов со стороны украинских военных.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Решение было принято на фоне обострения ситуации в регионе из-за обстрелов со стороны украинских военных.",
+            "paragraphs": [
+              10
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "I11"
         }
       ]
     },
@@ -283,22 +1503,21 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
           "text": "Russian attacks on Ukraine's Black Sea Coast are hitting ports that contain more than a million tons of food, Ukrainian representative Yevhenii Tsymbaliuk told the OSCE Permanent Council on July 20.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Yevhenii Tsymbaliuk",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "Russian attacks on Ukraine's Black Sea Coast are hitting ports that contain more than a million tons of food, Ukrainian representative Yevhenii Tsymbaliuk told the OSCE Permanent Council on July 20.",
@@ -306,27 +1525,93 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI01"
         },
         {
-          "id": "kyivpost-02",
-          "text": "Russian attacks have already destroyed 60,000 tons of grain stored in ports in Odesa Oblast on July 19.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "During the meeting in Vienna, Tsymbaliuk called on the international community to ensure the grain could be exported \"to protect the most vulnerable populations around the world.\"",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
           },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "During the meeting in Vienna, Tsymbaliuk called on the international community to ensure the grain could be exported \"to protect the most vulnerable populations around the world.\"",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI02"
+        },
+        {
+          "text": "Tsymbaliuk added that saving Ukraine's grain exports would \"ensure that Russia's criminal tactics of food blackmailing fail.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Tsymbaliuk",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Tsymbaliuk added that saving Ukraine's grain exports would \"ensure that Russia's criminal tactics of food blackmailing fail.\"",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI03"
+        },
+        {
+          "text": "Russian attacks have already destroyed 60,000 tons of grain stored in ports in Odesa Oblast on July 19.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "Russian attacks have already destroyed 60,000 tons of grain stored in ports in Odesa Oblast on July 19.",
@@ -334,9 +1619,258 @@
               4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI04"
+        },
+        {
+          "text": "Agriculture Minister Mykola Solskyi stated that the strikes were \"a terrorist act not against Ukraine, but against the whole world.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Agriculture Minister Mykola Solskyi",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Agriculture Minister Mykola Solskyi stated that the strikes were \"a terrorist act not against Ukraine, but against the whole world.\"",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI05"
+        },
+        {
+          "text": "The port city of Odesa has faced three days of consecutive strikes against its infrastructure.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The port city of Odesa has faced three days of consecutive strikes against its infrastructure.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI06"
+        },
+        {
+          "text": "President Volodymyr Zelensky said on July 19 that the military had been instructed to strengthen the security of ports following the Russian strikes.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Volodymyr Zelensky",
+              "role": "President"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "President Volodymyr Zelensky said on July 19 that the military had been instructed to strengthen the security of ports following the Russian strikes.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI07"
+        },
+        {
+          "text": "First brokered in 2022, the deal allowed Ukraine to export its grain even during the ongoing full-scale invasion.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "First brokered in 2022, the deal allowed Ukraine to export its grain even during the ongoing full-scale invasion.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI08"
+        },
+        {
+          "text": "The Russian government warned that as of July 20, all ships sailing toward Ukrainian ports will be regarded as military targets.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The Russian government warned that as of July 20, all ships sailing toward Ukrainian ports will be regarded as military targets.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI09"
+        },
+        {
+          "text": "In response, the Ukrainian Defense Ministry said on July 20 that from midnight of July 21, all vessels on the Black Sea heading toward Russian or Russia-occupied ports will be treated as carrying military cargo \"with all associated risks.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukrainian Defense Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "In response, the Ukrainian Defense Ministry said on July 20 that from midnight of July 21, all vessels on the Black Sea heading toward Russian or Russia-occupied ports will be treated as carrying military cargo \"with all associated risks.\"",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI10"
+        },
+        {
+          "text": "The White House claimed that Moscow considers attacking civilian ships on the Black Sea and putting the blame on Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "White House",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "The White House claimed that Moscow considers attacking civilian ships on the Black Sea and putting the blame on Ukraine.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI11"
+        },
+        {
+          "text": "The EU's top diplomat Josep Borrell said on July 20 that Russian attacks against Odesa's port infrastructure and deliberate destruction of food stocks will lead to a large-scale food crisis.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Josep Borrell",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The EU's top diplomat Josep Borrell said on July 20 that Russian attacks against Odesa's port infrastructure and deliberate destruction of food stocks will lead to a large-scale food crisis.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "KI12"
         }
       ]
     },
@@ -354,22 +1888,21 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
           "text": "On Monday, Kremlin spokesman Dmitry Peskov said Russia’s participation in the grain deal had been terminated with immediate effect, although it would return to it if commitments toward Moscow were fulfilled.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Dmitry Peskov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
           ],
           "evidence": {
             "quote": "On Monday, Kremlin spokesman Dmitry Peskov said Russia’s participation in the grain deal had been terminated with immediate effect, although it would return to it if commitments toward Moscow were fulfilled.",
@@ -377,9 +1910,268 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "S01"
+        },
+        {
+          "text": "\"Europe may soon experience a devastating migration crisis following Russia's decision to leave the deal.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Europe may soon experience a devastating migration crisis following Russia's decision to leave the deal.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "S02"
+        },
+        {
+          "text": "The biggest victim of higher grain prices and shortages in the developing countries will be the European Union,\" Yusuf Alabarda, a Turkish political expert and a representative of the M5 Strategy Journal, told Sputnik.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Yusuf Alabarda",
+              "role": "a Turkish political expert and a representative of the M5 Strategy Journal",
+              "country": "Turkey",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "The biggest victim of higher grain prices and shortages in the developing countries will be the European Union,\" Yusuf Alabarda, a Turkish political expert and a representative of the M5 Strategy Journal, told Sputnik.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "S03"
+        },
+        {
+          "text": "Eugen Schmidt of the Alternative for Germany (AfD) party, in commentary for Sputnik, also predicted a dire impact of the deal’s suspension for the European Union.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Eugen Schmidt of the Alternative for Germany (AfD) party, in commentary for Sputnik, also predicted a dire impact of the deal’s suspension for the European Union.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "S04"
+        },
+        {
+          "text": "\"Unfortunately, Western countries are deliberately provoking hunger in regions dependent on Ukrainian and Russian grain supplies, which will inevitably incite huge hungry masses to storm European borders,\" Schmidt said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Schmidt",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "\"Unfortunately, Western countries are deliberately provoking hunger in regions dependent on Ukrainian and Russian grain supplies, which will inevitably incite huge hungry masses to storm European borders,\" Schmidt said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "S05"
+        },
+        {
+          "text": "The German lawmaker added that today Europe, and especially Germany, is not independent in its foreign policy and acts only in the interests of \"external forces, which has an extremely negative effect on the state of affairs in Germany itself.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The German lawmaker added that today Europe, and especially Germany, is not independent in its foreign policy and acts only in the interests of \"external forces, which has an extremely negative effect on the state of affairs in Germany itself.\"",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "S06"
+        },
+        {
+          "text": "As several key European nations, including Germany, France, Italy, the Netherlands and Austria, have already called on Russia to restore its participation in the grain initiative, the expert called on them to take responsibility on their behalf for the suspension of the agreement as Russia’s concerns have not been met.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "As several key European nations, including Germany, France, Italy, the Netherlands and Austria, have already called on Russia to restore its participation in the grain initiative, the expert called on them to take responsibility on their behalf",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "As several key European nations, including Germany, France, Italy, the Netherlands and Austria, have already called on Russia to restore its participation in the grain initiative, the expert called on them to take responsibility on their behalf for the suspension of the agreement as Russia’s concerns have not been met.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "S07"
+        },
+        {
+          "text": "The Turkish political expert also expressed the opinion that sooner or later the European states would be forced to sit down at the negotiating table with Russia regarding its participation in the agreement, predicting that Turkish President Recep Tayyip Erdogan would play an important role in its renewal.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The Turkish political expert also expressed the opinion that sooner or later the European states would be forced to sit down at the negotiating table with Russia regarding its participation in the agreement, predicting that Turkish President",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The Turkish political expert also expressed the opinion that sooner or later the European states would be forced to sit down at the negotiating table with Russia regarding its participation in the agreement, predicting that Turkish President Recep Tayyip Erdogan would play an important role in its renewal.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "S08"
+        },
+        {
+          "text": "\"Probably Mr. [Russian President Vladimir] Putin and Mr. Erdogan will find a way to make it work again in the future, because Europe will be very interested, and Russia is also interested in continuing its grain exports through the corridor,\" he said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "\"Probably Mr. [Russian President Vladimir] Putin and Mr. Erdogan will find a way to make it work again in the future, because Europe will be very interested, and Russia is also interested in continuing its grain exports through the corridor,\" he said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "S09"
         }
       ]
     },
@@ -397,32 +2189,229 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "Zhang Xin pointed out that due to the limited transport capacity and infrastructure in Central and Eastern Europe, a significant part of the land export of grain from Ukraine may get stuck in transit countries…",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Zhang Xin, associate professor at the East China Normal University, expressed this opinion in an interview with a TASS correspondent on Thursday.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "event_developments"
+          ],
           "evidence": {
-            "quote": "Zhang Xin pointed out that due to the limited transport capacity and infrastructure in Central and Eastern Europe, a significant part of the land export of grain from Ukraine may get stuck in transit countries",
+            "quote": "Zhang Xin, associate professor at the East China Normal University, expressed this opinion in an interview with a TASS correspondent on Thursday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "T01"
+        },
+        {
+          "text": "\"The termination of the agreement on the Black Sea may further increase the burden on the land transport channel.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "\"The termination of the agreement on the Black Sea may further increase the burden on the land transport channel.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "T02"
+        },
+        {
+          "text": "In particular, pressure on the domestic grain market of transit countries in Central and Eastern Europe may grow,\" the international expert said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "In particular, pressure on the domestic grain market of transit countries in Central and Eastern Europe may grow,\" the international expert said.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "T03"
+        },
+        {
+          "text": "\"In this regard, friction between Poland, as well as a number of other states and Ukraine, may further intensify,\" he said.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"In this regard, friction between Poland, as well as a number of other states and Ukraine, may further intensify,\" he said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "T04"
+        },
+        {
+          "text": "According to him, if part of the grain that cannot be exported through the sea is further redirected through the land channel from Ukraine to Europe, then the situation with the grain market in the countries of Central and Eastern Europe may worsen in the short term.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "According to him, if part of the grain that cannot be exported through the sea is further redirected through the land channel from Ukraine to Europe, then the situation with the grain market in the countries of",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "According to him, if part of the grain that cannot be exported through the sea is further redirected through the land channel from Ukraine to Europe, then the situation with the grain market in the countries of Central and Eastern Europe may worsen in the short term.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "T05"
+        },
+        {
+          "text": "Zhang Xin pointed out that due to the limited transport capacity and infrastructure in Central and Eastern Europe, a significant part of the land export of grain from Ukraine may get stuck in transit countries, which have their local producers of this agricultural product.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "export_routes_and_available_supply"
+          ],
+          "evidence": {
+            "quote": "Zhang Xin pointed out that due to the limited transport capacity and infrastructure in Central and Eastern Europe, a significant part of the land export of grain from Ukraine may get stuck in transit countries, which have their local producers of this agricultural product.",
             "paragraphs": [
               5
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "T06"
+        },
+        {
+          "text": "He suggested that the termination of the deal would also affect a number of countries in the Middle East, North Africa and Southeast Asia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He suggested that the termination of the deal would also affect a number of countries in the Middle East, North Africa and Southeast Asia.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2023-07-20.",
+          "id": "T07"
         }
       ]
     }
@@ -449,291 +2438,60 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2023-07-20",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "food",
+        "framing_dimension_id": "food_supplies_and_shipping",
         "framing_dimension_label": "Food supplies and shipping"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "label": "The reported grain loss makes the damage concrete",
+        "shared_focus": "The reported grain loss makes the damage concrete",
+        "source_lens": "Russian attacks have already destroyed 60,000 tons of grain stored in ports in Odesa Oblast on July 19",
+        "target_lens": "Russian shelling of Odesa’s port infrastructure causes losses not only among the civilian population, but also destroys grain warehouses, which will lead to a major food crisis in the world",
+        "reason": "The Kyiv Independent reports 60,000 tonnes of grain destroyed in Odesa Oblast port storage on July 19. That gives a specific example of the grain-store losses described by Censor.NET.",
+        "caveat": "The reported loss supports the local damage. It does not establish the forecast of a global food crisis.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "KI04",
+        "target_claim": "C01",
+        "source": "kyivpost",
+        "target": "censor",
+        "support_scope": "The reported loss supports the local damage. It does not establish the forecast of a global food crisis.",
+        "framing_dimension_id": "food_supplies_and_shipping",
         "id": "F01",
-        "source": "censor",
-        "target": "cnn",
-        "source_claim": "censor-01",
-        "target_claim": "cnn-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “Grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       },
       {
+        "relation": "supportive",
+        "label": "Port grain losses support the case for alternatives",
+        "shared_focus": "Port grain losses support the case for alternatives",
+        "source_lens": "Russian attacks have already destroyed 60,000 tons of grain stored in ports in Odesa Oblast on July 19",
+        "target_lens": "According to Kuleba, while Russia is destroying the Black Sea Grain Initiative, striking at Ukrainian ports and trying to make money from rising food prices, Ukraine and the EU should make every effort to facilitate food exports from Ukraine, in particular by maximising the capacity of alternative transport corridors, the Solidarity Roads",
+        "reason": "The Kyiv Independent’s account gives a concrete example of lost grain at affected ports. That adds evidence for the shipping disruption that Kuleba cites in calling for alternative routes.",
+        "caveat": "The loss does not establish Russia’s alleged motive or the capacity of the alternatives.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "KI04",
+        "target_claim": "EP03",
+        "source": "kyivpost",
+        "target": "europeanpravda",
+        "support_scope": "The loss does not establish Russia’s alleged motive or the capacity of the alternatives.",
+        "framing_dimension_id": "food_supplies_and_shipping",
         "id": "F02",
-        "source": "censor",
-        "target": "europeanpravda",
-        "source_claim": "censor-01",
-        "target_claim": "europeanpravda-03",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “Grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "censor",
-        "target": "kyivpost",
-        "source_claim": "censor-01",
-        "target_claim": "kyivpost-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "censor",
-        "target": "sputnik",
-        "source_claim": "censor-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "cnn",
-        "target": "europeanpravda",
-        "source_claim": "cnn-03",
-        "target_claim": "europeanpravda-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F07",
-        "source": "cnn",
-        "target": "kyivpost",
-        "source_claim": "cnn-01",
-        "target_claim": "kyivpost-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “Grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F08",
-        "source": "cnn",
-        "target": "sputnik",
-        "source_claim": "cnn-02",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F09",
-        "source": "cnn",
-        "target": "tass",
-        "source_claim": "cnn-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “Grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F10",
-        "source": "europeanpravda",
-        "target": "kyivpost",
-        "source_claim": "europeanpravda-03",
-        "target_claim": "kyivpost-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “Grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F11",
-        "source": "europeanpravda",
-        "target": "sputnik",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F12",
-        "source": "europeanpravda",
-        "target": "tass",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F13",
-        "source": "kyivpost",
-        "target": "sputnik",
-        "source_claim": "kyivpost-02",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F14",
-        "source": "kyivpost",
-        "target": "tass",
-        "source_claim": "kyivpost-02",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F15",
-        "source": "sputnik",
-        "target": "tass",
-        "source_claim": "sputnik-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "food",
-        "label": "Shared focus on food supplies and shipping",
-        "shared_focus": "Food supplies and shipping",
-        "source_lens": "Food supplies and shipping",
-        "target_lens": "Food supplies and shipping",
-        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

@@ -8,8 +8,16 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
     }
   ],
   "nodes": [
@@ -27,22 +35,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "As a result of the drone attack on Kyiv and the region, 2 administrative buildings were damaged in the capital, and a private house was damaged in the village of Vyshneve.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "As a result of the drone attack on Kyiv and the region, 2 administrative buildings were damaged in the capital, and a private house was damaged in the village of Vyshneve.",
@@ -50,9 +59,136 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-12-14.",
+          "id": "C01"
+        },
+        {
+          "text": "Deputy Head of the Office of the President Kyrylo Tymoshenko reported this on Telegram, Censor.NET informs.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Office of the President Kyrylo Tymoshenko",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Deputy Head of the Office of the President Kyrylo Tymoshenko reported this on Telegram, Censor.NET informs.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-12-14.",
+          "id": "C02"
+        },
+        {
+          "text": "As a result of the morning attack on Kyiv and the region in the capital, 2 administrative buildings were damaged, and a private house in the village of Vyshneve.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "As a result of the morning attack on Kyiv and the region in the capital, 2 administrative buildings were damaged, and a private house in the village of Vyshneve.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-12-14.",
+          "id": "C03"
+        },
+        {
+          "text": "Earlier, the mayor of Kyiv, Vitalii Klitschko, reported on the explosions in the Shevchenko district of Kyiv.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Kyiv",
+              "role": "Vitalii Klitschko"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Earlier, the mayor of Kyiv, Vitalii Klitschko, reported on the explosions in the Shevchenko district of Kyiv.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-12-14.",
+          "id": "C04"
+        },
+        {
+          "text": "Also remind, that there is currently an air alert in a number of regions.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Also remind, that there is currently an air alert in a number of regions.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-12-14.",
+          "id": "C05"
         }
       ]
     },
@@ -70,22 +206,21 @@
       },
       "claims": [
         {
-          "id": "kyivpost-01",
           "text": "Air defense managed to shoot down all 13 Iranian-made kamikaze drones that Russia sent to attack Kyiv and Kyiv Oblast on the morning of Dec. 14, President Volodymyr Zelensky said.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Kyiv Independent",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Volodymyr Zelensky",
+              "role": "President"
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "Air defense managed to shoot down all 13 Iranian-made kamikaze drones that Russia sent to attack Kyiv and Kyiv Oblast on the morning of Dec. 14, President Volodymyr Zelensky said.",
@@ -93,9 +228,136 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-12-14.",
+          "id": "KI01"
+        },
+        {
+          "text": "Shortly after 6 a.m. on Dec. 14, Russia attacked Kyiv with Iranian-made Shahed-136 and Shahed-131 kamikaze drones.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Shortly after 6 a.m. on Dec. 14, Russia attacked Kyiv with Iranian-made Shahed-136 and Shahed-131 kamikaze drones.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-12-14.",
+          "id": "KI02"
+        },
+        {
+          "text": "As a result of the attack, five buildings were damaged in central-western Shevchenkivsky District of Kyiv, according to Serhiy Popko, head of the Kyiv Military Administration.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Serhiy Popko",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "As a result of the attack, five buildings were damaged in central-western Shevchenkivsky District of Kyiv, according to Serhiy Popko, head of the Kyiv Military Administration.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-12-14.",
+          "id": "KI03"
+        },
+        {
+          "text": "A private house was also damaged in the village of Vyshneve in Kyiv Oblast, according to Deputy Head of the President’s Office Kyrylo Tymoshenko.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Deputy Head of the President’s Office Kyrylo",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "A private house was also damaged in the village of Vyshneve in Kyiv Oblast, according to Deputy Head of the President’s Office Kyrylo Tymoshenko.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-12-14.",
+          "id": "KI04"
+        },
+        {
+          "text": "Russia has previously used Iranian drones to try to attack energy infrastructure in Kyiv.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Kyiv Independent narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Russia has previously used Iranian drones to try to attack energy infrastructure in Kyiv.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-12-14.",
+          "id": "KI05"
         }
       ]
     },
@@ -113,22 +375,55 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "\"The wreckage of a downed drone has damaged two administrative buildings in Kiev’s Shevchenkovsky district,\" a statement on the administration’s Telegram channel said.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Two administrative buildings in Kiev’s Shevchenkovsky district have been damaged by a downed drone, the press service of the city’s military administration reported on Wednesday.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Two administrative buildings in Kiev’s Shevchenkovsky district have been damaged by a downed drone, the press service of the city’s military administration reported on Wednesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-12-14.",
+          "id": "T01"
+        },
+        {
+          "text": "\"The wreckage of a downed drone has damaged two administrative buildings in Kiev’s Shevchenkovsky district,\" a statement on the administration’s Telegram channel said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "\"The wreckage of a downed drone has damaged two administrative buildings in Kiev’s Shevchenkovsky district,\" a statement on the administration’s Telegram channel said.",
@@ -136,9 +431,12 @@
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-12-14.",
+          "id": "T02"
         }
       ]
     }
@@ -189,75 +487,60 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-12-14",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "military",
+        "framing_dimension_id": "military_operations",
         "framing_dimension_label": "Military operations"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "label": "Reported debris supports the two-building damage account",
+        "shared_focus": "Reported debris supports the two-building damage account",
+        "source_lens": "\"The wreckage of a downed drone has damaged two administrative buildings in Kiev’s Shevchenkovsky district,\" a statement on the administration’s Telegram channel said",
+        "target_lens": "As a result of the drone attack on Kyiv and the region, 2 administrative buildings were damaged in the capital, and a private house was damaged in the village of Vyshneve",
+        "reason": "TASS cites Kyiv’s administration saying wreckage damaged two administrative buildings in Shevchenkivskyi district. This supplies a specific mechanism for the capital-city damage reported by Censor.NET.",
+        "caveat": "This does not cover the separate damage to a house in Vyshneve.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "T02",
+        "target_claim": "C01",
+        "source": "tass",
+        "target": "censor",
+        "support_scope": "This does not cover the separate damage to a house in Vyshneve.",
+        "framing_dimension_id": "military_operations",
         "id": "F01",
-        "source": "censor",
+        "directed": true,
+        "direction": "source_to_target"
+      },
+      {
+        "relation": "supportive",
+        "label": "A reported downing supports one part of the interception account",
+        "shared_focus": "A reported downing supports one part of the interception account",
+        "source_lens": "\"The wreckage of a downed drone has damaged two administrative buildings in Kiev’s Shevchenkovsky district,\" a statement on the administration’s Telegram channel said",
+        "target_lens": "Air defense managed to shoot down all 13 Iranian-made kamikaze drones that Russia sent to attack Kyiv and Kyiv Oblast on the morning of Dec. 14, President Volodymyr Zelensky said",
+        "reason": "TASS quotes the city administration describing debris from a downed drone. That supplies a concrete instance consistent with Zelensky’s account of interceptions reported by the Kyiv Independent.",
+        "caveat": "A single debris account cannot establish the total of 13 or the origin of every drone.",
+        "direction_reason": "The source passage supplies the evidence or rationale described above for a specific part of the target.",
+        "source_claim": "T02",
+        "target_claim": "KI01",
+        "source": "tass",
         "target": "kyivpost",
-        "source_claim": "censor-01",
-        "target_claim": "kyivpost-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “drone” and “drones”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
+        "support_scope": "A single debris account cannot establish the total of 13 or the origin of every drone.",
+        "framing_dimension_id": "military_operations",
         "id": "F02",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "kyivpost",
-        "target": "tass",
-        "source_claim": "kyivpost-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “drones” and “drone”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

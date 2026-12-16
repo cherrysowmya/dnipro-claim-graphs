@@ -8,8 +8,19 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "visa",
+      "label": "Scope of stopping Visa transactions",
+      "scope_note": "Distinguish transactions handled by Visa from domestic use of a card issued by a Russian bank."
+    },
+    {
+      "id": "master",
+      "label": "Scope of suspending Mastercard services",
+      "scope_note": "Separate the network’s availability, regulatory steps and the continuing status of cards."
+    },
+    {
+      "id": "isolation",
+      "label": "Political and corporate responses to the suspension",
+      "scope_note": "Separate coverage of business withdrawal from the practical effect on cardholders."
     }
   ],
   "nodes": [
@@ -25,32 +36,85 @@
         "publication_date": "2022-03-06",
         "text_sha256": "8866be289ffebb9c80801058cc02989f419a3ab62672d42df7242a787fa390b8"
       },
+      "attention": "The Ukrainian ministry update treats the card announcements as part of a list of steps isolating Russia.",
       "claims": [
         {
-          "id": "censor-01",
-          "text": "- Visa and Mastercard payment services have stated that they will completely stop working in Russia and block all card transactions;",
+          "id": "C01",
+          "text": "Ukraine’s foreign ministry describes Visa and Mastercard as stopping work in Russia and blocking all card transactions.",
           "topics": [
-            "event_coverage"
+            "visa",
+            "master",
+            "isolation"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Ukrainian Ministry of Foreign Affairs",
+              "role": "Operational update carried by Censor.NET",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the stated role or organization."
             }
           ],
+          "attention": "The update uses broad wording without drawing a domestic distinction.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-06.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
           "evidence": {
             "quote": "- Visa and Mastercard payment services have stated that they will completely stop working in Russia and block all card transactions;",
             "paragraphs": [
               9
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "C02",
+          "text": "The update identifies other companies suspending retail sales, deliveries or technology sales in Russia.",
+          "topics": [
+            "isolation"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukrainian Ministry of Foreign Affairs",
+              "role": "Operational update carried by Censor.NET",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The card decision is one entry among steps taken in different sectors.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-06.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "- Italian fashion house Prada has suspended sales in Russia due to its armed aggression against Ukraine; - The German company Puma stops supplying products to the Russian market and stops local stores; -",
+            "paragraphs": [
+              11,
+              12,
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
           },
           "context_only": false
         }
@@ -68,32 +132,119 @@
         "publication_date": "2022-03-06",
         "text_sha256": "0156af4e8669f920c0aaf137c3a66f731223d667006c4ef94ae9376af488b758"
       },
+      "attention": "The article leads on American Express joining the withdrawal and gives the more specific changes announced by Visa and Mastercard.",
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "Mastercard (MA) said Saturday it was suspending its network services in Russia.",
+          "id": "CNN01",
+          "text": "Visa says it plans to end its network transactions in Russia over several days and Russian-issued Visa cards will cease working abroad.",
           "topics": [
-            "event_coverage"
+            "visa"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "Visa",
+              "role": "Company statement quoted by CNN",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the stated role or organization."
             }
           ],
+          "attention": "The report specifies effects on Russian-issued cards and timing.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-06.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
           "evidence": {
-            "quote": "Mastercard (MA) said Saturday it was suspending its network services in Russia.",
+            "quote": "Over the next few days, it will end all Visa transactions within Russia, and Visa cards issued in Russia will no longer work outside of the country.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN02",
+          "text": "Mastercard says Russian-issued cards will stop working through its network and foreign-issued cards will no longer work within Russia.",
+          "topics": [
+            "master"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mastercard",
+              "role": "Company statement quoted by CNN",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The change is defined by the network and direction of card use.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-06.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Cards supported by Russian banks will not work in Mastercard's network, and any cards issued outside of Russia will not work within the country.",
             "paragraphs": [
               7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN03",
+          "text": "American Express says cards issued abroad will no longer work inside Russia and cards issued in Russia will not work abroad.",
+          "topics": [
+            "isolation"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "American Express",
+              "role": "Company statement cited by CNN",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The story presents a third network withdrawing on similar terms.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-06.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "On Sunday, the company said in a statement that globally issued American Express cards will no longer work in Russia, and cards issued in Russia won't work outside the country.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
           },
           "context_only": false
         }
@@ -102,7 +253,7 @@
     {
       "id": "global_times",
       "label": "Global Times",
-      "short_label": "GT",
+      "short_label": "Global Times",
       "country": "China",
       "article": {
         "id": "3d7a0ef6-5b21-4093-83c0-db287a8e5aa2",
@@ -111,60 +262,82 @@
         "publication_date": "2022-03-06",
         "text_sha256": "b2ec0a3de6c55c4920a5380a0ec2d07c62c54f93f335310b91175a54b3ff774f"
       },
+      "attention": "Most of the short dispatch is given to each company’s statement and its wording on network suspension.",
       "claims": [
         {
-          "id": "global_times-01",
-          "text": "Card payment giants Visa and Mastercard announced Saturday they will suspend operations in Russia, the latest major US firms to join the business freeze-out of Moscow.",
+          "id": "GT01",
+          "text": "Mastercard attributes the network suspension to the conflict and uncertainty in the economic environment.",
           "topics": [
-            "event_coverage"
+            "master",
+            "isolation"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
-              "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Mastercard",
+              "role": "Company statement quoted by Global Times",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
             }
           ],
-          "evidence": {
-            "quote": "Card payment giants Visa and Mastercard announced Saturday they will suspend operations in Russia, the latest major US firms to join the business freeze-out of Moscow.",
-            "paragraphs": [
-              1
-            ],
-            "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+          "attention": "The company provides its public explanation for suspending service.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-06.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
           },
-          "context_only": false
-        },
-        {
-          "id": "global_times-02",
-          "text": "\"Noting the unprecedented nature of the current conflict and the uncertain economic environment,\" Mastercard said it had \"decided to suspend our network services in Russia.\"",
-          "topics": [
-            "event_coverage"
-          ],
-          "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
-          },
-          "claimants": [
-            {
-              "name": "Global Times",
-              "role": "Reporting outlet",
-              "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
-            }
-          ],
           "evidence": {
             "quote": "\"Noting the unprecedented nature of the current conflict and the uncertain economic environment,\" Mastercard said it had \"decided to suspend our network services in Russia.\"",
             "paragraphs": [
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "GT02",
+          "text": "Visa says it will start immediately to work with partners to end Visa transactions in Russia over the coming days.",
+          "topics": [
+            "visa"
+          ],
+          "kind": {
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Visa",
+              "role": "Company statement quoted by Global Times",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The effective decision begins a short wind-down.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-06.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Visa, for its part, said that \"effective immediately\" it would \"work with its clients and partners within Russia to cease all Visa transactions over the coming days.\"",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
           },
           "context_only": false
         }
@@ -182,77 +355,85 @@
         "publication_date": "2022-03-06",
         "text_sha256": "e66e193ec6cd74dd86bad34d2e3bb8286eab5b2f390bd7e4b67a4a16a1beef72"
       },
+      "attention": "The White House account of Biden’s call with Zelensky puts the card companies’ action alongside security and economic assistance.",
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "В частности, он приветствовал решение международных платежных систем Visa и Mastercard приостановить работу на территории РФ.",
+          "id": "I01",
+          "text": "The White House says Biden welcomed Visa and Mastercard’s decision to suspend Russian operations.",
           "topics": [
-            "event_coverage"
+            "isolation"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
           },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "White House",
+              "role": "Readout of Biden’s call with Zelensky",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
             }
           ],
+          "attention": "The report presents approval of a private-sector response.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "March 5 call reported March 6.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
           "evidence": {
             "quote": "В частности, он приветствовал решение международных платежных систем Visa и Mastercard приостановить работу на территории РФ.",
             "paragraphs": [
               3
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "The White House says Biden welcomed Visa and Mastercard’s decision to suspend Russian operations."
           },
           "context_only": false
-        }
-      ]
-    },
-    {
-      "id": "sputnik",
-      "label": "Sputnik",
-      "short_label": "Sputnik",
-      "country": "Russia",
-      "article": {
-        "id": "05235388-55a5-41a0-9fdf-7a6f1c87fb77",
-        "title": "Ukraine Says Nearly 20,000 Mercenaries En Route – But Just Who Are They?",
-        "url": "https://sputniknews.com/20220306/ukraine-says-nearly-20000-mercenaries-en-route--but-just-who-are-they-1093643491.html",
-        "publication_date": "2022-03-06",
-        "text_sha256": "ba481658f46b38de6e288ee71902d9f3c04e2d7adb1c7ad585e9b665f5484f20"
-      },
-      "claims": [
+        },
         {
-          "id": "sputnik-01",
-          "text": "It’s a new phenomenon–one encouraged by Ukraine’s suspension of visa requirements for foreign fighters–and only time will tell what could come of certain countries’ apparent willingness to be used as a staging ground for hostilities with Russia.",
+          "id": "I02",
+          "text": "The White House says Biden is increasing military, humanitarian and economic aid and working with Congress on additional funding.",
           "topics": [
-            "event_coverage"
+            "isolation"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "A policy or action the source says it intends to pursue."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "White House",
+              "role": "Readout of Biden’s call with Zelensky",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
             }
           ],
-          "evidence": {
-            "quote": "It’s a new phenomenon–one encouraged by Ukraine’s suspension of visa requirements for foreign fighters–and only time will tell what could come of certain countries’ apparent willingness to be used as a staging ground for hostilities with Russia.",
-            "paragraphs": [
-              1
-            ],
-            "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+          "attention": "The card suspension is placed alongside a distinct U.S. policy of support.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-06.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
           },
-          "context_only": true
+          "evidence": {
+            "quote": "«Президент Байден отметил, что его администрация наращивает военную, гуманитарную и экономическую помощь Украине, а также тесно сотрудничает с конгрессом по выделению дополнительного финансирования», — заявили в администрации.",
+            "paragraphs": [
+              2
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "The White House says Biden is increasing military, humanitarian and economic aid and working with Congress on additional funding."
+          },
+          "context_only": false
         }
       ]
     },
@@ -268,32 +449,122 @@
         "publication_date": "2022-03-06",
         "text_sha256": "eedeba84e9db0bd3860bc90ad1df4a25683aff5835f16576c33b59b843a0c8a6"
       },
+      "attention": "The dispatch emphasizes an Alfa-Bank extension for existing cards and distinguishes use within Russia from payments abroad.",
       "claims": [
         {
-          "id": "tass-01",
-          "text": "Alfa-Bank extended the term of all Visa and MasterCard cards of the bank until December 2028, the bank said in its Telegram channel.",
+          "id": "T01",
+          "text": "Alfa-Bank says its Visa and Mastercard cards continue to work within Russia.",
           "topics": [
-            "event_coverage"
+            "visa",
+            "master"
           ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "Alfa-Bank",
+              "role": "Russian bank statement quoted by TASS",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the stated role or organization."
             }
           ],
+          "attention": "The bank foregrounds continuity for existing domestic users.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-06.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "And yes, all Visa and MasterCard cards continue to be effective in Russia right as earlier,\" Alfa-Bank said.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "Alfa-Bank says it extended the validity of its Visa and Mastercard cards through December 2028.",
+          "topics": [
+            "visa",
+            "master"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Alfa-Bank",
+              "role": "Russian bank statement quoted by TASS",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The announcement gives a concrete policy for its existing cards.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Reported on 2022-03-06.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
           "evidence": {
             "quote": "Alfa-Bank extended the term of all Visa and MasterCard cards of the bank until December 2028, the bank said in its Telegram channel.",
             "paragraphs": [
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T03",
+          "text": "TASS says previously issued Russian cards will continue working inside Russia but will no longer work for payments abroad.",
+          "topics": [
+            "visa",
+            "master"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The report explicitly separates domestic from external use.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Reported on 2022-03-06.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "All cards of these payment systems issued earlier by Russian banks will continue operating in Russia but it will not be possible to make payments with their use overseas.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
           },
           "context_only": false
         }
@@ -302,170 +573,193 @@
   ],
   "edges": [
     {
-      "id": "C01",
-      "source": "cnn",
-      "target": "global_times",
-      "source_claim": "cnn-01",
-      "target_claim": "global_times-02",
+      "id": "E01",
+      "source": "tass",
+      "target": "censor",
+      "source_claim": "T01",
+      "target_claim": "C01",
+      "relation": "contradiction",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "visa",
+      "label": "Domestic use qualifies a blanket description",
+      "reason": "Alfa-Bank says Russian customers could still use its cards inside Russia. The Ukrainian update’s reference to all transactions, read literally, includes domestic use.",
+      "caveat": "The conflict is over the scope of affected transactions. Loss of Visa and Mastercard network access can coexist with domestic processing.",
+      "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+    },
+    {
+      "id": "E02",
+      "source": "tass",
+      "target": "cnn",
+      "source_claim": "T03",
+      "target_claim": "CNN01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "visa",
+      "label": "The report specifies loss of payment access abroad",
+      "reason": "TASS’s distinction includes the same outside-Russia limit for Russian-issued Visa cards that CNN describes.",
+      "caveat": "The comparison supports the claim about overseas purchases. Domestic acceptance depends on another mechanism.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E03",
+      "source": "global_times",
+      "target": "cnn",
+      "source_claim": "GT02",
+      "target_claim": "CNN01",
       "relation": "neutral",
       "directed": false,
       "direction": "undirected",
-      "topic": "event_coverage",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “mastercard”, “services”, “network”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "visa",
+      "label": "Visa statement recounted by two outlets",
+      "reason": "The articles describe the same company wind-down. CNN adds what it would mean for cards used abroad.",
+      "caveat": "The shared Visa statement provides one basis for both reports."
+    },
+    {
+      "id": "E04",
+      "source": "global_times",
+      "target": "cnn",
+      "source_claim": "GT01",
+      "target_claim": "CNN02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "master",
+      "label": "Company rationale and mechanics of the withdrawal",
+      "reason": "One passage gives Mastercard’s stated reasons and the other how the change affects use.",
+      "caveat": "A policy explanation and its operational detail are compatible."
     }
   ],
   "excluded": [
     {
       "source": "china_daily",
-      "article_id": "cb3c4c1a-4652-44a2-b0b9-1ae28ff73b89",
       "outlet": "China Daily",
+      "country": "China",
+      "article_id": "cb3c4c1a-4652-44a2-b0b9-1ae28ff73b89",
+      "article_title": "Holistic approach key to national security",
+      "article_url": "https://www.chinadaily.com.cn/a/202203/06/WS62245b88a310cdd39bc8aae8.html",
       "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
     },
     {
       "source": "europeanpravda",
-      "article_id": "be084430-434a-4557-80e5-2a2144124332",
       "outlet": "European Pravda",
+      "country": "Ukraine",
+      "article_id": "be084430-434a-4557-80e5-2a2144124332",
+      "article_title": "Anonymous American Donated $1 million for Ukrainian Army",
+      "article_url": "https://www.eurointegration.com.ua/eng/news/2022/03/6/7135353/",
       "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
     },
     {
       "source": "ft",
-      "article_id": "162dfa60-3d3a-45be-8c43-89ce7a7f5b25",
       "outlet": "Financial Times",
+      "country": "United Kingdom",
+      "article_id": "162dfa60-3d3a-45be-8c43-89ce7a7f5b25",
+      "article_title": "Crude price jumps after US says it is discussing Russian oil import ban",
+      "article_url": "https://www.ft.com/content/5f08826e-55ca-4e5b-a72c-52d034278576",
       "reason": "The article discusses the event in its headline or opening. Relevant matches include “Mastercard”, “Visa”. The draft extractor found no usable event passage in the shortlisted articles."
     },
     {
       "source": "kyivpost",
-      "article_id": "d8431e6b-5e1c-4dfd-b380-a5aac2441264",
       "outlet": "Kyiv Independent",
+      "country": "Ukraine",
+      "article_id": "d8431e6b-5e1c-4dfd-b380-a5aac2441264",
+      "article_title": "Ukrainian official urges Scholz to deliver heavy weapons quickly.",
+      "article_url": "https://kyivindependent.com/ukrainian-official-urges-scholz-to-deliver-heavy-weapons-quickly/",
       "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "sputnik",
+      "outlet": "Sputnik",
+      "country": "Russia",
+      "article_id": "05235388-55a5-41a0-9fdf-7a6f1c87fb77",
+      "article_title": "Ukraine Says Nearly 20,000 Mercenaries En Route – But Just Who Are They?",
+      "article_url": "https://sputniknews.com/20220306/ukraine-says-nearly-20000-mercenaries-en-route--but-just-who-are-they-1093643491.html",
+      "reason": "The saved article discusses visa requirements for foreign fighters. It does not cover payment cards."
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "draft": true
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "The companies announced their decisions on March 5 in the United States. The March 6 articles describe what those decisions would do to the companies’ cross-border networks and what Russian banks expected to keep working domestically.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-03-06",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "payment_networks",
-        "framing_dimension_label": "Bank cards and payment services"
+        "framing_dimension_id": "reach_of_financial_isolation",
+        "framing_dimension_label": "Reach of financial isolation"
+      },
+      {
+        "framing_dimension_id": "corporate_action_alongside_public_policy",
+        "framing_dimension_label": "Corporate action alongside public policy"
+      },
+      {
+        "framing_dimension_id": "motives_for_ending_card_network_service",
+        "framing_dimension_label": "Private-sector responses to the invasion"
       }
     ],
     "edges": [
       {
         "id": "F01",
-        "source": "censor",
-        "target": "global_times",
-        "source_claim": "censor-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "payment_networks",
-        "label": "Shared focus on bank cards and payment services",
-        "shared_focus": "Bank cards and payment services",
-        "source_lens": "Bank cards and payment services",
-        "target_lens": "Bank cards and payment services",
-        "reason": "The cited passages foreground this aspect through “Mastercard payment” and “Card payment”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "source": "tass",
+        "target": "censor",
+        "source_claim": "T01",
+        "target_claim": "C01",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "reach_of_financial_isolation",
+        "shared_focus": "Whether suspension means domestic card payments stop or can continue",
+        "source_lens": "Continuity for holders of existing cards",
+        "target_lens": "Withdrawal portrayed as a stop to all card transactions",
+        "label": "Continuity for holders of existing cards vs. Withdrawal portrayed as a stop to all card transactions",
+        "reason": "The bank narrows the dramatic scope of the ministry’s wording by describing cards continuing to work domestically.",
+        "caveat": "The opposing descriptions refer to different payment layers when read in full context.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
       },
       {
         "id": "F02",
-        "source": "censor",
+        "source": "cnn",
         "target": "izvestia",
-        "source_claim": "censor-01",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "payment_networks",
-        "label": "Shared focus on bank cards and payment services",
-        "shared_focus": "Bank cards and payment services",
-        "source_lens": "Bank cards and payment services",
-        "target_lens": "Bank cards and payment services",
-        "reason": "The cited passages foreground this aspect through “Mastercard payment” and “платежных систем”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "source_claim": "CNN03",
+        "target_claim": "I01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "corporate_action_alongside_public_policy",
+        "shared_focus": "How widespread the private payments response became",
+        "source_lens": "A third network joining the cross-border withdrawal",
+        "target_lens": "Payment companies’ withdrawal welcomed as a response to the invasion",
+        "label": "A third network joining the cross-border withdrawal reinforces Payment companies’ withdrawal welcomed as a response to the invasion",
+        "reason": "The American Express example gives a further concrete instance of the business response Biden welcomed.",
+        "caveat": "The reported approval names Visa and Mastercard, and the actions of American Express are separate.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The existence of a wider private-sector response."
       },
       {
         "id": "F03",
-        "source": "censor",
-        "target": "tass",
-        "source_claim": "censor-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "payment_networks",
-        "label": "Shared focus on bank cards and payment services",
-        "shared_focus": "Bank cards and payment services",
-        "source_lens": "Bank cards and payment services",
-        "target_lens": "Bank cards and payment services",
-        "reason": "The cited passages foreground this aspect through “Mastercard payment” and “MasterCard cards”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
         "source": "global_times",
         "target": "izvestia",
-        "source_claim": "global_times-01",
-        "target_claim": "izvestia-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "payment_networks",
-        "label": "Shared focus on bank cards and payment services",
-        "shared_focus": "Bank cards and payment services",
-        "source_lens": "Bank cards and payment services",
-        "target_lens": "Bank cards and payment services",
-        "reason": "The cited passages foreground this aspect through “Card payment” and “платежных систем”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "global_times",
-        "target": "tass",
-        "source_claim": "global_times-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "payment_networks",
-        "label": "Shared focus on bank cards and payment services",
-        "shared_focus": "Bank cards and payment services",
-        "source_lens": "Bank cards and payment services",
-        "target_lens": "Bank cards and payment services",
-        "reason": "The cited passages foreground this aspect through “Card payment” and “MasterCard cards”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "izvestia",
-        "target": "tass",
-        "source_claim": "izvestia-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "payment_networks",
-        "label": "Shared focus on bank cards and payment services",
-        "shared_focus": "Bank cards and payment services",
-        "source_lens": "Bank cards and payment services",
-        "target_lens": "Bank cards and payment services",
-        "reason": "The cited passages foreground this aspect through “платежных систем” and “MasterCard cards”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "source_claim": "GT01",
+        "target_claim": "I01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "motives_for_ending_card_network_service",
+        "shared_focus": "Why Mastercard’s suspension was part of the wider response to the war",
+        "source_lens": "Wartime uncertainty prompting a payment-network withdrawal",
+        "target_lens": "Private payment-company withdrawals welcomed by Washington",
+        "label": "Wartime uncertainty prompting a payment-network withdrawal reinforces Private payment-company withdrawals welcomed by Washington",
+        "reason": "Mastercard publicly links its suspension to the conflict and economic uncertainty. Its announcement supplies a concrete example of the wartime corporate response Biden welcomed.",
+        "caveat": "The statement gives Mastercard’s own reasons and does not establish a shared policy with Washington.",
+        "support_scope": "Mastercard’s participation in the private-sector response that Biden welcomed.",
+        "direction_reason": "The first passage supplies a concrete example supporting the part of the target’s framing named below."
       }
     ]
   }

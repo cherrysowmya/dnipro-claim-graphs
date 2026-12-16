@@ -8,6 +8,42 @@
   },
   "topics": [
     {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "responsibility_and_denials",
+      "label": "Responsibility and denials"
+    },
+    {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "safety_and_plant_operations",
+      "label": "Safety and plant operations"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +63,22 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "The Ministry of Defense of Russia stated that the cause of the explosions at the warehouse near Dzhankoy in Crimea was sabotage.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
-              "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Ministry of Defense of Russia",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "event_developments",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The Ministry of Defense of Russia stated that the cause of the explosions at the warehouse near Dzhankoy in Crimea was sabotage.",
@@ -50,9 +86,172 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "C01"
+        },
+        {
+          "text": "This is reported by Censor.NET with reference to the statement of the Ministry of Defense of the Russian Federation in the Russian media.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This is reported by Censor.NET with reference to the statement of the Ministry of Defense of the Russian Federation in the Russian media.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "C02"
+        },
+        {
+          "text": "\"On the morning of August 16, as a result of sabotage, a military warehouse in the area of Dzhankoy settlement was damaged.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"On the morning of August 16, as a result of sabotage, a military warehouse in the area of Dzhankoy settlement was damaged.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "C03"
+        },
+        {
+          "text": "Damage was caused to a number of civilian objects, including a transmission line, a power station, a railway line, as well as a number of residential buildings,\" the department said in a statement.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Damage was caused to a number of civilian objects, including a transmission line, a power station, a railway line, as well as a number of residential buildings,\" the department said in a statement.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "C04"
+        },
+        {
+          "text": "According to Russian representatives, there are no seriously injured people.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "According to Russian representatives, there are no seriously injured people.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "C05"
+        },
+        {
+          "text": "At the moment, \"necessary measures are being taken to eliminate the consequences of sabotage.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "At the moment, \"necessary measures are being taken to eliminate the consequences of sabotage.\"",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "C06"
         }
       ]
     },
@@ -70,22 +269,52 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "Russia’s ministry of defense has blamed sabotage for the Tuesday morning explosions and damage to the military facility in the Dzhankoi area of northern Crimea, state news agency RIA Novosti reported.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "A blast at an ammunition depot in the village of Maiskoye in Crimea injured at least two people, local authorities said Tuesday, in the second incident in a week to rock the Russian-controlled peninsula.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Tuesday",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "A blast at an ammunition depot in the village of Maiskoye in Crimea injured at least two people, local authorities said Tuesday, in the second incident in a week to rock the Russian-controlled peninsula.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN01"
+        },
+        {
+          "text": "Russia’s ministry of defense has blamed sabotage for the Tuesday morning explosions and damage to the military facility in the Dzhankoi area of northern Crimea, state news agency RIA Novosti reported.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "RIA Novosti",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "responsibility_and_denials",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Russia’s ministry of defense has blamed sabotage for the Tuesday morning explosions and damage to the military facility in the Dzhankoi area of northern Crimea, state news agency RIA Novosti reported.",
@@ -93,9 +322,516 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN02"
+        },
+        {
+          "text": "Around 2,000 residents in the area were evacuated, Russian state media RIA Novosti reported, and train services from Russia into Crimea were suspended.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "RIA Novosti",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "Around 2,000 residents in the area were evacuated, Russian state media RIA Novosti reported, and train services from Russia into Crimea were suspended.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN03"
+        },
+        {
+          "text": "Ukraine has not claimed responsibility for the incident, but Mykhaylo Podolyak, a Ukrainian presidential adviser, tweeted that: “Crimea occupied by Russians is about warehouses explosions and high risk of death for invaders and thieves.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mykhaylo Podolyak",
+              "role": "a Ukrainian presidential adviser",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Ukraine has not claimed responsibility for the incident, but Mykhaylo Podolyak, a Ukrainian presidential adviser, tweeted that: “Crimea occupied by Russians is about warehouses explosions and high risk of death for invaders and thieves.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Last Tuesday, a series of explosions damaged at least eight aircraft and infrastructure at a Russian military air base in Novofedorivka, on Crimea’s west coast.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Last Tuesday, a series of explosions damaged at least eight aircraft and infrastructure at a Russian military air base in Novofedorivka, on Crimea’s west coast.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN05"
+        },
+        {
+          "text": "Footage of the facility posted on social media last week showed large ammunition stacks and several military vehicles with “Z” markings, a Russian pro-war symbol.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Footage of the facility posted on social media last week showed large ammunition stacks and several military vehicles with “Z” markings, a Russian pro-war symbol.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN06"
+        },
+        {
+          "text": "The explosions at the depot were caused by a fire, the head of the Crimea administration Sergei Aksyonov said in his Telegram channel, citing the Russian ministry of defense, adding the detonations were still ongoing.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Sergei Aksyonov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The explosions at the depot were caused by a fire, the head of the Crimea administration Sergei Aksyonov said in his Telegram channel, citing the Russian ministry of defense, adding the detonations were still ongoing.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN07"
+        },
+        {
+          "text": "Ukrainian presidential adviser Podolyak later said a nearby substation that was being used to divert power from the Zaporizhzhia Nuclear Power Plant had also affected by explosions at the depot.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "Ukrainian presidential adviser Podolyak later said a nearby substation that was being used to divert power from the Zaporizhzhia Nuclear Power Plant had also affected by explosions at the depot.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN08"
+        },
+        {
+          "text": "“You must understand that they stole from the Zaporizhzhia NPP in order to send electricity to Crimea through Dzhankoi,” Podolyak said later in a televised interview.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Podolyak",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“You must understand that they stole from the Zaporizhzhia NPP in order to send electricity to Crimea through Dzhankoi,” Podolyak said later in a televised interview.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN09"
+        },
+        {
+          "text": "“I think and believe that this is karmic retribution.",
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Podolyak",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "“I think and believe that this is karmic retribution.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN10"
+        },
+        {
+          "text": "CNN could not independently verify Podolyak’s claim that power from the Zaporizhzhia station was being diverted to Crimea via Dzhankoi.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "CNN could not independently verify Podolyak’s claim that power from the Zaporizhzhia station was being diverted to Crimea via Dzhankoi.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN11"
+        },
+        {
+          "text": "The plant, the largest nuclear complex of its kind in Europe, is located in southern Ukraine and was captured by Russian forces in the early days of the invasion.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "The plant, the largest nuclear complex of its kind in Europe, is located in southern Ukraine and was captured by Russian forces in the early days of the invasion.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN12"
+        },
+        {
+          "text": "In recent days it has become the focal point of growing global concern over the potential for a nuclear disaster, after increased shelling triggered calls for international experts to visit the facility.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "In recent days it has become the focal point of growing global concern over the potential for a nuclear disaster, after increased shelling triggered calls for international experts to visit the facility.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN13"
+        },
+        {
+          "text": "The explosion at Maiskoye is the second security incident at a military installation in Crimea in the past week.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The explosion at Maiskoye is the second security incident at a military installation in Crimea in the past week.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN14"
+        },
+        {
+          "text": "Last Tuesday, the blasts at the Novofedorivka Russian air base destroyed at least eight Russian military aircraft, satellite imagery reviewed by CNN showed.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Last Tuesday, the blasts at the Novofedorivka Russian air base destroyed at least eight Russian military aircraft, satellite imagery reviewed by CNN showed.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN15"
+        },
+        {
+          "text": "Following the explosion in Maiskoye, train services from Russia into Crimea were suspended across most of the occupied peninsula.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Following the explosion in Maiskoye, train services from Russia into Crimea were suspended across most of the occupied peninsula.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN16"
+        },
+        {
+          "text": "Aksyonov, the head of the Crimea administration, later said on Telegram that “damaged railroad tracks in the Dzhankoi area have been restored.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Aksyonov, the head of the Crimea administration, later said on Telegram that “damaged railroad tracks in the Dzhankoi area have been restored.”",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN17"
+        },
+        {
+          "text": "“Train traffic on this section will be resumed after the completion of all necessary safety measures,” he added.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "“Train traffic on this section will be resumed after the completion of all necessary safety measures,” he added.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "CNN18"
         }
       ]
     },
@@ -113,33 +849,308 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "The ministry claimed there were “no serious casualties” at the base in the village of Maiske in northern Crimea,",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "A video image shows smoke rising above an electricity substation that caught fire after Tuesday’s blasts in northern Crimea © ReutersMoscow has blamed “sabotage” for explosions at an ammunition depot in Crimea and claimed Ukraine was behind covert attacks in mainland Russia, providing possible evidence of Kyiv’s increased ability to strike deep behind enemy lines.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
           },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
-              "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Crimea and",
+              "role": "Source named in the article"
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "The ministry claimed there were “no serious casualties” at the base in the village of Maiske in northern Crimea,",
+            "quote": "A video image shows smoke rising above an electricity substation that caught fire after Tuesday’s blasts in northern Crimea © ReutersMoscow has blamed “sabotage” for explosions at an ammunition depot in Crimea and claimed Ukraine was behind",
             "paragraphs": [
-              12,
-              13
+              2,
+              3,
+              4,
+              5,
+              6
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "A video image shows smoke rising above an electricity substation that caught fire after Tuesday’s blasts in northern Crimea © ReutersMoscow has blamed “sabotage” for explosions at an ammunition depot in Crimea and claimed Ukraine was behind covert attacks in mainland Russia, providing possible evidence of Kyiv’s increased ability to strike deep behind enemy lines.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "FT01"
+        },
+        {
+          "text": "Russia’s admission that forces loyal to Ukraine struck more than 100km behind the front lines was a rare acknowledgment of Kyiv’s recent success in targeting its military infrastructure, including on the Black Sea peninsula annexed by Moscow in 2014.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Russia’s admission that forces loyal to Ukraine struck more than 100km behind the front lines was a rare acknowledgment of Kyiv’s recent success in targeting its military infrastructure, including on the Black Sea peninsula annexed by Moscow in 2014.",
+            "paragraphs": [
+              7,
+              8,
+              9,
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "FT02"
+        },
+        {
+          "text": "Videos posted on social media showed huge plumes of smoke rising from the base after a series of explosions on Tuesday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Videos posted on social media showed huge plumes of smoke rising from the base after a series of explosions on Tuesday.",
+            "paragraphs": [
+              11,
+              12
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "FT03"
+        },
+        {
+          "text": "The ministry claimed there were “no serious casualties” at the base in the village of Maiske in northern Crimea, which it said also damaged power and railway lines, an electricity substation and several residential buildings.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "The ministry claimed there were “no serious casualties” at the base in the village of Maiske in northern Crimea, which it said also damaged power and railway lines, an electricity substation and several residential buildings.",
+            "paragraphs": [
+              12,
+              13,
+              14,
+              15
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "FT04"
+        },
+        {
+          "text": "Sergei Aksyonov, the top Russian official in Crimea, said two people were hospitalised after sustaining minor injuries from the blast.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Sergei Aksyonov",
+              "role": "the top Russian official in Crimea",
+              "country": "Russia",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Sergei Aksyonov, the top Russian official in Crimea, said two people were hospitalised after sustaining minor injuries from the blast.",
+            "paragraphs": [
+              16,
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "FT05"
+        },
+        {
+          "text": "Crimea had been seen as a beachfront idyll untroubled by the war mainly unfolding in Ukraine’s east and south before the recent spate of attacks on the Black Sea region.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Crimea had been seen as a beachfront idyll untroubled by the war mainly unfolding in Ukraine’s east and south before the recent spate of attacks on the Black Sea region.",
+            "paragraphs": [
+              43,
+              44,
+              45
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "FT06"
+        },
+        {
+          "text": "Kyiv has not claimed responsibility for the attacks either, but Ukrainian officials have given cryptic comments about the explosions.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Kyiv has not claimed responsibility for the attacks either, but Ukrainian officials have given cryptic comments about the explosions.",
+            "paragraphs": [
+              54,
+              55
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "FT07"
+        },
+        {
+          "text": "Mykhailo Podolyak, a senior adviser to Ukrainian Zelenskyy, said on Twitter about Tuesday’s explosions: “Crimea occupied by Russians is about warehouse explosions and high risk of death for invaders and thieves.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Mykhailo Podolyak",
+              "role": "a senior adviser to Ukrainian Zelenskyy",
+              "country": "Ukraine",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Mykhailo Podolyak, a senior adviser to Ukrainian Zelenskyy, said on Twitter about Tuesday’s explosions: “Crimea occupied by Russians is about warehouse explosions and high risk of death for invaders and thieves.”",
+            "paragraphs": [
+              56,
+              57,
+              58
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "FT08"
+        },
+        {
+          "text": "He added a joke mocking one of Putin’s stated aims for the invasion: “Demilitarisation in action.”",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Putin’s",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He added a joke mocking one of Putin’s stated aims for the invasion: “Demilitarisation in action.”",
+            "paragraphs": [
+              58,
+              59,
+              60
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "FT09"
         }
       ]
     },
@@ -157,22 +1168,55 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Вместе с другими участниками он готовил в городе диверсии, собирал информацию о российских военных, которую затем передавал украинским спецслужбам.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "В Херсоне задержали участников организации «Гражданский корпус «Азов», который был создан при одноименной группировке (признана террористической и запрещена в РФ).",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "В Херсоне задержали участников организации «Гражданский корпус «Азов», который был создан при одноименной группировке (признана террористической и запрещена в РФ).",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "I01"
+        },
+        {
+          "text": "Вместе с другими участниками он готовил в городе диверсии, собирал информацию о российских военных, которую затем передавал украинским спецслужбам.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "Вместе с другими участниками он готовил в городе диверсии, собирал информацию о российских военных, которую затем передавал украинским спецслужбам.",
@@ -180,9 +1224,12 @@
               2
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "I02"
         }
       ]
     },
@@ -200,50 +1247,24 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "Parts of northern Crimea have been on a heightened terror threat level for months in light of the danger of terror, sabotage, and diversionary attacks by the Ukrainian military, nationalist fighters, or their sympathizers.",
-          "topics": [
-            "event_coverage"
-          ],
-          "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
-          },
-          "claimants": [
-            {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
-            }
-          ],
-          "evidence": {
-            "quote": "Parts of northern Crimea have been on a heightened terror threat level for months in light of the danger of terror, sabotage, and diversionary attacks by the Ukrainian military, nationalist fighters, or their sympathizers.",
-            "paragraphs": [
-              1
-            ],
-            "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
-          },
-          "context_only": false
-        },
-        {
-          "id": "sputnik-02",
           "text": "The ammunition storage depot in Dzhankoy, Crimea was subjected to a sabotage attack, Russia's Defense Ministry has announced.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The ammunition storage depot in Dzhankoy, Crimea was subjected to a sabotage attack, Russia's Defense Ministry has announced.",
@@ -251,9 +1272,329 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "S01"
+        },
+        {
+          "text": "The military said that the attack resulted in damage to a number of pieces of civilian infrastructure nearby, including power lines, an electrical substation, railway tracks, and several residential buildings.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The military said that the attack resulted in damage to a number of pieces of civilian infrastructure nearby, including power lines, an electrical substation, railway tracks, and several residential buildings.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "S02"
+        },
+        {
+          "text": "Earlier in the day, the MoD indicated that a fire broke out on the territory of the ammunition storage site at about 6:15 am local time, causing a detonation in which two people were injured.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "MoD",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Earlier in the day, the MoD indicated that a fire broke out on the territory of the ammunition storage site at about 6:15 am local time, causing a detonation in which two people were injured.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "S03"
+        },
+        {
+          "text": "Crimean Health Minister Konstantin Skorupskiy said one of the victims had been operated on and was recovering after receiving a shrapnel wound to the leg.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Crimean Health Minister Konstantin Skorupskiy",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Crimean Health Minister Konstantin Skorupskiy said one of the victims had been operated on and was recovering after receiving a shrapnel wound to the leg.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "S04"
+        },
+        {
+          "text": "A second was released from hospital after getting outpatient care.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "A second was released from hospital after getting outpatient care.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "S05"
+        },
+        {
+          "text": "The emergency led to problems with local logistics, with Crimea head Sergei Aksyonov saying passenger trains traveling through the area would be stopped and their passengers transferred to buses to ensure safety.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The emergency led to problems with local logistics, with Crimea head Sergei Aksyonov saying passenger trains traveling through the area would be stopped and their passengers transferred to buses to ensure safety.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "S06"
+        },
+        {
+          "text": "He added that the damaged portion of the railway tracks in the area has already been repaired, with the movement of trains to resume after it is deemed safe.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He added that the damaged portion of the railway tracks in the area has already been repaired, with the movement of trains to resume after it is deemed safe.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "S07"
+        },
+        {
+          "text": "Parts of northern Crimea have been on a heightened terror threat level for months in light of the danger of terror, sabotage, and diversionary attacks by the Ukrainian military, nationalist fighters, or their sympathizers.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Parts of northern Crimea have been on a heightened terror threat level for months in light of the danger of terror, sabotage, and diversionary attacks by the Ukrainian military, nationalist fighters, or their sympathizers.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "S08"
+        },
+        {
+          "text": "Ukrainian presidential advisor Mykhailo Podolyak gloated about the explosions at Dzhankoy and hinted at Kiev's involvement in the sabotage on Twitter, suggesting that the \"Crimea of [a] normal country is about the Black Sea, mountains, recreation and tourism, but Crimea occupied by Russians is about warehouses explosions and high risk of death for invaders and thieves.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ukrainian presidential advisor Mykhailo Podolyak gloated about the explosions at Dzhankoy and hinted at Kiev's involvement in the sabotage on Twitter, suggesting that the \"Crimea of [a] normal country is about the Black Sea, mountains, recreation and",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Ukrainian presidential advisor Mykhailo Podolyak gloated about the explosions at Dzhankoy and hinted at Kiev's involvement in the sabotage on Twitter, suggesting that the \"Crimea of [a] normal country is about the Black Sea, mountains, recreation and tourism, but Crimea occupied by Russians is about warehouses explosions and high risk of death for invaders and thieves.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "S09"
+        },
+        {
+          "text": "Demilitarization in action.\"The majority ethnic Russian Black and Azov Sea peninsula peacefully broke off from Ukraine and rejoined Russia in March 2014 following a referendum.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Demilitarization in action.\"The majority ethnic Russian Black and Azov Sea peninsula peacefully broke off from Ukraine and rejoined Russia in March 2014 following a referendum.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "S10"
+        },
+        {
+          "text": "The referendum was organized in the aftermath of a US and EU-sponsored coup d'etat in Kiev in February of that year, which brought radical nationalist forces to power which sought to break off ties with Russia and drag the country into the EU and NATO.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The referendum was organized in the aftermath of a US and EU-sponsored coup d'etat in Kiev in February of that year, which brought radical nationalist forces to power which sought to break off ties with Russia and drag the country into the EU and NATO.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "S11"
         }
       ]
     },
@@ -271,22 +1612,22 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "The military warehouse in Dzhankoi has been damaged as a result of sabotage, the Russian Defense Ministry said.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Russian Defense Ministry",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "security_and_military_implications",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The military warehouse in Dzhankoi has been damaged as a result of sabotage, the Russian Defense Ministry said.",
@@ -294,58 +1635,306 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "T01"
+        },
+        {
+          "text": "\"On the morning of August 16, as a result of an act of sabotage, a military warehouse near Dzhankoi was damaged,\" the Defense Ministry said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Defense Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"On the morning of August 16, as a result of an act of sabotage, a military warehouse near Dzhankoi was damaged,\" the Defense Ministry said.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "T02"
+        },
+        {
+          "text": "A number of civilian facilities, including power lines, a power plant, railway tracks, and a number of residential buildings were damaged too.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "safety_and_plant_operations"
+          ],
+          "evidence": {
+            "quote": "A number of civilian facilities, including power lines, a power plant, railway tracks, and a number of residential buildings were damaged too.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "T03"
+        },
+        {
+          "text": "The necessary measures are being taken to eliminate the consequences,\" the Defense Ministry added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Defense Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The necessary measures are being taken to eliminate the consequences,\" the Defense Ministry added.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "T04"
+        },
+        {
+          "text": "Earlier, the Defense Ministry said that a fire occurred at a temporary ammunition storage site of a military unit near the village of Maiskoye, Crimea’s Dzhankoi district at 06:15 Moscow time.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Defense Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Earlier, the Defense Ministry said that a fire occurred at a temporary ammunition storage site of a military unit near the village of Maiskoye, Crimea’s Dzhankoi district at 06:15 Moscow time.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "T05"
+        },
+        {
+          "text": "The fire caused the ammunition to detonate.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The fire caused the ammunition to detonate.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "T06"
+        },
+        {
+          "text": "Crimea’s Health Minister Konstantin Skorupsky said that one man had been operated on and is in moderate condition.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Crimea’s Health Minister Konstantin Skorupsky",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Crimea’s Health Minister Konstantin Skorupsky said that one man had been operated on and is in moderate condition.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "T07"
+        },
+        {
+          "text": "He had suffered a fragmentation wound in a leg.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He had suffered a fragmentation wound in a leg.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "T08"
+        },
+        {
+          "text": "The other was given first aid and allowed to go home.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The other was given first aid and allowed to go home.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-16.",
+          "id": "T09"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "censor",
       "target": "cnn",
-      "source_claim": "censor-01",
-      "target_claim": "cnn-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "CNN02",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “explosions”, “ministry”, “sabotage”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C02",
+      "relation": "neutral",
       "source": "censor",
       "target": "sputnik",
-      "source_claim": "censor-01",
-      "target_claim": "sputnik-02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "S01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “dzhankoy”, “ministry”, “sabotage”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E02",
+      "directed": false,
+      "direction": "undirected"
     },
     {
-      "id": "C03",
+      "relation": "neutral",
       "source": "censor",
       "target": "tass",
-      "source_claim": "censor-01",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "C01",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “warehouse”, “ministry”, “sabotage”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E03",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -375,16 +1964,41 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-08-16",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
-    "framing_topics": [],
-    "edges": []
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "observed_impact_in_northern_crimea",
+        "framing_dimension_label": "Observed impact in northern Crimea"
+      }
+    ],
+    "edges": [
+      {
+        "relation": "supportive",
+        "source": "ft",
+        "target": "cnn",
+        "source_claim": "FT03",
+        "target_claim": "CNN01",
+        "shared_focus": "What evidence supported the initial account of an explosion at the military site",
+        "source_lens": "Video showing smoke rising after the blasts",
+        "target_lens": "An ammunition depot incident with harm reported nearby",
+        "label": "Video showing smoke rising after the blasts reinforces An ammunition depot incident with harm reported nearby",
+        "reason": "The posted video provides evidence of the explosions’ visible aftermath, supporting the basic account of a significant incident at the site.",
+        "caveat": "The video does not establish the casualty count or who caused the explosions.",
+        "support_scope": "The occurrence and visible effects of the blast.",
+        "framing_dimension_id": "observed_impact_in_northern_crimea",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
+      }
+    ]
   }
 }

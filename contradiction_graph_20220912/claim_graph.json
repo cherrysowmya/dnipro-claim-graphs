@@ -8,6 +8,30 @@
   },
   "topics": [
     {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +51,119 @@
       },
       "claims": [
         {
-          "id": "censor-01",
-          "text": "Synehubov also informs that our military is continuing the operation to liberate the Kharkiv region from the Russian occupiers.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "2 people were injured,\" Synehubov informs.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "2 people were injured,\" Synehubov informs.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "C01"
+        },
+        {
+          "text": "He reminds that as a result of Russian missile strikes in the city of Kharkiv and a large part of the Kharkiv region, the electricity supply has disappeared.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "He reminds that as a result of Russian missile strikes in the city of Kharkiv and a large part of the Kharkiv region, the electricity supply has disappeared.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "C02"
+        },
+        {
+          "text": "Also, without electricity, the pumps that supply water to people's houses did not work.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Also, without electricity, the pumps that supply water to people's houses did not work.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "C03"
+        },
+        {
+          "text": "Synehubov also informs that our military is continuing the operation to liberate the Kharkiv region from the Russian occupiers.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
           ],
           "evidence": {
             "quote": "Synehubov also informs that our military is continuing the operation to liberate the Kharkiv region from the Russian occupiers.",
@@ -50,9 +171,108 @@
               8
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "C04"
+        },
+        {
+          "text": "\"The enemy hastily abandons its positions and flees deep into the previously occupied territories, or immediately into the territory of the Russian Federation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"The enemy hastily abandons its positions and flees deep into the previously occupied territories, or immediately into the territory of the Russian Federation.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "C05"
+        },
+        {
+          "text": "Yesterday, the Russians left the settlements of Velyky Burluk and Dvorichna of the Kupiansk district.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Yesterday, the Russians left the settlements of Velyky Burluk and Dvorichna of the Kupiansk district.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "C06"
+        },
+        {
+          "text": "In some areas of the front, our defenders reached the state border with the Russian Federation,\" Snehubov summarizes.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In some areas of the front, our defenders reached the state border with the Russian Federation,\" Snehubov summarizes.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "C07"
         }
       ]
     },
@@ -70,22 +290,213 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
-          "text": "Further west, some villages have seen calm entirely restored such as in the Kharkiv region's Zaliznychne, liberated last week, as the eastern counteroffensive picked up speed.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Kupiansk, Ukraine (CNN)Ukraine had hoped it would mark a turning point.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
+              "name": "CNN narrative voice",
+              "role": "Article narration",
               "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Kupiansk, Ukraine (CNN)Ukraine had hoped it would mark a turning point.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "CNN01"
+        },
+        {
+          "text": "Six months have passed since Russia launched its invasion and Ukraine has since fired back with two counteroffensives -- one in the South and the other in the East -- carefully planned for months and supported by massive US military aid packages.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Six months have passed since Russia launched its invasion and Ukraine has since fired back with two counteroffensives -- one in the South and the other in the East -- carefully planned for months and supported by massive US military aid packages.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "CNN02"
+        },
+        {
+          "text": "CNN was given exclusive access to the town of Kupiansk in the Kharkiv region, just a day after pictures emerged showing soldiers hoisting the Ukrainian flag on the roof of the town's municipal building.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "CNN was given exclusive access to the town of Kupiansk in the Kharkiv region, just a day after pictures emerged showing soldiers hoisting the Ukrainian flag on the roof of the town's municipal building.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "CNN03"
+        },
+        {
+          "text": "Russian forces were still fighting for Kupiansk, a town that is crucial to their supply lines, connecting their military base across the northern border in Russia's Belgorod to Ukraine's eastern Donetsk region and the frontlines of the Donbas.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Russian forces were still fighting for Kupiansk, a town that is crucial to their supply lines, connecting their military base across the northern border in Russia's Belgorod to Ukraine's eastern Donetsk region and the frontlines of the Donbas.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Ukraine's top military commander General Valeriy Zaluzhnyi claimed Sunday that the country's military had retaken more than 3,000 square kilometers (around 1,158 square miles) of territory since the beginning of the month, much of that believed to be in the Kharkiv region.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Valeriy Zaluzhnyi",
+              "role": "General"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Ukraine's top military commander General Valeriy Zaluzhnyi claimed Sunday that the country's military had retaken more than 3,000 square kilometers (around 1,158 square miles) of territory since the beginning of the month, much of that believed to be in the Kharkiv region.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "CNN05"
+        },
+        {
+          "text": "But on the ground, the fate of Kupiansk appears far from certain, indicating that maintaining Ukrainian control over newly liberated territory in the area could prove difficult.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "But on the ground, the fate of Kupiansk appears far from certain, indicating that maintaining Ukrainian control over newly liberated territory in the area could prove difficult.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "CNN06"
+        },
+        {
+          "text": "Further west, some villages have seen calm entirely restored such as in the Kharkiv region's Zaliznychne, liberated last week, as the eastern counteroffensive picked up speed.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Further west, some villages have seen calm entirely restored such as in the Kharkiv region's Zaliznychne, liberated last week, as the eastern counteroffensive picked up speed.",
@@ -93,9 +504,140 @@
               12
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "CNN07"
+        },
+        {
+          "text": "\"I didn't even expect it would be so fast\", says 66-year-old Oleksandr Verbytsky, who witnessed the Russians retreating.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"I didn't even expect it would be so fast\", says 66-year-old Oleksandr Verbytsky, who witnessed the Russians retreating.",
+            "paragraphs": [
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "CNN08"
+        },
+        {
+          "text": "\"I went to the store and when I came back, everybody was running away.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"I went to the store and when I came back, everybody was running away.",
+            "paragraphs": [
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "CNN09"
+        },
+        {
+          "text": "Locals in Zaliznychne describe the occupation as \"terrifying\" and though a sense of normalcy has returned, the fear of Russian troops coming back still hangs in the air.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Locals in Zaliznychne describe the occupation as \"terrifying\" and though a sense of normalcy has returned, the fear of Russian troops coming back still hangs in the air.",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Serhii Bolvinov, head of Kharkiv region Police Investigative Department who said they are recording apparent war crimes \"in almost every village.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Serhii Bolvinov, head of Kharkiv region Police Investigative Department who said they are recording apparent war crimes \"in almost every village.\"",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "CNN11"
         }
       ]
     },
@@ -113,33 +655,111 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "The defence ministry has acknowledged Russian troops were pulled back in the Kharkiv region, but",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukrainian troops ride on tanks during their counter-offensive campaign in the Kharkiv region © Press service of the General Staff of the Armed Forces of Ukraine/Handout/ReutersRussia will push on with its invasion of Ukraine until all military goals are met, the Kremlin has said, as it responded to Kyiv’s massive counter-offensive in the east, which has reclaimed more than 3,000 sq km of terrain.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "people_affected"
+          ],
           "evidence": {
-            "quote": "The defence ministry has acknowledged Russian troops were pulled back in the Kharkiv region, but",
+            "quote": "Ukrainian troops ride on tanks during their counter-offensive campaign in the Kharkiv region © Press service of the General Staff of the Armed Forces of Ukraine/Handout/ReutersRussia will push on with its invasion of Ukraine until all military",
             "paragraphs": [
-              12,
-              13
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Ukrainian troops ride on tanks during their counter-offensive campaign in the Kharkiv region © Press service of the General Staff of the Armed Forces of Ukraine/Handout/ReutersRussia will push on with its invasion of Ukraine until all military goals are met, the Kremlin has said, as it responded to Kyiv’s massive counter-offensive in the east, which has reclaimed more than 3,000 sq km of terrain.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": true
+          "context_only": true,
+          "where_when": "Article published 2022-09-12.",
+          "id": "FT01"
+        },
+        {
+          "text": "The defence ministry has acknowledged Russian troops were pulled back in the Kharkiv region, but authorities have since avoided calling it a retreat.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications",
+            "event_coverage"
+          ],
+          "evidence": {
+            "quote": "The defence ministry has acknowledged Russian troops were pulled back in the Kharkiv region, but authorities have since avoided calling it a retreat.",
+            "paragraphs": [
+              12,
+              13,
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-12.",
+          "id": "FT02"
+        },
+        {
+          "text": "[https://public.flourish.studio/story/1681167/thumbnail?cacheBuster=]On Monday, Ukrainian troops worked to consolidate gains they had made since launching the offensive east of Kharkiv.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "[https://public.flourish.studio/story/1681167/thumbnail?cacheBuster=]On Monday, Ukrainian troops worked to consolidate gains they had made since launching the offensive east of Kharkiv.",
+            "paragraphs": [
+              21,
+              22,
+              23
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": true,
+          "where_when": "Article published 2022-09-12.",
+          "id": "FT03"
         }
       ]
     },
@@ -157,22 +777,118 @@
       },
       "claims": [
         {
-          "id": "global_times-01",
-          "text": "The Russian Defense Ministry confirmed the withdrawal of troops from multiple locations across Ukraine's Kharkiv region, RT reported on Saturday amid the Ukrainian offensive.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Humanatarian aid is distributed to local people after Ukrainian army regained control over the town of Balakliya in the Kharkiv region on September 11, 2022.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Global Times",
-              "role": "Reporting outlet",
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
               "country": "China",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Humanatarian aid is distributed to local people after Ukrainian army regained control over the town of Balakliya in the Kharkiv region on September 11, 2022.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "GT01"
+        },
+        {
+          "text": "This counterattack does not mean that Russian troops will continue losing ground, especially when the Russian military aims to regroup in the Donetsk direction, some experts said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "This counterattack does not mean that Russian troops will continue losing ground, especially when the Russian military aims to regroup in the Donetsk direction, some experts said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "GT02"
+        },
+        {
+          "text": "They pointed out that there is still a huge gap between Russia and Ukraine in terms of national and military strength and the current gains are still far from being able to pressure Moscow to surrender.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "They pointed out that there is still a huge gap between Russia and Ukraine in terms of national and military strength and the current gains are still far from being able to pressure Moscow to surrender.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "GT03"
+        },
+        {
+          "text": "The Russian Defense Ministry confirmed the withdrawal of troops from multiple locations across Ukraine's Kharkiv region, RT reported on Saturday amid the Ukrainian offensive.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Defense Ministry",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "The Russian Defense Ministry confirmed the withdrawal of troops from multiple locations across Ukraine's Kharkiv region, RT reported on Saturday amid the Ukrainian offensive.",
@@ -180,9 +896,44 @@
               4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "GT04"
+        },
+        {
+          "text": "\"It's too early to say the latest development is a turning point [for the Russia-Ukraine conflict],\" he said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Global Times narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"It's too early to say the latest development is a turning point [for the Russia-Ukraine conflict],\" he said.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "GT05"
         }
       ]
     },
@@ -200,22 +951,85 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Накануне глава ЛНР Леонид Пасечник рассказал, что на территориях Харьковской области, контролируемых ВСУ, проводятся чистки и репрессии.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ганчев также сказал, что за последние дни с территории Харьковской области в Россию были эвакуированы 5 тыс. человек.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "Ганчев также сказал, что за последние дни с территории Харьковской области в Россию были эвакуированы 5 тыс. человек.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "I01"
+        },
+        {
+          "text": "Он отмечал, что наиболее напряженная обстановка сейчас в Купянске, Балаклее и Изюме.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Он отмечал, что наиболее напряженная обстановка сейчас в Купянске, Балаклее и Изюме.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "I02"
+        },
+        {
+          "text": "Накануне глава ЛНР Леонид Пасечник рассказал, что на территориях Харьковской области, контролируемых ВСУ, проводятся чистки и репрессии.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "ЛНР Леонид Пасечник",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Накануне глава ЛНР Леонид Пасечник рассказал, что на территориях Харьковской области, контролируемых ВСУ, проводятся чистки и репрессии.",
@@ -223,28 +1037,124 @@
               6
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "I03"
+        },
+        {
+          "text": "В тот же день, 11 сентября, в Минобороны России сообщили, что при контрнаступлении на харьковском и николаево-криворожском направлениях с 6 по 10 сентября потери противника составили свыше 4 тыс. убитыми и более 8 тыс. ранеными.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Минобороны России",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "В тот же день, 11 сентября, в Минобороны России сообщили, что при контрнаступлении на харьковском и николаево-криворожском направлениях с 6 по 10 сентября потери противника составили свыше 4 тыс. убитыми и более 8 тыс. ранеными.",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "I04"
+        },
+        {
+          "text": "8 сентября администрация Харьковской области сообщила, что резервные силы входят в регион.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "8 сентября администрация Харьковской области сообщила, что резервные силы входят в регион.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "I05"
+        },
+        {
+          "text": "Интенсивные бои здесь ведутся с 7 сентября, когда Вооруженные формирования Украины (ВФУ) перешли в контрнаступление.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Интенсивные бои здесь ведутся с 7 сентября, когда Вооруженные формирования Украины (ВФУ) перешли в контрнаступление.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-12.",
+          "id": "I06"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "ft",
       "target": "global_times",
-      "source_claim": "ft-01",
-      "target_claim": "global_times-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "FT02",
+      "target_claim": "GT04",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “ministry”, “kharkiv”, “region”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -280,38 +1190,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
     "draft": true
   },
   "framing_network": {
     "id": "dnipro-frames-2022-09-12",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "withdrawal",
-        "framing_dimension_label": "Withdrawal and repositioning of forces"
+        "framing_dimension_id": "what_the_russian_pullback_looked_like",
+        "framing_dimension_label": "What the Russian pullback looked like"
       }
     ],
     "edges": [
       {
+        "relation": "supportive",
+        "source": "cnn",
+        "target": "ft",
+        "source_claim": "CNN08",
+        "target_claim": "FT02",
+        "shared_focus": "How local observation related to the official pullback account",
+        "source_lens": "A resident describes unexpectedly rapid departure",
+        "target_lens": "An official pullback acknowledged without calling it retreat",
+        "label": "A resident describes unexpectedly rapid departure reinforces An official pullback acknowledged without calling it retreat",
+        "reason": "The eyewitness account gives a firsthand example of Russian units leaving, supporting the narrow claim that they pulled back.",
+        "caveat": "It does not establish whether the full regional movement was planned.",
+        "support_scope": "Observed departure from one locality.",
+        "framing_dimension_id": "what_the_russian_pullback_looked_like",
         "id": "F01",
-        "source": "ft",
-        "target": "global_times",
-        "source_claim": "ft-01",
-        "target_claim": "global_times-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "withdrawal",
-        "label": "Shared focus on withdrawal and repositioning of forces",
-        "shared_focus": "Withdrawal and repositioning of forces",
-        "source_lens": "Withdrawal and repositioning of forces",
-        "target_lens": "Withdrawal and repositioning of forces",
-        "reason": "The cited passages foreground this aspect through “troops were pulled back” and “withdrawal of troops from”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target",
+        "direction_reason": "The source passage supplies the evidence or rationale described in the comparison."
       }
     ]
   }

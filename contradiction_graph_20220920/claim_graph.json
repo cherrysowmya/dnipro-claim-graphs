@@ -8,8 +8,52 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "scope_of_economic_measures",
+      "label": "Scope of economic measures"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "vote_and_institutional_response",
+      "label": "Vote and institutional response"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
+    },
+    {
+      "id": "legal_and_institutional_grounds",
+      "label": "Legal and institutional grounds"
+    },
+    {
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
+    },
+    {
+      "id": "timing_and_sequence",
+      "label": "Timing and sequence"
     }
   ],
   "nodes": [
@@ -27,22 +71,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "Deputy Prime Minister Iryna Vereshchuk appealed to Ukrainian citizens in temporarily occupied by Russia territories and urged them to ignore possible pseudo-referendums announced by occupation administrations.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
           },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
           ],
           "evidence": {
             "quote": "Deputy Prime Minister Iryna Vereshchuk appealed to Ukrainian citizens in temporarily occupied by Russia territories and urged them to ignore possible pseudo-referendums announced by occupation administrations.",
@@ -50,9 +95,202 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "C01"
+        },
+        {
+          "text": "As informs Censor.NЕТ referring to Suspilne, this was stated by Iryna Vereshchuk, Deputy Prime Minister and Minister for Reintegration of the Temporarily Occupied Territories, during a telethon.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "As informs Censor.NЕТ referring to Suspilne, this was stated by Iryna Vereshchuk, Deputy Prime Minister and Minister for Reintegration of the Temporarily Occupied Territories, during a telethon.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "C02"
+        },
+        {
+          "text": "\"Russians can say anything they want (about holding referendums on joining the Russian Federation in the occupied territories - ed.).",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"Russians can say anything they want (about holding referendums on joining the Russian Federation in the occupied territories - ed.).",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "C03"
+        },
+        {
+          "text": "Vereshchuk urges Ukrainian citizens who are now forced to stay in the temporarily occupied territories not to participate in any referendums and \"to ignore this process altogether.\"",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Vereshchuk urges Ukrainian citizens who are now forced to stay in the temporarily occupied territories not to participate in any referendums and \"to ignore this process altogether.\"",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "C04"
+        },
+        {
+          "text": "Earlier, US Presidential National Security Adviser Jake Sullivan said that the United States would never recognize Russia's annexation of parts of the occupied territories of Ukraine and would make Moscow pay the price if it tried to do so.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "US Presidential National Security Adviser Jake Sullivan",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "Earlier, US Presidential National Security Adviser Jake Sullivan said that the United States would never recognize Russia's annexation of parts of the occupied territories of Ukraine and would make Moscow pay the price if it tried to do so.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "C05"
+        },
+        {
+          "text": "It should be recalled that the \"LPR\" and \"DPR\" have decided on the dates of the pseudo-referendums on joining Russia.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It should be recalled that the \"LPR\" and \"DPR\" have decided on the dates of the pseudo-referendums on joining Russia.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "C06"
+        },
+        {
+          "text": "They will take place on September 23-27.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "They will take place on September 23-27.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "C07"
         }
       ]
     },
@@ -70,22 +308,308 @@
       },
       "claims": [
         {
-          "id": "europeanpravda-01",
-          "text": "The occupiers plan to hold their sham referendums on annexing the captured territories of Donetsk, Luhansk, Kherson, and Zaporizhzhia regions to Russia from September 23 to 27.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukraine's Ministry of Foreign Affairs Commented on the Kremlin's Plans to Hold Sham Referendums The so-called referendums held by Russia in the occupied territories of Ukraine will not have any legal consequences.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ukraine's Ministry of Foreign Affairs Commented on the Kremlin's Plans to Hold Sham Referendums The so-called referendums held by Russia in the occupied territories of Ukraine will not have any legal consequences.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "EP01"
+        },
+        {
+          "text": "They will not change the administrative-territorial structure and internationally recognized borders of Ukraine.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "They will not change the administrative-territorial structure and internationally recognized borders of Ukraine.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "EP02"
+        },
+        {
+          "text": "The Ministry of Foreign Affairs of Ukraine stated it on its official website on Tuesday.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ministry of Foreign Affairs of Ukraine",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "The Ministry of Foreign Affairs of Ukraine stated it on its official website on Tuesday.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "EP03"
+        },
+        {
+          "text": "They emphasize that Ukraine closely follows the Russian intentions to hold sham referendums in the temporarily occupied territories.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "They emphasize that Ukraine closely follows the Russian intentions to hold sham referendums in the temporarily occupied territories.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "EP04"
+        },
+        {
+          "text": "Their results will not be recognized by either Kyiv or the international community.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Their results will not be recognized by either Kyiv or the international community.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "EP05"
+        },
+        {
+          "text": "\"We consider the intention to hold pseudo-referendums and the forced passportization of residents of the temporarily occupied Ukrainian territories as another attempt by Russia to legitimize the consequences of its war of aggression against Ukraine,\" the Ministry of Foreign Affairs stated.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ministry of Foreign Affairs",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We consider the intention to hold pseudo-referendums and the forced passportization of residents of the temporarily occupied Ukrainian territories as another attempt by Russia to legitimize the consequences of its war of aggression against Ukraine,\" the Ministry of Foreign Affairs stated.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "EP06"
+        },
+        {
+          "text": "The Ministry of Foreign Affairs expressed confidence that all Ukrainian territories will be liberated from Russian occupation.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The Ministry of Foreign Affairs expressed confidence that all Ukrainian territories will be liberated from Russian occupation.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "EP07"
+        },
+        {
+          "text": "The Russian leadership will be brought to justice \"for organised terror, war crimes, and crimes against humanity on Ukrainian soil.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The Russian leadership will be brought to justice \"for organised terror, war crimes, and crimes against humanity on Ukrainian soil.\"",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "EP08"
+        },
+        {
+          "text": "Ukraine calls on international partners to strongly condemn the intention of the Russian Federation to hold an illegal vote in the temporarily occupied territories of Ukraine, impose new sanctions on Russia, and recognize it as a state sponsor of terrorism,\" the ministry added.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "Ukraine calls on international partners to strongly condemn the intention of the Russian Federation to hold an illegal vote in the temporarily occupied territories of Ukraine, impose new sanctions on Russia, and recognize it as a state sponsor of terrorism,\" the ministry added.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "EP09"
+        },
+        {
+          "text": "The occupiers plan to hold their sham referendums on annexing the captured territories of Donetsk, Luhansk, Kherson, and Zaporizhzhia regions to Russia from September 23 to 27.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "The occupiers plan to hold their sham referendums on annexing the captured territories of Donetsk, Luhansk, Kherson, and Zaporizhzhia regions to Russia from September 23 to 27.",
@@ -93,9 +617,44 @@
               8
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "EP10"
+        },
+        {
+          "text": "The head of the Foreign Ministry of Latvia, Edgars Rinkēvičs, called on the international community to react to the planned Russian sham \"referendums\" with new sanctions and more weapons for Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "scope_of_economic_measures"
+          ],
+          "evidence": {
+            "quote": "The head of the Foreign Ministry of Latvia, Edgars Rinkēvičs, called on the international community to react to the planned Russian sham \"referendums\" with new sanctions and more weapons for Ukraine.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "EP11"
         }
       ]
     },
@@ -113,51 +672,127 @@
       },
       "claims": [
         {
-          "id": "ft-01",
-          "text": "Nato has accused Moscow of escalating its war on Ukraine after Kremlin allies in occupied territories announced referendums to join Russia and the country’s",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Ukrainian officials have decried the referendums, which are due to take place across four regions between September 23 and 27 © Alexander Ermochenko/Reuters Nato has accused Moscow of escalating its war on Ukraine after Kremlin allies in occupied territories announced referendums to join Russia and the country’s parliament approved legislation that clears the way for military mobilisation.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
           },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "official_assessment"
           ],
           "evidence": {
-            "quote": "Nato has accused Moscow of escalating its war on Ukraine after Kremlin allies in occupied territories announced referendums to join Russia and the country’s",
+            "quote": "Ukrainian officials have decried the referendums, which are due to take place across four regions between September 23 and 27 © Alexander Ermochenko/Reuters Nato has accused Moscow of escalating its war on Ukraine after Kremlin allies in",
             "paragraphs": [
+              2,
+              3,
               4,
-              5
+              5,
+              6
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Ukrainian officials have decried the referendums, which are due to take place across four regions between September 23 and 27 © Alexander Ermochenko/Reuters Nato has accused Moscow of escalating its war on Ukraine after Kremlin allies in occupied territories announced referendums to join Russia and the country’s parliament approved legislation that clears the way for military mobilisation.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "FT01"
         },
         {
-          "id": "ft-02",
-          "text": "“Sham referendums have no legitimacy and do not change the nature of Russia’s war of aggression against Ukraine,” he said.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Four Moscow-controlled regions in Ukraine will hold votes this week, a step that the Kremlin has resisted to date and which western powers and Kyiv immediately denounced as a sham.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Financial Times",
-              "role": "Reporting outlet",
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
               "country": "United Kingdom",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Four Moscow-controlled regions in Ukraine will hold votes this week, a step that the Kremlin has resisted to date and which western powers and Kyiv immediately denounced as a sham.",
+            "paragraphs": [
+              7,
+              8,
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "FT02"
+        },
+        {
+          "text": "Jens Stoltenberg, secretary-general of Nato, decried the referendums as “a further escalation” of the war.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Jens Stoltenberg, secretary-general of Nato, decried the referendums as “a further escalation” of the war.",
+            "paragraphs": [
+              13,
+              14
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "FT03"
+        },
+        {
+          "text": "“Sham referendums have no legitimacy and do not change the nature of Russia’s war of aggression against Ukraine,” he said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "“Sham referendums have no legitimacy and do not change the nature of Russia’s war of aggression against Ukraine,” he said.",
@@ -166,9 +801,47 @@
               15
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "FT04"
+        },
+        {
+          "text": "Russian president Vladimir Putin’s administration has been on the back foot since losing thousands of square kilometres of territory to Ukrainian forces this month, increasing the clamour from pro-war hawks for full-blown annexation and mobilisation.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Russian president Vladimir Putin’s administration has been on the back foot since losing thousands of square kilometres of territory to Ukrainian forces this month, increasing the clamour from pro-war hawks for full-blown annexation and mobilisation.",
+            "paragraphs": [
+              16,
+              17,
+              18,
+              19
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "FT05"
         }
       ]
     },
@@ -186,22 +859,55 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "«Референдумы в Донбассе имеют огромное значение не только для системной защиты жителей ЛНР, ДНР и других освобожденных территорий, но и для восстановления исторической справедливости», — написал политик.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Об этом 20 сентября написал в своем Telegram-канале зампредседателя Совбеза РФ Дмитрий Медведев.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "Об этом 20 сентября написал в своем Telegram-канале зампредседателя Совбеза РФ Дмитрий Медведев.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "I01"
+        },
+        {
+          "text": "«Референдумы в Донбассе имеют огромное значение не только для системной защиты жителей ЛНР, ДНР и других освобожденных территорий, но и для восстановления исторической справедливости», — написал политик.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
           ],
           "evidence": {
             "quote": "«Референдумы в Донбассе имеют огромное значение не только для системной защиты жителей ЛНР, ДНР и других освобожденных территорий, но и для восстановления исторической справедливости», — написал политик.",
@@ -209,9 +915,268 @@
               2
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "I02"
+        },
+        {
+          "text": "«И не только нашей страны, поскольку после их проведения и принятия новых территорий в состав России геополитическая трансформация в мире приобретет необратимый характер», — продолжил он.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "«И не только нашей страны, поскольку после их проведения и принятия новых территорий в состав России геополитическая трансформация в мире приобретет необратимый характер», — продолжил он.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "I03"
+        },
+        {
+          "text": "Ранее в этот день стало известно, что власти Херсонской области сделают заявление по вопросу голосования о вхождении в состав России позднее во вторник.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Ранее в этот день стало известно, что власти Херсонской области сделают заявление по вопросу голосования о вхождении в состав России позднее во вторник.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "I04"
+        },
+        {
+          "text": "Представители власти освобожденной части Запорожья и руководители Херсонской области также неоднократно заявляли, что регионы готовятся к голосованию, которое определит статус и будущее субъектов.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "Представители власти освобожденной части Запорожья и руководители Херсонской области также неоднократно заявляли, что регионы готовятся к голосованию, которое определит статус и будущее субъектов.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "I05"
+        },
+        {
+          "text": "19 сентября главы Луганской и Донецкой народных республик (ЛДНР) Леонид Пасечник и Денис Пушилин обсудили обращения общественных палат (ОП) республик о вхождении в состав РФ.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "legal_and_institutional_grounds"
+          ],
+          "evidence": {
+            "quote": "19 сентября главы Луганской и Донецкой народных республик (ЛДНР) Леонид Пасечник и Денис Пушилин обсудили обращения общественных палат (ОП) республик о вхождении в состав РФ.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "I06"
+        },
+        {
+          "text": "Пушилин предложил собеседнику синхронизировать усилия в деле подготовки к референдумам.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Пушилин предложил собеседнику синхронизировать усилия в деле подготовки к референдумам.",
+            "paragraphs": [
+              6
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "I07"
+        },
+        {
+          "text": "Несколькими днями ранее ситуация в регионе значительно обострилась из-за обстрелов со стороны украинских военных.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Несколькими днями ранее ситуация в регионе значительно обострилась из-за обстрелов со стороны украинских военных.",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "I08"
+        },
+        {
+          "text": "Власти Донецкой и Луганской народных республик объявили об эвакуации жителей в РФ, а также обратились за помощью к Москве.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "Власти Донецкой и Луганской народных республик объявили об эвакуации жителей в РФ, а также обратились за помощью к Москве.",
+            "paragraphs": [
+              7
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "I09"
+        },
+        {
+          "text": "Президент РФ Владимир Путин 21 февраля подписал указ о признании независимости ДНР и ЛНР.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Президент РФ Владимир Путин 21 февраля подписал указ о признании независимости ДНР и ЛНР.",
+            "paragraphs": [
+              8
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "I10"
         }
       ]
     },
@@ -229,22 +1194,214 @@
       },
       "claims": [
         {
-          "id": "sputnik-01",
-          "text": "Earlier on Monday, the LPR's Civil Chamber also expressed a desire that local authorities hold a referendum to join Russia.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Deputy Chairman of the Russian Security Council Dmitry Medvedev has underscored the significance of holding referendums in the Donetsk and Lugansk People’s Republics (DPR and LPR, respectively).",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Sputnik",
-              "role": "Reporting outlet",
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "Deputy Chairman of the Russian Security Council Dmitry Medvedev has underscored the significance of holding referendums in the Donetsk and Lugansk People’s Republics (DPR and LPR, respectively).",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "S01"
+        },
+        {
+          "text": "Medvedev also stressed that after the DPR and the LPR join Russia, the country can use force to protect itself, because encroachment on its territory will be considered a crime, which he said would \"allow Russia to use all means of self-defense.\"",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Medvedev also stressed that after the DPR and the LPR join Russia, the country can use force to protect itself, because encroachment on its territory will be considered a crime, which he said would \"allow Russia to use all means of self-defense.\"",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "S02"
+        },
+        {
+          "text": "He added that none of the future leaders of Russia could reverse the decision on the Donbass republics joining the country.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He added that none of the future leaders of Russia could reverse the decision on the Donbass republics joining the country.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "S03"
+        },
+        {
+          "text": "According to him, “after holding [referendums] and accepting new territories as part of Russia, the geopolitical transformation in the world will become irreversible.”The remarks come as DPR head Denis Pushilin said that specialists in the Donbass republics' administrations had started actively studying the issue of preparing a referendum on joining Russia.“Since yesterday evening, specialists from the heads' administrations […] have already begun a very active study of the issues [related to the referendum],” Pushilin told the Solovyov Live show, adding that he has no doubt regarding the results of the referendum.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Denis Pushilin",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "According to him, “after holding [referendums] and accepting new territories as part of Russia, the geopolitical transformation in the world will become irreversible.”The remarks come as DPR head Denis Pushilin said that specialists in the Donbass republics'",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "According to him, “after holding [referendums] and accepting new territories as part of Russia, the geopolitical transformation in the world will become irreversible.”The remarks come as DPR head Denis Pushilin said that specialists in the Donbass republics' administrations had started actively studying the issue of preparing a referendum on joining Russia.“Since yesterday evening, specialists from the heads' administrations […] have already begun a very active study of the issues [related to the referendum],” Pushilin told the Solovyov Live show, adding that he has no doubt regarding the results of the referendum.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "S04"
+        },
+        {
+          "text": "This was preceded by the head of the DPR Civil Chamber Alexander Kofman calling on the republic's authorities to hold a referendum to join Russia \"immediately\".",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "This was preceded by the head of the DPR Civil Chamber Alexander Kofman calling on the republic's authorities to hold a referendum to join Russia \"immediately\".",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "S05"
+        },
+        {
+          "text": "He also said that the DPR's people want a Russian border to separate them from Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "He also said that the DPR's people want a Russian border to separate them from Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "S06"
+        },
+        {
+          "text": "Earlier on Monday, the LPR's Civil Chamber also expressed a desire that local authorities hold a referendum to join Russia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Earlier on Monday, the LPR's Civil Chamber also expressed a desire that local authorities hold a referendum to join Russia.",
@@ -252,9 +1409,140 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "S07"
+        },
+        {
+          "text": "The head of the chamber later noted that holding a referendum is a matter of more than one day, but expressed hope that it will be held soon.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The head of the chamber later noted that holding a referendum is a matter of more than one day, but expressed hope that it will be held soon.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "S08"
+        },
+        {
+          "text": "Ukrainian forces have been shelling the Donbass republics for eight years, since they declared independence following a nationalist coup in Kiev in 2014.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Ukrainian forces have been shelling the Donbass republics for eight years, since they declared independence following a nationalist coup in Kiev in 2014.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "S09"
+        },
+        {
+          "text": "Russia recognized the DPR and the LPR in February 2022 and signed friendship treaties with them.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Russia recognized the DPR and the LPR in February 2022 and signed friendship treaties with them.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "S10"
+        },
+        {
+          "text": "On February 24, Moscow responded to a request from the DPR and the LPR to protect them against Kiev's attacks by starting a special operation to \"demilitarize and de­-Nazify\" Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Sputnik narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "On February 24, Moscow responded to a request from the DPR and the LPR to protect them against Kiev's attacks by starting a special operation to \"demilitarize and de­-Nazify\" Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "S11"
         }
       ]
     },
@@ -272,22 +1560,117 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "Stremousov pointed out that all territorial election commissions in the Kherson Region were ready to hold a referendum on joining Russia.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Deputy Head of the Kherson Region’s Military-Civilian Administration Kirill Stremousov is hopeful that Russian President Vladimir Putin will make a decision to accept the region into Russia after a regional referendum.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
+              "name": "TASS narrative voice",
+              "role": "Article narration",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Deputy Head of the Kherson Region’s Military-Civilian Administration Kirill Stremousov is hopeful that Russian President Vladimir Putin will make a decision to accept the region into Russia after a regional referendum.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "T01"
+        },
+        {
+          "text": "\"I think that Vladimir Vladimirovich [Putin] will eventually sign a document granting our wish to become Russia’s full-fledged constituent entity,\" Stremousov told TASS.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Stremousov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"I think that Vladimir Vladimirovich [Putin] will eventually sign a document granting our wish to become Russia’s full-fledged constituent entity,\" Stremousov told TASS.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "T02"
+        },
+        {
+          "text": "\"We are holding consultations, our administration is in contact with Moscow,\" he noted.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"We are holding consultations, our administration is in contact with Moscow,\" he noted.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "T03"
+        },
+        {
+          "text": "Stremousov pointed out that all territorial election commissions in the Kherson Region were ready to hold a referendum on joining Russia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
           ],
           "evidence": {
             "quote": "Stremousov pointed out that all territorial election commissions in the Kherson Region were ready to hold a referendum on joining Russia.",
@@ -295,9 +1678,106 @@
               4
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "T04"
+        },
+        {
+          "text": "\"All the people will participate, everyone will come to vote.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "\"All the people will participate, everyone will come to vote.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "T05"
+        },
+        {
+          "text": "Earlier on Tuesday, the Kherson Region’s Public Council requested Head of the regional Military-Civilian Administration Vladimir Saldo to immediately hold a referendum on joining Russia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "Earlier on Tuesday, the Kherson Region’s Public Council requested Head of the regional Military-Civilian Administration Vladimir Saldo to immediately hold a referendum on joining Russia.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "T06"
+        },
+        {
+          "text": "Saldo announced later that the Kherson Region’s administration had decided to hold a plebiscite.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Saldo",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "timing_and_sequence"
+          ],
+          "evidence": {
+            "quote": "Saldo announced later that the Kherson Region’s administration had decided to hold a plebiscite.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-20.",
+          "id": "T07"
         }
       ]
     }
@@ -330,129 +1810,58 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-09-20",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "domestic",
-        "framing_dimension_label": "Domestic political decisions"
+        "framing_dimension_id": "legitimacy_of_the_planned_annexation_votes",
+        "framing_dimension_label": "Legitimacy of the planned annexation votes"
       }
     ],
     "edges": [
       {
+        "relation": "contradiction",
+        "label": "Occupied-territory annexation vote versus a purported local initiative",
+        "shared_focus": "Occupied-territory annexation vote versus a purported local initiative",
+        "source_lens": "The occupiers plan to hold their sham referendums on annexing the captured territories of Donetsk, Luhansk, Kherson, and Zaporizhzhia regions to Russia from September 23 to 27",
+        "target_lens": "Earlier on Monday, the LPR's Civil Chamber also expressed a desire that local authorities hold a referendum to join Russia",
+        "reason": "European Pravda calls the planned votes sham annexation referendums in occupied territory. Sputnik foregrounds the LPR Civil Chamber requesting a vote to join Russia, presenting an institutional local initiative.",
+        "caveat": "The Luhansk case is the overlapping location. A request from the Civil Chamber does not establish popular consent or the validity of the vote.",
+        "direction_reason": "The arrow shows the review order for the two opposed accounts.",
+        "source_claim": "EP10",
+        "target_claim": "S07",
+        "source": "europeanpravda",
+        "target": "sputnik",
+        "framing_dimension_id": "legitimacy_of_the_planned_annexation_votes",
         "id": "F01",
-        "source": "europeanpravda",
-        "target": "ft",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "ft-02",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “referendums” and “referendums”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       },
       {
+        "relation": "contradiction",
+        "label": "Sham vote versus ordinary electoral preparations",
+        "shared_focus": "Sham vote versus ordinary electoral preparations",
+        "source_lens": "The occupiers plan to hold their sham referendums on annexing the captured territories of Donetsk, Luhansk, Kherson, and Zaporizhzhia regions to Russia from September 23 to 27",
+        "target_lens": "Stremousov pointed out that all territorial election commissions in the Kherson Region were ready to hold a referendum on joining Russia",
+        "reason": "European Pravda presents the upcoming Kherson vote as a sham annexation exercise. TASS quotes a Russian-installed official presenting it as a referendum for which the region’s election commissions are ready, and he predicts broad participation in the surrounding text.",
+        "caveat": "Both accounts describe preparations. The opposition concerns their legitimacy and representativeness.",
+        "direction_reason": "The arrow shows the review order for the two opposed accounts.",
+        "source_claim": "EP10",
+        "target_claim": "T04",
+        "source": "europeanpravda",
+        "target": "tass",
+        "framing_dimension_id": "legitimacy_of_the_planned_annexation_votes",
         "id": "F02",
-        "source": "europeanpravda",
-        "target": "sputnik",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “referendums” and “referendum”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F03",
-        "source": "europeanpravda",
-        "target": "tass",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “referendums” and “referendum”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F04",
-        "source": "ft",
-        "target": "sputnik",
-        "source_claim": "ft-01",
-        "target_claim": "sputnik-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “referendums” and “referendum”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F05",
-        "source": "ft",
-        "target": "tass",
-        "source_claim": "ft-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “referendums” and “referendum”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F06",
-        "source": "sputnik",
-        "target": "tass",
-        "source_claim": "sputnik-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "domestic",
-        "label": "Shared focus on domestic political decisions",
-        "shared_focus": "Domestic political decisions",
-        "source_lens": "Domestic political decisions",
-        "target_lens": "Domestic political decisions",
-        "reason": "The cited passages foreground this aspect through “referendum” and “referendum”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

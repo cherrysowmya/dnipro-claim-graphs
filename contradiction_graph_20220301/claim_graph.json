@@ -1,0 +1,855 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-03-01",
+    "date": "2022-03-01",
+    "label": "Kharkiv faces a major missile attack in the first week of the invasion",
+    "description": "Reporting on strikes in central Kharkiv focuses attention on the civilian effects of the opening offensive. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "center",
+      "label": "The March 1 strike on central Kharkiv",
+      "scope_note": "Match the date and target before comparing damage and casualties."
+    },
+    {
+      "id": "civil",
+      "label": "Effects on people in the city",
+      "scope_note": "Separate civilian harm, rescue operations and decisions to shelter."
+    },
+    {
+      "id": "assessment",
+      "label": "How officials describe the harm",
+      "scope_note": "Reports of impacts and assertions of military intent make different claims."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "1e442970-0596-4e96-9611-f2c0ebfb8e55",
+        "title": "Kharkiv after the morning missile strike by Russian troops. PHOTOS",
+        "url": "https://censor.net/en/news/3320332/kharkiv_after_the_morning_missile_strike_by_russian_troops_photos",
+        "publication_date": "2022-03-01",
+        "text_sha256": "32b4f722f5200b7b74ff71c678a0ab3344c7366d07093b232d3c57c59158ccd1"
+      },
+      "attention": "The brief puts the morning strike alongside the immediate work by rescuers. The photographs are presented as aftermath.",
+      "claims": [
+        {
+          "id": "C01",
+          "text": "Ukraine’s security council press center reports that Russian troops launched a missile strike on central Kharkiv on March 1.",
+          "topics": [
+            "center"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukraine’s National Security and Defense Council press center",
+              "role": "Ukrainian authority cited by Censor.NET",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The brief fixes the date, actor and central location.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Central Kharkiv, March 1 morning.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "On the morning of March 1, Russian troops launched a missile strike on central Kharkiv. This was reported by Censor.NET with reference to the press center of the NSDC.",
+            "paragraphs": [
+              1,
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "C02",
+          "text": "Censor.NET reports that rescuers were clearing debris after the morning attack.",
+          "topics": [
+            "civil"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The final sentence foregrounds the immediate response.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Central Kharkiv, March 1.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Rescuers are currently dismantling the debris.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "China Daily",
+      "country": "China",
+      "article": {
+        "id": "39f85bfd-b289-4882-af61-940ef5ecd334",
+        "title": "Uncertainties remain as Russia-Ukraine talk ends",
+        "url": "https://www.chinadaily.com.cn/a/202203/01/WS621d8173a310cdd39bc897f7.html",
+        "publication_date": "2022-03-01",
+        "text_sha256": "471379d12dd6b4c9a1939a9bc65771fa1def7fa63de938b1f6592f33e7dccf7b"
+      },
+      "attention": "Diplomacy leads the wider report. The relevant passages describe shelling in residential areas and the regional official’s account of control.",
+      "claims": [
+        {
+          "id": "CD01",
+          "text": "China Daily cites video showing shelling of Kharkiv residential areas.",
+          "topics": [
+            "civil",
+            "assessment"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "China Daily narrative voice",
+              "role": "Article narration",
+              "country": "China",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "This is the civilian-facing evidence in a wider report about the conflict.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Kharkiv, reported March 1; exact time of the footage unspecified.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Video from Kharkiv, Ukraine's second-largest city, 300 miles southeast of Kyiv, showed residential areas being shelled.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CD02",
+          "text": "Syniehubov had said the city was under Ukrainian control and troops were expelling Russian forces.",
+          "topics": [
+            "center"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Oleh Syniehubov",
+              "role": "Kharkiv regional official cited as Oleg Sinegubov",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The passage addresses control of the city in the wider battle.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Kharkiv, earlier statement quoted March 1.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Oleg Sinegubov, a regional official, earlier had said that Kharkiv had been brought under Ukrainian control, and the army was expelling Russian forces.",
+            "paragraphs": [
+              17
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "1e9e6e8d-a751-4322-8167-acab14a7e555",
+        "title": "Blinken condemns Russia for killing civilians in Ukraine",
+        "url": "https://www.cnn.com/2022/03/01/politics/blinken-russia-ukraine/index.html",
+        "publication_date": "2022-03-01",
+        "text_sha256": "b42a518a52770d6818f8cec5ab0424e5589a978a1fb484a49350e2838994e386"
+      },
+      "attention": "US criticism of attacks on Ukrainian civilians leads. The report then identifies evidence and casualty figures from the central Kharkiv attack.",
+      "claims": [
+        {
+          "id": "CNN01",
+          "text": "Herashchenko reports at least ten people killed and 35 injured in March 1 strikes on central Kharkiv.",
+          "topics": [
+            "civil",
+            "center"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Anton Herashchenko",
+              "role": "Ukrainian Interior Ministry adviser",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "His figures attach to the central strikes.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Kharkiv, March 1.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "On Tuesday, at least 10 people were killed and 35 injured in rocket strikes by Russian forces on the center of Kharkiv, according to Ukraine's Interior Ministry adviser Anton Herashchenko.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN02",
+          "text": "CNN cites videos shared by Ukrainian officials that show destruction of a central Kharkiv government building.",
+          "topics": [
+            "center"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukrainian Foreign Ministry and other Ukrainian officials",
+              "role": "Officials who posted videos cited by CNN",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The report identifies a specific building and the evidence used.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Central Kharkiv, March 1.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "A large explosion destroyed a government building in central Kharkiv, according to videos of the incident posted by the Ukrainian Ministry of Foreign Affairs and Ukrainian government officials.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "CNN03",
+          "text": "Blinken condemns Russian strikes as hitting schools, hospitals and homes across Ukraine.",
+          "topics": [
+            "assessment"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Antony Blinken",
+              "role": "US secretary of state",
+              "country": "United States",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He foregrounds harm to civilians in an international forum.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "UN Human Rights Council speech, March 1.",
+          "stance": {
+            "label": "Criticizes",
+            "target": "Russian strikes in civilian areas"
+          },
+          "evidence": {
+            "quote": "Blinken told the UN Human Rights Council that Russian strikes \"are hitting schools, hospitals and residential buildings.\"",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "Financial Times",
+      "country": "United Kingdom",
+      "article": {
+        "id": "60fc520d-c71c-4080-a40c-07e82baa7747",
+        "title": "‘They’ve turned it into hell’: disbelief at Russia’s Kharkiv onslaught ",
+        "url": "https://www.ft.com/content/4b15b670-69fb-4950-90ef-3c62c765eb7b",
+        "publication_date": "2022-03-01",
+        "text_sha256": "c35c194b7c2434eed7a09a8ec9af9d58cdd86f79dafd199ea6e601aaaa2076ac"
+      },
+      "attention": "The story moves from the blow to the regional government building to how Kharkiv residents experienced ongoing attacks.",
+      "claims": [
+        {
+          "id": "FT01",
+          "text": "FT reports that the strike on Kharkiv’s main square set the regional government building ablaze.",
+          "topics": [
+            "center"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Financial Times narrative voice",
+              "role": "Article narration",
+              "country": "United Kingdom",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The narrative gives the damage a precise location.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Main square, March 1.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Markina was speaking hours after a devastating missile strike on the main square of Kharkiv, Ukraine’s second-largest city, turned the regional government building into a massive fireball, killing seven people and injuring 24.",
+            "paragraphs": [
+              11,
+              12,
+              13
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "FT02",
+          "text": "A Kharkiv resident identified as Dima describes shelling as almost continuous.",
+          "topics": [
+            "civil",
+            "assessment"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dima",
+              "role": "Kharkiv resident cited by first name",
+              "country": "Unknown"
+            }
+          ],
+          "attention": "The passage gives a resident’s experience of sustained attack.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Kharkiv, quoted March 1.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "It’s a near constant cannonade",
+            "paragraphs": [
+              29
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "supporting_sentence": "“It’s a near constant cannonade,” said Dima, a Kharkiv resident who declined to"
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "Global Times",
+      "country": "China",
+      "article": {
+        "id": "3f93a0ee-e9b5-49eb-a5cb-aaa48d6de026",
+        "title": "Russia's airstrike hits center of Ukraine's second largest city",
+        "url": "https://www.globaltimes.cn/page/202203/1253632.shtml",
+        "publication_date": "2022-03-01",
+        "text_sha256": "ac9422ef3281280f03f664f82b88f1679ee707110835ab8895655bca96282cbb"
+      },
+      "attention": "The emergency service’s account of the city-center attack leads. The dispatch separates out the previous day’s shelling of residential areas.",
+      "claims": [
+        {
+          "id": "GT01",
+          "text": "Ukraine’s emergency service reports Russian rockets struck residential areas and regional administration buildings.",
+          "topics": [
+            "center"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "State Emergency Service of Ukraine",
+              "role": "Emergency service cited by Global Times",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The agency names two classes of affected sites.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Kharkiv, March 1 dispatch.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "According to the agency, Russian rockets struck residential areas and buildings of the regional state administration.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "GT02",
+          "text": "Ukrainian officials report at least eleven civilians killed during shelling on the outskirts of Kharkiv the previous day.",
+          "topics": [
+            "civil"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Ukrainian authorities",
+              "role": "Officials cited without names in the casualty report",
+              "country": "Ukraine",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The report distinguishes the previous day and the outskirts.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Outskirts, February 28.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "On Monday, Russian troops shelled residential areas on the outskirts of Kharkiv, killing at least 11 civilians, according to Ukrainian authorities.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "46f75e77-8faf-402a-a313-b135bd231698",
+        "title": "Миссия ОБСЕ выехала из Донецка и Луганска",
+        "url": "https://iz.ru/1298600/2022-03-01/missiia-obse-vyekhala-iz-donetcka-v-storonu-rf",
+        "publication_date": "2022-03-01",
+        "text_sha256": "b735ba795fb5ac453842ca04c74aa74cc01661ba9c1c821b1136748f1facf006"
+      },
+      "attention": "Izvestia follows the OSCE mission’s withdrawal. Its related coverage identifies the cities where teams had to shelter because fighting continued.",
+      "claims": [
+        {
+          "id": "I01",
+          "text": "The OSCE mission says its teams in Kharkiv and Kherson were sheltering in place during continuing fighting.",
+          "topics": [
+            "civil"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "OSCE Special Monitoring Mission",
+              "role": "International monitoring mission cited by Izvestia",
+              "country": "Unknown"
+            }
+          ],
+          "attention": "The report distinguishes where personnel could move from where they had to shelter.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "Kharkiv and Kherson, mission update cited March 1.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "команды, находящиеся в Харькове и Херсоне, остаются в укрытии на месте",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "supporting_sentence": "Тогда в мониторинговой комиссии сообщили, что команды, находящиеся в Харькове и Херсоне, остаются в укрытии на месте в связи с продолжающимися военными столкновениями, а ее мониторинговые команды в Луганском и Донецком центрах патрулирования ожидают выезда через РФ.",
+            "paraphrase": "The OSCE mission says its teams in Kharkiv and Kherson were sheltering in place during continuing fighting."
+          },
+          "context_only": false
+        },
+        {
+          "id": "I02",
+          "text": "Izvestia reports that the OSCE had already evacuated most of its monitors elsewhere in Ukraine.",
+          "topics": [
+            "civil"
+          ],
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Izvestia narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "attention": "The broader evacuation is the context for teams still sheltering.",
+          "outlet_view": "Wording and emphasis come from the article’s own narration.",
+          "where_when": "Ukraine, the previous day according to the dispatch.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "Днем ранее стало известно, что ОБСЕ завершила эвакуацию большей части представителей Специальной мониторинговой миссии на Украине.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus.",
+            "paraphrase": "Izvestia reports that the OSCE had already evacuated most of its monitors elsewhere in Ukraine."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "ec4652b5-62a8-4fe6-869b-4233dd8b97c5",
+        "title": "Operation of Russian Armed Forces not aimed at doing harm to population — envoy",
+        "url": "https://tass.com/politics/1413679",
+        "publication_date": "2022-03-01",
+        "text_sha256": "68f3899c4b45b82090cee03d11a44b5af8767c2a996365fbdb12b7bc50753a2d"
+      },
+      "attention": "The report foregrounds Russia’s denial of an intent to harm local people, with its safe-passage assertion concerning Kyiv. This is related official framing of military aims.",
+      "claims": [
+        {
+          "id": "T01",
+          "text": "Nebenzia says Russia’s operation is intended neither to occupy Ukraine nor to harm its inhabitants.",
+          "topics": [
+            "assessment"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vassily Nebenzia",
+              "role": "Russian ambassador to the United Nations",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "The reported denial concerns the claimed objective.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "UN remarks, March 1.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"We reiterate: the special operation of the Russian Armed Forces does not have occupation of Ukraine or inflicting harm to local population as its objective,\" the Russian envoy said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        },
+        {
+          "id": "T02",
+          "text": "Nebenzia describes disarming Ukraine as a means of protecting people in Donbas and the rest of Ukraine.",
+          "topics": [
+            "assessment"
+          ],
+          "kind": {
+            "label": "Opinion / assessment",
+            "status": "The attributed source’s interpretation or judgment."
+          },
+          "claim_type": "assessment",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Vassily Nebenzia",
+              "role": "Russian ambassador to the United Nations",
+              "country": "Russia",
+              "country_basis": "Country of the stated role or organization."
+            }
+          ],
+          "attention": "He assigns a protective purpose to Russian operations.",
+          "outlet_view": "The outlet reports this source’s statement.",
+          "where_when": "UN remarks, March 1.",
+          "stance": {
+            "label": "Unstated",
+            "target": ""
+          },
+          "evidence": {
+            "quote": "\"Demilitarization of the country stuffed with NATO weaponry is aimed at protecting long-suffering people of Donbass and Ukraine,\" Nebenzia said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks in the saved DNIPRO article body.",
+            "source_basis": "Saved article body from the combined DNIPRO corpus."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "source": "cnn",
+      "target": "ft",
+      "source_claim": "CNN02",
+      "target_claim": "FT01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "center",
+      "label": "Video documents damage at a government site",
+      "reason": "CNN’s account of official videos supplies evidence of severe damage to a government building in the same part of Kharkiv that FT identifies.",
+      "caveat": "CNN’s cited passage does not give the main square’s name or establish the complete damage assessment.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E02",
+      "source": "global_times",
+      "target": "censor",
+      "source_claim": "GT01",
+      "target_claim": "C01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
+      "topic": "center",
+      "label": "Emergency-service reporting specifies impact sites",
+      "reason": "The emergency agency’s account identifies regional administration buildings among the sites hit, giving details supporting the security council’s central-strike report.",
+      "caveat": "Both sources are Ukrainian agencies. The comparison concerns the reported attack and location.",
+      "direction_reason": "The first passage supplies the evidence or rationale described above for the second."
+    },
+    {
+      "id": "E03",
+      "source": "global_times",
+      "target": "cnn",
+      "source_claim": "GT02",
+      "target_claim": "CNN01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "civil",
+      "label": "Casualty accounts for different attacks",
+      "reason": "The figures concern February 28 on the outskirts and March 1 in the city center, respectively.",
+      "caveat": "They do not measure the same casualties."
+    },
+    {
+      "id": "E04",
+      "source": "china_daily",
+      "target": "tass",
+      "source_claim": "CD01",
+      "target_claim": "T01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "assessment",
+      "label": "Observed damage and asserted aim",
+      "reason": "The video is offered as evidence of residential shelling. Nebenzia makes an assertion about Russia’s intentions.",
+      "caveat": "Civilian effects alone cannot establish private intent."
+    }
+  ],
+  "excluded": [],
+  "method": {
+    "annotation_status": "Passage-level research annotations for editorial review.",
+    "scope_note": "Distinguish the March 1 strike on central Kharkiv from the previous day’s residential shelling and from nationwide claims about Russian conduct. Different casualty figures can describe different incidents.",
+    "edge_note": "Green arrows point from a supporting passage to the claim or frame it reinforces. Red arrows follow the recorded comparison order for opposing claims or frames. Neutral comparisons are undirected.",
+    "country_note": "Outlet country identifies its origin. A claimant’s country identifies the stated office or affiliation where available.",
+    "endorsement_note": "Each annotation identifies the article’s narrator or attributed speaker separately from the publisher.",
+    "draft": true,
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the comparison order for opposing readings of the same issue."
+  },
+  "missing_outlets": [
+    {
+      "source": "europeanpravda",
+      "outlet": "European Pravda"
+    },
+    {
+      "source": "kyivpost",
+      "outlet": "Kyiv Independent"
+    },
+    {
+      "source": "sputnik",
+      "outlet": "Sputnik"
+    }
+  ],
+  "framing_network": {
+    "id": "dnipro-frames-2022-03-01",
+    "description": "Shared and contrasting lenses within the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "what_civilians_experience_from_the_operation",
+        "framing_dimension_label": "What civilians experience from the operation"
+      },
+      {
+        "framing_dimension_id": "evidence_used_to_describe_the_strike",
+        "framing_dimension_label": "Evidence used to describe the strike"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "ft",
+        "target": "tass",
+        "source_claim": "FT02",
+        "target_claim": "T02",
+        "relation": "contradiction",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "what_civilians_experience_from_the_operation",
+        "shared_focus": "Whether the military action is foregrounded as protection or as an ongoing danger to residents",
+        "source_lens": "Sustained bombardment in a resident’s account",
+        "target_lens": "Military action framed as protection of the population",
+        "label": "Sustained bombardment in a resident’s account vs. Military action framed as protection of the population",
+        "reason": "The resident’s experience foregrounds a persistent threat to people in Kharkiv. Nebenzia presents Russian operations as an act of protection toward people in Ukraine.",
+        "caveat": "One is a local account of effects and the other a claim about national-level purpose.",
+        "direction_reason": "Direction follows the comparison order. The passages supply the opposing positions."
+      },
+      {
+        "id": "F02",
+        "source": "cnn",
+        "target": "censor",
+        "source_claim": "CNN02",
+        "target_claim": "C01",
+        "relation": "supportive",
+        "directed": true,
+        "direction": "source_to_target",
+        "framing_dimension_id": "evidence_used_to_describe_the_strike",
+        "shared_focus": "How the reports locate a rocket or missile impact in central Kharkiv",
+        "source_lens": "Visual damage to a government building",
+        "target_lens": "A missile attack centered on the city",
+        "label": "Visual damage to a government building reinforces A missile attack centered on the city",
+        "reason": "The cited video gives a concrete location and visible aftermath for the more general claim about where the strike occurred.",
+        "caveat": "The image description does not independently identify the weapon.",
+        "direction_reason": "The first passage supplies the evidence or rationale described above for the second.",
+        "support_scope": "The central-city location and severe damage."
+      }
+    ]
+  }
+}

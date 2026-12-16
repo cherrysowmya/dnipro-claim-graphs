@@ -8,8 +8,44 @@
   },
   "topics": [
     {
-      "id": "event_coverage",
-      "label": "Event coverage"
+      "id": "reports_of_military_action",
+      "label": "Reports of military action"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
+      "id": "civilian_evacuation_and_relief",
+      "label": "Civilian evacuation and relief"
+    },
+    {
+      "id": "security_and_military_implications",
+      "label": "Security and military implications"
+    },
+    {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "vote_and_institutional_response",
+      "label": "Vote and institutional response"
+    },
+    {
+      "id": "claimed_target_of_the_strike",
+      "label": "Claimed target of the strike"
+    },
+    {
+      "id": "russian_military_casualty_claim",
+      "label": "Russian military casualty claim"
+    },
+    {
+      "id": "people_affected",
+      "label": "People affected"
     }
   ],
   "nodes": [
@@ -27,22 +63,23 @@
       },
       "claims": [
         {
-          "id": "censor-01",
           "text": "US Secretary of State Anthony Blinken called the Russian missile attack on the Chaplyne station in the Dnipropetrovsk region an atrocity.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Opinion / assessment",
+            "status": "An attributed source’s interpretation or judgment."
           },
+          "claim_type": "assessment",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "Censor.NET",
-              "role": "Reporting outlet",
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "US Secretary of State Anthony Blinken called the Russian missile attack on the Chaplyne station in the Dnipropetrovsk region an atrocity.",
@@ -50,9 +87,232 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "C01"
+        },
+        {
+          "text": "He reported this on Twitter, Censor.NET informs.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "He reported this on Twitter, Censor.NET informs.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "C02"
+        },
+        {
+          "text": "\"The Russian missile attack on a railway station full of civilians in Ukraine is consistent with atrocities.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "\"The Russian missile attack on a railway station full of civilians in Ukraine is consistent with atrocities.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "C03"
+        },
+        {
+          "text": "We will continue to support Ukraine together with partners from around the world and demand accountability for Russian officials,\" he stressed.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "We will continue to support Ukraine together with partners from around the world and demand accountability for Russian officials,\" he stressed.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "C04"
+        },
+        {
+          "text": "As reported, in the Dnipropetrovsk region, the occupiers launched a rocket attack on the Chaplyne railway station.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "As",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "As reported, in the Dnipropetrovsk region, the occupiers launched a rocket attack on the Chaplyne railway station.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "C05"
+        },
+        {
+          "text": "Later, the PO stated that the Russians fired 5 rockets at Chaplyne during the day.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "PO",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Later, the PO stated that the Russians fired 5 rockets at Chaplyne during the day.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "C06"
+        },
+        {
+          "text": "The first attack damaged the economic buildings of the railway, the following ones hit the railway station.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "The first attack damaged the economic buildings of the railway, the following ones hit the railway station.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "C07"
+        },
+        {
+          "text": "The impact caused a fire in five passenger cars.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "Censor.NET narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The impact caused a fire in five passenger cars.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "C08"
         }
       ]
     },
@@ -70,32 +330,380 @@
       },
       "claims": [
         {
-          "id": "europeanpravda-01",
-          "text": "The United Nations Resident Coordinator in Ukraine, Denise Brown, called on \"all parties\" to adhere to international law after the Russian missile strike on the railway station in the Dnipropetrovsk region killed 25 people.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Top UN Official in Dnipro Equated Ukraine with Russia in Killing of Civilians in Chaplyne The United Nations Resident Coordinator in Ukraine, Denise Brown, called on \"all parties\" to adhere to international law after the Russian missile strike on the railway station in the Dnipropetrovsk region killed 25 people.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
           "claimants": [
             {
-              "name": "European Pravda",
-              "role": "Reporting outlet",
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
               "country": "Ukraine",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country of the outlet."
             }
           ],
+          "topics": [
+            "reports_of_military_action"
+          ],
           "evidence": {
-            "quote": "The United Nations Resident Coordinator in Ukraine, Denise Brown, called on \"all parties\" to adhere to international law after the Russian missile strike on the railway station in the Dnipropetrovsk region killed 25 people.",
+            "quote": "Top UN Official in Dnipro Equated Ukraine with Russia in Killing of Civilians in Chaplyne The United Nations Resident Coordinator in Ukraine, Denise Brown, called on \"all parties\" to adhere to international law after the Russian missile",
             "paragraphs": [
+              1,
               2
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "Top UN Official in Dnipro Equated Ukraine with Russia in Killing of Civilians in Chaplyne The United Nations Resident Coordinator in Ukraine, Denise Brown, called on \"all parties\" to adhere to international law after the Russian missile strike on the railway station in the Dnipropetrovsk region killed 25 people.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP01"
+        },
+        {
+          "text": "\"I am truly shocked by the strikes that yesterday killed and injured civilians close to the rail station in Chaplyne, in central Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "\"I am truly shocked by the strikes that yesterday killed and injured civilians close to the rail station in Chaplyne, in central Ukraine.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP02"
+        },
+        {
+          "text": "Children were killed in this attack and they died in places where they expected to be safe, in their homes or traveling with their families.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "Children were killed in this attack and they died in places where they expected to be safe, in their homes or traveling with their families.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP03"
+        },
+        {
+          "text": "Yes, they should have been safe and they weren't,\" Brown said on her visit to Dnipro on August 25.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Brown",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Yes, they should have been safe and they weren't,\" Brown said on her visit to Dnipro on August 25.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP04"
+        },
+        {
+          "text": "She also mentioned the intense Russian shelling of Zelenodolsk and Nikopol in recent days.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "She also mentioned the intense Russian shelling of Zelenodolsk and Nikopol in recent days.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP05"
+        },
+        {
+          "text": "\"All actors, without exception, must respect their obligations under international humanitarian law and take constant care to spare civilians and civilian infrastructure so that they are protected, their houses preserved, and essential services remain,\" Brown stated.",
+          "kind": {
+            "label": "Policy position / recommendation",
+            "status": "The speaker advocates a course of action."
+          },
+          "claim_type": "recommendation",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Brown",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "civilian_evacuation_and_relief"
+          ],
+          "evidence": {
+            "quote": "\"All actors, without exception, must respect their obligations under international humanitarian law and take constant care to spare civilians and civilian infrastructure so that they are protected, their houses preserved, and essential services remain,\" Brown stated.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP06"
+        },
+        {
+          "text": "They stated on August 4 that the Ukrainian military, which is trying to push back Russian forces, put civilians in harm's way by establishing bases and operating weapons systems in populated residential areas, including schools and hospitals.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "They",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "They stated on August 4 that the Ukrainian military, which is trying to push back Russian forces, put civilians in harm's way by establishing bases and operating weapons systems in populated residential areas, including schools and hospitals.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP07"
+        },
+        {
+          "text": "In response, the President's Office stated that the lives of Ukrainians are threatened only by the Russian army.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "President's Office",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "In response, the President's Office stated that the lives of Ukrainians are threatened only by the Russian army.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP08"
+        },
+        {
+          "text": "Amnesty International's statements are nothing more than participation in Russia's discrediting campaign against Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Amnesty International's statements are nothing more than participation in Russia's discrediting campaign against Ukraine.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP09"
+        },
+        {
+          "text": "Minister of Foreign Affairs Dmytro Kuleba said that he was outraged by Amnesty International's statement and considered it unfair.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Dmytro Kuleba",
+              "role": "Minister of Foreign Affairs"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "Minister of Foreign Affairs Dmytro Kuleba said that he was outraged by Amnesty International's statement and considered it unfair.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP10"
+        },
+        {
+          "text": "President Volodymyr Zelensky denounced the selectivity of Amnesty International's report and believed that the organization is trying to grant amnesty to a terrorist state and shifting blame from the perpetrator of crimes to their victim.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "President Volodymyr Zelensky denounced the selectivity of Amnesty International's report and believed that the organization is trying to grant amnesty to a terrorist state and shifting blame from the perpetrator of crimes to their victim.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP11"
+        },
+        {
+          "text": "In April, Volodymyr Zelensky addressed the UN Security Council remotely, emphasizing that the organization could be dissolved if it could not stop the war and war crimes committed in Ukraine.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "European Pravda narrative voice",
+              "role": "Article narration",
+              "country": "Ukraine",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "vote_and_institutional_response"
+          ],
+          "evidence": {
+            "quote": "In April, Volodymyr Zelensky addressed the UN Security Council remotely, emphasizing that the organization could be dissolved if it could not stop the war and war crimes committed in Ukraine.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "EP12"
         }
       ]
     },
@@ -113,22 +721,23 @@
       },
       "claims": [
         {
-          "id": "izvestia-01",
-          "text": "Сообщается, что в результате прямого попадания ракеты «Искандер» по воинскому эшелону на железнодорожной станции Чаплино в Днепропетровской области уничтожены свыше 200 военнослужащих резерва ВСУ и 10 единиц военной техники.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Russia’s defence ministry says the target at Chaplyne was a military train.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "Izvestia",
-              "role": "Reporting outlet",
+              "name": "Russian Ministry of Defence",
+              "role": "Russian military account quoted by Izvestia",
               "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "country_basis": "Country associated with the stated role or institution."
             }
+          ],
+          "topics": [
+            "claimed_target_of_the_strike"
           ],
           "evidence": {
             "quote": "Сообщается, что в результате прямого попадания ракеты «Искандер» по воинскому эшелону на железнодорожной станции Чаплино в Днепропетровской области уничтожены свыше 200 военнослужащих резерва ВСУ и 10 единиц военной техники.",
@@ -136,9 +745,44 @@
               4
             ],
             "language": "ru",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "paraphrase": "Russia’s defence ministry says the target at Chaplyne was a military train."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "I01"
+        },
+        {
+          "text": "The Russian account puts Ukrainian reserve force deaths at over 200 and reports ten equipment losses.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Russian Ministry of Defence",
+              "role": "Russian military account quoted by Izvestia",
+              "country": "Russia",
+              "country_basis": "Country associated with the stated role or institution."
+            }
+          ],
+          "topics": [
+            "russian_military_casualty_claim"
+          ],
+          "evidence": {
+            "quote": "Сообщается, что в результате прямого попадания ракеты «Искандер» по воинскому эшелону на железнодорожной станции Чаплино в Днепропетровской области уничтожены свыше 200 военнослужащих резерва ВСУ и 10 единиц военной техники.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "paraphrase": "The Russian account puts Ukrainian reserve force deaths at over 200 and reports ten equipment losses."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "I02"
         }
       ]
     },
@@ -156,22 +800,84 @@
       },
       "claims": [
         {
-          "id": "tass-01",
-          "text": "The Russian troops delivered a strike by an Iskander precision missile against a Ukrainian military train in the Dnepropetrovsk Region, eliminating over 200 reservists moving to Donbass, Konashenkov reported.",
-          "topics": [
-            "event_coverage"
-          ],
+          "text": "Russian troops destroyed two platoons of Grad multiple launch rocket systems in counter-battery fire in the past 24 hours in their special military operation in Ukraine, Defense Ministry Spokesman Lieutenant-General Igor Konashenkov reported on Thursday.",
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
           },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Defense Ministry Spokesman Lieutenant-General Igor Konashenkov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "Russian troops destroyed two platoons of Grad multiple launch rocket systems in counter-battery fire in the past 24 hours in their special military operation in Ukraine, Defense Ministry Spokesman Lieutenant-General Igor Konashenkov reported on Thursday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "T01"
+        },
+        {
+          "text": "\"In counter-battery warfare, two platoons of Grad multiple launch rocket systems were incapacitated in the areas of the settlements of Artyomovskoye and Sukhaya Balka along with three platoons of D-30 howitzers at firing positions in the areas of Novgorodskoye, Vesyoloye and Yevgenovka in the Donetsk People’s Republic,\" the spokesman said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "people_affected"
+          ],
+          "evidence": {
+            "quote": "\"In counter-battery warfare, two platoons of Grad multiple launch rocket systems were incapacitated in the areas of the settlements of Artyomovskoye and Sukhaya Balka along with three platoons of D-30 howitzers at firing positions in the areas",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "\"In counter-battery warfare, two platoons of Grad multiple launch rocket systems were incapacitated in the areas of the settlements of Artyomovskoye and Sukhaya Balka along with three platoons of D-30 howitzers at firing positions in the areas of Novgorodskoye, Vesyoloye and Yevgenovka in the Donetsk People’s Republic,\" the spokesman said.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "T02"
+        },
+        {
+          "text": "The Russian troops delivered a strike by an Iskander precision missile against a Ukrainian military train in the Dnepropetrovsk Region, eliminating over 200 reservists moving to Donbass, Konashenkov reported.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Konashenkov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
           ],
           "evidence": {
             "quote": "The Russian troops delivered a strike by an Iskander precision missile against a Ukrainian military train in the Dnepropetrovsk Region, eliminating over 200 reservists moving to Donbass, Konashenkov reported.",
@@ -179,9 +885,168 @@
               3
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "T03"
+        },
+        {
+          "text": "\"A direct hit by an Iskander missile against a troop train at the Chaplino railway station in the Dnepropetrovsk Region eliminated over 200 reservists of the Ukrainian army and 10 pieces of military equipment bound for the Donbass combat area,\" the spokesman said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "reports_of_military_action"
+          ],
+          "evidence": {
+            "quote": "\"A direct hit by an Iskander missile against a troop train at the Chaplino railway station in the Dnepropetrovsk Region eliminated over 200 reservists of the Ukrainian army and 10 pieces of military equipment bound for the Donbass combat area,\" the spokesman said.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "T04"
+        },
+        {
+          "text": "The Russian Aerospace Forces destroyed a command post of the Ukrainian army’s Kakhovka battlegroup and over 60 militants in the Nikolayev Region in their special operation in Ukraine, Konashenkov reported.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Konashenkov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The Russian Aerospace Forces destroyed a command post of the Ukrainian army’s Kakhovka battlegroup and over 60 militants in the Nikolayev Region in their special operation in Ukraine, Konashenkov reported.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "T05"
+        },
+        {
+          "text": "They also intercepted nineteen shells of the HIMARS multiple launch rocket system in the areas of the Kakhovka HPP, the cities of Kherson and Donetsk,\" the spokesman said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "They also intercepted nineteen shells of the HIMARS multiple launch rocket system in the areas of the Kakhovka HPP, the cities of Kherson and Donetsk,\" the spokesman said.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "T06"
+        },
+        {
+          "text": "The Russian troops crippled the workshops of a Ukrainian enterprise for the repair of armaments of armored fighting vehicles and multiple launch rocket systems, including foreign-made weapons, in the Khmelnitsky Region, Konashenkov reported.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Konashenkov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "The Russian troops crippled the workshops of a Ukrainian enterprise for the repair of armaments of armored fighting vehicles and multiple launch rocket systems, including foreign-made weapons, in the Khmelnitsky Region, Konashenkov reported.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "T07"
+        },
+        {
+          "text": "\"In the settlement of Shepetovka in the Khmelnitsky Region, precision weapons of the Russian Aerospace Forces obliterated the workshops of the enterprise for the repair of the armaments of armored fighting vehicles and multiple launch rocket systems, including foreign-made weapons,\" the spokesman said.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "security_and_military_implications"
+          ],
+          "evidence": {
+            "quote": "\"In the settlement of Shepetovka in the Khmelnitsky Region, precision weapons of the Russian Aerospace Forces obliterated the workshops of the enterprise for the repair of the armaments of armored fighting vehicles and multiple launch rocket systems, including foreign-made weapons,\" the spokesman said.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-08-25.",
+          "id": "T08"
         }
       ]
     }
@@ -226,57 +1091,40 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "claim_edge_note": "A claim connection requires comparable claims from different included articles on the same specific issue."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-08-25",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [
       {
-        "framing_dimension_id": "military",
-        "framing_dimension_label": "Military operations"
+        "framing_dimension_id": "who_was_harmed_at_chaplyne",
+        "framing_dimension_label": "Who was harmed at Chaplyne"
       }
     ],
     "edges": [
       {
-        "id": "F01",
-        "source": "censor",
-        "target": "europeanpravda",
-        "source_claim": "censor-01",
-        "target_claim": "europeanpravda-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
-      },
-      {
-        "id": "F02",
+        "relation": "contradiction",
+        "label": "Civilian harm versus a strike framed as a military success",
+        "shared_focus": "Civilian harm versus a strike framed as a military success",
+        "source_lens": "Top UN Official in Dnipro Equated Ukraine with Russia in Killing of Civilians in Chaplyne The United Nations Resident Coordinator in Ukraine, Denise Brown, called on \"all parties\" to adhere to international law after the Russian missile strike on the railway station in the Dnipropetrovsk region killed 25 people",
+        "target_lens": "The Russian troops delivered a strike by an Iskander precision missile against a Ukrainian military train in the Dnepropetrovsk Region, eliminating over 200 reservists moving to Donbass, Konashenkov reported",
+        "reason": "European Pravda quotes the UN coordinator expressing shock at civilian deaths near Chaplyne station. TASS quotes Russia’s Defence Ministry presenting the same strike as a precision hit on a troop train at Chaplyne.",
+        "caveat": "These are opposing emphases about the incident and its target. Civilian deaths and the claim of a military target are not mutually exclusive, and the reported counts refer to different groups.",
+        "direction_reason": "The arrow shows the review order for the two opposed accounts.",
+        "source_claim": "EP01",
+        "target_claim": "T03",
         "source": "europeanpravda",
         "target": "tass",
-        "source_claim": "europeanpravda-01",
-        "target_claim": "tass-01",
-        "relation": "neutral",
-        "directed": false,
-        "direction": "undirected",
-        "framing_dimension_id": "military",
-        "label": "Shared focus on military operations",
-        "shared_focus": "Military operations",
-        "source_lens": "Military operations",
-        "target_lens": "Military operations",
-        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
-        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
-        "subtype": "shared_emphasis"
+        "framing_dimension_id": "who_was_harmed_at_chaplyne",
+        "id": "F01",
+        "directed": true,
+        "direction": "source_to_target"
       }
     ]
   }

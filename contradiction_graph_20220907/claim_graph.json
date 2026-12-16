@@ -8,6 +8,22 @@
   },
   "topics": [
     {
+      "id": "negotiating_positions_and_next_steps",
+      "label": "Negotiating positions and next steps"
+    },
+    {
+      "id": "event_developments",
+      "label": "Event developments"
+    },
+    {
+      "id": "official_assessment",
+      "label": "Official assessment"
+    },
+    {
+      "id": "diplomacy_and_policy",
+      "label": "Diplomacy and policy"
+    },
+    {
       "id": "event_coverage",
       "label": "Event coverage"
     }
@@ -27,22 +43,22 @@
       },
       "claims": [
         {
-          "id": "cnn-01",
           "text": "Chinese leader Chinese leader Xi Jinping and Russian President Vladimir Putin will meet on the sidelines of a summit in Uzbekistan next week, Russia’s envoy to Beijing Andrey Denisov told reporters on Wednesday, according to Russian state news agency Tass.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "CNN",
-              "role": "Reporting outlet",
-              "country": "United States",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Beijing Andrey Denisov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Chinese leader Chinese leader Xi Jinping and Russian President Vladimir Putin will meet on the sidelines of a summit in Uzbekistan next week, Russia’s envoy to Beijing Andrey Denisov told reporters on Wednesday, according to Russian state news agency Tass.",
@@ -50,9 +66,360 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN01"
+        },
+        {
+          "text": "The expected meeting at the Shanghai Cooperation Organization (SCO) summit would be the first face-to-face between the two leaders, who have established a close relationship, since the Russian invasion of Ukraine earlier this year.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The expected meeting at the Shanghai Cooperation Organization (SCO) summit would be the first face-to-face between the two leaders, who have established a close relationship, since the Russian invasion of Ukraine earlier this year.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN02"
+        },
+        {
+          "text": "It would also be the first overseas trip for Xi since the early days of the coronavirus pandemic, and come just weeks before a major political meeting in Beijing, where he is expected to break with tradition and assume a third term in power, cementing his role as China’s most powerful leader in decades.",
+          "kind": {
+            "label": "Opinion / prediction",
+            "status": "The passage describes an expected or conditional outcome."
+          },
+          "claim_type": "prediction",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "It would also be the first overseas trip for Xi since the early days of the coronavirus pandemic, and come just weeks before a major political meeting in Beijing, where he is expected to break with tradition",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "It would also be the first overseas trip for Xi since the early days of the coronavirus pandemic, and come just weeks before a major political meeting in Beijing, where he is expected to break with tradition and assume a third term in power, cementing his role as China’s most powerful leader in decades.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN03"
+        },
+        {
+          "text": "“This summit promises to be interesting, because it will be the first full-fledged summit since the pandemic,” Denisov said, according to Tass.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Denisov",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "“This summit promises to be interesting, because it will be the first full-fledged summit since the pandemic,” Denisov said, according to Tass.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN04"
+        },
+        {
+          "text": "Li was expected to meet Putin on Wednesday, according to Tass.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Tass.",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Li was expected to meet Putin on Wednesday, according to Tass.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN05"
+        },
+        {
+          "text": "The expected meeting next week between Xi and Putin – and the choice of destination for Xi’s first overseas trip – signals the importance of the Russian relationship for China, even in the face of international blow back against Moscow after its unprovoked invasion of Ukraine earlier this year.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The expected meeting next week between Xi and Putin – and the choice of destination for Xi’s first overseas trip – signals the importance of the Russian relationship for China, even in the face of international blow",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "supporting_sentence": "The expected meeting next week between Xi and Putin – and the choice of destination for Xi’s first overseas trip – signals the importance of the Russian relationship for China, even in the face of international blow back against Moscow after its unprovoked invasion of Ukraine earlier this year.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN06"
+        },
+        {
+          "text": "Moscow and Beijing have emerged as closer partners in recent years as both face tensions with the West, with Xi and Putin declaring the two countries had a “no limit” partnership weeks before Russia’s invasion of Ukraine.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Moscow and Beijing have emerged as closer partners in recent years as both face tensions with the West, with Xi and Putin declaring the two countries had a “no limit” partnership weeks before Russia’s invasion of Ukraine.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN07"
+        },
+        {
+          "text": "The SCO summit will be held from September 15 in Samarkand, Uzbekistan.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The SCO summit will be held from September 15 in Samarkand, Uzbekistan.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN08"
+        },
+        {
+          "text": "The organization is compromised of China, India, Kazakhstan, Kyrgyzstan, Russia, Pakistan, Tajikistan and Uzbekistan.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "The organization is compromised of China, India, Kazakhstan, Kyrgyzstan, Russia, Pakistan, Tajikistan and Uzbekistan.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN09"
+        },
+        {
+          "text": "The expected trip and sidelines summit this month would only serve to bolster that relationship, in itself making a significant statement about where China’s current and future leader sees his country’s allegiances.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The expected trip and sidelines summit this month would only serve to bolster that relationship, in itself making a significant statement about where China’s current and future leader sees his country’s allegiances.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN10"
+        },
+        {
+          "text": "Wu in Singpore said he expects the meeting to further consolidate both the friendship between Xi and Putin – and between China and Russia.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "attributed_source",
+          "claimants": [
+            {
+              "name": "Wu in Singpore",
+              "role": "Source named in the article"
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "Wu in Singpore said he expects the meeting to further consolidate both the friendship between Xi and Putin – and between China and Russia.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN11"
+        },
+        {
+          "text": "He said it is unsurprising that Xi would choose to meet Putin instead of leaders from the US or Europe in his first overseas trip since the pandemic.",
+          "kind": {
+            "label": "Fact claim",
+            "status": "Checkable assertion reported in the saved article."
+          },
+          "claim_type": "fact",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "CNN narrative voice",
+              "role": "Article narration",
+              "country": "United States",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "official_assessment"
+          ],
+          "evidence": {
+            "quote": "He said it is unsurprising that Xi would choose to meet Putin instead of leaders from the US or Europe in his first overseas trip since the pandemic.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "CNN12"
         }
       ]
     },
@@ -70,22 +437,22 @@
       },
       "claims": [
         {
-          "id": "tass-01",
           "text": "Russian President Vladimir Putin and his Chinese counterpart Xi Jinping will meet on the sidelines of the Shanghai Cooperation Organization (SCO) summit in Samarkand, Russian envoy to Beijing Andrey Denisov told reporters on Wednesday.",
-          "topics": [
-            "event_coverage"
-          ],
           "kind": {
-            "label": "Extract from reporting",
-            "status": "Draft for source review"
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
           },
+          "claim_type": "intention",
+          "source_type": "attributed_source",
           "claimants": [
             {
-              "name": "TASS",
-              "role": "Reporting outlet",
-              "country": "Russia",
-              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+              "name": "Beijing Andrey Denisov",
+              "role": "Source named in the article"
             }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps",
+            "event_coverage"
           ],
           "evidence": {
             "quote": "Russian President Vladimir Putin and his Chinese counterpart Xi Jinping will meet on the sidelines of the Shanghai Cooperation Organization (SCO) summit in Samarkand, Russian envoy to Beijing Andrey Denisov told reporters on Wednesday.",
@@ -93,28 +460,159 @@
               1
             ],
             "language": "en",
-            "locator_note": "The numbers identify nonblank lines in the saved article."
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
           },
-          "context_only": false
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "T01"
+        },
+        {
+          "text": "\"In less than ten days we will have a regular meeting of our SCO leaders in Samarkand, we are getting ready for it.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "event_developments"
+          ],
+          "evidence": {
+            "quote": "\"In less than ten days we will have a regular meeting of our SCO leaders in Samarkand, we are getting ready for it.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "T02"
+        },
+        {
+          "text": "In general, this summit promises to be interesting, because it will be the first full-fledged summit since the pandemic,\" he said.· \"I do not want to say that online summits are not full-fledged, but still, direct communication between leaders is a different quality of discussion.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "In general, this summit promises to be interesting, because it will be the first full-fledged summit since the pandemic,\" he said.· \"I do not want to say that online summits are not full-fledged, but still, direct communication between leaders is a different quality of discussion.",
+            "paragraphs": [
+              2,
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "T03"
+        },
+        {
+          "text": "One way or another, there will be plenary sessions and various kinds of group meetings, and we are planning a serious, full-fledged meeting of our leaders with a detailed agenda, which we are now, in fact, working on with our Chinese partners,\" the diplomat said.",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "diplomacy_and_policy"
+          ],
+          "evidence": {
+            "quote": "One way or another, there will be plenary sessions and various kinds of group meetings, and we are planning a serious, full-fledged meeting of our leaders with a detailed agenda, which we are now, in fact, working on with our Chinese partners,\" the diplomat said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "T04"
+        },
+        {
+          "text": "The SCO summit will be held on September 15 to 16 in Samarkand (Uzbekistan).",
+          "kind": {
+            "label": "Statement of intent",
+            "status": "The speaker describes an action they plan to take."
+          },
+          "claim_type": "intention",
+          "source_type": "outlet_narration",
+          "claimants": [
+            {
+              "name": "TASS narrative voice",
+              "role": "Article narration",
+              "country": "Russia",
+              "country_basis": "Country of the outlet."
+            }
+          ],
+          "topics": [
+            "negotiating_positions_and_next_steps"
+          ],
+          "evidence": {
+            "quote": "The SCO summit will be held on September 15 to 16 in Samarkand (Uzbekistan).",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "Paragraph numbers identify nonblank blocks of the saved DNIPRO article.",
+            "source_basis": "Verbatim statement in the saved article."
+          },
+          "context_only": false,
+          "where_when": "Article published 2022-09-07.",
+          "id": "T05"
         }
       ]
     }
   ],
   "edges": [
     {
-      "id": "C01",
+      "relation": "neutral",
       "source": "cnn",
       "target": "tass",
-      "source_claim": "cnn-01",
-      "target_claim": "tass-01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
-      "topic": "event_coverage",
+      "source_claim": "CNN01",
+      "target_claim": "T01",
       "label": "Comparable factual reporting",
       "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “sidelines”, “vladimir”.",
       "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
-      "subtype": "extractive_overlap"
+      "topic": "event_coverage",
+      "id": "E01",
+      "directed": false,
+      "direction": "undirected"
     }
   ],
   "excluded": [
@@ -168,15 +666,16 @@
     }
   ],
   "method": {
-    "annotation_status": "Automated extractive draft. Editorial review is pending.",
-    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
-    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
-    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
-    "draft": true
+    "annotation_status": "AI-assisted passage annotations grounded in the saved DNIPRO articles. Editorial review is pending.",
+    "scope_note": "The claims cover the selected event and directly relevant context. Each comparison records differences in scope, attribution or certainty where they matter.",
+    "edge_note": "Green arrows point from a passage supplying support to the claim it reinforces. Red arrows follow the recorded comparison order for opposing claims. Neutral comparisons are undirected.",
+    "framing_direction_note": "Green arrows point from a passage that reinforces a specific part of the target’s framing. Red arrows follow the recorded comparison order for opposing readings of the same issue.",
+    "draft": true,
+    "framing_edge_note": "The two reports of the planned meeting draw on the same announcement by Russia’s envoy to China."
   },
   "framing_network": {
     "id": "dnipro-frames-2022-09-07",
-    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "description": "Shared and contrasting lenses within the same event.",
     "framing_topics": [],
     "edges": []
   }
