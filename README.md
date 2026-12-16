@@ -1,6 +1,6 @@
 # DNIPRO article claim graphs
 
-Interactive comparisons of news coverage for 15 selected days.
+Interactive comparisons of news coverage for 123 selected days, including 108 automated drafts.
 
 [Open the website](https://cherrysowmya.github.io/dnipro-claim-graphs/)
 
@@ -17,7 +17,7 @@ python tools/run_event_pipeline.py --corpus /path/to/rehydrated_articles.parquet
   draft --out ../dnipro-draft-review
 ```
 
-Open `../dnipro-draft-review/site/index.html` to review the resulting event pages. The pipeline includes the 123 event briefs, ranks articles from all ten outlets, and records the evidence and exclusions. The preview includes draft events with at least one comparison in each network. The corpus and review files stay local. [Pipeline setup and review workflow](tools/event_pipeline/README.md)
+Open `../dnipro-draft-review/site/index.html` to review the resulting event pages. The pipeline includes 123 event briefs for the expansion, ranks articles from all ten outlets, and records the evidence and exclusions. The preview includes draft events with at least one connection across the two networks. The corpus and review files stay local. [Pipeline setup and review workflow](tools/event_pipeline/README.md)
 
 ## Generate an event-day page
 

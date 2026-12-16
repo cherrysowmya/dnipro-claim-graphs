@@ -17,6 +17,10 @@ from graph_build import require_object, require_string, write_html
 DAY_TABLE = re.compile(r'(<tbody\b[^>]*\bid="graph-days"[^>]*>)(.*?)(</tbody>)', re.DOTALL)
 DAY_ROW = re.compile(r"<tr\b[^>]*>.*?</tr>", re.DOTALL)
 ROW_START = re.compile(r"<tr\b[^>]*>\s*<td\b[^>]*>\s*(\d{4}-\d{2}-\d{2})\s*</td>")
+DRAFT_NOTICE = (
+    '  <p class="scope-note" id="draft-notice">Entries marked Draft contain '
+    'automated comparisons and await editorial review.</p>\n'
+)
 
 
 @dataclass(frozen=True)
@@ -68,8 +72,14 @@ def _row_for_graph(day: str, graph: dict, *, draft: bool = False) -> IndexRow:
     counts = (
         (len(graph["nodes"]), "outlet"),
         (sum(len(node.get("claims", [])) for node in graph["nodes"]), "claim"),
-        (len(graph["edges"]), "comparison"),
     )
+    if draft:
+        counts += (
+            (len(graph["edges"]), "claim connection"),
+            (len(graph["framing_network"]["edges"]), "framing connection"),
+        )
+    else:
+        counts += ((len(graph["edges"]), "comparison"),)
     summary = " · ".join(f"{count} {name}{'s' if count != 1 else ''}" for count, name in counts)
     if draft:
         summary = "Draft · " + summary
@@ -125,17 +135,11 @@ def stage_site(website: Path, destination: Path, graphs: Iterable[dict], *, draf
     if not pending and not draft:
         raise ValueError("Supply at least one approved event graph")
     index = _updated_index(document, table, rows, len(existing))
-    if draft:
+    if draft and pending and DRAFT_NOTICE not in index:
         section = '  <section aria-labelledby="days-heading">'
         if index.count(section) != 1:
             raise ValueError("Could not locate the event table")
-        draft_count = len(pending)
-        notice = (
-            f'The {draft_count} entries marked Draft are generated from the saved DNIPRO '
-            'articles and await editorial review.'
-            if draft_count else 'No drafts met the criteria for this preview. See the run report.'
-        )
-        index = index.replace(section, f'  <p class="scope-note">Local review copy. {notice}</p>\n{section}', 1)
+        index = index.replace(section, DRAFT_NOTICE + section, 1)
 
     destination.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".dnipro-stage-", dir=destination.parent) as scratch:

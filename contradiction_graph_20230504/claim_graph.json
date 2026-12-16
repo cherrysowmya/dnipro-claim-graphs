@@ -1,0 +1,990 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2023-05-04",
+    "date": "2023-05-04",
+    "label": "Competing accounts of an alleged Kremlin drone attack",
+    "description": "Moscow accused Kyiv of carrying out a drone attack at the Kremlin, while Ukrainian officials denied involvement and coverage examined the uncertain attribution. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "CD",
+      "country": "China",
+      "article": {
+        "id": "98bec2c0-d869-42fe-a9cd-960cd594cf0a",
+        "title": "Russia says Ukraine tried to strike Kremlin with drones while Kyiv denies involvement",
+        "url": "https://www.chinadaily.com.cn/a/202305/04/WS6452b428a310b6054fad0da0.html",
+        "publication_date": "2023-05-04",
+        "text_sha256": "79d0848ae6345fa3c8ebf79b42a8131e740d62aef615528d3b9eccfef2f0198b"
+      },
+      "claims": [
+        {
+          "id": "china_daily-01",
+          "text": "Ukrainian Presidential Advisor Mykhailo Podolyak told the government-run Ukrinform news agency that Ukraine was not involved in the alleged drone attack on the Kremlin.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "China Daily",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Ukrainian Presidential Advisor Mykhailo Podolyak told the government-run Ukrinform news agency that Ukraine was not involved in the alleged drone attack on the Kremlin.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "china_daily-02",
+          "text": "MOSCOW/KYIV - Ukraine attempted to assassinate Russian President Vladimir Putin on Tuesday night by using two drones to attack his Kremlin residence, Russia's presidential press service said Wednesday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "China Daily",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "MOSCOW/KYIV - Ukraine attempted to assassinate Russian President Vladimir Putin on Tuesday night by using two drones to attack his Kremlin residence, Russia's presidential press service said Wednesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "3244e89b-f0a3-4925-8603-fd8682f67f91",
+        "title": "US rejects Russia’s ‘ludicrous claim’ it was behind alleged attack on Kremlin as Moscow warns of ‘open-armed conflict’",
+        "url": "https://www.cnn.com/2023/05/04/europe/russia-accuses-us-drone-attack-conflict-ukraine-intl-hnk/index.html",
+        "publication_date": "2023-05-04",
+        "text_sha256": "8d3330b1dab2abde58d086e014329b6b81088bc1c3d3418c8d299552c4629ddf"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "Earlier this week, Russia claimed Ukraine launched a drone strike targeting the Kremlin in an attempt to assassinate Russian President Vladimir Putin, calling it a “planned terrorist attack.” Ukraine has strongly denied any involvement.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Earlier this week, Russia claimed Ukraine launched a drone strike targeting the Kremlin in an attempt to assassinate Russian President Vladimir Putin, calling it a “planned terrorist attack.” Ukraine has strongly denied any involvement.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "europeanpravda",
+      "label": "European Pravda",
+      "short_label": "EP",
+      "country": "Ukraine",
+      "article": {
+        "id": "0a466a51-d586-4614-bf4f-d5e441e9b72a",
+        "title": "EU Top Diplomat Commented on Drone Attack on Kremlin and Calls to Eliminate Zelenskyy",
+        "url": "https://www.eurointegration.com.ua/eng/news/2023/05/4/7160979/",
+        "publication_date": "2023-05-04",
+        "text_sha256": "782636bf389191331ffc43732e2b93f8be339fe839dab2e30a5fa7da6e4138d3"
+      },
+      "claims": [
+        {
+          "id": "europeanpravda-01",
+          "text": "EU High Representative for Foreign Affairs and Security Policy Josep Borrell has urged Russia not to use the alleged drone attack on the Kremlin as an excuse for further escalation of the war.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "European Pravda",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "EU High Representative for Foreign Affairs and Security Policy Josep Borrell has urged Russia not to use the alleged drone attack on the Kremlin as an excuse for further escalation of the war.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "4d17bb7e-2632-4690-acfe-350701f244ca",
+        "title": "Fed hints it might pause rate hikes | Financial Times",
+        "url": "https://www.ft.com/content/d887cc7a-2e78-407a-b434-12b53a0c93bc",
+        "publication_date": "2023-05-04",
+        "text_sha256": "e57e620a0651c80922257f671f7ca5c54197f5396b105a80e1d4a0a5f7896cb0"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "The US Federal Reserve raised its benchmark interest rate by a quarter of a percentage point, Russia accused Ukraine of attempting to assassinate President Vladimir Putin in a late-night drone attack on the Kremlin…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The US Federal Reserve raised its benchmark interest rate by a quarter of a percentage point, Russia accused Ukraine of attempting to assassinate President Vladimir Putin in a late-night drone attack on the Kremlin",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "GT",
+      "country": "China",
+      "article": {
+        "id": "04868034-cf35-41e2-a20c-0d2126ffc1a1",
+        "title": "China calls for avoiding escalation in Ukraine crisis after Kremlin drone attack",
+        "url": "https://www.globaltimes.cn/page/202305/1290106.shtml",
+        "publication_date": "2023-05-04",
+        "text_sha256": "21a1141a6e9451c60e8acf0cc9682b4c680546ea1ecd4e327f5ed0303e479b9e"
+      },
+      "claims": [
+        {
+          "id": "global_times-01",
+          "text": "Ukraine denied the accusation and said it had nothing to do with the alleged Kremlin drone attack.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Ukraine denied the accusation and said it had nothing to do with the alleged Kremlin drone attack.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "global_times-02",
+          "text": "Ukraine denied Russia's accusations that it had tried to attack the Kremlin with drones in an attempt \"to kill Russian President Vladimir Putin,\" prompting even more speculation over the incident.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Ukraine denied Russia's accusations that it had tried to attack the Kremlin with drones in an attempt \"to kill Russian President Vladimir Putin,\" prompting even more speculation over the incident.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "e42a73f3-2763-471e-ae2a-ab35db07f4b9",
+        "title": "Экс-аналитик ЦРУ предупредил Киев о серьезных последствиях после атаки на Кремль",
+        "url": "https://iz.ru/1508242/2023-05-04/eks-analitik-tcru-predupredil-kiev-o-sereznykh-posledstviiakh-posle-ataki-na-kreml",
+        "publication_date": "2023-05-04",
+        "text_sha256": "03da03f3b0181b121b688a25acaa64709a6f21f655032f62ec134c18dee298aa"
+      },
+      "claims": [
+        {
+          "id": "izvestia-01",
+          "text": "По словам Джонсона, атака Киева на Кремль будет иметь серьезные последствия для Украины, поскольку российское общество полностью объединится против общего врага, подобно американцам, объединившимся после терактов 11 сентября.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Izvestia",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "По словам Джонсона, атака Киева на Кремль будет иметь серьезные последствия для Украины, поскольку российское общество полностью объединится против общего врага, подобно американцам, объединившимся после терактов 11 сентября.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "f7cfde49-798b-44ba-a798-53753ff2b770",
+        "title": "Drone Attack on Kremlin, Biden Sends Troops to Border, Press Freedom",
+        "url": "https://sputniknews.com/20230504/drone-attack-on-kremlin-biden-sends-troops-to-border-press-freedom-1110067115.html",
+        "publication_date": "2023-05-04",
+        "text_sha256": "07731f6bf2f0b86021908cd7576d27c60a2edbb7019d87fe008c76c04a6e871a"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "International affairs and security analyst Mark Sleboda joins Misfits hosts Michelle Witte and John Kiriakou to discuss the drone attack on the Kremlin, how the attempt might be connected to the expected Ukrainian counteroffensive on the battlefield…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "International affairs and security analyst Mark Sleboda joins Misfits hosts Michelle Witte and John Kiriakou to discuss the drone attack on the Kremlin, how the attempt might be connected to the expected Ukrainian counteroffensive on the battlefield",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "f2c25c00-3299-4b40-85ec-51b839cf8ecf",
+        "title": "Medvedev expects Kremlin drone attack to escalate Ukraine conflict",
+        "url": "https://tass.com/politics/1613633",
+        "publication_date": "2023-05-04",
+        "text_sha256": "0a3a7a5cccb849360cd65ecdbc1a20b2523b22106fa2b49c95ad50f3685e842b"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "Kiev’s drone attack on the Kremlin, guided by the US and approved by EU leadership, will escalate the conflict, Deputy Chairman of the Russian Security Council Dmitry Medvedev wrote in English on Twitter on Thursday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Kiev’s drone attack on the Kremlin, guided by the US and approved by EU leadership, will escalate the conflict, Deputy Chairman of the Russian Security Council Dmitry Medvedev wrote in English on Twitter on Thursday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "tass-02",
+          "text": "The Russian presidential press service reported earlier that Kiev had tried to attack the head of state’s Kremlin residence with drones in the early hours of May 3.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The Russian presidential press service reported earlier that Kiev had tried to attack the head of state’s Kremlin residence with drones in the early hours of May 3.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "tass-03",
+          "text": "The Kremlin regards the incident as a premeditated terrorist attack and an assassination attempt on the president.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The Kremlin regards the incident as a premeditated terrorist attack and an assassination attempt on the president.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "china_daily",
+      "target": "cnn",
+      "source_claim": "china_daily-02",
+      "target_claim": "cnn-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “assassinate”, “president”, “vladimir”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C02",
+      "source": "china_daily",
+      "target": "ft",
+      "source_claim": "china_daily-02",
+      "target_claim": "ft-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “assassinate”, “president”, “vladimir”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C03",
+      "source": "china_daily",
+      "target": "global_times",
+      "source_claim": "china_daily-02",
+      "target_claim": "global_times-02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “vladimir”, “kremlin”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C04",
+      "source": "china_daily",
+      "target": "tass",
+      "source_claim": "china_daily-02",
+      "target_claim": "tass-02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “presidential”, “residence”, “kremlin”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C05",
+      "source": "cnn",
+      "target": "ft",
+      "source_claim": "cnn-01",
+      "target_claim": "ft-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “assassinate”, “president”, “vladimir”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C06",
+      "source": "cnn",
+      "target": "global_times",
+      "source_claim": "cnn-01",
+      "target_claim": "global_times-02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “vladimir”, “attempt”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C07",
+      "source": "global_times",
+      "target": "tass",
+      "source_claim": "global_times-02",
+      "target_claim": "tass-03",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “incident”, “attempt”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "697b5eb8-5a0a-443b-a10f-c70189ecc3de",
+      "outlet": "Censor.NET",
+      "reason": "The closest available article overlaps on “Moscow”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "5f80ad50-be89-4f74-88dc-6dc8e0af24a0",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available article overlaps on “Moscow”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2023-05-04",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "military",
+        "framing_dimension_label": "Military operations"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "china_daily",
+        "target": "cnn",
+        "source_claim": "china_daily-01",
+        "target_claim": "cnn-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "china_daily",
+        "target": "europeanpravda",
+        "source_claim": "china_daily-01",
+        "target_claim": "europeanpravda-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "china_daily",
+        "target": "ft",
+        "source_claim": "china_daily-01",
+        "target_claim": "ft-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F04",
+        "source": "china_daily",
+        "target": "global_times",
+        "source_claim": "china_daily-01",
+        "target_claim": "global_times-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F05",
+        "source": "china_daily",
+        "target": "sputnik",
+        "source_claim": "china_daily-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F06",
+        "source": "china_daily",
+        "target": "tass",
+        "source_claim": "china_daily-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F07",
+        "source": "cnn",
+        "target": "europeanpravda",
+        "source_claim": "cnn-01",
+        "target_claim": "europeanpravda-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F08",
+        "source": "cnn",
+        "target": "ft",
+        "source_claim": "cnn-01",
+        "target_claim": "ft-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F09",
+        "source": "cnn",
+        "target": "global_times",
+        "source_claim": "cnn-01",
+        "target_claim": "global_times-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F10",
+        "source": "cnn",
+        "target": "sputnik",
+        "source_claim": "cnn-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F11",
+        "source": "cnn",
+        "target": "tass",
+        "source_claim": "cnn-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F12",
+        "source": "europeanpravda",
+        "target": "ft",
+        "source_claim": "europeanpravda-01",
+        "target_claim": "ft-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F13",
+        "source": "europeanpravda",
+        "target": "global_times",
+        "source_claim": "europeanpravda-01",
+        "target_claim": "global_times-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F14",
+        "source": "europeanpravda",
+        "target": "sputnik",
+        "source_claim": "europeanpravda-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F15",
+        "source": "europeanpravda",
+        "target": "tass",
+        "source_claim": "europeanpravda-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F16",
+        "source": "ft",
+        "target": "global_times",
+        "source_claim": "ft-01",
+        "target_claim": "global_times-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F17",
+        "source": "ft",
+        "target": "sputnik",
+        "source_claim": "ft-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F18",
+        "source": "ft",
+        "target": "tass",
+        "source_claim": "ft-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F19",
+        "source": "global_times",
+        "target": "sputnik",
+        "source_claim": "global_times-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F20",
+        "source": "global_times",
+        "target": "tass",
+        "source_claim": "global_times-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F21",
+        "source": "sputnik",
+        "target": "tass",
+        "source_claim": "sputnik-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

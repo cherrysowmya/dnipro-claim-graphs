@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-09-22",
+    "date": "2022-09-22",
+    "label": "Ukraine and Russia exchange prisoners of war",
+    "description": "The exchange freed Ukrainian defenders and foreign nationals, drawing attention to the negotiations and the roles of Saudi Arabia and Türkiye. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "3657ee7d-2a3a-463e-a2c6-ecd6d64d7ed6",
+        "title": "Families of captured Americans freed in Ukraine prisoner swap describe the moment they found out they were coming home",
+        "url": "https://www.cnn.com/2022/09/22/politics/captured-americans-releases-from-ukraine-families-react/index.html",
+        "publication_date": "2022-09-22",
+        "text_sha256": "72da5ef11b8f6d29228d7bf63b8c84b94850091e791552c4b51e6c1a5fe09b1b"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "The two Alabama men had been held by Russian-backed forces for months before their release, along with five British citizens, as part of a prisoner swap between Russia and Ukraine that was brokered by Saudi Arabia.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The two Alabama men had been held by Russian-backed forces for months before their release, along with five British citizens, as part of a prisoner swap between Russia and Ukraine that was brokered by Saudi Arabia.",
+            "paragraphs": [
+              6
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "cnn-02",
+          "text": "The families did not know the prisoner exchange was in the works.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The families did not know the prisoner exchange was in the works.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "a2f603f2-106a-4709-802e-dc4de22d8e13",
+        "title": "Russia releases foreign PoWs in brokered prisoner swap",
+        "url": "https://www.ft.com/content/d503ee6e-cb94-49fc-96cf-7ad48a193c48",
+        "publication_date": "2022-09-22",
+        "text_sha256": "1dd4e3e99c3a8aaa91fe27e7671cf9919d4daf517cef143d06a8dcef373fe19c"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "In exchange, Kyiv released 55 Russian prisoners of war and Viktor Medvedchuk, a pro-Russian MP and ally of Vladimir Putin, who had been under arrest on treason",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "In exchange, Kyiv released 55 Russian prisoners of war and Viktor Medvedchuk, a pro-Russian MP and ally of Vladimir Putin, who had been under arrest on treason",
+            "paragraphs": [
+              13,
+              14
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "ft-03",
+          "text": "The swap included about 200 Ukrainian prisoners of war…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The swap included about 200 Ukrainian prisoners of war",
+            "paragraphs": [
+              9,
+              10
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "0b4077a3-45a3-4648-8fde-081753b293fe",
+        "title": "Освобожденный солдат ВС РФ рассказал об издевательствах ВСУ над пленными",
+        "url": "https://iz.ru/1399453/2022-09-22/osvobozhdennyi-soldat-vs-rf-rasskazal-ob-izdevatelstvakh-vsu-nad-plennymi",
+        "publication_date": "2022-09-22",
+        "text_sha256": "f8e3d31f24ac052a48e955041ff94977d23ab588e607c48f930ab7947415a50c"
+      },
+      "claims": [
+        {
+          "id": "izvestia-01",
+          "text": "Он также поблагодарил всех, кто занимался обменом пленных.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Izvestia",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Он также поблагодарил всех, кто занимался обменом пленных.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "kyivpost",
+      "label": "Kyiv Independent",
+      "short_label": "KI",
+      "country": "Ukraine",
+      "article": {
+        "id": "b1a38228-1dea-43e0-aae7-4629ec9cf57a",
+        "title": "U.S. official thanks Ukraine, Saudi Arabia for securing release of American POWs",
+        "url": "https://kyivindependent.com/u-s-official-thanks-ukraine-saudi-arabia-for-securing-release-of-u-s-citizens/",
+        "publication_date": "2022-09-22",
+        "text_sha256": "86e30dc50eec82cdf2365343f345cc1f9a34ba9bf74e0d10540d71dcc1aac48f"
+      },
+      "claims": [
+        {
+          "id": "kyivpost-01",
+          "text": "U.S. National Security Advisor Jake Sullivan thanked Ukrainian President Volodymyr Zelensky and President's Office Head Andriy Yermak for securing the release of two U.S. citizens in a major prisoner exchange on Sept.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "U.S. National Security Advisor Jake Sullivan thanked Ukrainian President Volodymyr Zelensky and President's Office Head Andriy Yermak for securing the release of two U.S. citizens in a major prisoner exchange on Sept.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "56e6eea2-c8e7-4931-af66-a6caba3234f9",
+      "outlet": "Censor.NET",
+      "reason": "The article provides adjacent coverage through “prisoner exchange”. Its emphasis may differ from the selected event. The draft extractor found no usable event passage in the shortlisted articles."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "57904104-ff12-4004-b066-e35bb83518d0",
+      "outlet": "China Daily",
+      "reason": "The closest available article overlaps on “Saudi Arabia”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "c78ea7e4-02d0-444b-b73b-0cbb7fc71f16",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "3ff40215-bb71-4f0c-a1dd-eba728701786",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "sputnik",
+      "article_id": "7cd45b4c-a429-4a81-93ee-4cebf16f5483",
+      "outlet": "Sputnik",
+      "reason": "The article provides adjacent coverage through “prisoner exchange”. Its emphasis may differ from the selected event. The draft extractor found no usable event passage in the shortlisted articles."
+    },
+    {
+      "source": "tass",
+      "article_id": "0fdc14ba-685d-4cf5-844c-bf41c288ed25",
+      "outlet": "TASS",
+      "reason": "The closest available article overlaps on “Saudi Arabia”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-09-22",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "prisoner_exchange",
+        "framing_dimension_label": "Exchange and release of prisoners"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "cnn",
+        "target": "ft",
+        "source_claim": "cnn-01",
+        "target_claim": "ft-03",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "prisoner_exchange",
+        "label": "Shared focus on exchange and release of prisoners",
+        "shared_focus": "Exchange and release of prisoners",
+        "source_lens": "Exchange and release of prisoners",
+        "target_lens": "Exchange and release of prisoners",
+        "reason": "The cited passages foreground this aspect through “prisoner swap” and “The swap included about 200 Ukrainian prisoners of war”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "cnn",
+        "target": "kyivpost",
+        "source_claim": "cnn-02",
+        "target_claim": "kyivpost-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "prisoner_exchange",
+        "label": "Shared focus on exchange and release of prisoners",
+        "shared_focus": "Exchange and release of prisoners",
+        "source_lens": "Exchange and release of prisoners",
+        "target_lens": "Exchange and release of prisoners",
+        "reason": "The cited passages foreground this aspect through “prisoner exchange” and “prisoner exchange”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "ft",
+        "target": "kyivpost",
+        "source_claim": "ft-01",
+        "target_claim": "kyivpost-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "prisoner_exchange",
+        "label": "Shared focus on exchange and release of prisoners",
+        "shared_focus": "Exchange and release of prisoners",
+        "source_lens": "Exchange and release of prisoners",
+        "target_lens": "Exchange and release of prisoners",
+        "reason": "The cited passages foreground this aspect through “In exchange, Kyiv released” and “prisoner exchange”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-07-22",
+    "date": "2022-07-22",
+    "label": "Ukraine and Russia sign Black Sea grain export agreements",
+    "description": "The agreements establish a route for commercial food exports from Ukrainian ports. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "580379be-e213-4b2a-81d6-c82dd63766e9",
+        "title": "Grain agreement does not provide for any relaxation of sanctions against Russian Federation and does not affect actions of Armed Forces: no truce, - Nayem",
+        "url": "https://censor.net/en/news/3355889/grain_agreement_does_not_provide_for_any_relaxation_of_sanctions_against_russian_federation_and_does",
+        "publication_date": "2022-07-22",
+        "text_sha256": "5c1f91d7f427021c2867dbc6a6cd54eb995fce98fac5d229c9354d29926ad19d"
+      },
+      "claims": [
+        {
+          "id": "censor-01",
+          "text": "Agreements were signed in Istanbul on the unblocking of the three Ukrainian ports \"Odesa\", \"Chornomorsk\" and \"Yuzhny\" for the export of grain and food products.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Agreements were signed in Istanbul on the unblocking of the three Ukrainian ports \"Odesa\", \"Chornomorsk\" and \"Yuzhny\" for the export of grain and food products.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    },
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "CD",
+      "country": "China",
+      "article": {
+        "id": "fcf52795-2be7-4448-a7bd-bb383982bc96",
+        "title": "Grains deal seen vital for food crisis",
+        "url": "https://www.chinadaily.com.cn/a/202207/22/WS62daac35a310fd2b29e6dee7.html",
+        "publication_date": "2022-07-22",
+        "text_sha256": "96c77dd938788710ac25c7c6d99a93b983c9d67ab5b4f5dd2f7d75f8e7c89a29"
+      },
+      "claims": [
+        {
+          "id": "china_daily-01",
+          "text": "Ukraine's presidential aide confirmed on Friday that Kyiv will only sign a grain deal with the UN and Ankara, and the country would not sign any documents with Russia.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "China Daily",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Ukraine's presidential aide confirmed on Friday that Kyiv will only sign a grain deal with the UN and Ankara, and the country would not sign any documents with Russia.",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "eea87838-68fa-4b50-b85a-fd96c396416e",
+        "title": "Russia and Ukraine sign grain deal to avert global food crisis",
+        "url": "https://www.ft.com/content/126de7b0-cf7a-4703-9429-6c63cb162b02",
+        "publication_date": "2022-07-22",
+        "text_sha256": "bb0259c23189f90f851611dfdc995afa1f0e9e68c1d744d60b4d4babf27b2a5d"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "Victoria Nuland, one of the US state department’s top diplomats, said she believed Russia was forced to agree the grain deal because it was facing",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Victoria Nuland, one of the US state department’s top diplomats, said she believed Russia was forced to agree the grain deal because it was facing",
+            "paragraphs": [
+              38,
+              39
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "37eaf706-b728-4935-ac9b-77695c79ff62",
+        "title": "Russia, Ukraine Sign UN-Mediated Grain Deal in Istanbul",
+        "url": "https://sputniknews.com/20220722/russia-signs-grain-deal-with-un-turkey-in-istanbul-sputnik-correspondent-says--1097701646.html",
+        "publication_date": "2022-07-22",
+        "text_sha256": "b60a03ddd9bf0bbb77cbdcfca013dd3ecb7bf2564a0653693afb7e04d0cc171b"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "Commenting on the signed memorandum, a UN official explained that the Black Sea grain initiative is a renewable 120-day deal, but it should continue until the Russia-Ukraine conflict ends.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Commenting on the signed memorandum, a UN official explained that the Black Sea grain initiative is a renewable 120-day deal, but it should continue until the Russia-Ukraine conflict ends.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "sputnik-02",
+          "text": "Russian Defense Minister Sergey Shoigu said that two documents were signed in Istanbul aimed at solving the issue of food and grain exports to the global market.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russian Defense Minister Sergey Shoigu said that two documents were signed in Istanbul aimed at solving the issue of food and grain exports to the global market.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "cnn",
+      "article_id": "418e46e8-3a66-49aa-ad15-f7ca71c886b0",
+      "outlet": "CNN",
+      "reason": "The article provides adjacent coverage through “grain exports”, “United Nations”, “Istanbul”. Its emphasis may differ from the selected event. The draft extractor found no usable event passage in the shortlisted articles."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "70cfd166-8d69-4ab5-8c25-a4b7fbcffcb2",
+      "outlet": "European Pravda",
+      "reason": "The article provides adjacent coverage through “grain exports”, “Istanbul”. Its emphasis may differ from the selected event. The draft extractor found no usable event passage in the shortlisted articles."
+    },
+    {
+      "source": "global_times",
+      "article_id": "5d56cdef-1c51-4e4a-9d4e-11c24a574c05",
+      "outlet": "Global Times",
+      "reason": "The article provides adjacent coverage through “United Nations”, “grain exports”, “Istanbul”. Its emphasis may differ from the selected event. The draft extractor found no usable event passage in the shortlisted articles."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "f68c4816-0c2e-4b23-8fc3-440c0e75e5e7",
+      "outlet": "Izvestia",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "c9a36aa0-ca07-4a3c-97f3-e56a11fd7dfa",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available article overlaps on “United Nations”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "tass",
+      "article_id": "d52a4940-697e-4eda-8925-0a58ed17ad30",
+      "outlet": "TASS",
+      "reason": "The article provides adjacent coverage through “grain deal”, “United Nations”, “Istanbul”. Its emphasis may differ from the selected event. The draft extractor found no usable event passage in the shortlisted articles."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-07-22",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "food",
+        "framing_dimension_label": "Food supplies and shipping"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "censor",
+        "target": "china_daily",
+        "source_claim": "censor-01",
+        "target_claim": "china_daily-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "censor",
+        "target": "ft",
+        "source_claim": "censor-01",
+        "target_claim": "ft-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "censor",
+        "target": "sputnik",
+        "source_claim": "censor-01",
+        "target_claim": "sputnik-02",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F04",
+        "source": "china_daily",
+        "target": "ft",
+        "source_claim": "china_daily-01",
+        "target_claim": "ft-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F05",
+        "source": "china_daily",
+        "target": "sputnik",
+        "source_claim": "china_daily-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F06",
+        "source": "ft",
+        "target": "sputnik",
+        "source_claim": "ft-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

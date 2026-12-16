@@ -1,0 +1,401 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2023-04-14",
+    "date": "2023-04-14",
+    "label": "Pentagon document leak and implications for Ukraine",
+    "description": "As US authorities pursued charges over the document leak, coverage examined what the disclosed material appeared to say about Ukraine’s plans and Western assistance. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "a9260e3a-4352-4b2a-b5d9-1a0efe6873f3",
+        "title": "Pentagon leak fallout will be felt far beyond the battlefield",
+        "url": "https://www.ft.com/content/2c750e0f-9c53-43b9-b77a-cb85e23cf423",
+        "publication_date": "2023-04-14",
+        "text_sha256": "222d34b7ecaab9d137088048058815dd923e13f4a2ad77623e8b632b7f1e35e3"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "Army intelligence analyst Chelsea Manning leaked 750,000 military and intelligence documents in 2010.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Army intelligence analyst Chelsea Manning leaked 750,000 military and intelligence documents in 2010.",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "ft-02",
+          "text": "But investigations by Aric Toler of Bellingcat and other media organisations quickly revealed the source of the leak: Jack Teixeira, a 21-year-old Air National Guardsman, who is now in federal custody.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "But investigations by Aric Toler of Bellingcat and other media organisations quickly revealed the source of the leak: Jack Teixeira, a 21-year-old Air National Guardsman, who is now in federal custody.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "27504fe8-f078-4bfb-ac84-f69b67dc86d4",
+        "title": "Экс-офицер ВМС США обратил внимание на данные по Киеву в документах Пентагона",
+        "url": "https://iz.ru/1498715/2023-04-14/eks-ofitcer-vms-ssha-obratil-vnimanie-na-dannye-po-kievu-v-dokumentakh-pentagona",
+        "publication_date": "2023-04-14",
+        "text_sha256": "64d850e6c287d1b678e496b6c00155130c0aeff3c4fe1c6091c40752bf49cd05"
+      },
+      "claims": [
+        {
+          "id": "izvestia-01",
+          "text": "«Согласно собственным документам Пентагона, конфликт Украины с Россией — дело безнадежное. <...> Российские силы обладают абсолютным, подавляющим материальным преимуществом во всех отношениях над силами Украины», — заявил Кинг.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Izvestia",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "«Согласно собственным документам Пентагона, конфликт Украины с Россией — дело безнадежное. <...> Российские силы обладают абсолютным, подавляющим материальным преимуществом во всех отношениях над силами Украины», — заявил Кинг.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "kyivpost",
+      "label": "Kyiv Independent",
+      "short_label": "KI",
+      "country": "Ukraine",
+      "article": {
+        "id": "e2c6f11a-c669-45af-b3e9-9352e685b1a1",
+        "title": "Politico: Hungary might secretly help transfer arms to Ukraine while France, Italy delay air defense delivery",
+        "url": "https://kyivindependent.com/politico-hungary-helps-transfer-arms-to-ukraine-while-france-italy-delay-air-defense-delivery/",
+        "publication_date": "2023-04-14",
+        "text_sha256": "8eee4fa7026fa1103ebb28ca8108c8a85ff3fee2f1bb4c5a0f86b8f2d64bc140"
+      },
+      "claims": [
+        {
+          "id": "kyivpost-01",
+          "text": "One of the leaked documents describes a plan for Ukrainian pilots to fly on donated helicopters from Croatia to Ukraine \"through Hungarian airspace,\" Politico wrote on April 14.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "One of the leaked documents describes a plan for Ukrainian pilots to fly on donated helicopters from Croatia to Ukraine \"through Hungarian airspace,\" Politico wrote on April 14.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        },
+        {
+          "id": "kyivpost-03",
+          "text": "The leak of U.S. military and intelligence documents was first spotted on the online media platform Discord.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The leak of U.S. military and intelligence documents was first spotted on the online media platform Discord.",
+            "paragraphs": [
+              9
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "d09b0665-d7ac-4d72-b2eb-dc8e6bf62bc7",
+        "title": "Pentagon Leak: Disinfo Op to Expand Control of Internet & Get Rid of Biden",
+        "url": "https://sputniknews.com/20230414/pentagon-leak-disinfo-op-to-expand-control-of-internet--get-rid-of-biden-1109539992.html",
+        "publication_date": "2023-04-14",
+        "text_sha256": "593f35cf03d6323b728cb7e7fdc5a745377c9f141042415082f9144b09979a85"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "Twenty-one-year-old Airman 1st Class Jack Teixeira was arrested on Thursday over the much-discussed Pentagon \"leaks\".",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Twenty-one-year-old Airman 1st Class Jack Teixeira was arrested on Thursday over the much-discussed Pentagon \"leaks\".",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "022f3da1-5057-4e6d-8c50-988f00bb0317",
+        "title": "Suspect in Pentagon document leak detained — US attorney general",
+        "url": "https://tass.com/world/1604075",
+        "publication_date": "2023-04-14",
+        "text_sha256": "5e6fd16f1a85fe891752c4be9c23ca3b2fdee480c4965ad53435e1035261d075"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "Earlier, US media reported that Teixeira, 21, headed a Discord group named Thug Shaker Central, where the leaked documents first appeared online.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Earlier, US media reported that Teixeira, 21, headed a Discord group named Thug Shaker Central, where the leaked documents first appeared online.",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "tass-03",
+          "text": "\"Today, the Justice Department arrested Jack Douglas Teixeira in connection with the investigation into alleged unauthorized removal, retention and transmission of classified national defense information,\" he said.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "\"Today, the Justice Department arrested Jack Douglas Teixeira in connection with the investigation into alleged unauthorized removal, retention and transmission of classified national defense information,\" he said.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "kyivpost",
+      "target": "tass",
+      "source_claim": "kyivpost-03",
+      "target_claim": "tass-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “documents”, “discord”, “online”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "fb39d0fa-01dd-431b-805b-b82093fe75ed",
+      "outlet": "Censor.NET",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "ace92ea3-6352-4023-9c6a-e148d3a7053e",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "cnn",
+      "article_id": "e30a350f-626b-45bc-8843-7c033a89cfe0",
+      "outlet": "CNN",
+      "reason": "The closest available article overlaps on “leaked documents”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "53547e4b-9362-470e-94ff-fd8651ce654a",
+      "outlet": "European Pravda",
+      "reason": "The article provides adjacent coverage through “classified documents”, “US intelligence”. Its emphasis may differ from the selected event. The draft extractor found no usable event passage in the shortlisted articles."
+    },
+    {
+      "source": "global_times",
+      "article_id": "fcc7dc79-d9de-4b23-92bc-ff308ae78638",
+      "outlet": "Global Times",
+      "reason": "The closest available article overlaps on “Teixeira”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2023-04-14",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "accountability",
+        "framing_dimension_label": "Investigation and accountability"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "ft",
+        "target": "tass",
+        "source_claim": "ft-02",
+        "target_claim": "tass-03",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "accountability",
+        "label": "Shared focus on investigation and accountability",
+        "shared_focus": "Investigation and accountability",
+        "source_lens": "Investigation and accountability",
+        "target_lens": "Investigation and accountability",
+        "reason": "The cited passages foreground this aspect through “investigations” and “investigation”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

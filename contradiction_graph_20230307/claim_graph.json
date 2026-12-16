@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2023-03-07",
+    "date": "2023-03-07",
+    "label": "New reporting on the Nord Stream pipeline explosions",
+    "description": "Reports about possible responsibility for the pipeline explosions prompted denials and renewed scrutiny of the evidence behind competing accounts. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "CD",
+      "country": "China",
+      "article": {
+        "id": "3628b07d-8f50-4275-9b26-88f82f56eca2",
+        "title": "Nord Stream pipelines explosion 'act of war': Workers World",
+        "url": "https://www.chinadaily.com.cn/a/202303/07/WS64062580a31057c47ebb2979.html",
+        "publication_date": "2023-03-07",
+        "text_sha256": "d5aeb0c79511c681ad611a39c6eebad9acf1a1b2918c895533fe0fd518307185"
+      },
+      "claims": [
+        {
+          "id": "china_daily-01",
+          "text": "\"Human-caused-emission quantities of methane are considered to be a greater factor for near-term climate change than carbon dioxide,\" according to the report, which is titled \"Nord Stream pipeline attack: an act of war.\"",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "China Daily",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "\"Human-caused-emission quantities of methane are considered to be a greater factor for near-term climate change than carbon dioxide,\" according to the report, which is titled \"Nord Stream pipeline attack: an act of war.\"",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "3f738c46-fbc5-45e7-8cfb-081d315348c8",
+        "title": "Ukrainian government denies involvement in Nord Stream pipelines sabotage",
+        "url": "https://www.cnn.com/2023/03/07/europe/nord-stream-pipelines-pro-ukraine-sabotage-report-intl-hnk/index.html",
+        "publication_date": "2023-03-07",
+        "text_sha256": "5e59ea64ab61d4f1a5d8c9512090511ee9adf5800d30cb0abb3dd0b1a53ac1d0"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "Ukraine has denied any involvement in the sabotage of the Nord Stream pipelines following a media report citing new intelligence that a “pro-Ukrainian group” may have been behind last year’s attack targeting Russia’s gas deliveries to Europe.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Ukraine has denied any involvement in the sabotage of the Nord Stream pipelines following a media report citing new intelligence that a “pro-Ukrainian group” may have been behind last year’s attack targeting Russia’s gas deliveries to Europe.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "1604a6af-7936-44ef-824b-89a11b10ad2b",
+        "title": "US Only Nation That Could Have Bombed Nord Stream, Ex-Senator Says",
+        "url": "https://sputniknews.com/20230307/us-only-nation-that-could-have-bombed-nord-stream-ex-senator-says-1108156681.html",
+        "publication_date": "2023-03-07",
+        "text_sha256": "9a9bb75038fb6b7600b752cd0ab2db0543cc6eb2832bbcde2d0f6e88a6a3c27b"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "The Nord Stream and Nord Stream 2 gas pipelines, built to deliver gas under the Baltic Sea from Russia to Germany, have been inoperable since they were hit by explosions last September.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The Nord Stream and Nord Stream 2 gas pipelines, built to deliver gas under the Baltic Sea from Russia to Germany, have been inoperable since they were hit by explosions last September.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "9be81146-2e45-432a-8834-c8a8d5b856a0",
+        "title": "West must answer Russia’s inquiries on Nord Stream instead of media leaks — diplomat",
+        "url": "https://tass.com/politics/1586027",
+        "publication_date": "2023-03-07",
+        "text_sha256": "6f9e4b1ee7da86dec0da28892f66ed60cad7587a9e003c4d35f8aa36e32d850d"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "The West must respond to Russia’s official inquiries instead of organizing media leaks regarding the Nord Stream sabotage, Russian Foreign Ministry spokeswoman Maria Zakharova said on her Telegram channel Tuesday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The West must respond to Russia’s official inquiries instead of organizing media leaks regarding the Nord Stream sabotage, Russian Foreign Ministry spokeswoman Maria Zakharova said on her Telegram channel Tuesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "640278dc-f0fa-404c-8247-d07b57b24838",
+      "outlet": "Censor.NET",
+      "reason": "The closest available article overlaps on “investigation”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "593f2e9e-7e60-46be-98e8-7fff925fc3c5",
+      "outlet": "European Pravda",
+      "reason": "The closest available article overlaps on “Nord Stream”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "ft",
+      "article_id": "15ad0f5c-43c7-4ccc-b14f-e9dd94e72129",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "7c140006-e37b-4de1-95b2-9e936987f63c",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "fdf605c5-401a-452f-b50c-b71c96b5e5ea",
+      "outlet": "Izvestia",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "cc9e4a74-f0e8-4935-9581-40200cf17cf9",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2023-03-07",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "energy",
+        "framing_dimension_label": "Energy and infrastructure"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "china_daily",
+        "target": "cnn",
+        "source_claim": "china_daily-01",
+        "target_claim": "cnn-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “pipeline” and “pipelines”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "china_daily",
+        "target": "sputnik",
+        "source_claim": "china_daily-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “pipeline” and “pipelines”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "cnn",
+        "target": "sputnik",
+        "source_claim": "cnn-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “pipelines” and “pipelines”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

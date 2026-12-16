@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-07-11",
+    "date": "2022-07-11",
+    "label": "Nord Stream 1 closes for scheduled maintenance",
+    "description": "The pause revives questions about whether pipeline supplies will resume and how Europe can prepare. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "1a8e22fb-80ef-4da9-998f-f5c32a9e3142",
+        "title": "A crucial Russian gas pipeline has been shut for repairs. Will it ever reopen?",
+        "url": "https://www.cnn.com/2022/07/11/business/nord-stream-1-europe-gas/index.html",
+        "publication_date": "2022-07-11",
+        "text_sha256": "db2609e24caf0ef29ad0da861a8f1c78936083ff7904d318d9f0e8c89fddbef8"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "That possibility is the subject of fresh hand-wringing as maintenance of the Nord Stream 1 pipeline from Russia to Germany begins on Monday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "That possibility is the subject of fresh hand-wringing as maintenance of the Nord Stream 1 pipeline from Russia to Germany begins on Monday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "europeanpravda",
+      "label": "European Pravda",
+      "short_label": "EP",
+      "country": "Ukraine",
+      "article": {
+        "id": "52a18766-21b5-43ec-8525-a828093dfd6f",
+        "title": "Zelensky: Canada's Decision to Return the Nord Stream Turbine Is Dangerous for the Democratic World",
+        "url": "https://www.eurointegration.com.ua/eng/news/2022/07/11/7143013/",
+        "publication_date": "2022-07-11",
+        "text_sha256": "1a4fb9ba0139ba757bcd11109e5770cdc05160745b2d4a9be58004ecc6426563"
+      },
+      "claims": [
+        {
+          "id": "europeanpravda-01",
+          "text": "The President of Ukraine, Volodymyr Zelensky, called Canada's returning of the turbine for the Russian Nord Stream unacceptable and considers it a dangerous precedent.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "European Pravda",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The President of Ukraine, Volodymyr Zelensky, called Canada's returning of the turbine for the Russian Nord Stream unacceptable and considers it a dangerous precedent.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "84d2f800-43ca-4039-8f96-700f37066292",
+        "title": "Russia turns off gas pipeline to Germany for repairs",
+        "url": "https://www.ft.com/content/c01bd8c0-e7e4-4149-a10f-6373cb71c704",
+        "publication_date": "2022-07-11",
+        "text_sha256": "0b084ae68d9028ee9a42dc268901403e6be5978fdc60f79193a63431ad15ec8b"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "For that reason, concern is growing that Russia has no intention of resuming supplies once the maintenance period for Nord Stream 1 is over.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "For that reason, concern is growing that Russia has no intention of resuming supplies once the maintenance period for Nord Stream 1 is over.",
+            "paragraphs": [
+              45,
+              46
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "976641e1-a318-4f8d-96e0-2af624395a14",
+        "title": "Canada to Send Sanctioned Nord Stream Turbines to Germany After July 14, Reports Say",
+        "url": "https://sputniknews.com/20220711/canada-to-send-sanctioned-nord-stream-turbines-to-germany-after-july-14-reports-say-1097185560.html",
+        "publication_date": "2022-07-11",
+        "text_sha256": "bc833462c52c8085e714b528b4080ef5b564aec71c316ca2dcf1b3228dd09a68"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "Earlier in the day, the pipeline's operator, Nord Stream AG, announced it would stop the deliveries for maintenance, including testing of mechanical components and automation systems.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Earlier in the day, the pipeline's operator, Nord Stream AG, announced it would stop the deliveries for maintenance, including testing of mechanical components and automation systems.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "617249d0-3b7d-4e17-8b09-f11114b9dc08",
+        "title": "Canada’s decision to return Nord Stream turbine doesn’t breach anti-Russian sanctions — EC",
+        "url": "https://tass.com/economy/1478339",
+        "publication_date": "2022-07-11",
+        "text_sha256": "d1202fd5c4c50b57019d2d78e100250d946cf249cb3b69d06293adac94145a51"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "Canada’s decision to return a turbine for the Nord Stream pipeline does not violate the EU sanctions against Russia, Tim McPhie, spokesperson of the European Commission for Climate actions and energy, told a briefing on Monday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Canada’s decision to return a turbine for the Nord Stream pipeline does not violate the EU sanctions against Russia, Tim McPhie, spokesperson of the European Commission for Climate actions and energy, told a briefing on Monday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "06670c24-9e46-407e-b855-44280a5fdfb6",
+      "outlet": "Censor.NET",
+      "reason": "The closest available article overlaps on “Russian gas”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "e64ab18c-54b4-4b05-bf92-f7c83ed6c8cc",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "a0a3ee52-a575-4019-a682-4369546bc2bf",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "fe4f8b21-e08f-4b53-aed9-1c651f03ef3e",
+      "outlet": "Izvestia",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "fb4791f2-fc80-4d73-99b6-d28ab609f501",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-07-11",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "energy",
+        "framing_dimension_label": "Energy and infrastructure"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "cnn",
+        "target": "sputnik",
+        "source_claim": "cnn-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “pipeline” and “pipeline”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "cnn",
+        "target": "tass",
+        "source_claim": "cnn-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “pipeline” and “pipeline”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "sputnik",
+        "target": "tass",
+        "source_claim": "sputnik-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “pipeline” and “pipeline”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

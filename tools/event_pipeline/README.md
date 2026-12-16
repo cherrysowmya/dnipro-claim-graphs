@@ -21,13 +21,13 @@ python tools/run_event_pipeline.py --corpus /path/to/rehydrated_articles.parquet
   draft --out ../dnipro-draft-review
 ```
 
-Use a new output directory outside the website checkout. Open `site/index.html` inside it. The preview includes existing pages and generated draft pages with at least one connection in each network. Use `--include-empty` to include drafts with one or both networks empty. The run report and CSV files account for all processed dates and all ten outlet choices per date, including excluded articles. The selection JSONs under `selections/` work with the review commands below.
+Use a new output directory outside the website checkout. Open `site/index.html` inside it. The preview includes existing pages and generated draft pages with at least one claim or framing connection. Use `--include-empty` to include drafts where both networks are empty. The run report and CSV files account for all processed dates and all ten outlet choices per date, including excluded articles. The selection JSONs under `selections/` work with the review commands below.
 
 The automated pass uses original-language excerpts with source line locators and proposes neutral comparisons. Review the claims, attribution, and framing judgments before publication. Keep the Parquet, annotation packets, and local review outputs outside the website repository.
 
 ### Choose events
 
-With no `--briefs` option, `draft` uses the bundled [event briefs](briefs) and skips dates already indexed. To choose other events, use `coverage` to find dates with articles from all ten outlets, `headlines` to find stories that multiple outlets covered, and `candidates` to narrow the search for one date. `coverage` counts the original Parquet dates. Article selection uses publisher URL dates to resolve known day/month transpositions and records the original dates in the audit.
+With no `--briefs` option, `draft` uses the bundled [event briefs](briefs) and skips dates already indexed. To reproduce the expansion, pass `--website` before `draft` and point it at the site snapshot with the original 15 index entries. To choose other events, use `coverage` to find dates with articles from all ten outlets, `headlines` to find stories that multiple outlets covered, and `candidates` to narrow the search for one date. `coverage` counts the original Parquet dates. Article selection uses publisher URL dates to resolve known day/month transpositions and records the original dates in the audit.
 
 ```sh
 python tools/run_event_pipeline.py coverage --out ../dnipro-coverage.json

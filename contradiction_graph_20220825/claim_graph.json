@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-08-25",
+    "date": "2022-08-25",
+    "label": "Reporting on the strike at Chaplyne train station",
+    "description": "Reports on the previous day’s strike give different descriptions of the casualties and the train’s role. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "8675c153-e05f-4079-8b9a-aa93e438e00d",
+        "title": "Blinken about attack on Chaplyne: This is atrocity, we will demand responsibility for Russian officials",
+        "url": "https://censor.net/en/news/3363029/blinken_about_attack_on_chaplyne_this_is_atrocity_we_will_demand_responsibility_for_russian_officials",
+        "publication_date": "2022-08-25",
+        "text_sha256": "c2a68789b7eaf2964e3928d955f7028319a0d68ed791b55e09b07372e0971733"
+      },
+      "claims": [
+        {
+          "id": "censor-01",
+          "text": "US Secretary of State Anthony Blinken called the Russian missile attack on the Chaplyne station in the Dnipropetrovsk region an atrocity.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "US Secretary of State Anthony Blinken called the Russian missile attack on the Chaplyne station in the Dnipropetrovsk region an atrocity.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "europeanpravda",
+      "label": "European Pravda",
+      "short_label": "EP",
+      "country": "Ukraine",
+      "article": {
+        "id": "feeb6e8a-d5b6-48ed-ab98-b392422e24a0",
+        "title": "Top UN Official in Dnipro Equated Ukraine with Russia in Killing of Civilians in Chaplyne",
+        "url": "https://www.eurointegration.com.ua/eng/news/2022/08/25/7145583/",
+        "publication_date": "2022-08-25",
+        "text_sha256": "700439b117a94f531e637204545267bf9b1e2c959cf941728bab4efc3f33624a"
+      },
+      "claims": [
+        {
+          "id": "europeanpravda-01",
+          "text": "The United Nations Resident Coordinator in Ukraine, Denise Brown, called on \"all parties\" to adhere to international law after the Russian missile strike on the railway station in the Dnipropetrovsk region killed 25 people.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "European Pravda",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The United Nations Resident Coordinator in Ukraine, Denise Brown, called on \"all parties\" to adhere to international law after the Russian missile strike on the railway station in the Dnipropetrovsk region killed 25 people.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "88a4a261-ef36-4439-b1b5-d170271fad6f",
+        "title": "Карта спецоперации на Украине 25 августа",
+        "url": "https://iz.ru/1385021/2022-08-25/karta-spetcoperatcii-na-ukraine-25-avgusta",
+        "publication_date": "2022-08-25",
+        "text_sha256": "39cb2c6980c9d0638e28aa8a65f985ae062d10157fa1e473bb5d5c7f660de81a"
+      },
+      "claims": [
+        {
+          "id": "izvestia-01",
+          "text": "Сообщается, что в результате прямого попадания ракеты «Искандер» по воинскому эшелону на железнодорожной станции Чаплино в Днепропетровской области уничтожены свыше 200 военнослужащих резерва ВСУ и 10 единиц военной техники.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Izvestia",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Сообщается, что в результате прямого попадания ракеты «Искандер» по воинскому эшелону на железнодорожной станции Чаплино в Днепропетровской области уничтожены свыше 200 военнослужащих резерва ВСУ и 10 единиц военной техники.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "8462a362-4197-4ef7-bc3c-e8da5c335d95",
+        "title": "Russian forces destroy two platoons of Grad rocket systems in Ukraine operation",
+        "url": "https://tass.com/politics/1498149",
+        "publication_date": "2022-08-25",
+        "text_sha256": "951a8e2d76067a6fbb1b56dffb84cd063135b1c55a20f4736064c6b2aabb0cf7"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "The Russian troops delivered a strike by an Iskander precision missile against a Ukrainian military train in the Dnepropetrovsk Region, eliminating over 200 reservists moving to Donbass, Konashenkov reported.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The Russian troops delivered a strike by an Iskander precision missile against a Ukrainian military train in the Dnepropetrovsk Region, eliminating over 200 reservists moving to Donbass, Konashenkov reported.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "china_daily",
+      "article_id": "d010ccd1-e682-4178-b3b8-e23dd83f9286",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "cnn",
+      "article_id": "8d706e11-b666-4972-af49-d56d132bbd4a",
+      "outlet": "CNN",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "4169eb36-345a-4449-b32a-9fee8e64d066",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "ef0b47d7-ed62-4209-af30-8e363526e50f",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "3a10adf0-6726-4bf2-a5ac-97715ad1dde8",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available article overlaps on “Dnipropetrovsk”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "sputnik",
+      "article_id": "5bff7438-5a4e-447b-9332-e924150204f9",
+      "outlet": "Sputnik",
+      "reason": "The closest available article overlaps on “railway station”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-08-25",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "military",
+        "framing_dimension_label": "Military operations"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "censor",
+        "target": "europeanpravda",
+        "source_claim": "censor-01",
+        "target_claim": "europeanpravda-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "europeanpravda",
+        "target": "tass",
+        "source_claim": "europeanpravda-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

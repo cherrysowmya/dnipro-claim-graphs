@@ -49,7 +49,7 @@ def build_parser():
     drafts = commands.add_parser("draft", help="Generate event-day drafts directly from the combined Parquet")
     drafts.add_argument("--briefs", type=Path, action="append", help="Event brief file. Repeat to combine files. Defaults to the bundled briefs.")
     drafts.add_argument("--out", type=Path, required=True, help="New review directory outside the website checkout")
-    drafts.add_argument("--include-empty", action="store_true", help="Keep pages with no claim or framing connections in the preview")
+    drafts.add_argument("--include-empty", action="store_true", help="Keep pages even when both networks have no connections")
     packet = commands.add_parser("packet", help="Write a private evidence packet from a ten-article selection")
     packet.add_argument("selection", type=Path)
     packet.add_argument("--out", type=Path, required=True)

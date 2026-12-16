@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-08-09",
+    "date": "2022-08-09",
+    "label": "Oil shipments through the Druzhba pipeline to central Europe halt",
+    "description": "The interruption highlights a practical effect of payment restrictions on Russian oil transit through Ukraine. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "9270614e-ce49-40df-afac-966f67bf3944",
+        "title": "Russian oil flow halted through Druzhba pipeline to central Europe",
+        "url": "https://www.ft.com/content/8ed4ccdb-522a-4003-8010-1a786af18bbc",
+        "publication_date": "2022-08-09",
+        "text_sha256": "5b163dbf77c656a8948e6e2c544482ad37c7a0c0f2a29f06bd2aa75598c16379"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "TransPetrol, which operates the section of the Druzhba pipeline that runs through Slovakia, also confirmed that flows had stopped.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "TransPetrol, which operates the section of the Druzhba pipeline that runs through Slovakia, also confirmed that flows had stopped.",
+            "paragraphs": [
+              27,
+              28
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "ft-03",
+          "text": "The northern leg of the Druzhba pipeline, which runs through Belarus to Poland and Germany, has not been affected by the stoppage.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The northern leg of the Druzhba pipeline, which runs through Belarus to Poland and Germany, has not been affected by the stoppage.",
+            "paragraphs": [
+              66,
+              67
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "d00cc93c-25d1-4225-8e18-78f14f28c62d",
+        "title": "Ukraine Stops Transit of Russian Oil via Southern Branch of Druzhba Pipeline to Hungary and Czechia",
+        "url": "https://sputniknews.com/20220809/ukraine-stops-transit-of-russian-oil-to-hungary-czech-rep-via-southern-spray-of-druzhba-pipeline-1099417403.html",
+        "publication_date": "2022-08-09",
+        "text_sha256": "cee787226cdb6c7b72df22ac2c5ae21475f56c4f6b287894b12b714fbf6c2e34"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "The Druzhba pipeline, which was constructed in 1964, begins in Almetyevsk, Russia and runs to Mozyr, Belarus where it splits into northern and southern branches.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The Druzhba pipeline, which was constructed in 1964, begins in Almetyevsk, Russia and runs to Mozyr, Belarus where it splits into northern and southern branches.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "ft",
+      "target": "sputnik",
+      "source_claim": "ft-03",
+      "target_claim": "sputnik-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “northern”, “pipeline”, “belarus”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "f990da87-1d1b-4556-a04d-f7bffc157c1b",
+      "outlet": "Censor.NET",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "a0d79d27-9603-4d36-91fd-c7aa56b680eb",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "cnn",
+      "article_id": "cca562ad-6e3e-4343-ac24-db3d83202738",
+      "outlet": "CNN",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "cb53a253-9225-4fc7-b309-26f082f8659f",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "de58e3d9-285c-44a0-a941-c280be30a88f",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "fbfabbf1-cadb-4e11-832a-37a3bccb4855",
+      "outlet": "Izvestia",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "fd1df845-6ee0-4852-8893-4ffc1e8523b5",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "tass",
+      "article_id": "54c2a200-7a5b-4d10-b024-e3bd8b0e998e",
+      "outlet": "TASS",
+      "reason": "The closest available article overlaps on “Slovakia”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-08-09",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "energy",
+        "framing_dimension_label": "Energy and infrastructure"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "ft",
+        "target": "sputnik",
+        "source_claim": "ft-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “pipeline” and “pipeline”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

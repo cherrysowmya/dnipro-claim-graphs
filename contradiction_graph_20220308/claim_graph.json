@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-03-08",
+    "date": "2022-03-08",
+    "label": "Shell moves to end purchases of Russian oil and gas",
+    "description": "The withdrawal brought corporate energy purchases into the debate over financing the war. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "43508121-5868-42f4-8cec-1b1d35a2995e",
+        "title": "Shell won't buy any more Russian oil and gas",
+        "url": "https://www.cnn.com/2022/03/08/energy/shell-russia-oil-ban/index.html",
+        "publication_date": "2022-03-08",
+        "text_sha256": "9c6eb6a570adb3f79e9fca5fb08299ef11e97ec680ffa56b1d2adff8276f4a68"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "Shell (RDSA) said Tuesday it was breaking completely with Russia's giant energy industry, halting all purchases of Russian crude oil immediately and shutting its service stations in the country.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Shell (RDSA) said Tuesday it was breaking completely with Russia's giant energy industry, halting all purchases of Russian crude oil immediately and shutting its service stations in the country.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "055e858d-4107-4abe-a7b0-42354da47341",
+        "title": "Shell to stop buying Russian oil and gas",
+        "url": "https://www.ft.com/content/a3d1d58a-b810-4200-aa52-27f3fedd0e5e",
+        "publication_date": "2022-03-08",
+        "text_sha256": "457e2e3c4f5862dc16abdfbe18fe0f312794425a9a4fa253e2711a3c4806a160"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "Shell had previously said it needed Russian crude for its European refineries to avoid disruption to output that could put further pressure on already soaring",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Shell had previously said it needed Russian crude for its European refineries to avoid disruption to output that could put further pressure on already soaring",
+            "paragraphs": [
+              43,
+              44
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "5c6396cd-80a6-470a-b246-f28032a37ffc",
+        "title": "Australian Energy Companies Suspend Purchases of Russian Crude",
+        "url": "https://sputniknews.com/20220308/australian-energy-companies-suspend-purchases-of-russian-crude-1093676222.html",
+        "publication_date": "2022-03-08",
+        "text_sha256": "2d7e6cf7db23be2b72e494a3560ecbaf33bda4e4aceadeec3f9caa4a26dc9211"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "Viva Energy said that the decision to cease purchases of Russian crude oil is set to remain in force while the military operation continues, also adding that the company had purchased two crude cargoes before the conflict…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Viva Energy said that the decision to cease purchases of Russian crude oil is set to remain in force while the military operation continues, also adding that the company had purchased two crude cargoes before the conflict",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "ac44b594-2b36-4f1e-bb0f-311db7845ecc",
+      "outlet": "Censor.NET",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "bd4b2251-ad07-4c33-88cb-4383308b1c97",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "5188487c-8765-42bd-9c09-b7e1fb766cd4",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "1d575762-c7af-45c7-a704-5f19bad65e25",
+      "outlet": "Global Times",
+      "reason": "The closest available article overlaps on “energy imports”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "4bbd445a-a54b-4f1d-a4ac-0f3311449d7c",
+      "outlet": "Izvestia",
+      "reason": "The closest available article overlaps on “газ*”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "f2a0d46e-f2bd-4e04-bbe8-ca998d85e13a",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "tass",
+      "article_id": "eb0f546c-d36d-4a8a-96ce-84a5c86b6da4",
+      "outlet": "TASS",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-03-08",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "energy",
+        "framing_dimension_label": "Energy and infrastructure"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "cnn",
+        "target": "sputnik",
+        "source_claim": "cnn-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “energy” and “Energy”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

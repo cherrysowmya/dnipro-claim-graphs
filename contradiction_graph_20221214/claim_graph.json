@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-12-14",
+    "date": "2022-12-14",
+    "label": "Drone attack damages buildings in Kyiv",
+    "description": "Local authorities reported damage after a morning drone attack, prompting accounts of air defense interceptions and appeals for stronger protection. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "0ce1debf-c791-4564-959a-94a0763f103c",
+        "title": "PO about consequences of morning attack by drones: 2 administrative buildings were damaged in Kyiv, private house was damaged in Vyshneve. PHOTOS",
+        "url": "https://censor.net/en/news/3386870/po_about_consequences_of_morning_attack_by_drones_2_administrative_buildings_were_damaged_in_kyiv_private",
+        "publication_date": "2022-12-14",
+        "text_sha256": "f0ecae662402b89770d2fbf91ad8e4927c98d44329f8cc9d1a13ea4b1e68aa5c"
+      },
+      "claims": [
+        {
+          "id": "censor-01",
+          "text": "As a result of the drone attack on Kyiv and the region, 2 administrative buildings were damaged in the capital, and a private house was damaged in the village of Vyshneve.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "As a result of the drone attack on Kyiv and the region, 2 administrative buildings were damaged in the capital, and a private house was damaged in the village of Vyshneve.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "kyivpost",
+      "label": "Kyiv Independent",
+      "short_label": "KI",
+      "country": "Ukraine",
+      "article": {
+        "id": "5f1391bc-201a-43e6-bb05-9fd69a1fc5bf",
+        "title": "Zelensky commends air defense after early morning drone attack on Kyiv",
+        "url": "https://kyivindependent.com/zelensky-commends-air-defense-after-early-morning-drone-attack-on-kyiv/",
+        "publication_date": "2022-12-14",
+        "text_sha256": "5b0892f457fcf9082d772492c4c597aa92a00f32c2e10bc5df49896852683a56"
+      },
+      "claims": [
+        {
+          "id": "kyivpost-01",
+          "text": "Air defense managed to shoot down all 13 Iranian-made kamikaze drones that Russia sent to attack Kyiv and Kyiv Oblast on the morning of Dec. 14, President Volodymyr Zelensky said.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Air defense managed to shoot down all 13 Iranian-made kamikaze drones that Russia sent to attack Kyiv and Kyiv Oblast on the morning of Dec. 14, President Volodymyr Zelensky said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "7f860a7e-0f3d-415a-bf50-05e0d882e7fc",
+        "title": "Two administrative buildings in Kiev damaged by drone wreckage — authorities",
+        "url": "https://tass.com/politics/1550241",
+        "publication_date": "2022-12-14",
+        "text_sha256": "168f907f466f2df9233170487b71dec32a7f1818cf92e4ca763e94edf24fd0b3"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "\"The wreckage of a downed drone has damaged two administrative buildings in Kiev’s Shevchenkovsky district,\" a statement on the administration’s Telegram channel said.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "\"The wreckage of a downed drone has damaged two administrative buildings in Kiev’s Shevchenkovsky district,\" a statement on the administration’s Telegram channel said.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "china_daily",
+      "article_id": "a1b16b02-717d-4e4e-88c8-07f37c855854",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "cnn",
+      "article_id": "ee7eb99d-fab0-4419-96ac-0b60cdabb3cd",
+      "outlet": "CNN",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "d6fb6999-3bfc-4849-aa4a-e5fd28b56125",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "76c92695-a7e5-4c45-9cde-51c305025a48",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "9be1ea65-77e9-4209-9585-c9402cea8709",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "1a3c2a97-c2da-4d9b-b261-56088cd8afdc",
+      "outlet": "Izvestia",
+      "reason": "The article provides adjacent coverage through “в Киеве сообщ* о взрыв*”. Its emphasis may differ from the selected event. The draft extractor found no usable event passage in the shortlisted articles."
+    },
+    {
+      "source": "sputnik",
+      "article_id": "60fa4aba-b18b-4463-810b-119ad2c98dbe",
+      "outlet": "Sputnik",
+      "reason": "The closest available article overlaps on “air defense”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-12-14",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "military",
+        "framing_dimension_label": "Military operations"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "censor",
+        "target": "kyivpost",
+        "source_claim": "censor-01",
+        "target_claim": "kyivpost-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drones”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "censor",
+        "target": "tass",
+        "source_claim": "censor-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drone” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "kyivpost",
+        "target": "tass",
+        "source_claim": "kyivpost-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “drones” and “drone”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-08-22",
+    "date": "2022-08-22",
+    "label": "Russia accuses Ukraine of killing Darya Dugina",
+    "description": "The allegations and responses illustrate disputes about responsibility and the evidence presented. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "5dbb361f-a651-44df-9b84-e4ff7c282118",
+        "title": "Russian security service accuses Ukraine of Darya Dugina's murder",
+        "url": "https://www.cnn.com/2022/08/22/europe/darya-dugina-killing-russian-security-service-claim-intl/index.html",
+        "publication_date": "2022-08-22",
+        "text_sha256": "1048c67872745d72d3198d3d8f8802ff6099c74479ee45c6be09e47607be374d"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "\"The murder of journalist Darya Dugina has been solved, it was prepared by the Ukrainian special services, by a citizen of Ukraine,\" TASS reported, citing Russia's Federal Security Service (FSB)…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "\"The murder of journalist Darya Dugina has been solved, it was prepared by the Ukrainian special services, by a citizen of Ukraine,\" TASS reported, citing Russia's Federal Security Service (FSB)",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "61f8e638-463d-4c33-8b57-7448dc90f4c5",
+        "title": "Russia accuses Ukraine of car bomb killing of Vladimir Putin supporter’s daughter",
+        "url": "https://www.ft.com/content/23690584-97de-4453-a0cb-1dbb7e34c3ae",
+        "publication_date": "2022-08-22",
+        "text_sha256": "ac39d1fc0231f2d2df07b2d0deaaec938a8d96c637b67f832a303a2c6da8e43c"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "Nationalist commentator Daria Dugina, 29, was killed on Saturday when a bomb exploded under the driver’s seat of a vehicle that belonged to her father,",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Nationalist commentator Daria Dugina, 29, was killed on Saturday when a bomb exploded under the driver’s seat of a vehicle that belonged to her father,",
+            "paragraphs": [
+              8,
+              9
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "GT",
+      "country": "China",
+      "article": {
+        "id": "9723951d-5aa0-443d-b768-24da0bd710e2",
+        "title": "Explosion probe",
+        "url": "https://www.globaltimes.cn/page/202208/1273528.shtml",
+        "publication_date": "2022-08-22",
+        "text_sha256": "011923725b24dbbeecd16886a1c94fed19c21b0bfd441ee85a54597b39604fc2"
+      },
+      "claims": [
+        {
+          "id": "global_times-01",
+          "text": "In this handout video grab released by the Russian Investigative Committee on August 21, 2022, investigators work at the site of a car blast which killed journalist Daria Dugina, the daughter of Russian political philosopher and analyst Alexander Dugin…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "In this handout video grab released by the Russian Investigative Committee on August 21, 2022, investigators work at the site of a car blast which killed journalist Daria Dugina, the daughter of Russian political philosopher and analyst Alexander Dugin",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "66662c86-b2e0-48f0-a10b-044f3db89e38",
+        "title": "ФСБ назвала имя исполнительницы убийства Дугиной",
+        "url": "https://iz.ru/1383271/2022-08-22/ispolnitelnitca-ubiistva-duginoi-okazalas-grazhdankoi-ukrainy",
+        "publication_date": "2022-08-22",
+        "text_sha256": "dc9ce5a93e98bc05b4e66cb50a1508c5f88d2e16254f013b5454b349bf976a76"
+      },
+      "claims": [
+        {
+          "id": "izvestia-01",
+          "text": "В ФСБ уточнили, что для организации убийства Дугиной и получения информации об ее образе жизни Вовк с дочерью арендовали квартиру в Москве в доме, где проживала погибшая.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Izvestia",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "В ФСБ уточнили, что для организации убийства Дугиной и получения информации об ее образе жизни Вовк с дочерью арендовали квартиру в Москве в доме, где проживала погибшая.",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "kyivpost",
+      "label": "Kyiv Independent",
+      "short_label": "KI",
+      "country": "Ukraine",
+      "article": {
+        "id": "fb991b11-317c-4edf-84bb-ddf7c63d54a6",
+        "title": "Russian propaganda accuses Azov of killing daughter of Russian ultra-nationalist, Ukraine denies involvement",
+        "url": "https://kyivindependent.com/russian-propaganda-accuses-azov-of-killing-daughter-of-russian-ultra-nationalist-ukraine-denies-involvement/",
+        "publication_date": "2022-08-22",
+        "text_sha256": "93b269424aeb0f57c87b49fb4ed3d9b4db84b3b02b59c4d08a03c6a84e7f82c8"
+      },
+      "claims": [
+        {
+          "id": "kyivpost-01",
+          "text": "The Azov Regiment denied its involvement in the Moscow assassination of Daira Dugina after Russian propaganda accused the regiment of being behind the attack.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The Azov Regiment denied its involvement in the Moscow assassination of Daira Dugina after Russian propaganda accused the regiment of being behind the attack.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "kyivpost-02",
+          "text": "Daria Dugina, the daughter of Russian imperialist Alexander Dugin, was killed after the car she was driving near Moscow exploded on Aug. 20.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Daria Dugina, the daughter of Russian imperialist Alexander Dugin, was killed after the car she was driving near Moscow exploded on Aug. 20.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "4c9f369d-e4da-4db7-bcd6-94994aa13181",
+        "title": "Russia's FSB Releases Footage of Ukrainian Agent Held Responsible for Murder of Daria Dugina",
+        "url": "https://sputniknews.com/20220822/russias-fsb-ukrainian-special-services-behind-murder-of-daria-dugina-1099854294.html",
+        "publication_date": "2022-08-22",
+        "text_sha256": "79cdbf59ab70cd130397e95dc1517dd08819667b30282e201a6b9ccee0c5441d"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "Ukraine's special services are behind the murder of Daria Dugina, and the perpetrator of the crime is Natalya Vovk, a Ukrainian national, the Federal Security Service (Russian acronym FSB) has concluded.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Ukraine's special services are behind the murder of Daria Dugina, and the perpetrator of the crime is Natalya Vovk, a Ukrainian national, the Federal Security Service (Russian acronym FSB) has concluded.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "sputnik-03",
+          "text": "Vovk was said to have rented an apartment in the same building where Dugina lived to obtain information about her lifestyle.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Vovk was said to have rented an apartment in the same building where Dugina lived to obtain information about her lifestyle.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "e21aaf15-233b-40f4-8fdf-a3e4afe50dc5",
+        "title": "FSB solves Darya Dugina’s murder, masterminded by Ukrainian secret services",
+        "url": "https://tass.com/society/1496687",
+        "publication_date": "2022-08-22",
+        "text_sha256": "236ef17f50472e07b55368dab66d24d852cb102a3a872b61ec0ebb8278d6662d"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "The murder of Russian journalist Darya Dugina has been solved, Russia’s federal security service FSB has said.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The murder of Russian journalist Darya Dugina has been solved, Russia’s federal security service FSB has said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "tass-03",
+          "text": "To plot the murder and gather information about Dugina’s lifestyle, Vovk and her daughter rented an apartment in Moscow in the same building where the victim lived.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "To plot the murder and gather information about Dugina’s lifestyle, Vovk and her daughter rented an apartment in Moscow in the same building where the victim lived.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "cnn",
+      "target": "sputnik",
+      "source_claim": "cnn-01",
+      "target_claim": "sputnik-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “security”, “services”, “federal”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C02",
+      "source": "cnn",
+      "target": "tass",
+      "source_claim": "cnn-01",
+      "target_claim": "tass-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “journalist”, “security”, “federal”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C03",
+      "source": "sputnik",
+      "target": "tass",
+      "source_claim": "sputnik-03",
+      "target_claim": "tass-03",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “information”, “apartment”, “lifestyle”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "fbbca3b1-b004-41b8-a48b-ce156550c3ba",
+      "outlet": "Censor.NET",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "7d5aa1e5-3b27-4c2e-8e3e-5a1fdcecfff3",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "f161568f-47e8-4edb-ad2f-c8b507783bcc",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-08-22",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "casualties",
+        "framing_dimension_label": "Deaths and injuries"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "ft",
+        "target": "global_times",
+        "source_claim": "ft-01",
+        "target_claim": "global_times-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "casualties",
+        "label": "Shared focus on deaths and injuries",
+        "shared_focus": "Deaths and injuries",
+        "source_lens": "Deaths and injuries",
+        "target_lens": "Deaths and injuries",
+        "reason": "The cited passages foreground this aspect through “killed” and “killed”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "ft",
+        "target": "kyivpost",
+        "source_claim": "ft-01",
+        "target_claim": "kyivpost-02",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "casualties",
+        "label": "Shared focus on deaths and injuries",
+        "shared_focus": "Deaths and injuries",
+        "source_lens": "Deaths and injuries",
+        "target_lens": "Deaths and injuries",
+        "reason": "The cited passages foreground this aspect through “killed” and “killed”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "global_times",
+        "target": "kyivpost",
+        "source_claim": "global_times-01",
+        "target_claim": "kyivpost-02",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "casualties",
+        "label": "Shared focus on deaths and injuries",
+        "shared_focus": "Deaths and injuries",
+        "source_lens": "Deaths and injuries",
+        "target_lens": "Deaths and injuries",
+        "reason": "The cited passages foreground this aspect through “killed” and “killed”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

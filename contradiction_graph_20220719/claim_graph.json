@@ -1,0 +1,493 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-07-19",
+    "date": "2022-07-19",
+    "label": "Putin visits Tehran for talks with Iran and Turkey",
+    "description": "The visit shows how Russia sought diplomatic ties outside the West during the war. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "62044499-503f-4834-8759-c06755161c80",
+        "title": "Putin arrives in Iran for first trip outside former Soviet Union since his invasion of Ukraine",
+        "url": "https://www.cnn.com/2022/07/19/middleeast/putin-iran-visit-russia-ukraine-intl/index.html",
+        "publication_date": "2022-07-19",
+        "text_sha256": "b5ef8da42ab1528d27cd85c91629ff70b78c4d80e010c58c9369b0856c085838"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "(CNN)Russian President Vladimir Putin arrived in Iran on Tuesday for his first international trip beyond the borders of the former Soviet Union since launching his invasion of Ukraine, which effectively ruptured ties with the West.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "(CNN)Russian President Vladimir Putin arrived in Iran on Tuesday for his first international trip beyond the borders of the former Soviet Union since launching his invasion of Ukraine, which effectively ruptured ties with the West.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "cnn-02",
+          "text": "Putin met with Iranian President Ebrahim Raisi in Tehran, and with Turkish President Recep Tayyip Erdogan.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Putin met with Iranian President Ebrahim Raisi in Tehran, and with Turkish President Recep Tayyip Erdogan.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "227be24a-5cab-493a-93c3-436e4767fe43",
+        "title": "Ukraine grain deal and Syria top agenda for Putin’s talks with Iran and Turkey",
+        "url": "https://www.ft.com/content/e2e17f22-f761-40b8-8e9a-e6052cf63870",
+        "publication_date": "2022-07-19",
+        "text_sha256": "8d4e356192bf5d3cf4eac84e63da1610c8519998c9bcdcd2e98c968784886659"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "Ukraine, the EU and Turkey have said the grain talks are close to securing a deal possibly as soon as this week.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Ukraine, the EU and Turkey have said the grain talks are close to securing a deal possibly as soon as this week.",
+            "paragraphs": [
+              13,
+              14
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "GT",
+      "country": "China",
+      "article": {
+        "id": "2c05b232-0637-4369-80a8-3c502c83f51a",
+        "title": "Putin visits Iran for trilateral summit, ‘a punch back’ on heels of Biden’s empty-handed Mideast trip",
+        "url": "https://www.globaltimes.cn/page/202207/1270936.shtml",
+        "publication_date": "2022-07-19",
+        "text_sha256": "649836200c11a7d28c43563d06808c5fda901b2a1537e51ac1c1e2487bbe7968"
+      },
+      "claims": [
+        {
+          "id": "global_times-01",
+          "text": "Yet the visit received notable international attention for its timing, coming on the heels of US President Joe Biden's Middle East trip, making Putin's visit look like \"a punch back\" after US attempts to assert influence in the region.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Yet the visit received notable international attention for its timing, coming on the heels of US President Joe Biden's Middle East trip, making Putin's visit look like \"a punch back\" after US attempts to assert influence in the region.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "global_times-02",
+          "text": "Russian President Vladimir Putin visited Iran on Tuesday to hold talks with his Turkish and Iranian counterparts.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russian President Vladimir Putin visited Iran on Tuesday to hold talks with his Turkish and Iranian counterparts.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "kyivpost",
+      "label": "Kyiv Independent",
+      "short_label": "KI",
+      "country": "Ukraine",
+      "article": {
+        "id": "13f948bd-f100-47ac-9d07-ac157e61f180",
+        "title": "Foreign Minister: Grain negotiations ‘advanced’ but fragile",
+        "url": "https://kyivindependent.com/foreign-minister-grain-negotiations-advanced-but-fragile/",
+        "publication_date": "2022-07-19",
+        "text_sha256": "5ba35063eac5e780ede7d066f49318f9aa13d15fe6c33ab9b047e87799d5c285"
+      },
+      "claims": [
+        {
+          "id": "kyivpost-01",
+          "text": "However, Kuleba noted that “everything can fall apart at any moment.” Earlier on July 19, Russian dictator Vladimir Putin met with Turkish President Recep Tayyip Erdogan in Tehran.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "However, Kuleba noted that “everything can fall apart at any moment.” Earlier on July 19, Russian dictator Vladimir Putin met with Turkish President Recep Tayyip Erdogan in Tehran.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "d447a88e-1fbd-49a4-acf8-fb259e9aab96",
+        "title": "Presidents Putin, Erdogan and Raisi Hold Press Conference Following Meeting in Tehran",
+        "url": "https://sputniknews.com/20220719/presidents-putin-erdogan-and-raisi-hold-press-conference-following-meeting-in-tehran-1097576588.html",
+        "publication_date": "2022-07-19",
+        "text_sha256": "eb1f7277e6cd41a7897b20e124d938d89445459f833f9b1040026d7d20cae8b3"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "Sputnik is live from Tehran, where Russian President Vladimir Putin and his Iranian and Turkish counterparts, Ebrahim Raisi and Recep Tayyip Erdogan are holding a joint press conference after trilateral talks.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Sputnik is live from Tehran, where Russian President Vladimir Putin and his Iranian and Turkish counterparts, Ebrahim Raisi and Recep Tayyip Erdogan are holding a joint press conference after trilateral talks.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "aa666cec-4499-4558-b53e-38dba06b1567",
+        "title": "Meeting between Putin and Iran's Raisi kicks off in Tehran",
+        "url": "https://tass.com/politics/1481935",
+        "publication_date": "2022-07-19",
+        "text_sha256": "7b8138aab0cd54f948731b22aecb43063d7e748055d0fc24563a3654cc9fd4a6"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "Russian President Vladimir Putin, who arrived in Tehran on Tuesday, is now holding a meeting with his Iranian counterpart Ebrahim Raisi.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russian President Vladimir Putin, who arrived in Tehran on Tuesday, is now holding a meeting with his Iranian counterpart Ebrahim Raisi.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "cnn",
+      "target": "global_times",
+      "source_claim": "cnn-02",
+      "target_claim": "global_times-02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “iranian”, “turkish”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C02",
+      "source": "cnn",
+      "target": "kyivpost",
+      "source_claim": "cnn-02",
+      "target_claim": "kyivpost-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “erdogan”, “turkish”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C03",
+      "source": "cnn",
+      "target": "sputnik",
+      "source_claim": "cnn-02",
+      "target_claim": "sputnik-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “ebrahim”, “erdogan”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C04",
+      "source": "cnn",
+      "target": "tass",
+      "source_claim": "cnn-02",
+      "target_claim": "tass-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “ebrahim”, “iranian”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C05",
+      "source": "global_times",
+      "target": "sputnik",
+      "source_claim": "global_times-02",
+      "target_claim": "sputnik-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “counterparts”, “president”, “vladimir”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C06",
+      "source": "global_times",
+      "target": "tass",
+      "source_claim": "global_times-02",
+      "target_claim": "tass-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “vladimir”, “iranian”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C07",
+      "source": "kyivpost",
+      "target": "sputnik",
+      "source_claim": "kyivpost-01",
+      "target_claim": "sputnik-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “vladimir”, “erdogan”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C08",
+      "source": "sputnik",
+      "target": "tass",
+      "source_claim": "sputnik-01",
+      "target_claim": "tass-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “vladimir”, “ebrahim”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "feff0a4b-aed9-4ab1-b212-fd113b6f2952",
+      "outlet": "Censor.NET",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "4a566c13-5cc2-4c04-bc5c-e7ee765eda14",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "e96c3d3f-f8f3-459a-86d2-9b8b7bfc5c99",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "e7433a5b-57a6-42fc-8bb9-43a2d0840980",
+      "outlet": "Izvestia",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-07-19",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [],
+    "edges": []
+  }
+}

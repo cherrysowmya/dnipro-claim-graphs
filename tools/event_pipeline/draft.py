@@ -136,7 +136,7 @@ def run(corpus_path, website, output, briefs=None, *, include_empty=False):
             "claim_connections": len(graph["edges"]),
             "framing_connections": len(graph["framing_network"]["edges"]),
         }
-        if include_empty or (graph["edges"] and graph["framing_network"]["edges"]):
+        if include_empty or graph["edges"] or graph["framing_network"]["edges"]:
             graphs[day] = graph
         selections[day] = selection
         reviews[day] = {

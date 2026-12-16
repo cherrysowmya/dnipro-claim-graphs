@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2023-05-18",
+    "date": "2023-05-18",
+    "label": "Extension of the Black Sea grain agreement",
+    "description": "Confirmation that the grain export agreement would continue eased immediate concerns about shipments, while governments disagreed over conditions for further extensions. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "5e00ab9c-1ef7-458c-9b2e-56b51e52e8cf",
+        "title": "Global wheat prices fall as Russia-Ukraine grain deal extended",
+        "url": "https://www.cnn.com/2023/05/18/business/ukraine-russia-grain-deal-extended-wheat-prices/index.html",
+        "publication_date": "2023-05-18",
+        "text_sha256": "7f3a96c8dda6435cc3aeabab029e8d26dfed404a97b9f97b88b42f9f8d66e062"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "Global wheat prices fell Thursday after Ukraine and Russia agreed to extend a deal allowing grain to be exported from Ukrainian ports in the Black Sea.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Global wheat prices fell Thursday after Ukraine and Russia agreed to extend a deal allowing grain to be exported from Ukrainian ports in the Black Sea.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "3df9c83d-3bed-46ab-baf3-26563a412209",
+        "title": "Kremlin Confirms Grain Deal Extension, Cites Some Results, Hopes",
+        "url": "https://sputniknews.com/20230518/kremlin-confirms-grain-deal-extension-cites-some-results-hopes-1110438541.html",
+        "publication_date": "2023-05-18",
+        "text_sha256": "14144fddb7ec422e056da1426644a752ef8ae6adc6d2a1afd5866de3e8bb268f"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "On Wednesday, Turkish President Recep Tayyip Erdogan announced the extension of the Black Sea Grain Initiative for another two months.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "On Wednesday, Turkish President Recep Tayyip Erdogan announced the extension of the Black Sea Grain Initiative for another two months.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "12cc8e49-67f3-4d9e-9a97-bac250e2a669",
+        "title": "Grain deal extended through July 17 without any changes — Russian Foreign Ministry",
+        "url": "https://tass.com/politics/1619573",
+        "publication_date": "2023-05-18",
+        "text_sha256": "221e10fa54818d76364be27bfa1b1d01f87d5704c0cb56d8ae78fdea8058665a"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "Russia confirmed the extension of the grain deal through July 17 without any changes, according to a Russian Foreign Ministry statement published on its website on Thursday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russia confirmed the extension of the grain deal through July 17 without any changes, according to a Russian Foreign Ministry statement published on its website on Thursday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "f8ec3384-b6b3-457b-af0c-66758711c8e3",
+      "outlet": "Censor.NET",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "fc5e6f19-e565-4977-8898-0af95d17b93f",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "e29aceda-7f86-4b4d-8753-90296f31940b",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "650b6c96-a894-42b6-8fc3-fefcf89f9ccc",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "634d9a7c-9852-4006-8a19-96b94659da2b",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "fc8168af-47cc-4513-9e9d-3b3760f66414",
+      "outlet": "Izvestia",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "4ca7d32b-5cc9-437d-a19b-c086bacbb289",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available article overlaps on “food security”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2023-05-18",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "food",
+        "framing_dimension_label": "Food supplies and shipping"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "cnn",
+        "target": "sputnik",
+        "source_claim": "cnn-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “grain” and “Grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "cnn",
+        "target": "tass",
+        "source_claim": "cnn-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "sputnik",
+        "target": "tass",
+        "source_claim": "sputnik-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “Grain” and “grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

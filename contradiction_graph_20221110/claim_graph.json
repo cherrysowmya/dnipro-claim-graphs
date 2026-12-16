@@ -1,0 +1,534 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-11-10",
+    "date": "2022-11-10",
+    "label": "Russia withdraws forces from Kherson’s west bank",
+    "description": "The announcement of the withdrawal prompted differing assessments of Ukraine’s advances, what the retreat meant for Russia, and the city’s security. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "e93fe858-416c-45c0-a353-1b3eb04c67e7",
+        "title": "Zelensky and Sunak discussed Kherson: We must be careful until Ukrainian flag is raised over city (updated)",
+        "url": "https://censor.net/en/news/3379654/zelensky_and_sunak_discussed_kherson_we_must_be_careful_until_ukrainian_flag_is_raised_over_city_updated",
+        "publication_date": "2022-11-10",
+        "text_sha256": "ca6718147a3f0c26173a2e29c5ec0c20a916f515b559b7e7682cc1e5fb54f201"
+      },
+      "claims": [
+        {
+          "id": "censor-01",
+          "text": "At the same time, the British Prime Minister's office reported that the parties discussed the Russian Federation's statements about withdrawing from Kherson and the issue of Britain's support for Ukraine.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "At the same time, the British Prime Minister's office reported that the parties discussed the Russian Federation's statements about withdrawing from Kherson and the issue of Britain's support for Ukraine.",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "e8088d63-a047-4502-90a7-75fb9da6d30c",
+        "title": "Ukraine claims big gains in south, but fears retreating Russians will turn Kherson into ‘city of death’",
+        "url": "https://www.cnn.com/2022/11/10/europe/kherson-gains-russia-retreat-intl/index.html",
+        "publication_date": "2022-11-10",
+        "text_sha256": "7b21cfe13bb3bd1c29b00231d25bb5094d718867adab2b5abb8601481700d5bf"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "Moscow on Wednesday said its troops would withdraw from the west bank of the Dnipro River, an area that includes Kherson city, in one of the biggest military setbacks for Russia since its invasion began.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Moscow on Wednesday said its troops would withdraw from the west bank of the Dnipro River, an area that includes Kherson city, in one of the biggest military setbacks for Russia since its invasion began.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "70c7aebb-5802-46ff-be57-8b9560d248e7",
+        "title": "Do not mistake Kherson retreat for a crack in Putin’s armour",
+        "url": "https://www.ft.com/content/01cdcc3e-22b9-4230-ac11-6c7056098f3f",
+        "publication_date": "2022-11-10",
+        "text_sha256": "3da890b46fc1e9ef25ba8627c5875c1a283fb51243c5115acc16360051ed5c13"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "The order that Russian troops should withdraw from the city of Kherson — the only regional centre they have managed to take since February — is the latest major defeat for Moscow in Ukraine.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The order that Russian troops should withdraw from the city of Kherson — the only regional centre they have managed to take since February — is the latest major defeat for Moscow in Ukraine.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "e89ffe2b-ffff-4ea4-b163-97539060d96a",
+        "title": "Минобороны сообщило о переходе на подготовленные позиции на левом берегу Днепра",
+        "url": "https://iz.ru/1423502/2022-11-10/minoborony-soobshchilo-o-perekhode-na-podgotovlennye-pozitcii-na-levom-beregu-dnepra",
+        "publication_date": "2022-11-10",
+        "text_sha256": "4dd10b231d140a5b5062947de8bb3b94abb493b2da85f4227b49573a3cd02022"
+      },
+      "claims": [
+        {
+          "id": "izvestia-01",
+          "text": "Решение по отводу войск из Херсона было принято после того, как командующий объединенной группировкой войск в районе проведения спецоперации Сергей Суровикин сообщил…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Izvestia",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Решение по отводу войск из Херсона было принято после того, как командующий объединенной группировкой войск в районе проведения спецоперации Сергей Суровикин сообщил",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "fdc914b9-2095-4eaf-9b3d-8ee005edd1df",
+        "title": "Russia Partially Withdraws From Kherson, DeSantis Rises, Fetterman Persists",
+        "url": "https://sputniknews.com/20221110/russia-partially-withdraws-from-kherson-desantis-rises-fetterman-persists-1103953508.html",
+        "publication_date": "2022-11-10",
+        "text_sha256": "e74278e4a1c6eb43ba8af7aeed9cd641ef2ed8e4006e6521720c56ec9f900004"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "Managing editor of Covert Action Magazine Jeremy Kuzmarov joins Misfits hosts Michelle Witte and John Kiriakou to discuss the Russia’s announcement that it was withdrawing from Kherson…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Managing editor of Covert Action Magazine Jeremy Kuzmarov joins Misfits hosts Michelle Witte and John Kiriakou to discuss the Russia’s announcement that it was withdrawing from Kherson",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "fba606ca-8a83-41eb-900f-65dc8faab1f2",
+        "title": "Politician expects Ukrainian army to focus on Zaporozhye after Russia’s Kherson pullback",
+        "url": "https://tass.com/politics/1534889",
+        "publication_date": "2022-11-10",
+        "text_sha256": "df95a00f2406923205a2e243b79659a01136a9b97931417b528685024a32a3b0"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "The Ukrainian Armed Forces will focus on the Zaporozhye Region following Russia’s withdrawal from the right bank of the Dnieper River, Chairman of the We Stand With Russia movement Vladimir Rogov told TASS on Thursday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The Ukrainian Armed Forces will focus on the Zaporozhye Region following Russia’s withdrawal from the right bank of the Dnieper River, Chairman of the We Stand With Russia movement Vladimir Rogov told TASS on Thursday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "cnn",
+      "target": "ft",
+      "source_claim": "cnn-01",
+      "target_claim": "ft-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “withdraw”, “kherson”, “moscow”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "china_daily",
+      "article_id": "e598f3cc-ed63-4c98-bf3a-b5b41b09033f",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "56a687ab-b8dd-4591-809d-e8cadccfa19b",
+      "outlet": "European Pravda",
+      "reason": "The article discusses the event in its headline or opening. Relevant matches include “withdrawing from Kherson”, “withdrawal from Kherson”, “Kherson”. The draft extractor found no usable event passage in the shortlisted articles."
+    },
+    {
+      "source": "global_times",
+      "article_id": "ee2a0f0d-fd5c-4c4a-b541-d17139f1abc5",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "ed5ff70e-e450-4aa7-ae49-902647ad740d",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-11-10",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "withdrawal",
+        "framing_dimension_label": "Withdrawal and repositioning of forces"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "censor",
+        "target": "cnn",
+        "source_claim": "censor-01",
+        "target_claim": "cnn-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "withdrawal",
+        "label": "Shared focus on withdrawal and repositioning of forces",
+        "shared_focus": "Withdrawal and repositioning of forces",
+        "source_lens": "Withdrawal and repositioning of forces",
+        "target_lens": "Withdrawal and repositioning of forces",
+        "reason": "The cited passages foreground this aspect through “withdrawing from” and “troops would withdraw”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "censor",
+        "target": "ft",
+        "source_claim": "censor-01",
+        "target_claim": "ft-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "withdrawal",
+        "label": "Shared focus on withdrawal and repositioning of forces",
+        "shared_focus": "Withdrawal and repositioning of forces",
+        "source_lens": "Withdrawal and repositioning of forces",
+        "target_lens": "Withdrawal and repositioning of forces",
+        "reason": "The cited passages foreground this aspect through “withdrawing from” and “withdraw from”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "censor",
+        "target": "izvestia",
+        "source_claim": "censor-01",
+        "target_claim": "izvestia-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "withdrawal",
+        "label": "Shared focus on withdrawal and repositioning of forces",
+        "shared_focus": "Withdrawal and repositioning of forces",
+        "source_lens": "Withdrawal and repositioning of forces",
+        "target_lens": "Withdrawal and repositioning of forces",
+        "reason": "The cited passages foreground this aspect through “withdrawing from” and “отводу войск”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F04",
+        "source": "censor",
+        "target": "sputnik",
+        "source_claim": "censor-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "withdrawal",
+        "label": "Shared focus on withdrawal and repositioning of forces",
+        "shared_focus": "Withdrawal and repositioning of forces",
+        "source_lens": "Withdrawal and repositioning of forces",
+        "target_lens": "Withdrawal and repositioning of forces",
+        "reason": "The cited passages foreground this aspect through “withdrawing from” and “withdrawing from”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F05",
+        "source": "cnn",
+        "target": "ft",
+        "source_claim": "cnn-01",
+        "target_claim": "ft-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "withdrawal",
+        "label": "Shared focus on withdrawal and repositioning of forces",
+        "shared_focus": "Withdrawal and repositioning of forces",
+        "source_lens": "Withdrawal and repositioning of forces",
+        "target_lens": "Withdrawal and repositioning of forces",
+        "reason": "The cited passages foreground this aspect through “troops would withdraw” and “withdraw from”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F06",
+        "source": "cnn",
+        "target": "izvestia",
+        "source_claim": "cnn-01",
+        "target_claim": "izvestia-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "withdrawal",
+        "label": "Shared focus on withdrawal and repositioning of forces",
+        "shared_focus": "Withdrawal and repositioning of forces",
+        "source_lens": "Withdrawal and repositioning of forces",
+        "target_lens": "Withdrawal and repositioning of forces",
+        "reason": "The cited passages foreground this aspect through “troops would withdraw” and “отводу войск”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F07",
+        "source": "cnn",
+        "target": "sputnik",
+        "source_claim": "cnn-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "withdrawal",
+        "label": "Shared focus on withdrawal and repositioning of forces",
+        "shared_focus": "Withdrawal and repositioning of forces",
+        "source_lens": "Withdrawal and repositioning of forces",
+        "target_lens": "Withdrawal and repositioning of forces",
+        "reason": "The cited passages foreground this aspect through “troops would withdraw” and “withdrawing from”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F08",
+        "source": "cnn",
+        "target": "tass",
+        "source_claim": "cnn-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "withdrawal",
+        "label": "Shared focus on withdrawal and repositioning of forces",
+        "shared_focus": "Withdrawal and repositioning of forces",
+        "source_lens": "Withdrawal and repositioning of forces",
+        "target_lens": "Withdrawal and repositioning of forces",
+        "reason": "The cited passages foreground this aspect through “troops would withdraw” and “withdrawal from”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F09",
+        "source": "ft",
+        "target": "izvestia",
+        "source_claim": "ft-01",
+        "target_claim": "izvestia-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "withdrawal",
+        "label": "Shared focus on withdrawal and repositioning of forces",
+        "shared_focus": "Withdrawal and repositioning of forces",
+        "source_lens": "Withdrawal and repositioning of forces",
+        "target_lens": "Withdrawal and repositioning of forces",
+        "reason": "The cited passages foreground this aspect through “withdraw from” and “отводу войск”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F10",
+        "source": "ft",
+        "target": "sputnik",
+        "source_claim": "ft-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "withdrawal",
+        "label": "Shared focus on withdrawal and repositioning of forces",
+        "shared_focus": "Withdrawal and repositioning of forces",
+        "source_lens": "Withdrawal and repositioning of forces",
+        "target_lens": "Withdrawal and repositioning of forces",
+        "reason": "The cited passages foreground this aspect through “withdraw from” and “withdrawing from”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F11",
+        "source": "izvestia",
+        "target": "sputnik",
+        "source_claim": "izvestia-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "withdrawal",
+        "label": "Shared focus on withdrawal and repositioning of forces",
+        "shared_focus": "Withdrawal and repositioning of forces",
+        "source_lens": "Withdrawal and repositioning of forces",
+        "target_lens": "Withdrawal and repositioning of forces",
+        "reason": "The cited passages foreground this aspect through “отводу войск” and “withdrawing from”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

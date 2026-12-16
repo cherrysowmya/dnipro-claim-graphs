@@ -1,0 +1,365 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-07-29",
+    "date": "2022-07-29",
+    "label": "US and Russia pursue talks over a prisoner exchange",
+    "description": "The negotiations put detained Americans and Russian prisoners at the centre of a bilateral dispute. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "dea99ed2-9838-4292-b04d-5a69e98f3918",
+        "title": "CNN Exclusive: Russian officials requested adding convicted murderer to Griner/Whelan prisoner swap",
+        "url": "https://www.cnn.com/2022/07/29/politics/griner-whelan-russia-murderer-request/index.html",
+        "publication_date": "2022-07-29",
+        "text_sha256": "2338977487cda92d6133634d00260b6367557f8ad22b7c08141a5e4678317249"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "\"I pressed the Kremlin to accept the substantial proposal that we put forth on the release of Paul Whelan and Brittney Griner,\" Blinken added.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "\"I pressed the Kremlin to accept the substantial proposal that we put forth on the release of Paul Whelan and Brittney Griner,\" Blinken added.",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "cnn-03",
+          "text": "The Russian Foreign Ministry said in a statement that Lavrov \"strongly suggested\" to Blinken that the United States should return to a mode of \"quiet diplomacy\" regarding a possible prisoner exchange \"without speculative information stuffing.\"",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The Russian Foreign Ministry said in a statement that Lavrov \"strongly suggested\" to Blinken that the United States should return to a mode of \"quiet diplomacy\" regarding a possible prisoner exchange \"without speculative information stuffing.\"",
+            "paragraphs": [
+              11
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "d6d0e2ee-ff79-4984-9d13-ded781c4c625",
+        "title": "Lavrov Urges 'Quiet Diplomacy' on Prisoner Swap During Phone Talk With Blinken",
+        "url": "https://sputniknews.com/20220729/blinken-says-had-frank-phone-talk-with-lavrov-on-prisoner-exchange-1097942717.html",
+        "publication_date": "2022-07-29",
+        "text_sha256": "df46a29462e474541774962986fc517ff488593d9e552d5e0fd01de7243b461f"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "Russian Foreign Minister Sergei Lavrov has suggested returning to \"quiet diplomacy\" when it comes to the prisoner exchange, as he held a phone conversation with US Secretary of State Antony Blinken at the latter's request.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russian Foreign Minister Sergei Lavrov has suggested returning to \"quiet diplomacy\" when it comes to the prisoner exchange, as he held a phone conversation with US Secretary of State Antony Blinken at the latter's request.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "53467da7-24d8-4c11-9b0a-442b5af2956f",
+        "title": "Blinken calls on Russia to accept US prisoner swap proposal in call with Lavrov",
+        "url": "https://tass.com/politics/1486767",
+        "publication_date": "2022-07-29",
+        "text_sha256": "e2b3380f6bd275c9f517e91001f50c7e014f36647dfca42a61b2b299b5309051"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "US Secretary of State Antony Blinken \"pressed\" Russia to accept Washington’s prisoner swap proposal in a phone call with Russian Foreign Minister Sergey Lavrov, as Blinken himself said at a press conference following US-Japanese talks in Washington on Friday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "US Secretary of State Antony Blinken \"pressed\" Russia to accept Washington’s prisoner swap proposal in a phone call with Russian Foreign Minister Sergey Lavrov, as Blinken himself said at a press conference following US-Japanese talks in Washington on Friday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "tass-02",
+          "text": "I pressed the Kremlin to accept the substantial proposal that we put forth on the release of Paul Whelan and Brittney Griner…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "I pressed the Kremlin to accept the substantial proposal that we put forth on the release of Paul Whelan and Brittney Griner",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "cnn",
+      "target": "sputnik",
+      "source_claim": "cnn-03",
+      "target_claim": "sputnik-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “diplomacy”, “suggested”, “exchange”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C02",
+      "source": "cnn",
+      "target": "tass",
+      "source_claim": "cnn-01",
+      "target_claim": "tass-02",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “substantial”, “brittney”, “proposal”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C03",
+      "source": "sputnik",
+      "target": "tass",
+      "source_claim": "sputnik-01",
+      "target_claim": "tass-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “secretary”, “minister”, “prisoner”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "e8e6bddf-2814-41a4-8ea7-4ac20e3e946d",
+      "outlet": "Censor.NET",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "0e69eaa1-3efb-4971-91cd-c5058faf4a03",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "f6f331c4-8f68-41f8-bdda-4979cf88b93e",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "cbddf818-c0d2-472a-8cf4-200c43064ff5",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "d1a7acc6-fef4-47ae-b04d-8dd084b37ccd",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "16e1cff8-a33b-41f7-8b16-f1b28c10a8d4",
+      "outlet": "Izvestia",
+      "reason": "The closest available article overlaps on “задержан*”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "fc4ba928-7feb-44a1-9ac6-ad3730faf376",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-07-29",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "prisoner_exchange",
+        "framing_dimension_label": "Exchange and release of prisoners"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "cnn",
+        "target": "sputnik",
+        "source_claim": "cnn-03",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "prisoner_exchange",
+        "label": "Shared focus on exchange and release of prisoners",
+        "shared_focus": "Exchange and release of prisoners",
+        "source_lens": "Exchange and release of prisoners",
+        "target_lens": "Exchange and release of prisoners",
+        "reason": "The cited passages foreground this aspect through “prisoner exchange” and “prisoner exchange”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "cnn",
+        "target": "tass",
+        "source_claim": "cnn-01",
+        "target_claim": "tass-02",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "prisoner_exchange",
+        "label": "Shared focus on exchange and release of prisoners",
+        "shared_focus": "Exchange and release of prisoners",
+        "source_lens": "Exchange and release of prisoners",
+        "target_lens": "Exchange and release of prisoners",
+        "reason": "The cited passages foreground this aspect through “release of Paul Whelan” and “release of Paul Whelan”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "sputnik",
+        "target": "tass",
+        "source_claim": "sputnik-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "prisoner_exchange",
+        "label": "Shared focus on exchange and release of prisoners",
+        "shared_focus": "Exchange and release of prisoners",
+        "source_lens": "Exchange and release of prisoners",
+        "target_lens": "Exchange and release of prisoners",
+        "reason": "The cited passages foreground this aspect through “prisoner exchange” and “prisoner swap”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

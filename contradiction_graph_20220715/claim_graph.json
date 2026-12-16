@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-07-15",
+    "date": "2022-07-15",
+    "label": "Russian missile attack on Dnipro",
+    "description": "Reporting on the strike describes the effects of the war on a major city away from the main front lines. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "08477c59-f87a-452d-8c86-781893fd6c31",
+        "title": "Air defense destroyed 4 X-101 missiles flying to Dnipro from Caspian Sea",
+        "url": "https://censor.net/en/news/3354437/air_defense_destroyed_4_x101_missiles_flying_to_dnipro_from_caspian_sea",
+        "publication_date": "2022-07-15",
+        "text_sha256": "7c0762eb914dce9e7c55ee99efbb7a5d9c0e96959aef01882be433a738f5567f"
+      },
+      "claims": [
+        {
+          "id": "censor-01",
+          "text": "On July 15, at about 10 p.m., the occupiers launched missile strikes against the city of Dnipro, some of the missiles were destroyed by the Ukrainian air defense.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "On July 15, at about 10 p.m., the occupiers launched missile strikes against the city of Dnipro, some of the missiles were destroyed by the Ukrainian air defense.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "94e270fc-6f36-417a-9dc1-340d51ecd1de",
+        "title": "ВКС РФ уничтожили около 300 националистов «Правого сектора» в Артемовске",
+        "url": "https://iz.ru/1365221/2022-07-15/vks-rf-unichtozhili-okolo-300-natcionalistov-pravogo-sektora-v-artemovske",
+        "publication_date": "2022-07-15",
+        "text_sha256": "4f858fccc9673ca39af91f28c1d308076c7b49bb86c423466973e34818fade17"
+      },
+      "claims": [
+        {
+          "id": "izvestia-01",
+          "text": "Кроме того, ВКС РФ высокоточным оружием уничтожили пять пунктов управления и узлов связи украинских военных в районах Прасковиевка в ДНР и Просяная Днепропетровской области.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Izvestia",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Кроме того, ВКС РФ высокоточным оружием уничтожили пять пунктов управления и узлов связи украинских военных в районах Прасковиевка в ДНР и Просяная Днепропетровской области.",
+            "paragraphs": [
+              3
+            ],
+            "language": "ru",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "kyivpost",
+      "label": "Kyiv Independent",
+      "short_label": "KI",
+      "country": "Ukraine",
+      "article": {
+        "id": "f9f250e1-1d8e-4fed-9bdf-ee9563202048",
+        "title": "Governor: 3 killed, 15 wounded after Russian missiles hit Dnipro.",
+        "url": "https://kyivindependent.com/governor-3-killed-15-wounded-after-russian-missiles-hit-dnipro/",
+        "publication_date": "2022-07-15",
+        "text_sha256": "7df575492c2e9aaab7533713bb7a3005ff3fe7a00f8b5df01c5eae82f0075047"
+      },
+      "claims": [
+        {
+          "id": "kyivpost-01",
+          "text": "When asked what concerned them most, 50% of Ukrainians cited corruption, while 40% cited Russia’s mass missile and drone attacks.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "When asked what concerned them most, 50% of Ukrainians cited corruption, while 40% cited Russia’s mass missile and drone attacks.",
+            "paragraphs": [
+              20
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "china_daily",
+      "article_id": "7c0aa3a4-feaf-4452-b9c1-7ab63c7a22e6",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "cnn",
+      "article_id": "d73775d0-7a82-4af6-b6bb-c94cf1d4080e",
+      "outlet": "CNN",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "fb0e1e85-7e4f-4821-b7a3-34611a65adc1",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "c0418178-1388-477c-9bdc-8a7d50c9a10f",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "df321f06-02dd-4ed7-9069-e1d5ebb44ace",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "sputnik",
+      "article_id": "f1a986e9-8e6b-48cb-b88d-234beaafc5d8",
+      "outlet": "Sputnik",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "tass",
+      "article_id": "f52be3fa-0d71-4117-a431-00d2487a427c",
+      "outlet": "TASS",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-07-15",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "military",
+        "framing_dimension_label": "Military operations"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "censor",
+        "target": "kyivpost",
+        "source_claim": "censor-01",
+        "target_claim": "kyivpost-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "military",
+        "label": "Shared focus on military operations",
+        "shared_focus": "Military operations",
+        "source_lens": "Military operations",
+        "target_lens": "Military operations",
+        "reason": "The cited passages foreground this aspect through “missile” and “missile”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2023-02-16",
+    "date": "2023-02-16",
+    "label": "Russia calls for a UN inquiry into the Nord Stream explosions",
+    "description": "Russia’s lower house called for a United Nations investigation into the pipeline explosions as governments and news outlets disputed recent allegations about responsibility. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "CD",
+      "country": "China",
+      "article": {
+        "id": "b673b88b-81bf-455f-87db-297a96adf6bf",
+        "title": "US owes an explanation after Nord Stream revelations",
+        "url": "https://www.chinadaily.com.cn/a/202302/16/WS63ed8655a31057c47ebaf167.html",
+        "publication_date": "2023-02-16",
+        "text_sha256": "e4648bfe3a410cf21033beae96054ef029d802350280809af281daa423d74632"
+      },
+      "claims": [
+        {
+          "id": "china_daily-01",
+          "text": "In Hersh’s article about How America Took Out The Nord Stream Pipeline , he reported that the CIA colluded with Norway to plant explosives on the underwater infrastructure project that was later detonated remotely.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "China Daily",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "In Hersh’s article about How America Took Out The Nord Stream Pipeline , he reported that the CIA colluded with Norway to plant explosives on the underwater infrastructure project that was later detonated remotely.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "GT",
+      "country": "China",
+      "article": {
+        "id": "07a50427-4a89-4f63-865e-f1e5c269790d",
+        "title": "Intl community calls on UN, Western media to investigate Nord Stream explosions",
+        "url": "https://www.globaltimes.cn/page/202302/1285623.shtml",
+        "publication_date": "2023-02-16",
+        "text_sha256": "dbb899de4a319fd75afc66977ed870da7dd0b3cacde2f2192769a4f1a2fb722d"
+      },
+      "claims": [
+        {
+          "id": "global_times-01",
+          "text": "Russia's call for the investigation came more than four months after the explosions, when a shocking report by US investigative journalist Seymour Hersh released on February 8, accusing the US of being the culprit behind the blasts…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russia's call for the investigation came more than four months after the explosions, when a shocking report by US investigative journalist Seymour Hersh released on February 8, accusing the US of being the culprit behind the blasts",
+            "paragraphs": [
+              4
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "global_times-03",
+          "text": "With the blast of the Nord Stream pipelines, the only remaining bridge to build common security in Europe was destroyed…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "With the blast of the Nord Stream pipelines, the only remaining bridge to build common security in Europe was destroyed",
+            "paragraphs": [
+              14
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "f73d002e-045e-47a1-9be6-9e64864defe7",
+        "title": "Russian State Duma Adopts Draft Appeal to UN on Nord Stream Explosions Investigation",
+        "url": "https://sputniknews.com/20230216/russian-state-duma-adopts-draft-appeal-to-un-on-nord-stream-explosions-investigation-1107497279.html",
+        "publication_date": "2023-02-16",
+        "text_sha256": "7a03feb7f08a7867a958ce7a630aac3af7754aed1b42437238c1c064e71f7734"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "On Wednesday, Russian Foreign Minister Sergey Lavrov said that Russia is preparing a special meeting of the UN Security Council (UNSC) on the need for an international investigation into the explosions at the Nord Stream pipelines.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "On Wednesday, Russian Foreign Minister Sergey Lavrov said that Russia is preparing a special meeting of the UN Security Council (UNSC) on the need for an international investigation into the explosions at the Nord Stream pipelines.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "a5d07e49-a099-4014-b264-65183f0411bf",
+        "title": "Russia believes Nord Stream explosions are international terrorist attacks — embassy to US",
+        "url": "https://tass.com/politics/1577077",
+        "publication_date": "2023-02-16",
+        "text_sha256": "bf02e09fc263afc0a844ba80644926a15dc5082832077c30e0d58642ad4f7753"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "Russia believes the explosions at the Nord Stream pipelines were attacks by international terrorists, Igor Girenko, a spokesman for the Russian embassy to the US, said in a statement on Wednesday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russia believes the explosions at the Nord Stream pipelines were attacks by international terrorists, Igor Girenko, a spokesman for the Russian embassy to the US, said in a statement on Wednesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "tass-02",
+          "text": "Investigative journalist Seymour Hersh on February 8 published an article where he said, citing a source, that explosives under the Russian Nord Stream 1 and 2 pipelines were planted by US Navy divers, helped by Norwegian specialists…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Investigative journalist Seymour Hersh on February 8 published an article where he said, citing a source, that explosives under the Russian Nord Stream 1 and 2 pipelines were planted by US Navy divers, helped by Norwegian specialists",
+            "paragraphs": [
+              7
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "ebd6731c-eb45-408b-83fe-14b60b8d9141",
+      "outlet": "Censor.NET",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "cnn",
+      "article_id": "db7e0877-b4e1-4431-b411-1b5d8eaf38c2",
+      "outlet": "CNN",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "d850955f-0df8-4a14-b4cc-0e0f5c81b161",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "03714b56-eac6-4ee4-a4ac-0b2703c07a27",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "fc271d4d-71dc-478d-a3fb-528b0c147aa9",
+      "outlet": "Izvestia",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "7877ceec-3afe-4318-97b6-670a5a09bf99",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available article overlaps on “explosions”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2023-02-16",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "accountability",
+        "framing_dimension_label": "Investigation and accountability"
+      },
+      {
+        "framing_dimension_id": "energy",
+        "framing_dimension_label": "Energy and infrastructure"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "china_daily",
+        "target": "global_times",
+        "source_claim": "china_daily-01",
+        "target_claim": "global_times-03",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “Pipeline” and “pipelines”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "china_daily",
+        "target": "sputnik",
+        "source_claim": "china_daily-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “Pipeline” and “pipelines”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "china_daily",
+        "target": "tass",
+        "source_claim": "china_daily-01",
+        "target_claim": "tass-02",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “Pipeline” and “pipelines”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F04",
+        "source": "global_times",
+        "target": "sputnik",
+        "source_claim": "global_times-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "accountability",
+        "label": "Shared focus on investigation and accountability",
+        "shared_focus": "Investigation and accountability",
+        "source_lens": "Investigation and accountability",
+        "target_lens": "Investigation and accountability",
+        "reason": "The cited passages foreground this aspect through “investigation” and “investigation”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F05",
+        "source": "global_times",
+        "target": "tass",
+        "source_claim": "global_times-01",
+        "target_claim": "tass-02",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "accountability",
+        "label": "Shared focus on investigation and accountability",
+        "shared_focus": "Investigation and accountability",
+        "source_lens": "Investigation and accountability",
+        "target_lens": "Investigation and accountability",
+        "reason": "The cited passages foreground this aspect through “investigation” and “Investigative”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F06",
+        "source": "sputnik",
+        "target": "tass",
+        "source_claim": "sputnik-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "energy",
+        "label": "Shared focus on energy and infrastructure",
+        "shared_focus": "Energy and infrastructure",
+        "source_lens": "Energy and infrastructure",
+        "target_lens": "Energy and infrastructure",
+        "reason": "The cited passages foreground this aspect through “pipelines” and “pipelines”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-09-07",
+    "date": "2022-09-07",
+    "label": "Russia says Xi and Putin will meet at the SCO summit",
+    "description": "The announcement sets up an in-person meeting between the leaders amid scrutiny of China’s position on the war. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "aeb95346-c529-4bbe-b266-75a6c4c6ea84",
+        "title": "Xi and Putin to meet in person next week, Russian envoy says: state media",
+        "url": "https://www.cnn.com/2022/09/07/china/xi-putin-meeting-uzbekistan-intl-hnk/index.html",
+        "publication_date": "2022-09-07",
+        "text_sha256": "48c98560bdbd3e005f322268cdd7ecaac87727f7d8f3b9becb72fdbd2f5a6bc3"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "Chinese leader Chinese leader Xi Jinping and Russian President Vladimir Putin will meet on the sidelines of a summit in Uzbekistan next week, Russia’s envoy to Beijing Andrey Denisov told reporters on Wednesday, according to Russian state news agency Tass.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Chinese leader Chinese leader Xi Jinping and Russian President Vladimir Putin will meet on the sidelines of a summit in Uzbekistan next week, Russia’s envoy to Beijing Andrey Denisov told reporters on Wednesday, according to Russian state news agency Tass.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "cc5d4142-f344-444d-8a63-675797ca80c2",
+        "title": "Putin and Xi Jinping to meet at SCO summit on September 15-16 — Russian envoy",
+        "url": "https://tass.com/politics/1503829",
+        "publication_date": "2022-09-07",
+        "text_sha256": "e70b6524ed169e8c7b098586ee0a09d68b03741078d55b0165f412e1435b0d2f"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "Russian President Vladimir Putin and his Chinese counterpart Xi Jinping will meet on the sidelines of the Shanghai Cooperation Organization (SCO) summit in Samarkand, Russian envoy to Beijing Andrey Denisov told reporters on Wednesday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russian President Vladimir Putin and his Chinese counterpart Xi Jinping will meet on the sidelines of the Shanghai Cooperation Organization (SCO) summit in Samarkand, Russian envoy to Beijing Andrey Denisov told reporters on Wednesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "cnn",
+      "target": "tass",
+      "source_claim": "cnn-01",
+      "target_claim": "tass-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “sidelines”, “vladimir”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "f496c3f8-e486-46a7-acf1-698b04e9ec67",
+      "outlet": "Censor.NET",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "4c895f2e-d98a-4a56-a019-88645af1fa49",
+      "outlet": "China Daily",
+      "reason": "The closest available article overlaps on “Xi Jinping”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "66335840-4990-4f8d-a756-b0fa763c8a30",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "ef22293e-adab-4a3c-98b7-1f1270d52277",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "a70f89f5-bd76-438e-880f-b9e9c7003b8c",
+      "outlet": "Global Times",
+      "reason": "The closest available article overlaps on “Xi Jinping”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "f9727f4a-b2d4-4f6c-ac5a-660c3ec476aa",
+      "outlet": "Izvestia",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "d54b9da0-0d45-4b8b-b41d-04d38a92645e",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "sputnik",
+      "article_id": "1bcee55a-bbdc-4a30-8d36-6014a310e883",
+      "outlet": "Sputnik",
+      "reason": "The article provides adjacent coverage through “SCO summit”, “Uzbekistan”. Its emphasis may differ from the selected event. The draft extractor found no usable event passage in the shortlisted articles."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-09-07",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [],
+    "edges": []
+  }
+}

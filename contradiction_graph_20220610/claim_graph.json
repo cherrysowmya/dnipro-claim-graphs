@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-06-10",
+    "date": "2022-06-10",
+    "label": "Debate over EU candidate status for Ukraine",
+    "description": "European officials weigh Ukraine’s application and the conditions for moving it forward. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "b68c5ec3-4e9f-40b7-9293-b67c17cd1ef5",
+        "title": "Decision to grant Ukraine status of candidate for EU membership will be turning point on its path to victory in war with Russia, - Stefanchuk",
+        "url": "https://censor.net/en/news/3347227/decision_to_grant_ukraine_status_of_candidate_for_eu_membership_will_be_turning_point_on_its_path_to",
+        "publication_date": "2022-06-10",
+        "text_sha256": "f6217e111b8a40aab44f7fcd5ccaade8a74c16f9e4425f9ac3c7e794c89ce0c9"
+      },
+      "claims": [
+        {
+          "id": "censor-01",
+          "text": "The decision to grant Ukraine the status of a candidate country for accession to the European Union could be a turning point on its path to victory in the war with the Russian Federation, said Verkhovna Rada Speaker Ruslan Stefanchuk.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The decision to grant Ukraine the status of a candidate country for accession to the European Union could be a turning point on its path to victory in the war with the Russian Federation, said Verkhovna Rada Speaker Ruslan Stefanchuk.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "censor-02",
+          "text": "According to the Ukrainian parliament's website, Stefanchuk stressed that the decision to grant Ukraine EU candidate status could be a turning point in the war and motivate every Ukrainian on his path to victory in the war with Russia.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "According to the Ukrainian parliament's website, Stefanchuk stressed that the decision to grant Ukraine EU candidate status could be a turning point in the war and motivate every Ukrainian on his path to victory in the war with Russia.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "512e0134-89c5-403c-832f-0c4040424daf",
+        "title": "Why countries are at odds over Ukraine’s EU candidate status",
+        "url": "https://www.ft.com/content/ceb2fcda-207e-49be-963d-b2ac54ae155b",
+        "publication_date": "2022-06-10",
+        "text_sha256": "536fbae55f59405c99ec79f986cac623a512e36641cab20fee55dc9f70c17cdc"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "Others argue Ukraine is so far from being in shape for EU membership that giving it candidate status would create unrealistic expectations.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Others argue Ukraine is so far from being in shape for EU membership that giving it candidate status would create unrealistic expectations.",
+            "paragraphs": [
+              50,
+              51
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "ft-03",
+          "text": "The risk Ukraine has run by pinning its hopes so firmly on attaining EU candidate status is that if",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The risk Ukraine has run by pinning its hopes so firmly on attaining EU candidate status is that if",
+            "paragraphs": [
+              72,
+              73
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "china_daily",
+      "article_id": "19387f15-f03a-4de3-b42c-074107e102cc",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "cnn",
+      "article_id": "c8e6228f-a3eb-4c71-bcc5-f16c37466fa2",
+      "outlet": "CNN",
+      "reason": "The closest available article overlaps on “European Commission”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "cfb1a617-6db3-4cfe-9cbf-b8013a7b3289",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "ed73134b-6274-45b0-ba46-e90748db1fd0",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "7b00680f-6f0c-4fd9-b835-8a389e2f0c6a",
+      "outlet": "Izvestia",
+      "reason": "The closest available article overlaps on “Евросоюз*”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "ecf9f9e1-ed0a-4b42-b3a3-5829059ef797",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "sputnik",
+      "article_id": "ddd6b2fe-43be-47ea-a681-97320b7dea24",
+      "outlet": "Sputnik",
+      "reason": "The closest available article overlaps on “European Commission”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "tass",
+      "article_id": "ffbbb8dd-d3c4-488f-8b24-ae65a4332e1b",
+      "outlet": "TASS",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-06-10",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "alliance_membership",
+        "framing_dimension_label": "Membership and accession decisions"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "censor",
+        "target": "ft",
+        "source_claim": "censor-02",
+        "target_claim": "ft-03",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "alliance_membership",
+        "label": "Shared focus on membership and accession decisions",
+        "shared_focus": "Membership and accession decisions",
+        "source_lens": "Membership and accession decisions",
+        "target_lens": "Membership and accession decisions",
+        "reason": "The cited passages foreground this aspect through “EU candidate status” and “EU candidate status”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

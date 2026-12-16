@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2023-11-16",
+    "date": "2023-11-16",
+    "label": "David Cameron visits Kyiv as UK foreign secretary",
+    "description": "Cameron’s first foreign visit in his new role brought renewed assurances of British support amid questions over Western backing for Ukraine. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "3fa68209-496b-4b14-b0af-0e6bbb6db524",
+        "title": "Great Britain will increase financial aid to Ukrainians, - Foreign Minister Cameron",
+        "url": "https://censor.net/en/news/3456004/great_britain_will_increase_financial_aid_to_ukrainians_foreign_minister_cameron",
+        "publication_date": "2023-11-16",
+        "text_sha256": "7b947ed1d0836084ecafc33a28225a22b7114a1bc588364b703e6d2ab5f200c4"
+      },
+      "claims": [
+        {
+          "id": "censor-01",
+          "text": "British Foreign Secretary David Cameron has announced new financial assistance to Ukrainians directly affected by the Russian invasion.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "British Foreign Secretary David Cameron has announced new financial assistance to Ukrainians directly affected by the Russian invasion.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "europeanpravda",
+      "label": "European Pravda",
+      "short_label": "EP",
+      "country": "Ukraine",
+      "article": {
+        "id": "fb221dd9-1c02-4733-bf2a-79f35415d480",
+        "title": "On Visit to Kyiv, UK Foreign Secretary Says Russia's Hopes of Waiting the War Out Are Vain",
+        "url": "https://www.eurointegration.com.ua/eng/news/2023/11/16/7173691/",
+        "publication_date": "2023-11-16",
+        "text_sha256": "fbe68d4fbcb6b6395d599ee750d8a80a59279e4c5cb67b782ba6a00aa4ff095d"
+      },
+      "claims": [
+        {
+          "id": "europeanpravda-01",
+          "text": "Newly appointed UK Foreign Secretary David Cameron has emphasised during his visit to Kyiv that support for Ukraine in the war unleashed by Russia will continue.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "European Pravda",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Newly appointed UK Foreign Secretary David Cameron has emphasised during his visit to Kyiv that support for Ukraine in the war unleashed by Russia will continue.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "6f509d49-52c0-43ae-bfcd-e232590e9e3e",
+        "title": "Новый глава МИД Великобритании Кэмерон первый зарубежный визит совершил в Киев",
+        "url": "https://iz.ru/1606097/2023-11-16/novyi-glava-mid-velikobritanii-kemeron-pervyi-zarubezhnyi-vizit-sovershil-v-kiev",
+        "publication_date": "2023-11-16",
+        "text_sha256": "e104b90c20bd8ae88c10fbea0e3b415b7f66a9c9f2024322810fcc6b8154dca3"
+      },
+      "claims": [
+        {
+          "id": "izvestia-01",
+          "text": "Новый глава МИД Великобритании Дэвид Кэмерон приехал с рабочим визитом в Киев, где встретился с президентом Украины Владимиром Зеленским.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Izvestia",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Новый глава МИД Великобритании Дэвид Кэмерон приехал с рабочим визитом в Киев, где встретился с президентом Украины Владимиром Зеленским.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "kyivpost",
+      "label": "Kyiv Independent",
+      "short_label": "KI",
+      "country": "Ukraine",
+      "article": {
+        "id": "517728f9-c504-422a-8dd5-c54ae2d06deb",
+        "title": "Zelensky meets new UK Foreign Secretary David Cameron",
+        "url": "https://kyivindependent.com/zelensky-meets-new-uk-foreign-secretary-david-cameron/",
+        "publication_date": "2023-11-16",
+        "text_sha256": "c6fcfda80e290f091738ebe0e68ee3e8a1d807386f461ab4582a6a19c5604121"
+      },
+      "claims": [
+        {
+          "id": "kyivpost-01",
+          "text": "President Volodymyr Zelensky met with newly-appointed U.K. Foreign Secretary David Cameron in Kyiv, Zelensky announced on Nov. 16.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "President Volodymyr Zelensky met with newly-appointed U.K. Foreign Secretary David Cameron in Kyiv, Zelensky announced on Nov. 16.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "65221b07-d1bb-49e7-964b-50d0a684f348",
+        "title": "Zelensky announces visit of new UK Foreign Secretary Cameron to Kiev",
+        "url": "https://tass.com/world/1707121",
+        "publication_date": "2023-11-16",
+        "text_sha256": "07e5a6afdf243d99c9bf3d14ea97fcf656746d0563a707c4eb10dd15a3fc0484"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "New UK Foreign Secretary David Cameron made his first visit to Kiev in this position, Ukrainian President Vladimir Zelensky said.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "New UK Foreign Secretary David Cameron made his first visit to Kiev in this position, Ukrainian President Vladimir Zelensky said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "censor",
+      "target": "kyivpost",
+      "source_claim": "censor-01",
+      "target_claim": "kyivpost-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “announced”, “secretary”, “cameron”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C02",
+      "source": "kyivpost",
+      "target": "tass",
+      "source_claim": "kyivpost-01",
+      "target_claim": "tass-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “secretary”, “zelensky”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "china_daily",
+      "article_id": "884eac6d-cdbf-4873-8ec3-0969ac8a8d3e",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "cnn",
+      "article_id": "bc31d940-4b60-4609-bad2-b1d49d67dc80",
+      "outlet": "CNN",
+      "reason": "The closest available article overlaps on “UK Foreign Secretary”, “David Cameron”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "ft",
+      "article_id": "249414a3-7ce9-4d68-a48c-7b568ed088a3",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "5c05366a-3ee9-43e7-bd51-6d9e7dc577ae",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "sputnik",
+      "article_id": "fc0b874f-2ef9-47a1-9da7-1cbd0ba0d287",
+      "outlet": "Sputnik",
+      "reason": "The article provides adjacent coverage through “UK Foreign Secretary”. Its emphasis may differ from the selected event. The draft extractor found no usable event passage in the shortlisted articles."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2023-11-16",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [],
+    "edges": []
+  }
+}

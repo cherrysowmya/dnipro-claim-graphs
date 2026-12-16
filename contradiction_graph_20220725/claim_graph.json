@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-07-25",
+    "date": "2022-07-25",
+    "label": "UK selected to host Eurovision on Ukraine’s behalf",
+    "description": "The decision shows how the war displaced a major cultural event Ukraine had earned the right to host. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "45489fdb-15e0-4d16-92a1-d2274d538a13",
+        "title": "UK to host next year's Eurovision on behalf of Ukraine",
+        "url": "https://www.cnn.com/2022/07/25/entertainment/eurovision-2023-uk-host-intl-scli-gbr/index.html",
+        "publication_date": "2022-07-25",
+        "text_sha256": "16c3cf25496d0f9bd69912e6e2d47950f8a61193edb88ddc550a65028383d87f"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "(CNN)The United Kingdom will host next year's Eurovision Song Contest on behalf of Ukraine, organizers the European Broadcasting Union (EBU) and the BBC confirmed on Monday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "(CNN)The United Kingdom will host next year's Eurovision Song Contest on behalf of Ukraine, organizers the European Broadcasting Union (EBU) and the BBC confirmed on Monday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "46345cd4-a3ca-4f9c-b99c-b680dde32fd8",
+        "title": "UK to Host Eurovision Song Contest in 2023 Instead of Ukraine",
+        "url": "https://sputniknews.com/20220725/uk-to-host-eurovision-song-contest-in-2023-instead-of-ukraine-1097779372.html",
+        "publication_date": "2022-07-25",
+        "text_sha256": "3620a2c41076438838fb807b8d292832c5a6aeb4bcac667f7b47f3e3299ca5a9"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "For the UK, hosting the Contest in 2023 will be the ninth time a Eurovision event is taking place in the country.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "For the UK, hosting the Contest in 2023 will be the ninth time a Eurovision event is taking place in the country.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "ec48ac60-217d-4c59-935f-5925d41f409e",
+        "title": "UK to host 2023 Eurovision Song Contest — European Broadcasting Union",
+        "url": "https://tass.com/society/1484523",
+        "publication_date": "2022-07-25",
+        "text_sha256": "a5b38da5a5aa392189c80582ca68cf299aed6b6750b7405595bdb3651f7331a4"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "The United Kingdom will host the 2023 Eurovision Song Contest on behalf of Ukraine, the European Broadcasting Union (EBU) said in a statement on Monday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The United Kingdom will host the 2023 Eurovision Song Contest on behalf of Ukraine, the European Broadcasting Union (EBU) said in a statement on Monday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "cnn",
+      "target": "tass",
+      "source_claim": "cnn-01",
+      "target_claim": "tass-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “broadcasting”, “eurovision”, “european”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "ff2364e3-39a2-4566-b014-df064a596908",
+      "outlet": "Censor.NET",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "e1319f2e-96ba-46c6-86bd-ad4e0f3d4c3a",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "ae7ea8c6-94cb-407a-aebf-3c84e5dc319c",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "be426529-9bae-44df-b62b-5fa683b53780",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "acb2ce64-66f8-47f3-815f-5e1c927b3013",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "f4800cd5-e8f7-4fc2-bbc1-4cbe0518d9e5",
+      "outlet": "Izvestia",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "8a3040e3-7f34-4961-8fa1-082394688757",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-07-25",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "cultural_events",
+        "framing_dimension_label": "Hosting and participation in cultural events"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "cnn",
+        "target": "tass",
+        "source_claim": "cnn-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "cultural_events",
+        "label": "Shared focus on hosting and participation in cultural events",
+        "shared_focus": "Hosting and participation in cultural events",
+        "source_lens": "Hosting and participation in cultural events",
+        "target_lens": "Hosting and participation in cultural events",
+        "reason": "The cited passages foreground this aspect through “Eurovision Song Contest” and “Eurovision Song Contest”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

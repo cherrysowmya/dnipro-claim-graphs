@@ -1,0 +1,524 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2023-03-22",
+    "date": "2023-03-22",
+    "label": "Xi Jinping and Vladimir Putin hold talks in Moscow",
+    "description": "The leaders’ meeting and joint statements drew attention to the bilateral relationship and to Beijing’s stated approach to ending the war in Ukraine. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "3b5d6616-530d-4a87-a676-cf291dd61e08",
+        "title": "Putin and Xi Jinping did not discuss \"Ukrainian peace plan\", but exchanged views on \"Chinese initiative\", - Peskov",
+        "url": "https://censor.net/en/news/3407319/putin_and_xi_jinping_did_not_discuss_ukrainian_peace_plan_but_exchanged_views_on_chinese_initiative",
+        "publication_date": "2023-03-22",
+        "text_sha256": "49a5bd23cfff379a4ab8b94d06197873751266ce9e3a4e9beb9ee3cfce39cf9f"
+      },
+      "claims": [
+        {
+          "id": "censor-01",
+          "text": "Russian President Vladimir Putin did not discuss Ukraine’s \"peace plan\" with his Chinese counterpart Xi Jinping.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russian President Vladimir Putin did not discuss Ukraine’s \"peace plan\" with his Chinese counterpart Xi Jinping.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "china_daily",
+      "label": "China Daily",
+      "short_label": "CD",
+      "country": "China",
+      "article": {
+        "id": "aee112ba-72b0-4d5f-bd6c-c6f9e4c67e23",
+        "title": "Xi, Putin vow to deepen strategic partnership in fruitful talks",
+        "url": "https://www.chinadaily.com.cn/a/202303/22/WS641a5ce2a31057c47ebb5d76.html",
+        "publication_date": "2023-03-22",
+        "text_sha256": "48ed7104c81c9a8dbdb3c0d068327d7c83825e51a16bf5cd69be9ec3aa3d6947"
+      },
+      "claims": [
+        {
+          "id": "china_daily-01",
+          "text": "MOSCOW -- Chinese President Xi Jinping and his Russian counterpart, Vladimir Putin, on Tuesday agreed to strengthen bilateral ties based on principles of good-neighborliness, friendship and win-win cooperation…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "China Daily",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "MOSCOW -- Chinese President Xi Jinping and his Russian counterpart, Vladimir Putin, on Tuesday agreed to strengthen bilateral ties based on principles of good-neighborliness, friendship and win-win cooperation",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "china_daily-02",
+          "text": "Describing Xi's state visit to Russia as \"a journey of friendship, cooperation and peace,\" experts have said that strengthening China-Russia relations will promote regional peace and stability while contributing to balancing the global strategic landscape.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "China Daily",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Describing Xi's state visit to Russia as \"a journey of friendship, cooperation and peace,\" experts have said that strengthening China-Russia relations will promote regional peace and stability while contributing to balancing the global strategic landscape.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "9ceab50d-393f-4403-8175-4c39eeead7d9",
+        "title": "How Xi and Putin’s new friendship could test the US",
+        "url": "https://www.cnn.com/2023/03/22/politics/xi-putin-us-relationship/index.html",
+        "publication_date": "2023-03-22",
+        "text_sha256": "53a13b88cf10600f492c69a28210ce033abc48f6146fed2a88ae947b35204197"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "In order to puncture the choreography of unity in Moscow this week, the White House mounted a public relations counter-offensive during the Xi-Putin summit.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "In order to puncture the choreography of unity in Moscow this week, the White House mounted a public relations counter-offensive during the Xi-Putin summit.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "GT",
+      "country": "China",
+      "article": {
+        "id": "5f71cd20-be70-40cf-9436-7296153befc4",
+        "title": "China, Russia deepen Comprehensive Strategic Partnership of Coordination for the New Era, stress talks as solution to Ukraine crisis in joint statement",
+        "url": "https://www.globaltimes.cn/page/202303/1287726.shtml",
+        "publication_date": "2023-03-22",
+        "text_sha256": "ce92aca50a98ff215b51247766513a2a03cf4b9b68333fb48f2318cca35f202a"
+      },
+      "claims": [
+        {
+          "id": "global_times-01",
+          "text": "China-Russia relations go far beyond the bilateral scope and are crucial to the world and the future of mankind, Chinese President Xi Jinping made the remarks when jointly meeting the press with Russian President Vladimir Putin on Tuesday…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "China-Russia relations go far beyond the bilateral scope and are crucial to the world and the future of mankind, Chinese President Xi Jinping made the remarks when jointly meeting the press with Russian President Vladimir Putin on Tuesday",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "global_times-03",
+          "text": "Xi continued his state visit in Russia, meeting with Putin and Prime Minister Mikhail Mishustin on Tuesday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Xi continued his state visit in Russia, meeting with Putin and Prime Minister Mikhail Mishustin on Tuesday.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "5d4675c0-266a-478f-8ce2-43739641fefc",
+        "title": "Путин и Си Цзиньпин не обсуждали украинский мирный план",
+        "url": "https://iz.ru/1486842/2023-03-22/putin-i-si-tczinpin-ne-obsuzhdali-ukrainskii-mirnyi-plan",
+        "publication_date": "2023-03-22",
+        "text_sha256": "29fad24e2a8e8a0d91b6d9a2a258c146a91c4fb204f3aaa2ec99be398f41128f"
+      },
+      "claims": [
+        {
+          "id": "izvestia-01",
+          "text": "Президент России Владимир Путин и председатель КНР Си Цзиньпин на переговорах в Москве не обсуждали украинский мирный план, лидеры обменялись мнениями по положениям китайского мирного плана.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Izvestia",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Президент России Владимир Путин и председатель КНР Си Цзиньпин на переговорах в Москве не обсуждали украинский мирный план, лидеры обменялись мнениями по положениям китайского мирного плана.",
+            "paragraphs": [
+              1
+            ],
+            "language": "ru",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "kyivpost",
+      "label": "Kyiv Independent",
+      "short_label": "KI",
+      "country": "Ukraine",
+      "article": {
+        "id": "091c43e3-cc31-42f7-9751-75322658fd29",
+        "title": "ISW: Evidence suggests Putin has not been able to secure no-limits bilateral partnership with China",
+        "url": "https://kyivindependent.com/isw-evidence-suggests-putin-has-not-been-able-to-secure-no-limits-bilateral-partnership-with-china/",
+        "publication_date": "2023-03-22",
+        "text_sha256": "63dc5e1fe4bd095d019447ef59224084f6b9b7b2582f931147a76964869759bd"
+      },
+      "claims": [
+        {
+          "id": "kyivpost-01",
+          "text": "Russian President Vladimir Putin and Chinese President Xi Jinping signed a joint statement on deepening partnership and strategic cooperation on March 21, which stressed that Russian–Chinese relations are comprehensive, strategic, and \"at the highest level in history.\"",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russian President Vladimir Putin and Chinese President Xi Jinping signed a joint statement on deepening partnership and strategic cooperation on March 21, which stressed that Russian–Chinese relations are comprehensive, strategic, and \"at the highest level in history.\"",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "ee385fd8-f5f3-4800-b566-a6026df2ab3b",
+        "title": "Xi-Putin Meeting Marks Tectonic Geopolitical Shift Which West Not Ready for",
+        "url": "https://sputniknews.com/20230322/xi-putin-meeting-marks-tectonic-geopolitical-shift-which-west-not-ready-for-1108697550.html",
+        "publication_date": "2023-03-22",
+        "text_sha256": "bfaff812208e7fb3146e01220b3035f7ee9ab09dce3931ab558c9cf2eb492937"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "It pointed out that Moscow reaffirmed its commitment to the resumption of peace talks as soon as possible and welcomed China's \"willingness to play a positive role for the political and diplomatic settlement of the Ukraine crisis.\"In February…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "It pointed out that Moscow reaffirmed its commitment to the resumption of peace talks as soon as possible and welcomed China's \"willingness to play a positive role for the political and diplomatic settlement of the Ukraine crisis.\"In February",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "999f8df5-df59-4e57-b981-9b8c974529e6",
+        "title": "Russia, China calling on US to de-escalate things, Americans going other way — diplomat",
+        "url": "https://tass.com/politics/1592759",
+        "publication_date": "2023-03-22",
+        "text_sha256": "ff77dbefbb8dc247bed2c3efd1c67af551820f3cdaa0e5df391f5064d64924c8"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "While Russian President Vladimir Putin and Chinese leader Xi Jinping are calling on the United States to de-escalate things, the opposite is taking place, Russian Deputy Foreign Minister Sergey Ryabkov told reporters on Wednesday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "While Russian President Vladimir Putin and Chinese leader Xi Jinping are calling on the United States to de-escalate things, the opposite is taking place, Russian Deputy Foreign Minister Sergey Ryabkov told reporters on Wednesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "censor",
+      "target": "china_daily",
+      "source_claim": "censor-01",
+      "target_claim": "china_daily-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “counterpart”, “president”, “vladimir”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "europeanpravda",
+      "article_id": "0d0811b4-489a-41f1-b8b7-6caa0c34e6b7",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "49bb1bb4-eeab-4a30-9c5e-8bcbde334716",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2023-03-22",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "diplomacy",
+        "framing_dimension_label": "Diplomacy and negotiations"
+      },
+      {
+        "framing_dimension_id": "diplomatic_visits",
+        "framing_dimension_label": "Diplomatic visits and leader-level meetings"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "censor",
+        "target": "izvestia",
+        "source_claim": "censor-01",
+        "target_claim": "izvestia-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "diplomacy",
+        "label": "Shared focus on diplomacy and negotiations",
+        "shared_focus": "Diplomacy and negotiations",
+        "source_lens": "Diplomacy and negotiations",
+        "target_lens": "Diplomacy and negotiations",
+        "reason": "The cited passages foreground this aspect through “peace plan” and “переговорах”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "china_daily",
+        "target": "global_times",
+        "source_claim": "china_daily-02",
+        "target_claim": "global_times-03",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "diplomatic_visits",
+        "label": "Shared focus on diplomatic visits and leader-level meetings",
+        "shared_focus": "Diplomatic visits and leader-level meetings",
+        "source_lens": "Diplomatic visits and leader-level meetings",
+        "target_lens": "Diplomatic visits and leader-level meetings",
+        "reason": "The cited passages foreground this aspect through “state visit” and “state visit”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "izvestia",
+        "target": "sputnik",
+        "source_claim": "izvestia-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "diplomacy",
+        "label": "Shared focus on diplomacy and negotiations",
+        "shared_focus": "Diplomacy and negotiations",
+        "source_lens": "Diplomacy and negotiations",
+        "target_lens": "Diplomacy and negotiations",
+        "reason": "The cited passages foreground this aspect through “переговорах” and “peace talks”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

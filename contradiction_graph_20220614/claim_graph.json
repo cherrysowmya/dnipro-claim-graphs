@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-06-14",
+    "date": "2022-06-14",
+    "label": "Biden proposes temporary silos for Ukrainian grain",
+    "description": "The proposal illustrates a land route considered while Ukrainian seaports faced a blockade. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "09600460-7a13-4c2f-89ee-b7c0b56b26d9",
+        "title": "U.S. will help build temporary grain elevators to export grain from Ukraine, - Biden",
+        "url": "https://censor.net/en/news/3347947/us_will_help_build_temporary_grain_elevators_to_export_grain_from_ukraine_biden",
+        "publication_date": "2022-06-14",
+        "text_sha256": "4857adb6387169e2000f1884c41da0d000c852a776589192e54a9d504b309e9a"
+      },
+      "claims": [
+        {
+          "id": "censor-01",
+          "text": "The United States is working with European allies to remove grain from Ukraine by rail, in particular by building grain storage facilities at the Ukrainian border.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The United States is working with European allies to remove grain from Ukraine by rail, in particular by building grain storage facilities at the Ukrainian border.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "censor-02",
+          "text": "As reported, EU governments will consider providing Ukraine with temporary storage facilities for grain to help preserve the harvest and ensure future supplies to world markets.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "As reported, EU governments will consider providing Ukraine with temporary storage facilities for grain to help preserve the harvest and ensure future supplies to world markets.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "kyivpost",
+      "label": "Kyiv Independent",
+      "short_label": "KI",
+      "country": "Ukraine",
+      "article": {
+        "id": "9bc58934-f5d6-4cbe-acd6-824e544d78f8",
+        "title": "Biden: US to build silos on Polish border to export Ukrainian grain.",
+        "url": "https://kyivindependent.com/biden-us-to-build-silos-on-polish-border-to-export-ukrainian-grain/",
+        "publication_date": "2022-06-14",
+        "text_sha256": "de23214b86a57dadccc1bdbea49e4d285520996310786ff501136387d5f7737f"
+      },
+      "claims": [
+        {
+          "id": "kyivpost-01",
+          "text": "The plan is to speed up grain exports by rail since Russia has blocked Ukraine's Black Sea ports.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The plan is to speed up grain exports by rail since Russia has blocked Ukraine's Black Sea ports.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "kyivpost-02",
+          "text": "This could help Ukraine to export 20 million tons of grain stuck in the country due to the war, U.S. President Joe Biden said.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "This could help Ukraine to export 20 million tons of grain stuck in the country due to the war, U.S. President Joe Biden said.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "e3ebb848-c243-4e7c-84b0-f896bbacf90c",
+        "title": "LIVE UPDATES: Biden Says He Has Plan to Build Temporary Silos on Ukraine Borders to Export Grain",
+        "url": "https://sputniknews.com/20220614/live-updates-ukrainian-forces-target-donbass-town-with-grad-rockets-1096294137.html",
+        "publication_date": "2022-06-14",
+        "text_sha256": "cccb5cd1c35880e26dd93f46d3d9c44f4758caa7f5984092bec385800394dbad"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "Biden Says Has Plan to Build Temporary Silos on Ukraine Borders to Export Grain",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Biden Says Has Plan to Build Temporary Silos on Ukraine Borders to Export Grain",
+            "paragraphs": [
+              40
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "china_daily",
+      "article_id": "69fe5d80-75cd-43dc-bdd4-5e5775a1ec39",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "cnn",
+      "article_id": "ea7703e3-82b3-41ac-8e1b-ca73adaddb98",
+      "outlet": "CNN",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "9b7d944c-cf05-4cd8-91d0-e94578770fa1",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "f066dacb-645d-43dc-a0dc-754af5b80e78",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "8b304ec7-1df3-4f9a-bf70-8091d04164d7",
+      "outlet": "Global Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "3ed94450-eae9-4a1f-8d53-27fd7595cc54",
+      "outlet": "Izvestia",
+      "reason": "The closest available article overlaps on “зерн*”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "tass",
+      "article_id": "f9520a1d-ff56-4650-838a-edb5ab8177a4",
+      "outlet": "TASS",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-06-14",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "food",
+        "framing_dimension_label": "Food supplies and shipping"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "censor",
+        "target": "kyivpost",
+        "source_claim": "censor-01",
+        "target_claim": "kyivpost-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “grain” and “grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "censor",
+        "target": "sputnik",
+        "source_claim": "censor-02",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “grain” and “Grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "kyivpost",
+        "target": "sputnik",
+        "source_claim": "kyivpost-02",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "food",
+        "label": "Shared focus on food supplies and shipping",
+        "shared_focus": "Food supplies and shipping",
+        "source_lens": "Food supplies and shipping",
+        "target_lens": "Food supplies and shipping",
+        "reason": "The cited passages foreground this aspect through “grain” and “Grain”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

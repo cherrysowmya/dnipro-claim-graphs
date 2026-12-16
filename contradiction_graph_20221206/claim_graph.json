@@ -1,0 +1,302 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-12-06",
+    "date": "2022-12-06",
+    "label": "Western price cap on Russian oil takes effect",
+    "description": "The new limit on prices for Russian seaborne oil brought scrutiny of shipping, enforcement, and revenue effects as governments and markets responded. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "a1624c03-2d77-4d09-89e3-09c244a98c25",
+        "title": "US oil plunges below $75 for first time since just before Christmas",
+        "url": "https://www.cnn.com/2022/12/06/business/oil-prices-gas-russia-embargo/index.html",
+        "publication_date": "2022-12-06",
+        "text_sha256": "c8cb0a3dc2d91f49032afc9d15b81ed9eb9093f3b1e9b46d101913d7e1b0ecb8"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "The European Union imposed a ban on seaborne oil imports from Russia on Monday, while the West placed a $60 cap on Russian oil.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The European Union imposed a ban on seaborne oil imports from Russia on Monday, while the West placed a $60 cap on Russian oil.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "ft",
+      "label": "Financial Times",
+      "short_label": "FT",
+      "country": "United Kingdom",
+      "article": {
+        "id": "a2cff44e-bc3a-464d-9791-29f916e89fa0",
+        "title": "How the G7’s oil price cap blocked the Bosphorus",
+        "url": "https://www.ft.com/content/dc40a88f-7d20-4a17-a37c-332f35b65942",
+        "publication_date": "2022-12-06",
+        "text_sha256": "6de1b97417ada3956118ce80abfc8240598fdc0f37f91c84ac738cccf8f89d87"
+      },
+      "claims": [
+        {
+          "id": "ft-01",
+          "text": "By Tuesday afternoon, less than 48 hours after the EU sanctions and associated price cap on Russian oil came into effect…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Financial Times",
+              "role": "Reporting outlet",
+              "country": "United Kingdom",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "By Tuesday afternoon, less than 48 hours after the EU sanctions and associated price cap on Russian oil came into effect",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "GT",
+      "country": "China",
+      "article": {
+        "id": "8c453024-6634-429a-be3d-d83c4b9e369f",
+        "title": "Western oil price cap to intensify conflict with Russia, undermine global recovery",
+        "url": "https://www.globaltimes.cn/page/202212/1281215.shtml",
+        "publication_date": "2022-12-06",
+        "text_sha256": "32c167c1f2d526ba607819e48f1172414f647e4b81b0c07fc12780f164d79ac0"
+      },
+      "claims": [
+        {
+          "id": "global_times-01",
+          "text": "Russia, albeit under pressure of the act's fallout on its economy, is unlikely to give in to the West-imposed price ceiling.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russia, albeit under pressure of the act's fallout on its economy, is unlikely to give in to the West-imposed price ceiling.",
+            "paragraphs": [
+              5
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "ee933899-9f8b-418e-997c-d11aa3c936f6",
+        "title": "Which Countries Can Officially Dodge Compliance With G7 Price Cap on Russian Oil?",
+        "url": "https://sputniknews.com/20221206/which-countries-can-officially-dodge-compliance-with-g7-price-cap-on-russias-oil-1105084522.html",
+        "publication_date": "2022-12-06",
+        "text_sha256": "e3c5b3c00b47180e9b3e35f2d2d755f83e9788ac397816f0aabcacbb0d683889"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "When asked to comment on the effect that capping the price of Russian oil would have on India, the official gave the curt reply, \"None\".",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "When asked to comment on the effect that capping the price of Russian oil would have on India, the official gave the curt reply, \"None\".",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "83a50069-ddbd-4d19-ae92-9cea55ea9825",
+        "title": "‘Cutting the branch they’re sitting on’: Russian diplomat slams US-led West’s price cap",
+        "url": "https://tass.com/politics/1546443",
+        "publication_date": "2022-12-06",
+        "text_sha256": "290d88882a8e5e6628723f7ba065457537911226c727b26a8d843e3494cfa427"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "By imposing the much-talked-about price cap on Russian oil, the United States and European countries are \"cutting the branch they're sitting on\" Russian Deputy Foreign Minister Sergey Ryabkov told reporters on Tuesday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "By imposing the much-talked-about price cap on Russian oil, the United States and European countries are \"cutting the branch they're sitting on\" Russian Deputy Foreign Minister Sergey Ryabkov told reporters on Tuesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "ffd662d2-dbe9-4929-b595-d1cab9a99459",
+      "outlet": "Censor.NET",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "d4dd0e98-b159-45a4-9e0f-468b651d2b01",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "726fba41-4ab3-43b2-8db4-3ad286c33dfe",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "izvestia",
+      "article_id": "ff1de068-eca6-41c3-9f0c-84014bd62094",
+      "outlet": "Izvestia",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "kyivpost",
+      "article_id": "f85931a9-83d4-4195-8da9-bc47207f36fb",
+      "outlet": "Kyiv Independent",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "claim_edge_note": "No passages met the automated comparison threshold. Review the articles for other comparable claims.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-12-06",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "oil_price_limits",
+        "framing_dimension_label": "Limits on oil prices"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "ft",
+        "target": "tass",
+        "source_claim": "ft-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "oil_price_limits",
+        "label": "Shared focus on limits on oil prices",
+        "shared_focus": "Limits on oil prices",
+        "source_lens": "Limits on oil prices",
+        "target_lens": "Limits on oil prices",
+        "reason": "The cited passages foreground this aspect through “price cap on Russian oil” and “price cap on Russian oil”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}

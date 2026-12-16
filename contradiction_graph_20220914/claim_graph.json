@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2022-09-14",
+    "date": "2022-09-14",
+    "label": "Zelenskyy visits recently retaken Izium",
+    "description": "The visit put the damage in Izium and the recent Ukrainian advance in Kharkiv region in view after months of Russian occupation. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "censor",
+      "label": "Censor.NET",
+      "short_label": "Censor.NET",
+      "country": "Ukraine",
+      "article": {
+        "id": "535950dc-958c-4f00-b0a3-f30db448e3bb",
+        "title": "Zelensky came to Izium, liberated from Russian occupiers. PHOTOS",
+        "url": "https://censor.net/en/photo_news/3367040/zelensky_came_to_izium_liberated_from_russian_occupiers_photos",
+        "publication_date": "2022-09-14",
+        "text_sha256": "e040f37cfae8be35063e3abce056c8346e5b50a6c36f9cb60513e69cc9fd55b7"
+      },
+      "claims": [
+        {
+          "id": "censor-01",
+          "text": "President Volodymyr Zelensky visited Izium in the Kharkiv region, liberated from the Russian occupiers.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Censor.NET",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "President Volodymyr Zelensky visited Izium in the Kharkiv region, liberated from the Russian occupiers.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    },
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "b5c8df68-74be-4deb-b566-4938b141400b",
+        "title": "Zelensky ‘shocked’ by destruction in newly liberated city of Izium, following months of Russian occupation",
+        "url": "https://www.cnn.com/2022/09/14/europe/russia-ukraine-zelensky-izium-kharkiv-intl/index.html",
+        "publication_date": "2022-09-14",
+        "text_sha256": "7fa26ab9c04b9c313faf5e764747d41ceeb80aece845e1a498426620a1a964ad"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "Ukrainian President Volodymyr Zelensky visited newly liberated Izium in the northeastern region of Kharkiv on Wednesday, five days after the country’s forces recaptured the city.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Ukrainian President Volodymyr Zelensky visited newly liberated Izium in the northeastern region of Kharkiv on Wednesday, five days after the country’s forces recaptured the city.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "ef6d27b0-3264-462b-8b77-1b4b2c44021c",
+        "title": "Украинские СМИ сообщили о прибытии Зеленского в Изюм",
+        "url": "https://iz.ru/1395242/2022-09-14/ukrainskie-smi-soobshchili-o-pribytii-zelenskogo-v-izium",
+        "publication_date": "2022-09-14",
+        "text_sha256": "caf1738f9cf66162f0fc35e9ffa4b4c40a1ae6f5fb239e69f443fd886aabbb70"
+      },
+      "claims": [
+        {
+          "id": "izvestia-01",
+          "text": "Между тем у ряда пользователей визит Зеленского в Изюм и последующая фотосессия вызвали недоумение.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Izvestia",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Между тем у ряда пользователей визит Зеленского в Изюм и последующая фотосессия вызвали недоумение.",
+            "paragraphs": [
+              5
+            ],
+            "language": "ru",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "kyivpost",
+      "label": "Kyiv Independent",
+      "short_label": "KI",
+      "country": "Ukraine",
+      "article": {
+        "id": "bd6f3b9a-8600-48a3-908d-bb7592644367",
+        "title": "Zelensky visits recently liberated Izium, Kharkiv Oblast.",
+        "url": "https://kyivindependent.com/zelensky-visits-recently-liberated-izium-kharkiv-oblast/",
+        "publication_date": "2022-09-14",
+        "text_sha256": "fb40e7b0fcd654701ebb19d4f8f76f945dd3658228a70e20ad2c52dc7a46413a"
+      },
+      "claims": [
+        {
+          "id": "kyivpost-01",
+          "text": "Together with Chief of Staff Andriy Yermak and members of Ukraine's Armed Forces, President Volodymyr Zelensky visited Izium on Sept.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Together with Chief of Staff Andriy Yermak and members of Ukraine's Armed Forces, President Volodymyr Zelensky visited Izium on Sept.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "censor",
+      "target": "cnn",
+      "source_claim": "censor-01",
+      "target_claim": "cnn-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “liberated”, “president”, “volodymyr”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C02",
+      "source": "censor",
+      "target": "kyivpost",
+      "source_claim": "censor-01",
+      "target_claim": "kyivpost-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “volodymyr”, “zelensky”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "china_daily",
+      "article_id": "e44d65d8-a973-4ab1-b321-83ef8f1d7e01",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "868c815d-f745-4ceb-9f93-d4a86302744d",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "0d964b11-352d-4aae-82db-805cd86b1ebb",
+      "outlet": "Financial Times",
+      "reason": "The closest available article overlaps on “Izyum”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "global_times",
+      "article_id": "0d5d46f1-de84-436e-a718-69f7d4fc3810",
+      "outlet": "Global Times",
+      "reason": "The closest available article overlaps on “counteroffensive”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "sputnik",
+      "article_id": "aa0522a7-751a-4214-9840-10700a429aef",
+      "outlet": "Sputnik",
+      "reason": "The closest available article overlaps on “counteroffensive”, with insufficient evidence to connect it to this event."
+    },
+    {
+      "source": "tass",
+      "article_id": "6ebbab6a-d7b4-43b7-bc35-8110711224eb",
+      "outlet": "TASS",
+      "reason": "The closest available article overlaps on “Izyum”, with insufficient evidence to connect it to this event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "framing_edge_note": "No pair met the automated shared-emphasis threshold. Review the passages for other framing connections.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2022-09-14",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [],
+    "edges": []
+  }
+}

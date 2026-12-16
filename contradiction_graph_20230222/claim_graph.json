@@ -1,0 +1,716 @@
+{
+  "schema_version": "1.2",
+  "event": {
+    "id": "dnipro-2023-02-22",
+    "date": "2023-02-22",
+    "label": "Russia moves to suspend participation in New START",
+    "description": "The move and reactions from Washington focused attention on the future of US–Russian arms control and strategic stability during the war in Ukraine. Selected articles were published on this date."
+  },
+  "topics": [
+    {
+      "id": "event_coverage",
+      "label": "Event coverage"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cnn",
+      "label": "CNN",
+      "short_label": "CNN",
+      "country": "United States",
+      "article": {
+        "id": "885918f1-2855-45d8-a53e-159182d32e5a",
+        "title": "Biden’s momentous 72 hours in Europe steels the West for the next stage of Russia’s war in Ukraine",
+        "url": "https://www.cnn.com/2023/02/22/politics/joe-biden-european-trip-ukraine-war/index.html",
+        "publication_date": "2023-02-22",
+        "text_sha256": "df0eff6f9b4d60fb1f6db1d67f78c7532d0f66a186e085ee7892a78324d26a3f"
+      },
+      "claims": [
+        {
+          "id": "cnn-01",
+          "text": "On Wednesday, Biden said it was a “big mistake” for Putin to announce that he was suspending his country’s participation in the New START nuclear arms reduction treaty.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "CNN",
+              "role": "Reporting outlet",
+              "country": "United States",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "On Wednesday, Biden said it was a “big mistake” for Putin to announce that he was suspending his country’s participation in the New START nuclear arms reduction treaty.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": true
+        }
+      ]
+    },
+    {
+      "id": "global_times",
+      "label": "Global Times",
+      "short_label": "GT",
+      "country": "China",
+      "article": {
+        "id": "a6f55032-8dbc-4af3-b0d8-011e7a3f7889",
+        "title": "Russia suspends participation in New START nuclear arms control pact",
+        "url": "https://www.globaltimes.cn/page/202302/1286046.shtml",
+        "publication_date": "2023-02-22",
+        "text_sha256": "07c75d904f5d3ebdd6aa42ff1168d776d6c8ef908811c0628b8220cb2c864afa"
+      },
+      "claims": [
+        {
+          "id": "global_times-01",
+          "text": "Russian President Vladimir Putin announced the suspension of Russia's participation in New START, the last remaining nuclear arms control pact with the US, in his State of the Nation Address to the Federal Assembly on Tuesday…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russian President Vladimir Putin announced the suspension of Russia's participation in New START, the last remaining nuclear arms control pact with the US, in his State of the Nation Address to the Federal Assembly on Tuesday",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "global_times-02",
+          "text": "Following Putin's announcement, the Russian Foreign Ministry said that despite the decision to suspend its participation in New START, Russia will continue to comply with its quantitative limits…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Following Putin's announcement, the Russian Foreign Ministry said that despite the decision to suspend its participation in New START, Russia will continue to comply with its quantitative limits",
+            "paragraphs": [
+              8
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "global_times-03",
+          "text": "The significance for world peace of the New START treaty is that it has a verification mechanism that will, to a certain extent, increase arms control and prevent a nuclear arms race, enhance stability among world nuclear powers…",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Global Times",
+              "role": "Reporting outlet",
+              "country": "China",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The significance for world peace of the New START treaty is that it has a verification mechanism that will, to a certain extent, increase arms control and prevent a nuclear arms race, enhance stability among world nuclear powers",
+            "paragraphs": [
+              10
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "izvestia",
+      "label": "Izvestia",
+      "short_label": "Izvestia",
+      "country": "Russia",
+      "article": {
+        "id": "e26052b8-3626-4ffa-b366-5bf5ed36d674",
+        "title": "Боррель оценил возможность завершить конфликт на Украине путем отказа от оружия",
+        "url": "https://iz.ru/1474249/2023-02-22/borrel-otcenil-vozmozhnost-zavershit-konflikt-na-ukraine-putem-otkaza-ot-oruzhiia",
+        "publication_date": "2023-02-22",
+        "text_sha256": "7c8b107ef81710a5d52350a67fecd21585fbb48e52797a0fb5501f7f06e4d2c7"
+      },
+      "claims": [
+        {
+          "id": "izvestia-01",
+          "text": "В интервью радиостанции он также прокомментировал приостановку участия России в Договоре о мерах по дальнейшему сокращению и ограничению стратегических наступательных вооружений (ДСНВ, СНВ-3).",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Izvestia",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "В интервью радиостанции он также прокомментировал приостановку участия России в Договоре о мерах по дальнейшему сокращению и ограничению стратегических наступательных вооружений (ДСНВ, СНВ-3).",
+            "paragraphs": [
+              4
+            ],
+            "language": "ru",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "kyivpost",
+      "label": "Kyiv Independent",
+      "short_label": "KI",
+      "country": "Ukraine",
+      "article": {
+        "id": "b515db40-76c5-493f-b21b-ecbc10c594d3",
+        "title": "Biden on Putin’s suspension of nuclear treaty with US: ‘big mistake’",
+        "url": "https://kyivindependent.com/biden-on-putins-suspension-of-nuclear-treaty-with-us-big-mistake/",
+        "publication_date": "2023-02-22",
+        "text_sha256": "c18866c02346e31336518a1704e7a255b31d7a1f368af98f809d6547990d8ca5"
+      },
+      "claims": [
+        {
+          "id": "kyivpost-01",
+          "text": "U.S. President Joe Biden said on Feb. 22 that Russian dictator Vladimir Putin had made a \"big mistake\" by suspending Russia's participation in the New START treaty, a nuclear arms reduction agreement between the two countries.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Kyiv Independent",
+              "role": "Reporting outlet",
+              "country": "Ukraine",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "U.S. President Joe Biden said on Feb. 22 that Russian dictator Vladimir Putin had made a \"big mistake\" by suspending Russia's participation in the New START treaty, a nuclear arms reduction agreement between the two countries.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "sputnik",
+      "label": "Sputnik",
+      "short_label": "Sputnik",
+      "country": "Russia",
+      "article": {
+        "id": "562171f6-5c28-4d40-9639-0c34eb2d1a90",
+        "title": "Biden on Putin's New START Pullout Says Confident They 'Will Be Able to Work It Out'",
+        "url": "https://sputniknews.com/20230222/biden-on-putins-new-start-pullout-says-confident-they-will-be-able-to-work-it-out-1107721613.html",
+        "publication_date": "2023-02-22",
+        "text_sha256": "ded3823ec89c701e3805bb222232a7636cdc1fde427f41a0ba74a121674d3e25"
+      },
+      "claims": [
+        {
+          "id": "sputnik-01",
+          "text": "On Wednesday, the Russian parliament's lower and upper houses approved a bill to halt Russia's participation in the New START treaty.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "On Wednesday, the Russian parliament's lower and upper houses approved a bill to halt Russia's participation in the New START treaty.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "sputnik-02",
+          "text": "Putin officially announced Moscow was pulling out of its long-running talks with the United States for a New START treaty during his Tuesday address to the Federal Assembly.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "Sputnik",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Putin officially announced Moscow was pulling out of its long-running talks with the United States for a New START treaty during his Tuesday address to the Federal Assembly.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    },
+    {
+      "id": "tass",
+      "label": "TASS",
+      "short_label": "TASS",
+      "country": "Russia",
+      "article": {
+        "id": "fe4a321e-1be6-4137-94fc-44450a718c6f",
+        "title": "Federation Council unanimously passes bill on suspension of New START Treaty",
+        "url": "https://tass.com/politics/1580463",
+        "publication_date": "2023-02-22",
+        "text_sha256": "263ad550f0ccc1b4a7028bcb109648d4e9345ef7501a906acdd32f7b777ccd08"
+      },
+      "claims": [
+        {
+          "id": "tass-01",
+          "text": "Russia’s Federation Council unanimously passed the bill on suspension of the New Strategic Arms Reduction (New START) Treaty Wednesday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "Russia’s Federation Council unanimously passed the bill on suspension of the New Strategic Arms Reduction (New START) Treaty Wednesday.",
+            "paragraphs": [
+              1
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "tass-02",
+          "text": "The effect of the New START Treaty is now being suspended, and the decision to restore it will be for the Russian President to make.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "The effect of the New START Treaty is now being suspended, and the decision to restore it will be for the Russian President to make.",
+            "paragraphs": [
+              2
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        },
+        {
+          "id": "tass-03",
+          "text": "On Tuesday, Putin announced the decision to suspend Russia’s participation in the treaty in his address to the Federal Assembly on Tuesday.",
+          "topics": [
+            "event_coverage"
+          ],
+          "kind": {
+            "label": "Extract from reporting",
+            "status": "Draft for source review"
+          },
+          "claimants": [
+            {
+              "name": "TASS",
+              "role": "Reporting outlet",
+              "country": "Russia",
+              "country_basis": "The country identifies the reporting outlet. Check the article for the original speaker."
+            }
+          ],
+          "evidence": {
+            "quote": "On Tuesday, Putin announced the decision to suspend Russia’s participation in the treaty in his address to the Federal Assembly on Tuesday.",
+            "paragraphs": [
+              3
+            ],
+            "language": "en",
+            "locator_note": "The numbers identify nonblank lines in the saved article."
+          },
+          "context_only": false
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "C01",
+      "source": "cnn",
+      "target": "kyivpost",
+      "source_claim": "cnn-01",
+      "target_claim": "kyivpost-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “participation”, “suspending”, “reduction”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C02",
+      "source": "cnn",
+      "target": "tass",
+      "source_claim": "cnn-01",
+      "target_claim": "tass-03",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “participation”, “treaty”, “putin”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C03",
+      "source": "global_times",
+      "target": "kyivpost",
+      "source_claim": "global_times-01",
+      "target_claim": "kyivpost-01",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “participation”, “president”, “vladimir”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C04",
+      "source": "global_times",
+      "target": "tass",
+      "source_claim": "global_times-01",
+      "target_claim": "tass-03",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “participation”, “announced”, “assembly”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    },
+    {
+      "id": "C05",
+      "source": "sputnik",
+      "target": "tass",
+      "source_claim": "sputnik-02",
+      "target_claim": "tass-03",
+      "relation": "neutral",
+      "directed": false,
+      "direction": "undirected",
+      "topic": "event_coverage",
+      "label": "Comparable factual reporting",
+      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “announced”, “assembly”, “address”.",
+      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "subtype": "extractive_overlap"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "censor",
+      "article_id": "872b77c9-a86a-4946-b283-3203ca678370",
+      "outlet": "Censor.NET",
+      "reason": "The article provides adjacent coverage through “strategic stability”, “arms control”. Its emphasis may differ from the selected event. The draft extractor found no usable event passage in the shortlisted articles."
+    },
+    {
+      "source": "china_daily",
+      "article_id": "670fd93a-1b17-4446-b93f-5a56cf750117",
+      "outlet": "China Daily",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "europeanpravda",
+      "article_id": "fcd106ba-1728-454a-afa9-2727f1b52489",
+      "outlet": "European Pravda",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    },
+    {
+      "source": "ft",
+      "article_id": "b7062c44-59bb-41d8-8f3d-aa8351e72e8a",
+      "outlet": "Financial Times",
+      "reason": "The closest available same-day coverage from this outlet did not substantively address the selected event."
+    }
+  ],
+  "method": {
+    "annotation_status": "Automated extractive draft. Editorial review is pending.",
+    "scope_note": "The claim index presents a leading passage from each included article and any additional passages cited in the comparisons. Comparisons are tentative matches for review.",
+    "edge_note": "Links compare related passages without assigning a direction or judging their truth.",
+    "draft": true
+  },
+  "framing_network": {
+    "id": "dnipro-frames-2023-02-22",
+    "description": "Draft comparisons of emphasis in passages from the same event.",
+    "framing_topics": [
+      {
+        "framing_dimension_id": "arms_control",
+        "framing_dimension_label": "Nuclear arms control commitments"
+      }
+    ],
+    "edges": [
+      {
+        "id": "F01",
+        "source": "cnn",
+        "target": "global_times",
+        "source_claim": "cnn-01",
+        "target_claim": "global_times-02",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "arms_control",
+        "label": "Shared focus on nuclear arms control commitments",
+        "shared_focus": "Nuclear arms control commitments",
+        "source_lens": "Nuclear arms control commitments",
+        "target_lens": "Nuclear arms control commitments",
+        "reason": "The cited passages foreground this aspect through “New START” and “New START”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F02",
+        "source": "cnn",
+        "target": "kyivpost",
+        "source_claim": "cnn-01",
+        "target_claim": "kyivpost-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "arms_control",
+        "label": "Shared focus on nuclear arms control commitments",
+        "shared_focus": "Nuclear arms control commitments",
+        "source_lens": "Nuclear arms control commitments",
+        "target_lens": "Nuclear arms control commitments",
+        "reason": "The cited passages foreground this aspect through “New START” and “New START treaty”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F03",
+        "source": "cnn",
+        "target": "sputnik",
+        "source_claim": "cnn-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "arms_control",
+        "label": "Shared focus on nuclear arms control commitments",
+        "shared_focus": "Nuclear arms control commitments",
+        "source_lens": "Nuclear arms control commitments",
+        "target_lens": "Nuclear arms control commitments",
+        "reason": "The cited passages foreground this aspect through “New START” and “New START treaty”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F04",
+        "source": "cnn",
+        "target": "tass",
+        "source_claim": "cnn-01",
+        "target_claim": "tass-02",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "arms_control",
+        "label": "Shared focus on nuclear arms control commitments",
+        "shared_focus": "Nuclear arms control commitments",
+        "source_lens": "Nuclear arms control commitments",
+        "target_lens": "Nuclear arms control commitments",
+        "reason": "The cited passages foreground this aspect through “New START” and “New START Treaty”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F05",
+        "source": "global_times",
+        "target": "kyivpost",
+        "source_claim": "global_times-02",
+        "target_claim": "kyivpost-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "arms_control",
+        "label": "Shared focus on nuclear arms control commitments",
+        "shared_focus": "Nuclear arms control commitments",
+        "source_lens": "Nuclear arms control commitments",
+        "target_lens": "Nuclear arms control commitments",
+        "reason": "The cited passages foreground this aspect through “New START” and “New START treaty”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F06",
+        "source": "global_times",
+        "target": "sputnik",
+        "source_claim": "global_times-03",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "arms_control",
+        "label": "Shared focus on nuclear arms control commitments",
+        "shared_focus": "Nuclear arms control commitments",
+        "source_lens": "Nuclear arms control commitments",
+        "target_lens": "Nuclear arms control commitments",
+        "reason": "The cited passages foreground this aspect through “New START treaty” and “New START treaty”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F07",
+        "source": "global_times",
+        "target": "tass",
+        "source_claim": "global_times-03",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "arms_control",
+        "label": "Shared focus on nuclear arms control commitments",
+        "shared_focus": "Nuclear arms control commitments",
+        "source_lens": "Nuclear arms control commitments",
+        "target_lens": "Nuclear arms control commitments",
+        "reason": "The cited passages foreground this aspect through “New START treaty” and “Strategic Arms Reduction”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F08",
+        "source": "kyivpost",
+        "target": "sputnik",
+        "source_claim": "kyivpost-01",
+        "target_claim": "sputnik-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "arms_control",
+        "label": "Shared focus on nuclear arms control commitments",
+        "shared_focus": "Nuclear arms control commitments",
+        "source_lens": "Nuclear arms control commitments",
+        "target_lens": "Nuclear arms control commitments",
+        "reason": "The cited passages foreground this aspect through “New START treaty” and “New START treaty”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F09",
+        "source": "kyivpost",
+        "target": "tass",
+        "source_claim": "kyivpost-01",
+        "target_claim": "tass-02",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "arms_control",
+        "label": "Shared focus on nuclear arms control commitments",
+        "shared_focus": "Nuclear arms control commitments",
+        "source_lens": "Nuclear arms control commitments",
+        "target_lens": "Nuclear arms control commitments",
+        "reason": "The cited passages foreground this aspect through “New START treaty” and “New START Treaty”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      },
+      {
+        "id": "F10",
+        "source": "sputnik",
+        "target": "tass",
+        "source_claim": "sputnik-01",
+        "target_claim": "tass-01",
+        "relation": "neutral",
+        "directed": false,
+        "direction": "undirected",
+        "framing_dimension_id": "arms_control",
+        "label": "Shared focus on nuclear arms control commitments",
+        "shared_focus": "Nuclear arms control commitments",
+        "source_lens": "Nuclear arms control commitments",
+        "target_lens": "Nuclear arms control commitments",
+        "reason": "The cited passages foreground this aspect through “New START treaty” and “Strategic Arms Reduction”.",
+        "caveat": "The link compares the emphasis of these passages. Check the attribution and context in each outlet.",
+        "subtype": "shared_emphasis"
+      }
+    ]
+  }
+}
