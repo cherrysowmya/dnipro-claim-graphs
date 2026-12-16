@@ -853,17 +853,18 @@
   "edges": [
     {
       "id": "E01",
-      "source": "censor",
-      "target": "ft",
-      "source_claim": "C01",
-      "target_claim": "FT01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
+      "source": "ft",
+      "target": "censor",
+      "source_claim": "FT01",
+      "target_claim": "C01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
       "topic": "reserves",
-      "label": "Two reports of the same US restrictions",
-      "reason": "Both describe the ban announced by the US Treasury. Kuleba’s statement summarizes the announced terms.",
-      "caveat": "The source of the legal restriction is the same in both accounts."
+      "label": "Institutions covered by the US transaction ban",
+      "reason": "The Financial Times cites the US Treasury announcement naming the same three Russian state institutions. The primary announcement supports Kuleba’s account of which institutions the transaction ban covered.",
+      "caveat": "The support concerns the named bodies and restrictions on US persons. Both accounts ultimately depend on the same Treasury action.",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     },
     {
       "id": "E02",

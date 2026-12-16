@@ -851,18 +851,19 @@
   ],
   "edges": [
     {
-      "relation": "neutral",
+      "relation": "supportive",
       "source": "kyivpost",
       "target": "sputnik",
       "source_claim": "KI01",
       "target_claim": "S01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “volodymyr”, “rejected”, “peace”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "label": "Ukraine’s rejection of Putin’s terms",
+      "reason": "Zelenskyy publicly rejected the stated Russian conditions on June 14, corroborating his office’s rejection of the same proposal in the Sputnik account.",
+      "caveat": "The link concerns Ukraine’s rejection. It does not establish the validity of either side’s analogy or characterization of the offer.",
       "topic": "event_coverage",
       "id": "E01",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     },
     {
       "relation": "neutral",
@@ -870,9 +871,8 @@
       "target": "tass",
       "source_claim": "S01",
       "target_claim": "T06",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “proposal”, “earlier”, “peace”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "label": "Unresolved claim comparison",
+      "reason": "Putin’s announcement and the Ukrainian office’s response concern the issuing and receiving sides of the same proposal. Announcing it does not substantiate the reported response.",
       "topic": "event_coverage",
       "id": "E02",
       "directed": false,

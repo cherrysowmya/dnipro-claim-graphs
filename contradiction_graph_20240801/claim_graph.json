@@ -1433,18 +1433,19 @@
   ],
   "edges": [
     {
-      "relation": "neutral",
+      "relation": "supportive",
       "source": "cnn",
       "target": "tass",
       "source_claim": "CNN01",
       "target_claim": "T01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “gershkovich”, “reporter”, “journal”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "label": "Gershkovich’s release in the exchange",
+      "reason": "CNN reports that Gershkovich was released in the exchange, providing a concrete outcome for the part of the forecast describing his inclusion in the swap.",
+      "caveat": "The evidence supports release in the swap. It does not establish the precise time at which he reached the United States.",
       "topic": "event_coverage",
       "id": "E01",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     },
     {
       "relation": "supportive",

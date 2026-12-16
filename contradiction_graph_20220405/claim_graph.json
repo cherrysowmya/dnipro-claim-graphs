@@ -910,18 +910,19 @@
   ],
   "edges": [
     {
-      "relation": "neutral",
-      "source": "censor",
-      "target": "ft",
-      "source_claim": "C01",
-      "target_claim": "FT03",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “fighting”, “infantry”, “vehicles”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "relation": "supportive",
+      "source": "ft",
+      "target": "censor",
+      "source_claim": "FT03",
+      "target_claim": "C01",
+      "label": "Equipment in the Czech deliveries",
+      "reason": "Czech officials quoted by the Financial Times confirm that the Czech deliveries included T-72 tanks and infantry fighting vehicles, the two categories named by Censor.NET.",
+      "caveat": "This supports the types of equipment delivered. It does not establish Censor.NET’s quantity or the contents of a single shipment.",
       "topic": "event_coverage",
       "id": "E01",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     }
   ],
   "excluded": [

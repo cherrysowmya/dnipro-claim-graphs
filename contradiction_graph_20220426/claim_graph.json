@@ -1212,18 +1212,19 @@
   ],
   "edges": [
     {
-      "relation": "neutral",
-      "source": "censor",
-      "target": "cnn",
-      "source_claim": "C01",
-      "target_claim": "CNN02",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “countries”, “ramstein”, “defense”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "relation": "supportive",
+      "source": "cnn",
+      "target": "censor",
+      "source_claim": "CNN02",
+      "target_claim": "C01",
+      "label": "The allies’ meeting at Ramstein",
+      "reason": "CNN reports its own interview at the close of the Ramstein meeting and identifies Austin hosting allies there, supporting the occurrence and location of the meeting described by Censor.NET.",
+      "caveat": "The interview supports that the meeting occurred at Ramstein. It does not establish Censor.NET’s attendee count.",
       "topic": "event_coverage",
       "id": "E01",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     }
   ],
   "excluded": [

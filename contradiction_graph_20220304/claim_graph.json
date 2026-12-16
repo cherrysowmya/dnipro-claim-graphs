@@ -797,13 +797,14 @@
       "target": "sputnik",
       "source_claim": "CNN01",
       "target_claim": "S01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
+      "relation": "contradiction",
+      "directed": true,
+      "direction": "source_to_target",
       "topic": "site",
-      "label": "A strike on a site building versus denial of attacking the plant",
-      "reason": "Grossi describes a building hit that left reactors untouched. Nebenzia denies the broader assertion that troops attacked the plant.",
-      "caveat": "The term plant can refer to the whole site or only its generating facilities."
+      "label": "Whether a Russian projectile hit the plant site",
+      "reason": "Grossi places the impact from a Russian projectile inside the plant site and links it to the fire. Nebenzia denies a Russian attack on the site, and the saved Sputnik article gives the ministry’s alternative account of Ukrainian responsibility for the incident.",
+      "caveat": "The conflict concerns a building on the site and the reported cause of its fire. Grossi reported no reactor impact, and the comparison does not determine intent.",
+      "direction_reason": "Direction records the comparison order for the opposed claims."
     },
     {
       "id": "E03",
@@ -840,13 +841,14 @@
       "target": "cnn",
       "source_claim": "GT02",
       "target_claim": "CNN02",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
       "topic": "status",
-      "label": "Stable readings accompany a near-miss assessment",
-      "reason": "The Ukrainian regulator gives readings. Grossi’s remark covers the seriousness of the incident even with no release.",
-      "caveat": "The measured outcome and the risk assessment answer different questions."
+      "label": "Radiation readings following the fire",
+      "reason": "The Ukrainian regulator’s reported finding of no change in radiation readings gives measurement-based support to Grossi’s statement that no radioactive material had been released at the time.",
+      "caveat": "Ambient readings support the absence of a detected release. They do not settle how close the incident came to an accident.",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     }
   ],
   "excluded": [

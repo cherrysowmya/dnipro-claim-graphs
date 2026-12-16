@@ -1187,18 +1187,19 @@
   ],
   "edges": [
     {
-      "relation": "neutral",
-      "source": "cnn",
-      "target": "ft",
-      "source_claim": "CNN05",
-      "target_claim": "FT01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “withdraw”, “kherson”, “moscow”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "relation": "supportive",
+      "source": "ft",
+      "target": "cnn",
+      "source_claim": "FT01",
+      "target_claim": "CNN05",
+      "label": "The importance of losing Kherson city",
+      "reason": "The Financial Times identifies Kherson as the only regional capital Russia had captured since February. Losing that position supplies a specific reason for CNN’s description of the announced withdrawal as a major setback.",
+      "caveat": "The support concerns the significance of the city and the withdrawal order, without assessing Russian losses or when troops completed the move.",
       "topic": "event_coverage",
       "id": "E01",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     }
   ],
   "excluded": [

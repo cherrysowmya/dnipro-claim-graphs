@@ -1497,18 +1497,19 @@
   ],
   "edges": [
     {
-      "relation": "neutral",
-      "source": "cnn",
-      "target": "europeanpravda",
-      "source_claim": "CNN01",
-      "target_claim": "EP01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “hungarian”, “minister”, “moscow”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "relation": "supportive",
+      "source": "europeanpravda",
+      "target": "cnn",
+      "source_claim": "EP01",
+      "target_claim": "CNN01",
+      "label": "Orbán’s visit to Moscow",
+      "reason": "Orbán’s office confirms his arrival in Moscow and says he is to see Putin, agreeing with the visit and destination reported by CNN.",
+      "caveat": "The support concerns the trip and planned meeting. It does not establish an EU mandate or account for the reactions of EU leaders.",
       "topic": "event_coverage",
       "id": "E01",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     }
   ],
   "excluded": [

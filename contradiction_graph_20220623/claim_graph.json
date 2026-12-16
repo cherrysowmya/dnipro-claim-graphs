@@ -1285,18 +1285,19 @@
   ],
   "edges": [
     {
-      "relation": "neutral",
-      "source": "censor",
-      "target": "cnn",
-      "source_claim": "C01",
-      "target_claim": "CNN02",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “european”, “charles”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "relation": "supportive",
+      "source": "cnn",
+      "target": "censor",
+      "source_claim": "CNN02",
+      "target_claim": "C01",
+      "label": "The decision granting EU candidate status",
+      "reason": "The later account reports the European Council decision granting candidacy to Ukraine and Moldova, the outcome Michel had anticipated on arrival.",
+      "caveat": "The link covers the decision that day. Candidate status is a step in the process and does not confer EU membership.",
       "topic": "event_coverage",
       "id": "E01",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     }
   ],
   "excluded": [

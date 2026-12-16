@@ -3094,18 +3094,19 @@
       "direction": "source_to_target"
     },
     {
-      "relation": "neutral",
-      "source": "censor",
-      "target": "cnn",
-      "source_claim": "C01",
-      "target_claim": "CNN01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “volodymyr”, “zelensky”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "relation": "supportive",
+      "source": "cnn",
+      "target": "censor",
+      "source_claim": "CNN01",
+      "target_claim": "C01",
+      "label": "Zelenskyy’s visit to Washington",
+      "reason": "CNN reports Zelenskyy and Biden appearing together during the US visit. The in-person encounter gives a specific confirming event for the fact of the visit reported by Censor.NET.",
+      "caveat": "The connection covers the visit. It does not establish the arrival time or mode of travel.",
       "topic": "event_coverage",
       "id": "E02",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     },
     {
       "relation": "neutral",
@@ -3113,27 +3114,27 @@
       "target": "kyivpost",
       "source_claim": "CNN29",
       "target_claim": "KI01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “washington”, “zelensky”, “during”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "label": "Unresolved claim comparison",
+      "reason": "The December 11 planning call and Biden’s December 21 public reception are different episodes.",
       "topic": "event_coverage",
       "id": "E03",
       "directed": false,
       "direction": "undirected"
     },
     {
-      "relation": "neutral",
+      "relation": "supportive",
       "source": "kyivpost",
       "target": "sputnik",
       "source_claim": "KI01",
       "target_claim": "S04",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “volodymyr”, “zelensky”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "label": "The planned meeting with Biden took place",
+      "reason": "The Associated Press account places Biden and Zelenskyy together in person during the December 21 visit, supporting the occurrence of the meeting that Sputnik had described in advance.",
+      "caveat": "The support concerns the meeting taking place. It does not establish its planned duration or full agenda.",
       "topic": "event_coverage",
       "id": "E04",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     }
   ],
   "excluded": [

@@ -2054,18 +2054,19 @@
       "direction": "source_to_target"
     },
     {
-      "relation": "neutral",
+      "relation": "supportive",
       "source": "censor",
       "target": "kyivpost",
       "source_claim": "C01",
       "target_claim": "KI01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “munitions”, “president”, “cluster”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "label": "Approval of the cluster munitions transfer",
+      "reason": "Censor.NET reports Biden’s approval of the transfer, providing the later outcome of the decision that US officials had anticipated in the New York Times coverage.",
+      "caveat": "The link concerns authorization of the transfer. It does not establish that the munitions had arrived or been used.",
       "topic": "event_coverage",
       "id": "E02",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     }
   ],
   "excluded": [

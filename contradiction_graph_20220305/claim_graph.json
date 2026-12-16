@@ -573,17 +573,18 @@
   "edges": [
     {
       "id": "E01",
-      "source": "ft",
-      "target": "cnn",
-      "source_claim": "FT01",
-      "target_claim": "CNN01",
-      "relation": "neutral",
-      "directed": false,
-      "direction": "undirected",
+      "source": "cnn",
+      "target": "ft",
+      "source_claim": "CNN01",
+      "target_claim": "FT01",
+      "relation": "supportive",
+      "directed": true,
+      "direction": "source_to_target",
       "topic": "zone",
-      "label": "Related accounts of the no-fly-zone request",
-      "reason": "CNN reports the request from the March 5 call. FT gives the broader Ukrainian proposal and its air-defense aim.",
-      "caveat": "They describe aligned requests without identifying separate evidence for what enforcement would achieve."
+      "label": "Ukraine’s request for a no-fly zone",
+      "reason": "Zelenskyy’s request in the March 5 briefing is a specific example of the Ukrainian appeal for a no-fly zone described by the Financial Times.",
+      "caveat": "The support covers Kyiv making the request. It does not show that US lawmakers or NATO endorsed it, or establish its predicted military effect.",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     },
     {
       "id": "E02",

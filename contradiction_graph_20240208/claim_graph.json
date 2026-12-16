@@ -1760,18 +1760,19 @@
   ],
   "edges": [
     {
-      "relation": "neutral",
+      "relation": "supportive",
       "source": "censor",
       "target": "sputnik",
       "source_claim": "C06",
       "target_claim": "S01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “commander-in-chief”, “general”, “armed”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "label": "The change in Ukraine’s commander-in-chief",
+      "reason": "Zelenskyy’s formal appointment of Syrskyi to the same commander-in-chief post supports Umerov’s announcement that Zaluzhnyi’s tenure in that post had ended.",
+      "caveat": "The support covers the leadership change. It does not establish why Zaluzhnyi was replaced.",
       "topic": "event_coverage",
       "id": "E01",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     }
   ],
   "excluded": [

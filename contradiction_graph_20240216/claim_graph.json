@@ -1611,27 +1611,27 @@
       "target": "kyivpost",
       "source_claim": "EP10",
       "target_claim": "KI02",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “agreement”, “bilateral”, “president”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "label": "Unresolved claim comparison",
+      "reason": "The two passages cover separate bilateral agreements signed with different governments.",
       "topic": "event_coverage",
       "id": "E02",
       "directed": false,
       "direction": "undirected"
     },
     {
-      "relation": "neutral",
+      "relation": "supportive",
       "source": "kyivpost",
       "target": "sputnik",
       "source_claim": "KI02",
       "target_claim": "S01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “counterpart”, “bilateral”, “volodymyr”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "label": "Confirmation of the French security agreement",
+      "reason": "The French and Ukrainian presidents announced that they had signed the Paris security agreement. That outcome confirms the second agreement that Sputnik had expected during Zelenskyy’s visit.",
+      "caveat": "The connection covers the French agreement only. The German agreement has separate terms and evidence.",
       "topic": "event_coverage",
       "id": "E03",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     }
   ],
   "excluded": [

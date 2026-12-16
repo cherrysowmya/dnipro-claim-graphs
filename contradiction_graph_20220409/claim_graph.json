@@ -1046,18 +1046,19 @@
   ],
   "edges": [
     {
-      "relation": "neutral",
+      "relation": "supportive",
       "source": "censor",
       "target": "cnn",
       "source_claim": "C01",
       "target_claim": "CNN01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “president”, “minister”, “zelensky”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "label": "Johnson’s meeting with Zelenskyy in Kyiv",
+      "reason": "The Ukrainian president’s office reports Johnson meeting Zelenskyy in Kyiv, supporting the visit that CNN identifies as the setting for the UK announcement.",
+      "caveat": "The link covers the in-person Kyiv meeting. It does not independently confirm the equipment or delivery schedule.",
       "topic": "event_coverage",
       "id": "E01",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     },
     {
       "relation": "neutral",
@@ -1065,9 +1066,8 @@
       "target": "sputnik",
       "source_claim": "CNN01",
       "target_claim": "S01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “volodymyr”, “minister”, “vehicles”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "label": "Unresolved claim comparison",
+      "reason": "Both passages trace the military package to the same Downing Street announcement. The loan figure appears in only one of the compared claims.",
       "topic": "event_coverage",
       "id": "E02",
       "directed": false,

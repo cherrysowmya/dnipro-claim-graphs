@@ -1838,18 +1838,19 @@
   ],
   "edges": [
     {
-      "relation": "neutral",
-      "source": "europeanpravda",
-      "target": "kyivpost",
-      "source_claim": "EP01",
-      "target_claim": "KI01",
-      "label": "Comparable factual reporting",
-      "reason": "Both cited passages describe a comparable aspect of the selected event. Their shared wording includes “african”, “visit”, “june”.",
-      "caveat": "Shared wording can reflect common reporting or scope differences. Check who made each statement and whether time and place match.",
+      "relation": "supportive",
+      "source": "kyivpost",
+      "target": "europeanpravda",
+      "source_claim": "KI01",
+      "target_claim": "EP01",
+      "label": "The strike during the African delegation’s visit",
+      "reason": "The EU response places the strike in the Kyiv region during the African delegation’s visit on June 16, supporting the timing that underlies the Ukrainian foreign minister’s account.",
+      "caveat": "The support concerns the timing of the strike and visit. It does not establish that the delegation was the target or that the attack was intended as a message.",
       "topic": "event_coverage",
       "id": "E01",
-      "directed": false,
-      "direction": "undirected"
+      "directed": true,
+      "direction": "source_to_target",
+      "direction_reason": "The source passage supplies evidence for the part of the target claim identified above."
     }
   ],
   "excluded": [
