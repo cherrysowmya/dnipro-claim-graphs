@@ -8,6 +8,17 @@ The landing page is `index.html`. Each dated folder contains its interactive gra
 
 GitHub Pages serves the root of the `main` branch. The site uses static HTML and JSON with no build step.
 
+## Generate event-day drafts from Parquet
+
+Run the pipeline with a local copy of the combined `rehydrated_articles.parquet` and a Python environment with PyArrow.
+
+```sh
+python tools/run_event_pipeline.py --corpus /path/to/rehydrated_articles.parquet \
+  draft --out ../dnipro-draft-review
+```
+
+Open `../dnipro-draft-review/site/index.html` to review the resulting event pages. The pipeline includes the 123 event briefs, ranks articles from all ten outlets, and records the evidence and exclusions. The preview includes draft events with at least one comparison in each network. The corpus and review files stay local. [Pipeline setup and review workflow](tools/event_pipeline/README.md)
+
 ## Generate an event-day page
 
 From this repository, run the generator with Python 3 and a DNIPRO claim graph JSON file.

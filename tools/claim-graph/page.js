@@ -1,6 +1,7 @@
 const get = id => document.getElementById(id);
 const data = JSON.parse(get("dnipro-claim-data").textContent);
 const framing = data.framing_network;
+const method = data.method ?? {};
 const outlets = new Map(data.nodes.map(node => [node.id, node]));
 const claims = new Map(data.nodes.flatMap(node => (node.claims ?? []).map(claim => [claim.id, claim])));
 const topics = new Map((data.topics ?? []).map(topic => [topic.id, topic]));
@@ -251,21 +252,28 @@ function renderScope() {
   const title = element("h3", "Scope and attribution");
   title.id = "scope-title";
   scope.replaceChildren(title);
-  if (view === "framing") {
+  if (method.draft) {
+    line(scope, "Review status", method.annotation_status);
+    line(scope, "Selected network", view === "framing" ? "Framing / lensing network" : "Claim network");
+    if (data.event.description) scope.append(element("p", data.event.description, "detail-line"));
+    line(scope, "Scope of the comparisons", method.scope_note);
+    line(scope, "Direction", method.edge_note);
+    line(scope, "Comparison coverage", view === "framing" ? method.framing_edge_note : method.claim_edge_note);
+  } else if (view === "framing") {
     line(scope, "Selected network", "Framing / lensing network");
     line(scope, "What is compared", "The labels, values, agency and consequences that speakers or narrators foreground in the selected event. Green links reinforce a selected frame and red links mark contradictions.");
     line(scope, "Selected claims", "The graph and its panels show the claims used in the selected framing comparisons.");
     line(scope, "Direction", "A green arrow points from a claim that supplies a reason, example or partial support for the target’s framing. A solid red arrow follows the analyst’s proposed contradiction from source to target.");
     line(scope, "Attribution", "Each passage identifies its speaker or narrator. Lens labels describe the selected passages.");
     line(scope, "Scope", "Each comparison retains differences in place, population, criteria and certainty for review.");
-    return;
+  } else {
+    if (data.event.description) scope.append(element("p", data.event.description, "detail-line"));
+    line(scope, "Direction", method.edge_note ?? "Green arrows point from a supporting claim to the claim receiving support. Red arrows follow the analyst’s proposed contradiction. Dashed comparisons have no assigned direction.");
+    line(scope, "Attribution", method.endorsement_note);
+    line(scope, "Countries", method.country_note);
+    line(scope, "Scope of the comparisons", method.scope_note);
   }
-  if (data.event.description) scope.append(element("p", data.event.description, "detail-line"));
-  const method = data.method ?? {};
-  line(scope, "Direction", method.edge_note ?? "Green arrows point from a supporting claim to the claim receiving support. Red arrows follow the analyst’s proposed contradiction. Dashed comparisons have no assigned direction.");
-  line(scope, "Attribution", method.endorsement_note);
-  line(scope, "Countries", method.country_note);
-  line(scope, "Scope of the comparisons", method.scope_note);
+  if (view === "framing") return;
   if (data.excluded?.length) {
     const list = element("ul");
     for (const entry of data.excluded) list.append(element("li", [entry.outlet, entry.reason].filter(Boolean).join(" · ")));
@@ -455,6 +463,10 @@ function showGraph() {
   showSelection();
 }
 
+if (method.draft) {
+  const eventMeta = get("network-name").parentNode;
+  eventMeta.append(element("strong", "Draft for review"));
+}
 get("network-switch").hidden = !framing;
 topicSelect.append(new Option("All topics", ""));
 for (const [id, label] of dimensions) topicSelect.append(new Option(label, id));
